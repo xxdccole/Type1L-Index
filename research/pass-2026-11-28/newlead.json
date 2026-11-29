@@ -1,0 +1,1247 @@
+[
+ {
+  "idx": 9,
+  "title": "Design of Prestressed Concrete Structures",
+  "result": {
+   "route": "openlibrary",
+   "url": "https://openlibrary.org/works/OL4974262W",
+   "meta": {
+    "title": "Design of prestressed concrete structures",
+    "author_name": [
+     "T. Y. Lin"
+    ],
+    "first_publish_year": 1955,
+    "publisher": [],
+    "isbn": [],
+    "edition_count": 5,
+    "oclc": []
+   }
+  },
+  "log": [
+   "cinii opensearch: 10 items, best None",
+   "openlibrary: match"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Design%20of%20Prestressed%20Concrete%20Structures",
+   "https://openlibrary.org/search.json?limit=10&title=Design%20of%20Prestressed%20Concrete%20Structures"
+  ]
+ },
+ {
+  "idx": 38,
+  "title": "Toughness of Fibre Reinforced Shotcrete",
+  "result": {
+   "route": "wayback",
+   "url": "https://web.archive.org/web/20230530035116/https://cedb.asce.org/CEDBsearch/record.jsp?dockey=0094379",
+   "original": "https://cedb.asce.org/CEDBsearch/record.jsp?dockey=0094379",
+   "snapshot": "20230530035116",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "description": [
+     "Toughness of Fibre Reinforced Shotcrete."
+    ],
+    "citation_language": [
+     "eng"
+    ],
+    "citation_publisher": [
+     "ASCE"
+    ],
+    "citation_title": [
+     "Toughness of Fibre Reinforced Shotcrete"
+    ],
+    "citation_conference_title": [
+     "Shotcrete for Underground Support VII"
+    ],
+    "citation_author": [
+     "Morgan, D. R.",
+     "Chen, L.",
+     "Beaupré, D.",
+     ","
+    ],
+    "citation_publication_date": [
+     "1995"
+    ],
+    "citation_firstpage": [
+     "66"
+    ],
+    "citation_lastpage": [
+     "87"
+    ],
+    "citation_keyword": [
+     "Toughness, Shotcrete, Fibers, Material mechanics, Fiber reinforced composites, Absorption, Fabrics, Material tests,"
+    ],
+    "html_title": [
+     "Toughness of Fibre Reinforced Shotcrete"
+    ]
+   },
+   "snippet": "toughness of fibre reinforced shotcrete civil engineering database american society of civil engineers asce library toughness of fibre reinforced shotcrete by d r morgan l chen d beaupre permissions for reuse see all papers chapter s order from asce bookstore document type proceeding paper part of shotcrete for underground support vii subject headings toughness shotcrete fibers material mechanics fiber reinforced composites absorption fabrics material tests services buy this book buy this article return to search copyright 1996 american society of civil engineers contact us terms help privacy",
+   "evidenceFile": "ev/toughnessoffibrereinforcedshotcrete-cdx.bin",
+   "cdx": true
+  },
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://cedb.asce.org/CEDBsearch/record.jsp?dockey=0094379 -> 200 match=0.00",
+   "wayback cdx cedb.asce.org/CEDBsearch/record.jsp?dockey=0094379 (exact): 4 captures",
+   "wayback raw https://web.archive.org/web/20230927142312id_/https://cedb.asce.org/CEDBsearch/record.jsp?dockey=0094379 -> 200 match=0.00",
+   "wayback raw https://web.archive.org/web/20230530035116id_/https://cedb.asce.org/CEDBsearch/record.jsp?dockey=0094379 -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Toughness%20of%20Fibre%20Reinforced%20Shotcrete",
+   "https://cedb.asce.org/CEDBsearch/record.jsp?dockey=0094379",
+   "https://web.archive.org/cdx/search/cdx?url=cedb.asce.org%2FCEDBsearch%2Frecord.jsp%3Fdockey%3D0094379&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/web/20230927142312id_/https://cedb.asce.org/CEDBsearch/record.jsp?dockey=0094379",
+   "https://web.archive.org/web/20230530035116id_/https://cedb.asce.org/CEDBsearch/record.jsp?dockey=0094379"
+  ]
+ },
+ {
+  "idx": 74,
+  "title": "Influence of Al 2 O 3 nanoparticles on the compressive strength and workability of blended concrete",
+  "result": null,
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://www.researchgate.net/profile/Ali_Nazari2/publication/228634954_Influence_of_Al2O3_nanoparticles_on_the_compressive_strength_and_workability_of_blended_concrete/links/02bfe50d07ca02dc20000000.pdf -> 403 match=0.00",
+   "wayback cdx www.researchgate.net/profile/Ali_Nazari2/publication/228634954_Influence_of_Al2O3_nanoparticles_on_the_compressive_strength_and_workability_of_blended_concrete/links/02bfe50d07ca02dc20000000.pdf (exact): 0 captures",
+   "openalex title search: 8 results, 1 title matches",
+   "dnb sru: 0 records, no match",
+   "bnf sru: 0 records, no match",
+   "internet archive search: 0 docs, no match",
+   "datacite query: 0, no match",
+   "europe pmc: no match"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Influence%20of%20Al%202%20O%203%20nanoparticles%20on%20the%20compressive%20strength%20and%20workability%20of%20blended%20concrete",
+   "https://www.researchgate.net/profile/Ali_Nazari2/publication/228634954_Influence_of_Al2O3_nanoparticles_on_the_compressive_strength_and_workability_of_blended_concrete/links/02bfe50d07ca02dc20000000.pdf",
+   "https://web.archive.org/cdx/search/cdx?url=www.researchgate.net%2Fprofile%2FAli_Nazari2%2Fpublication%2F228634954_Influence_of_Al2O3_nanoparticles_on_the_compressive_strength_and_workability_of_blended_concrete%2Flinks%2F02bfe50d07ca02dc20000000.pdf&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://api.openalex.org/works?per-page=8&mailto=research@example.org&search=Influence%20of%20Al%202%20O%203%20nanoparticles%20on%20the%20compressive%20strength%20and%20workability%20of%20blended%20concrete",
+   "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&maximumRecords=10&query=tit%3DInfluence%20and%20tit%3Dnanoparticles%20and%20tit%3Dcompressive%20and%20tit%3Dstrength%20and%20tit%3Dworkability%20and%20tit%3Dblended",
+   "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=10&query=bib.title%20all%20%22Influence%20nanoparticles%20compressive%20strength%20workability%20blended%22",
+   "https://archive.org/advancedsearch.php?q=title%3A%28Influence%20nanoparticles%20compressive%20strength%20workability%20blended%29&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=year&fl[]=publisher&fl[]=mediatype&rows=10&output=json",
+   "https://api.datacite.org/dois?page[size]=5&query=titles.title%3A%22Influence%20of%20Al%202%20O%203%20nanoparticles%20on%20the%20compressive%20strength%20and%20workability%20of%20blended%20concrete%22",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&query=TITLE%3A%22Influence%20of%20Al%202%20O%203%20nanoparticles%20on%20the%20compressive%20strength%20and%20workability%20of%20blended%20concrete%22"
+  ]
+ },
+ {
+  "idx": 96,
+  "title": "Material Property Characterization of Ultra-High Performance Concrete",
+  "result": {
+   "route": "wayback",
+   "url": "https://web.archive.org/web/20261105123545/https://rosap.ntl.bts.gov/view/dot/38714",
+   "original": "https://rosap.ntl.bts.gov/view/dot/38714",
+   "snapshot": "20261105123545",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "og:title": [
+     "DOT ROSA P"
+    ],
+    "description": [
+     "In the past decade significant advances have been made in the field of high performance concretes (HPC). The next generation of concrete, ultra-high performance concrete (UHPC), exhibits exceptional strength and durability characteristics that make it well suited for use in highway bridge structures. This material can exhibit compressive strength of 193 megapascals (MPa) (28 kilopounds per square inch (ksi)), tensile strength of 9.0 MPa (1.3 ksi), significant tensile toughness, elastic modulus of 52.4 gigapascals (GPa) (7,600 ksi), and minimal long-term creep or shrinkage. It can also resist freeze-thaw and scaling conditions with virtually no damage and is nearly impermeable to chloride ions. This report presents the results from a large suite of material characterization tests that were completed in order to quantify the behaviors of a commercially available UHPC. The characteristics of this UHPC under four different curing regimes were captured. This study focused on strength-based behaviors (e.g., compressive and tensile strength), long-term stability behaviors (e.g., creep and shrinkage), and durability behaviors (e.g., chloride ion penetration and freeze-thaw)."
+    ],
+    "citation_title": [
+     "Material Property Characterization of Ultra-High Performance Concrete"
+    ],
+    "citation_author": [
+     "Graybeal, Benjamin A."
+    ],
+    "citation_keywords": [
+     "Ultra high performance concrete",
+     "Fiber reinforced concrete",
+     "Tensile properties",
+     "Compressive strength"
+    ],
+    "citation_publication_date": [
+     "2006/08/01"
+    ],
+    "citation_fulltext_html_url": [
+     "https://rosap.ntl.bts.gov/view/dot/38714"
+    ],
+    "citation_pdf_url": [
+     "https://rosap.ntl.bts.gov/view/dot/38714/dot_38714_DS1.pdf"
+    ],
+    "citation_language": [
+     "English"
+    ],
+    "citation_abstract": [
+     "In the past decade significant advances have been made in the field of high performance concretes (HPC). The next generation of concrete, ultra-high performance concrete (UHPC), exhibits exceptional strength and durability characteristics that make it well suited for use in highway bridge structures. This material can exhibit compressive strength of 193 megapascals (MPa) (28 kilopounds per square inch (ksi)), tensile strength of 9.0 MPa (1.3 ksi), significant tensile toughness, elastic modulus of 52.4 gigapascals (GPa) (7,600 ksi), and minimal long-term creep or shrinkage. It can also resist freeze-thaw and scaling conditions with virtually no damage and is nearly impermeable to chloride ions. This report presents the results from a large suite of material characterization tests that were completed in order to quantify the behaviors of a commercially available UHPC. The characteristics of this UHPC under four different curing regimes were captured. This study focused on strength-based behaviors (e.g., compressive and tensile strength), long-term stability behaviors (e.g., creep and shrinkage), and durability behaviors (e.g., chloride ion penetration and freeze-thaw)."
+    ],
+    "html_title": [
+     "Material Property Characterization of Ultra-High Performance Concrete"
+    ]
+   },
+   "snippet": "material property characterization of ultra high performance concrete skip to main content an official website of the united states government here s how you know official websites use gov a gov website belongs to an official government organization in the united states secure gov websites use https a lock or https means you ve safely connected to the gov website share sensitive information only on official secure websites united states department of transportation national transportation library bureau of transportation statistics menu close home collections recent additions public access sub",
+   "evidenceFile": "ev/materialpropertycharacterizationofultrah-cdx.bin",
+   "cdx": true
+  },
+  "log": [
+   "cinii opensearch: 8 items, best None",
+   "direct https://rosap.ntl.bts.gov/view/dot/38714 -> 403 match=0.00",
+   "wayback cdx rosap.ntl.bts.gov/view/dot/38714 (exact): 5 captures",
+   "wayback raw https://web.archive.org/web/20261105123545id_/https://rosap.ntl.bts.gov/view/dot/38714 -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Material%20Property%20Characterization%20of%20Ultra-High%20Performance%20Concrete",
+   "https://rosap.ntl.bts.gov/view/dot/38714",
+   "https://web.archive.org/cdx/search/cdx?url=rosap.ntl.bts.gov%2Fview%2Fdot%2F38714&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/web/20261105123545id_/https://rosap.ntl.bts.gov/view/dot/38714"
+  ]
+ },
+ {
+  "idx": 162,
+  "title": "A REVIEW OF THE CURING COMPOUNDS AND APPLICATION TECHNIQUES USED BY THE MINNESOTA DEPARTMENT OF TRANSPORTATION FOR CONCRETE PAVEMENTS",
+  "result": {
+   "route": "wayback",
+   "url": "https://web.archive.org/web/20261011234904/https://trid.trb.org/view.aspx?id=697944",
+   "original": "https://trid.trb.org/view.aspx?id=697944",
+   "snapshot": "20261011234904",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "document_type": [
+     "MO"
+    ],
+    "publication_date": [
+     "1999-11-00"
+    ],
+    "citation_title": [
+     "A REVIEW OF THE CURING COMPOUNDS AND APPLICATION TECHNIQUES USED BY THE MINNESOTA DEPARTMENT OF TRANSPORTATION FOR CONCRETE PAVEMENTS"
+    ],
+    "citation_author": [
+     "Vandenbossche, J M"
+    ],
+    "citation_publication_date": [
+     "1999/11/00"
+    ],
+    "citation_technical_report_number": [
+     "MN/RC-2001-06,"
+    ],
+    "html_title": [
+     "A REVIEW OF THE CURING COMPOUNDS AND APPLICATION TECHNIQUES USED BY THE MINNESOTA DEPARTMENT OF TRANSPORTATION FOR CONCRETE PAVEMENTS - TRID"
+    ]
+   },
+   "snippet": "review of the curing compounds and application techniques used by the minnesota department of transportation for concrete pavements trid toggle navigation menu national academies of sciences engineering and medicine transportation research board site contents about trb annual meeting calendar committees panels programs projects publications resources databases connect with trb home mytrb contact us directory e newsletter home trid view record trid the tris and itrd database a review of the curing compounds and application techniques used by the minnesota department of transportation for concre",
+   "evidenceFile": "ev/areviewofthecuringcompoundsandapplicatio-cdx.bin",
+   "cdx": true
+  },
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://trid.trb.org/view/697944 -> 000 match=0.00",
+   "wayback cdx trid.trb.org/view/697944 (exact): 0 captures",
+   "wayback cdx trid.trb.org/view/697944 (exact): 0 captures",
+   "wayback cdx trid.trb.org/View/697944 (exact): 0 captures",
+   "wayback cdx trid.trb.org/view.aspx?id=697944 (exact): 2 captures",
+   "wayback raw https://web.archive.org/web/20261011234904id_/https://trid.trb.org/view.aspx?id=697944 -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=A%20REVIEW%20OF%20THE%20CURING%20COMPOUNDS%20AND%20APPLICATION%20TECHNIQUES%20USED%20BY%20THE%20MINNESOTA%20DEPARTMENT%20OF%20TRANSPORTATION%20FOR%20CONCRETE%20PAVEMENTS",
+   "https://trid.trb.org/view/697944",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview%2F697944&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview%2F697944&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2FView%2F697944&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview.aspx%3Fid%3D697944&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/web/20261011234904id_/https://trid.trb.org/view.aspx?id=697944"
+  ]
+ },
+ {
+  "idx": 170,
+  "title": "Design and Control of Concrete Mixtures: The guide to applications, methods, and materials",
+  "result": {
+   "route": "internet-archive",
+   "url": "https://archive.org/details/designcontrolofc0000unse_ed08",
+   "apiUrl": "https://archive.org/metadata/designcontrolofc0000unse_ed08",
+   "meta": {
+    "identifier": "designcontrolofc0000unse_ed08",
+    "associated-names": "Kosmatka, Steven H; Cement Association of Canada",
+    "boxid": "IA40391614",
+    "camera": "Sony Alpha-A6300 (Control)",
+    "collection_set": "printdisabled",
+    "contributor": "Internet Archive",
+    "date": "2011",
+    "description": [
+     "x, 411 pages : 28 cm",
+     "Includes bibliographical references and index"
+    ],
+    "isbn": [
+     "9781896553221",
+     "1896553222"
+    ],
+    "language": "eng",
+    "mediatype": "texts",
+    "old_pallet": "IA-NS-1200362",
+    "operator": "associate-jerry-medayre@archive.org",
+    "publisher": "Ottawa : Cement Association of Canada",
+    "rcs_key": "24143",
+    "repub_state": "19",
+    "scanner": "station01.cebu.archive.org",
+    "scanningcenter": "cebu",
+    "scribe3_search_catalog": "isbn",
+    "scribe3_search_id": "9781896553221",
+    "subject": [
+     "Concrete",
+     "Concrete -- Additives",
+     "Portland cement"
+    ],
+    "title": "Design and control of concrete mixtures : the guide to applications, methods and materials",
+    "tts_version": "4.5-initial-80-gce32ee1e",
+    "uploader": "station01.cebu@archive.org",
+    "publicdate": "2022-03-08 05:15:22",
+    "access-restricted-item": "true",
+    "identifier-access": "http://archive.org/details/designcontrolofc0000unse_ed08",
+    "identifier-ark": "ark:/13960/s2g989w37nh",
+    "scandate": "20220308062035",
+    "imagecount": "426",
+    "autocrop_version": "0.0.5_books-20210916-0.1",
+    "ppi": "360",
+    "republisher_operator": "associate-louvette-cabusas@archive.org",
+    "republisher_date": "20220315101648",
+    "republisher_time": "534",
+    "foldoutcount": "0",
+    "ocr": "tesseract 5.0.0-1-g862e",
+    "ocr_parameters": "-l eng",
+    "ocr_module_version": "0.0.15",
+    "ocr_detected_script": "Latin",
+    "ocr_detected_script_conf": "1.0000",
+    "ocr_detected_lang": "en",
+    "ocr_detected_lang_conf": "1.0000",
+    "page_number_confidence": "91",
+    "pdf_module_version": "0.0.18",
+    "external-identifier": [
+     "urn:acs6:designcontrolofc0000unse_ed08:pdf:2968f63f-6c07-4f15-b4ef-f82f27af56a5",
+     "urn:oclc:record:1310590204",
+     "urn:lcp:designcontrolofc0000unse_ed08:lcpdf:b28d04aa-a6a4-4b88-af72-1d03ab4fd7ad",
+     "urn:lcp:designcontrolofc0000unse_ed08:epub:1d5736d3-1554-48f8-8e44-2683801e3703"
+    ],
+    "scanfee": "0;1.00;200",
+    "invoice": "1652",
+    "addeddate": "2022-03-16 09:38:10",
+    "openlibrary_edition": "OL37762434M",
+    "openlibrary_work": "OL19525421W",
+    "sponsordate": "20220331",
+    "filesxml": "Wed Apr 13 9:42:57 UTC 2022",
+    "collection": [
+     "internetarchivebooks",
+     "inlibrary",
+     "printdisabled"
+    ],
+    "page_number_module_version": "1.0.5"
+   },
+   "files": 32,
+   "evidenceFile": "ev/designandcontrolofconcretemixturesthegui-ia.json"
+  },
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://trid.trb.org/view/1120874 -> 000 match=0.00",
+   "wayback cdx trid.trb.org/view/1120874 (exact): 0 captures",
+   "wayback cdx trid.trb.org/view/1120874 (exact): 0 captures",
+   "wayback cdx trid.trb.org/View/1120874 (exact): 0 captures",
+   "wayback cdx trid.trb.org/view.aspx?id=1120874 (exact): 0 captures",
+   "openalex title search: 8 results, 1 title matches",
+   "dnb sru: 0 records, no match",
+   "bnf sru: 0 records, no match",
+   "internet archive search: 1 docs, match"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Design%20and%20Control%20of%20Concrete%20Mixtures%3A%20The%20guide%20to%20applications%2C%20methods%2C%20and%20materials",
+   "https://trid.trb.org/view/1120874",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview%2F1120874&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview%2F1120874&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2FView%2F1120874&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview.aspx%3Fid%3D1120874&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://api.openalex.org/works?per-page=8&mailto=research@example.org&search=Design%20and%20Control%20of%20Concrete%20Mixtures%20%20The%20guide%20to%20applications%20%20methods%20%20and%20materials",
+   "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&maximumRecords=10&query=tit%3DDesign%20and%20tit%3DControl%20and%20tit%3DConcrete%20and%20tit%3DMixtures%20and%20tit%3Dguide%20and%20tit%3Dapplications",
+   "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=10&query=bib.title%20all%20%22Design%20Control%20Concrete%20Mixtures%20guide%20applications%22",
+   "https://archive.org/advancedsearch.php?q=title%3A%28Design%20Control%20Concrete%20Mixtures%20guide%20applications%29&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=year&fl[]=publisher&fl[]=mediatype&rows=10&output=json",
+   "https://archive.org/metadata/designcontrolofc0000unse_ed08"
+  ]
+ },
+ {
+  "idx": 171,
+  "title": "Design and Control of Concrete Mixtures, 16th Edition",
+  "result": null,
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://trid.trb.org/view/1482534 -> 000 match=0.00",
+   "wayback cdx trid.trb.org/view/1482534 (exact): 0 captures",
+   "wayback cdx trid.trb.org/view/1482534 (exact): 0 captures",
+   "wayback cdx trid.trb.org/View/1482534 (exact): 0 captures",
+   "wayback cdx trid.trb.org/view.aspx?id=1482534 (exact): 0 captures",
+   "openalex title search: 8 results, 1 title matches",
+   "dnb sru: 0 records, no match",
+   "bnf sru: 0 records, no match",
+   "internet archive search: 0 docs, no match",
+   "datacite query: 0, no match",
+   "europe pmc: no match"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Design%20and%20Control%20of%20Concrete%20Mixtures%2C%2016th%20Edition",
+   "https://trid.trb.org/view/1482534",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview%2F1482534&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview%2F1482534&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2FView%2F1482534&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview.aspx%3Fid%3D1482534&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://api.openalex.org/works?per-page=8&mailto=research@example.org&search=Design%20and%20Control%20of%20Concrete%20Mixtures%20%2016th%20Edition",
+   "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&maximumRecords=10&query=tit%3DDesign%20and%20tit%3DControl%20and%20tit%3DConcrete%20and%20tit%3DMixtures%20and%20tit%3D16th%20and%20tit%3DEdition",
+   "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=10&query=bib.title%20all%20%22Design%20Control%20Concrete%20Mixtures%2016th%20Edition%22",
+   "https://archive.org/advancedsearch.php?q=title%3A%28Design%20Control%20Concrete%20Mixtures%2016th%20Edition%29&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=year&fl[]=publisher&fl[]=mediatype&rows=10&output=json",
+   "https://api.datacite.org/dois?page[size]=5&query=titles.title%3A%22Design%20and%20Control%20of%20Concrete%20Mixtures%2C%2016th%20Edition%22",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&query=TITLE%3A%22Design%20and%20Control%20of%20Concrete%20Mixtures%2C%2016th%20Edition%22"
+  ]
+ },
+ {
+  "idx": 174,
+  "title": "NEHRP Seismic Design Technical Brief No. 6 - Seismic Design of Cast-in-Place Concrete Special Structural Walls and Coupling Beams: A Guide for Practicing Engineers | NIST",
+  "result": {
+   "route": "direct",
+   "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915472",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "pdf": true,
+    "pdfText": "NIST GCR 11-917-11REV-1\n\nNEHRP Seismic Design Technical Brief No. 6\n\nSeismic Design of Cast-in-Place\nConcrete Special Structural\nWalls and Coupling Beams\nA Guide for Practicing Engineers\n\nJack P. Moehle\nTony Ghodsi\nJohn D. Hooper\nDavid C. Fields\nRajnikanth Gedhada\n\n\fNEHRP Seismic Design\nTechnical Briefs\n\nThe National Earthquake Hazards Reduction Program (NEHRP)\nTechnical Briefs are published by the National Institute of Standards\nand Technology (NIST), as aids to the efficient transfer of NEHRP and\nother research into practice, thereby helping to reduce the nation’s\nlosses from earthquakes.\n\nNational Institute of\nStandards and Technology\n\nThe National Institute of Standards and Technology (NIST) is a federal\ntechnology agency within the U.S. Department of Commerce that\npromotes U.S. innovation and industrial competitiveness by advancing\nmeasurement science, standards, and technology in ways that enhance\neconomic security and improve our quality of life. It is the lead agency\nof the National Earthquake Hazards Reduction Program (NEHRP).\nDr. John (Jack) R. Hayes, Jr. is the Director of NEHRP, within NIST’s\nEngineering Laboratory (EL). Dr. Jeffery J. Dragovich managed the\nproject to produce this Technical Brief for EL.\n\nNEHRP Consultants Joint Venture\n\nThis NIST-funded publication is one of the products of the work of\nthe NEHRP Consultants Joint Venture carried out under Contract\nSB134107CQ0019, Task Order 10254. The partners in the NEHRP\nConsultants Joint Venture are the Applied Technology Council (ATC) and\nthe Consortium of Universities for Research in Earthquake Engineering\n(CUREE). The members of the Joint Venture Management Committee\nare James R. Harris, Robert Reitherman, Christopher Rojahn, and\nAndrew Whittaker, and the Program Manager is Jon A. Heintz.\n\nAbout The Authors\n\nJack P. Moehle, Ph.D., P.E., is T.Y. and Margaret Lin Professor of\nEngineering at the University of California, Berkeley, where he teaches\nand conducts research on earthquake-resistant concrete construction.\nHe is a Fellow of the American Concrete Institute, and has served on\nthe ACI Code Committee 318 since 1989 and as chair of the seismic\nsubcommittee since 1995. He is a Fellow of the Structural Engineers\nAssociation of California and Honorary Member of the Structural\nEngineers Association of Northern California.\nTony Ghodsi, P.E, S.E., is a Principal at Englekirk Structural Engineers, a\nstructural engineering firm headquartered in Los Angeles, California. He\nis a member of the Los Angeles Tall Buildings Structural Design Council\nand on the Board of Advisors at the University of Southern California\nDepartment of Civil and Environmental Engineering.\n\nApplied Technology Council (ATC)\n201 Redwood Shores Parkway - Suite 240\nRedwood City, California 94065\n(650) 595-1542\nwww.atcouncil.org email: atc@atcouncil.org\n\nJohn D. Hooper, P.E., S.E., is Director of Earthquake Engineering at\nMagnusson Klemencic Associates, a structural and civil engineering firm\nheadquartered in Seattle,"
+   },
+   "snippet": "nehrp seismic design technical brief no 6 seismic design of cast in place concrete special structural walls and coupling beams a guide for practicing engineers jack p moehle tony ghodsi john d hooper david c fields rajnikanth gedhada nehrp seismic design technical briefs the national earthquake hazards reduction program nehrp technical briefs are published by the national institute of standards and technology nist as aids to the efficient transfer of nehrp and other research into practice thereby helping to reduce the nation s losses from earthquakes national institute of standards and technol",
+   "evidenceFile": "ev/nehrpseismicdesigntechnicalbriefno6seism-d.bin"
+  },
+  "log": [
+   "cinii opensearch: 10 items, best None",
+   "direct https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915472 -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=NEHRP%20Seismic%20Design%20Technical%20Brief%20No.%206%20-%20Seismic%20Design%20of%20Cast-in-Place%20Concrete%20Special%20Structural%20Walls%20and%20Coupling%20Beams%3A%20A%20Guide%20for%20Practicing%20Engineers%20%7C%20NIST",
+   "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915472"
+  ]
+ },
+ {
+  "idx": 187,
+  "title": "A review of the current Australian standard test for shrinkage of modern concretes and its relevance in concrete specifications",
+  "result": null,
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://researchbank.swinburne.edu.au/items/8ee76c7a-a725-4a8d-b43b-39b659feaeda/1/ -> 200 match=0.12",
+   "wayback cdx researchbank.swinburne.edu.au/items/8ee76c7a-a725-4a8d-b43b-39b659feaeda/1/ (exact): 0 captures",
+   "openalex title search: 8 results, 1 title matches",
+   "dnb sru: 0 records, no match",
+   "bnf sru: 0 records, no match",
+   "internet archive search: 0 docs, no match",
+   "datacite query: 0, no match",
+   "europe pmc: no match"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=A%20review%20of%20the%20current%20Australian%20standard%20test%20for%20shrinkage%20of%20modern%20concretes%20and%20its%20relevance%20in%20concrete%20specifications",
+   "https://researchbank.swinburne.edu.au/items/8ee76c7a-a725-4a8d-b43b-39b659feaeda/1/",
+   "https://web.archive.org/cdx/search/cdx?url=researchbank.swinburne.edu.au%2Fitems%2F8ee76c7a-a725-4a8d-b43b-39b659feaeda%2F1%2F&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://api.openalex.org/works?per-page=8&mailto=research@example.org&search=A%20review%20of%20the%20current%20Australian%20standard%20test%20for%20shrinkage%20of%20modern%20concretes%20and%20its%20relevance%20in%20concrete%20specifications",
+   "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&maximumRecords=10&query=tit%3Dreview%20and%20tit%3Dcurrent%20and%20tit%3DAustralian%20and%20tit%3Dstandard%20and%20tit%3Dtest%20and%20tit%3Dshrinkage",
+   "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=10&query=bib.title%20all%20%22review%20current%20Australian%20standard%20test%20shrinkage%22",
+   "https://archive.org/advancedsearch.php?q=title%3A%28review%20current%20Australian%20standard%20test%20shrinkage%29&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=year&fl[]=publisher&fl[]=mediatype&rows=10&output=json",
+   "https://api.datacite.org/dois?page[size]=5&query=titles.title%3A%22A%20review%20of%20the%20current%20Australian%20standard%20test%20for%20shrinkage%20of%20modern%20concretes%20and%20its%20relevance%20in%20concrete%20specifications%22",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&query=TITLE%3A%22A%20review%20of%20the%20current%20Australian%20standard%20test%20for%20shrinkage%20of%20modern%20concretes%20and%20its%20relevance%20in%20concrete%20specifications%22"
+  ]
+ },
+ {
+  "idx": 189,
+  "title": "Shear and torsion design in the new Australian standard for concrete structures",
+  "result": null,
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://trid.trb.org/view/1196209 -> 000 match=0.00",
+   "wayback cdx trid.trb.org/view/1196209 (exact): 0 captures",
+   "wayback cdx trid.trb.org/view/1196209 (exact): 0 captures",
+   "wayback cdx trid.trb.org/View/1196209 (exact): 0 captures",
+   "wayback cdx trid.trb.org/view.aspx?id=1196209 (exact): 0 captures",
+   "openalex title search: 8 results, 1 title matches",
+   "dnb sru: 0 records, no match",
+   "bnf sru: 0 records, no match",
+   "internet archive search: 0 docs, no match",
+   "datacite query: 0, no match",
+   "europe pmc: no match"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures",
+   "https://trid.trb.org/view/1196209",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview%2F1196209&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview%2F1196209&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2FView%2F1196209&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview.aspx%3Fid%3D1196209&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://api.openalex.org/works?per-page=8&mailto=research@example.org&search=Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures",
+   "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&maximumRecords=10&query=tit%3DShear%20and%20tit%3Dtorsion%20and%20tit%3Ddesign%20and%20tit%3DAustralian%20and%20tit%3Dstandard%20and%20tit%3Dconcrete",
+   "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=10&query=bib.title%20all%20%22Shear%20torsion%20design%20Australian%20standard%20concrete%22",
+   "https://archive.org/advancedsearch.php?q=title%3A%28Shear%20torsion%20design%20Australian%20standard%20concrete%29&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=year&fl[]=publisher&fl[]=mediatype&rows=10&output=json",
+   "https://api.datacite.org/dois?page[size]=5&query=titles.title%3A%22Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures%22",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&query=TITLE%3A%22Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures%22"
+  ]
+ },
+ {
+  "idx": 192,
+  "title": "Zum Schubrissverhalten von Stahlbeton- und Spannbetonbalken aus Normal- und Hochleistungsbeton",
+  "result": {
+   "route": "wayback",
+   "url": "https://web.archive.org/web/20241117032841/https://publications.rwth-aachen.de/record/53027",
+   "original": "https://publications.rwth-aachen.de/record/53027",
+   "snapshot": "20241117032841",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "description": [
+     "Eine Vielzahl neuerer Forschungsergebnisse führen die über die Möhrsch'sche Fachwerkwirkung hinausgehende Querkrafttragfähigkeit ausschließlich auf Rissreibungskräfte zurück. Der Betontraganteil wird demzufolge vollständig über eine flacher geneigte Druckstrebe erfasst, so dass die Querkrafttragfähigkeit an einem reinen Fachwerkmodell beschrieben werden kann. Zur Überprüfung dieses Modells wurden experimentelle und theoretische Untersuchungen durchgeführt. Hierbei wurde zunächst ein iterativer Algorithmus entwickelt, mit dem sich das Riss- und Tragverhalten im Stegbereich schubbewehrter Stahlbeton- und Spannbetonbauteile beschreiben lässt. Hiermit konnte gezeigt werden, dass das Fachwerkmodell mit Rissreibung nicht die gesamte Querkrafttragfähigkeit erfasst, sondern dass ein über die Fachwerkwirkung hinausgehender Betontraganteil existiert. Aufbauend auf den theoretischen Untersuchungen wurde das Schubrissverhalten sowie das Tragverhalten im Bruchzustand an 27 Querkraftve rsuchen an Normal- und Hochleistungsbeton untersucht. Durch die flächenhafte Beobachtung des Rissöffnungsverhaltens mit einem photogrammetrischen Messve rfahren konnte gezeigt werden, dass der Einfluss der Rissreibung allenfalls im unteren Beanspruchungsbereich von Bedeutung ist. Bei anwachsender Beanspruchung kommt es zur vollständigen Separation der Rissufer und zu einer Umlagerung der freigesetzten Kräfte in die ungerissene Betondruckzone. Die theoretischen und experimentellen Untersuchungen wurden anschließend durch physikalisch- nichtlineare Finite-Element-Simulationen verifiziert. Hierauf aufbauend wurde ein Ingenieurmodell zur Berechnung der Querkraftragfähigkeit von Stahlbeton- und Spannbetonbalken aus Normal- und Hochleistungsbeton entwickelt und an einer Datenbank mit über 2000 Querkraftversuchen aus der Literatur verifiziert. Most of the recent research results trace back the portion of the shear capacity exceeding the truss model of Mörsch, exclusively to aggregate interlock forces. In this way, the concrete contribution is considered solely by a more flat strut inclination q and accordingly the whole shear capacity is described by a pure truss-model. In order to check this model, experimental and theoretical investigations have been caried out. First, an iterative algorithm has been developed, which is able to calculate the cracking behaviour and the load bearing behavior in the web of shear reinforced beams. The analysis with this model shows, that the whole shear capacity can’t be described by a pure truss model and consequently, an additional concrete contribution exists. Based on the theoretical results the load bearing behavior has been analyzed using 27 shear tests made of normal and high performance concrete. Innovative measurement techniques using photogrammetry have been applied to monitor the crack development. The results indicate that only in the lower stressing range a shear transfer taken by aggregate interlock is possible. With increasing shear forces, the crack edges are going to separate and the shear forces have to be transferred in the uncracked compression zone. The theoretical and experimental results are confirmed by nonlinear finite-element simulations. Based on the research results a model for shear design has been developed for prestressed and nonprestressed beams made of normal- and high performance concrete. The model has been checked using a database of about 2000 shear tests from the literature.\nGörtz, Stephan; Hegger, Josef"
+    ],
+    "html_title": [
+     "Zum Schubrissverhalten von Stahlbeton- und Spannbetonbalken aus Normal- und Hochleistungsbeton - RWTH Publications"
+    ]
+   },
+   "snippet": "schubrissverhalten von stahlbeton und spannbetonbalken aus normal und hochleistungsbeton rwth publications h1 h2 h3 h4 h5 h6 rwth publications english deutsch guest login search submit personalize your alerts your baskets your searches your personal authority record help information references 0 discussion 0 files http join2 wiki gsi de foswiki pub main artwork join2 logo100x88 png zum schubrissverhalten von stahlbeton und spannbetonbalken aus normal und hochleistungsbeton gortz stephan author 2004 verantwortlichkeitsangabe vorgelegt von stephan gortz impressum aachen lehrstuhl und inst fur ma",
+   "evidenceFile": "ev/zumschubrissverhaltenvonstahlbetonundspa-cdx.bin",
+   "cdx": true
+  },
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "openlibrary: no match",
+   "direct https://publications.rwth-aachen.de/record/53027 -> 200 match=0.00",
+   "wayback cdx publications.rwth-aachen.de/record/53027 (exact): 4 captures",
+   "wayback raw https://web.archive.org/web/20241117032841id_/https://publications.rwth-aachen.de/record/53027 -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Zum%20Schubrissverhalten%20von%20Stahlbeton-%20und%20Spannbetonbalken%20aus%20Normal-%20und%20Hochleistungsbeton",
+   "https://openlibrary.org/search.json?limit=10&title=Zum%20Schubrissverhalten%20von%20Stahlbeton-%20und%20Spannbetonbalken%20aus%20Normal-%20und%20Hochleistungsbeton",
+   "https://publications.rwth-aachen.de/record/53027",
+   "https://web.archive.org/cdx/search/cdx?url=publications.rwth-aachen.de%2Frecord%2F53027&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/web/20241117032841id_/https://publications.rwth-aachen.de/record/53027"
+  ]
+ },
+ {
+  "idx": 196,
+  "title": "Estudio de la durabilidad del hormigón de árido reciclado en su aplicación como hormigón armado",
+  "result": null,
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://doaj.org/article/088fe703894043aeb681d0a4fa60bb59 -> 403 match=0.00",
+   "wayback cdx doaj.org/article/088fe703894043aeb681d0a4fa60bb59 (exact): 0 captures",
+   "openalex title search: 8 results, 1 title matches",
+   "openalex location https://doaj.org/article/391b7958ec7840cc88719da37ceadcb4 (W1485956622) -> 403 match=0.00",
+   "dnb sru: 0 records, no match",
+   "bnf sru: 0 records, no match",
+   "internet archive search: 0 docs, no match",
+   "datacite query: 0, no match",
+   "europe pmc: no match"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Estudio%20de%20la%20durabilidad%20del%20hormig%C3%B3n%20de%20%C3%A1rido%20reciclado%20en%20su%20aplicaci%C3%B3n%20como%20hormig%C3%B3n%20armado",
+   "https://doaj.org/article/088fe703894043aeb681d0a4fa60bb59",
+   "https://web.archive.org/cdx/search/cdx?url=doaj.org%2Farticle%2F088fe703894043aeb681d0a4fa60bb59&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://api.openalex.org/works?per-page=8&mailto=research@example.org&search=Estudio%20de%20la%20durabilidad%20del%20hormig%C3%B3n%20de%20%C3%A1rido%20reciclado%20en%20su%20aplicaci%C3%B3n%20como%20hormig%C3%B3n%20armado",
+   "https://doaj.org/article/391b7958ec7840cc88719da37ceadcb4",
+   "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&maximumRecords=10&query=tit%3DEstudio%20and%20tit%3Ddurabilidad%20and%20tit%3Dhormig%C3%B3n%20and%20tit%3D%C3%A1rido%20and%20tit%3Dreciclado%20and%20tit%3Daplicaci%C3%B3n",
+   "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=10&query=bib.title%20all%20%22Estudio%20durabilidad%20hormig%C3%B3n%20%C3%A1rido%20reciclado%20aplicaci%C3%B3n%22",
+   "https://archive.org/advancedsearch.php?q=title%3A%28Estudio%20durabilidad%20hormig%C3%B3n%20%C3%A1rido%20reciclado%20aplicaci%C3%B3n%29&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=year&fl[]=publisher&fl[]=mediatype&rows=10&output=json",
+   "https://api.datacite.org/dois?page[size]=5&query=titles.title%3A%22Estudio%20de%20la%20durabilidad%20del%20hormig%C3%B3n%20de%20%C3%A1rido%20reciclado%20en%20su%20aplicaci%C3%B3n%20como%20hormig%C3%B3n%20armado%22",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&query=TITLE%3A%22Estudio%20de%20la%20durabilidad%20del%20hormig%C3%B3n%20de%20%C3%A1rido%20reciclado%20en%20su%20aplicaci%C3%B3n%20como%20hormig%C3%B3n%20armado%22"
+  ]
+ },
+ {
+  "idx": 197,
+  "title": "L'invention du béton armé ; Hennebique, 1890-1914",
+  "result": {
+   "route": "bnf-sru",
+   "url": "http://catalogue.bnf.fr/ark:/12148/cb37075841s",
+   "apiUrl": "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=10&query=bib.title%20all%20%22invention%20b%C3%A9ton%20arm%C3%A9%20Hennebique%201890%201914%22",
+   "meta": {
+    "title": "L'invention du béton armé : Hennebique, 1890-1914",
+    "creator": [
+     "Delhumeau, Gwenaël. Auteur du texte"
+    ],
+    "publisher": [
+     "Norma éd. (Paris)"
+    ],
+    "date": [
+     "1999"
+    ],
+    "ident": [
+     "http://catalogue.bnf.fr/ark:/12148/cb37075841s",
+     "ISBN 2909283461"
+    ],
+    "lang": [
+     "fre"
+    ],
+    "type": [
+     "texte imprimé",
+     "printed text",
+     "text"
+    ]
+   },
+   "evidenceFile": "ev/linventiondubetonarmehennebique18901914-bnf.xml"
+  },
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "openlibrary: no match",
+   "direct https://hal.science/hal-04103815 -> 200 match=0.00",
+   "wayback cdx hal.science/hal-04103815 (exact): 0 captures",
+   "openalex title search: 8 results, 0 title matches",
+   "dnb sru: 0 records, no match",
+   "bnf sru: 1 records, match"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=L%27invention%20du%20b%C3%A9ton%20arm%C3%A9%20%3B%20Hennebique%2C%201890-1914",
+   "https://openlibrary.org/search.json?limit=10&title=L%27invention%20du%20b%C3%A9ton%20arm%C3%A9%20",
+   "https://hal.science/hal-04103815",
+   "https://web.archive.org/cdx/search/cdx?url=hal.science%2Fhal-04103815&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://api.openalex.org/works?per-page=8&mailto=research@example.org&search=L%20invention%20du%20b%C3%A9ton%20arm%C3%A9%20%20%20Hennebique%20%201890%201914",
+   "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&maximumRecords=10&query=tit%3Dinvention%20and%20tit%3Db%C3%A9ton%20and%20tit%3Darm%C3%A9%20and%20tit%3DHennebique%20and%20tit%3D1890%20and%20tit%3D1914",
+   "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=10&query=bib.title%20all%20%22invention%20b%C3%A9ton%20arm%C3%A9%20Hennebique%201890%201914%22"
+  ]
+ },
+ {
+  "idx": 198,
+  "title": "Etat des lieux et reflexions sur la carbonatation du beton arme",
+  "result": {
+   "route": "wayback",
+   "url": "https://web.archive.org/web/20240420182051/https://trid.trb.org/view/958956",
+   "original": "https://trid.trb.org/view/958956",
+   "snapshot": "20240420182051",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "document_type": [
+     "MO"
+    ],
+    "publication_date": [
+     "1999-09-00"
+    ],
+    "citation_title": [
+     "Etat des lieux et reflexions sur la carbonatation du beton arme"
+    ],
+    "citation_author": [
+     "CHAUSSADENT, T"
+    ],
+    "citation_publication_date": [
+     "1999/09/00"
+    ],
+    "citation_journal_title": [
+     "ETUDES ET RECHERCHES DES LABORATOIRES DES PONTS ET CHAUSSEES - SERIE OUVRAGES D'ART"
+    ],
+    "citation_issn": [
+     "1161-028X"
+    ],
+    "citation_isbn": [
+     "2-7208-2670-7"
+    ],
+    "citation_issue": [
+     "OA 29"
+    ],
+    "html_title": [
+     "Etat des lieux et reflexions sur la carbonatation du beton arme"
+    ]
+   },
+   "snippet": "etat des lieux et reflexions sur la carbonatation du beton arme toggle navigation menu site contents about trb annual meeting calendar committees panels programs projects publications resources databases subscribe connect with trb home mytrb contact us directory e newsletter follow us rss home trid view record trid the tris and itrd database etat des lieux et reflexions sur la carbonatation du beton arme en association ou non avec les ions chlorure la carbonatation du beton est un facteur important vis a vis de la durabilite des ouvrages son action par abaissement du ph de la phase liquide int",
+   "evidenceFile": "ev/etatdeslieuxetreflexionssurlacarbonatati-cdx.bin",
+   "cdx": true
+  },
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://trid.trb.org/view/958956 -> 000 match=0.00",
+   "wayback cdx trid.trb.org/view/958956 (exact): 2 captures",
+   "wayback raw https://web.archive.org/web/20240420182051id_/https://trid.trb.org/view/958956 -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Etat%20des%20lieux%20et%20reflexions%20sur%20la%20carbonatation%20du%20beton%20arme",
+   "https://trid.trb.org/view/958956",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview%2F958956&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/web/20240420182051id_/https://trid.trb.org/view/958956"
+  ]
+ },
+ {
+  "idx": 201,
+  "title": "Pengujian Kuat Tekan Beton Mutu Tinggi",
+  "result": {
+   "route": "direct",
+   "url": "https://www.neliti.com/publications/97267/pengujian-kuat-tekan-beton-mutu-tinggi",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "description": [
+     "Sulawesi Utara dikenal memiliki kekayaan alam yang sangat berlimpah. Kekayaan  alam yang banyak ditemukan adalah pasir, kerikil dan teras, dimana ketiga bahan ini apabila dipadukan dengan semen yang …"
+    ],
+    "DC.identifier": [
+     "https://media.neliti.com/media/publications/97267-ID-pengujian-kuat-tekan-beton-mutu-tinggi.pdf"
+    ],
+    "DC.type": [
+     "Journal:eArticle"
+    ],
+    "DC.date": [
+     "2014"
+    ],
+    "DC.title": [
+     "Pengujian Kuat Tekan Beton Mutu Tinggi"
+    ],
+    "DC.description": [
+     "Sulawesi Utara dikenal memiliki kekayaan alam yang sangat berlimpah. Kekayaan  alam yang banyak ditemukan adalah pasir, kerikil dan teras, dimana ketiga bahan ini apabila dipadukan dengan semen yang berfungsi sebagai perekat akan menjadi bahan dasar alami yang cocok digunakan sebagai campuran beton mutu tinggi. Bahan bahan ini dapat ditemukan dalam jumlah yang banyak dan relatif murah dan dapat langsung digunakan sebagai bahan dasar pembentuk beton mutu tinggi.  Beton mutu tinggi sebagai material pembentuk elemen struktur sudah merupakan sebuah keharusan dan tidak dapat dihindari terutama untuk daerah-daerah yang memiliki tingkat resiko kegempaan tinggi seperti Sulawesi Utara. Salah satu keunggulan beton mutu tinggi dibandingkan dengan beton normal adalah dimensi elemen strukturnya menjadi lebih ramping. Hal ini akan mereduksi berat struktur yang merupakan fungsi dari gaya gempa yang pada akhirnya mengurangi resiko bahaya gempa terhadap sebuah struktur.  Penelitian dilaksanakan untuk mendapatkan sifat karakteristik dari material pembentuk beton mutu tinggi yang nantinya merupakan dasar untuk mendisain komposisi (mix-design)  beton mutu tinggi. Setelah komposisi campuran  beton mutu tinggi diperoleh, selanjutnya dilakukan pengujian terhadap nilai kuat tekan beton mutu tinggi. Berdasarkan hasil penelitian yang sudah dilakukan menghasilkan grafik hubungan antara variasi umur beton terhadap nilai kuat tekan beton. tren menunjukkan bahwa semakin lama umur beton mutu tinggi terjadi peningkatan kuat tekan beton, dimana kuat tekan maksimum terjadi pada umur beton 28 hari.  Kuat tekan beton umur 28 hari sebesar 62.64 MPa. Kuat tekan pada umur 3 hari mencapai 58%, 7 hari mencapai 78%,  umur 14 hari mencapai 88% dan umur 21 hari mencapai 93% dibandingkan dengan kuat teklan pada umur 28 hari."
+    ],
+    "DC.language": [
+     "id"
+    ],
+    "DC.creator": [
+     "Sumajouw, M. D. (Marthin)",
+     "Dapas, S. O. (Servie)",
+     "Windah, R. S. (Reky)"
+    ],
+    "DC.subject": [
+     "Indonesia",
+     "Mutu Tinggi",
+     "Kuat Tekan Beton"
+    ],
+    "DC.publisher": [
+     "Sam Ratulangi University"
+    ],
+    "DC.source": [
+     "Jurnal Ilmiah Media Engineering"
+    ],
+    "DC.relation.ispartof": [
+     "Jurnal Ilmiah Media Engineering"
+    ],
+    "DC.source.uri": [
+     "https://www.neliti.com/publications/97267/pengujian-kuat-tekan-beton-mutu-tinggi"
+    ],
+    "DC.source.issn": [
+     "2087-9334"
+    ],
+    "DC.source.issue": [
+     "4"
+    ],
+    "DC.source.volume": [
+     "4"
+    ],
+    "DC.citation.volume": [
+     "4"
+    ],
+    "DC.citation.issue": [
+     "4"
+    ],
+    "DC.format": [
+     "application/pdf"
+    ],
+    "DC.rights": [
+     "(c) Jurnal Ilmiah Media Engineering, 2014"
+    ],
+    "citation_title": [
+     "Pengujian Kuat Tekan Beton Mutu Tinggi"
+    ],
+    "citation_publication_date": [
+     "2014"
+    ],
+    "citation_pdf_url": [
+     "https://media.neliti.com/media/publications/97267-ID-pengujian-kuat-tekan-beton-mutu-tinggi.pdf"
+    ],
+    "citation_language": [
+     "id"
+    ],
+    "citation_author": [
+     "Marthin D. J. Sumajouw",
+     "Servie O. Dapas",
+     "Reky S. Windah"
+    ],
+    "citation_journal_title": [
+     "Jurnal Ilmiah Media Engineering"
+    ],
+    "citation_issn": [
+     "2087-9334"
+    ],
+    "citation_volume": [
+     "4"
+    ],
+    "citation_issue": [
+     "4"
+    ],
+    "citation_firstpage": [
+     "97267"
+    ],
+    "citation_publisher": [
+     "Sam Ratulangi University"
+    ],
+    "og:title": [
+     "Pengujian Kuat Tekan Beton Mutu Tinggi"
+    ],
+    "html_title": [
+     "Pengujian Kuat Tekan Beton Mutu Tinggi - Neliti"
+    ]
+   },
+   "snippet": "pengujian kuat tekan beton mutu tinggi neliti advertisement jurnal ilmiah media engineering none content show all recent browse by year browse by volume about aims and scope editorial board peer review publication submission instructions policies contact more for authors for reviewers choose your language english us bahasa indonesia sign in submit article menu jurnal ilmiah media engineering none sign in en english us bahasa indonesia jurnal ilmiah media engineering none jurnal ilmiah media engineering none content show all recent browse by year browse by volume about aims and scope editorial ",
+   "evidenceFile": "ev/pengujiankuattekanbetonmututinggi-d.bin"
+  },
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://www.neliti.com/publications/97267/pengujian-kuat-tekan-beton-mutu-tinggi -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Pengujian%20Kuat%20Tekan%20Beton%20Mutu%20Tinggi",
+   "https://www.neliti.com/publications/97267/pengujian-kuat-tekan-beton-mutu-tinggi"
+  ]
+ },
+ {
+  "idx": 203,
+  "title": "Considerazioni a margine del CNR-DT 203/2006: Istruzioni per la progettazione, l’esecuzione ed il controllo di strutture di calcestruzzo armato con barre di materiale composito fibrorinforzato",
+  "result": {
+   "route": "wayback",
+   "url": "https://web.archive.org/web/20251210124311/https://www.iris.unisa.it/handle/11386/1632824",
+   "original": "https://www.iris.unisa.it/handle/11386/1632824",
+   "snapshot": "20251210124311",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "DC.type": [
+     "1 Contributo su Rivista::1.1.2 Articolo su rivista con ISSN",
+     "nazionale",
+     "262",
+     "1.1.2 Articolo su rivista con ISSN",
+     "info:eu-repo/semantics/article"
+    ],
+    "DC.description": [
+     "4",
+     "none",
+     "ASCIONE L.; GRIMALDI A; MANFREDI G; NANNI A",
+     "Ascione, Luigi; Grimaldi, A; Manfredi, G; Nanni, A."
+    ],
+    "DCTERMS.dateAccepted": [
+     "2015-03-17T15:23:37Z"
+    ],
+    "DC.identifier": [
+     "http://hdl.handle.net/11386/1632824"
+    ],
+    "DC.relation": [
+     "50",
+     "4",
+     "53",
+     "144"
+    ],
+    "DCTERMS.issued": [
+     "2006"
+    ],
+    "DCTERMS.available": [
+     "2015-03-17T15:23:37Z"
+    ],
+    "DC.title": [
+     "Considerazioni a margine del CNR-DT 203/2006: Istruzioni per la progettazione, l’esecuzione ed il controllo di strutture di calcestruzzo armato con barre di materiale composito fibrorinforzato"
+    ],
+    "DC.contributor": [
+     "Dipartimento di Ingegneria Industriale/DIIN",
+     "538"
+    ],
+    "DC.date": [
+     "2022/10/15 12:33:39",
+     "1665830019993"
+    ],
+    "citation_title": [
+     "Considerazioni a margine del CNR-DT 203/2006: Istruzioni per la progettazione, l’esecuzione ed il controllo di strutture di calcestruzzo armato con barre di materiale composito fibrorinforzato"
+    ],
+    "citation_author": [
+     "Ascione, Luigi",
+     "Grimaldi, A",
+     "Manfredi, G",
+     "Nanni, A."
+    ],
+    "citation_author_email": [
+     "l.ascione@unisa.it"
+    ],
+    "citation_date": [
+     "2006"
+    ],
+    "citation_issn": [
+     "1593-3970"
+    ],
+    "citation_journal_title": [
+     "L'EDILIZIA"
+    ],
+    "citation_volume": [
+     "144"
+    ],
+    "citation_firstpage": [
+     "50"
+    ],
+    "citation_lastpage": [
+     "53"
+    ],
+    "citation_abstract_html_url": [
+     "https://www.iris.unisa.it/handle/11386/1632824"
+    ],
+    "html_title": [
+     "Considerazioni a margine del CNR-DT 203/2006: Istruzioni per la progettazione, l’esecuzione ed il controllo di strutture di calcestruzzo armato con barre di materiale composito fibrorinforzato"
+    ]
+   },
+   "snippet": "considerazioni a margine del cnr dt 203 2006 istruzioni per la progettazione l esecuzione ed il controllo di strutture di calcestruzzo armato con barre di materiale composito fibrorinforzato attenzione i dati modificati non sono ancora stati salvati per confermare inserimenti o cancellazioni di voci e necessario confermare con il tasto salva inserisci in fondo alla pagina home sfoglia macrotipologie tipologie autore titolo riviste serie it italiano english login unisa iris institutional research information system iris catalogo prodotti ricerca 1 contributo su rivista 1 1 2 articolo su rivista",
+   "evidenceFile": "ev/considerazioniamarginedelcnrdt2032006ist-cdx.bin",
+   "cdx": true
+  },
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://www.iris.unisa.it/handle/11386/1632824 -> 522 match=0.00",
+   "wayback cdx www.iris.unisa.it/handle/11386/1632824 (exact): 4 captures",
+   "wayback raw https://web.archive.org/web/20251210124311id_/https://www.iris.unisa.it/handle/11386/1632824 -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Considerazioni%20a%20margine%20del%20CNR-DT%20203/2006%3A%20Istruzioni%20per%20la%20progettazione%2C%20l%E2%80%99esecuzione%20ed%20il%20controllo%20di%20strutture%20di%20calcestruzzo%20armato%20con%20barre%20di%20materiale%20composito%20fibrorinforzato",
+   "https://www.iris.unisa.it/handle/11386/1632824",
+   "https://web.archive.org/cdx/search/cdx?url=www.iris.unisa.it%2Fhandle%2F11386%2F1632824&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/web/20251210124311id_/https://www.iris.unisa.it/handle/11386/1632824"
+  ]
+ },
+ {
+  "idx": 206,
+  "title": "1022 フライアッシュコンクリートの諸性質に及ぼすフライアッシュの種類および置換率の影響(混和材料)",
+  "result": {
+   "route": "cinii-opensearch",
+   "url": "https://cir.nii.ac.jp/crid/1523388080988342144",
+   "match": 1.0,
+   "meta": {
+    "title": "1022 フライアッシュコンクリートの諸性質に及ぼすフライアッシュの種類および置換率の影響(混和材料)",
+    "dc:creator": [
+     "全 洪珠",
+     "嵩 英雄"
+    ],
+    "dc:publisher": "東京 : 日本コンクリート工学協会",
+    "prism:publicationName": "コンクリート工学年次論文集 = Proceedings of the Japan Concrete Institute / 日本コンクリート工学協会 編",
+    "prism:publicationDate": "2004",
+    "prism:volume": "26",
+    "prism:number": "1",
+    "prism:startingPage": "189",
+    "prism:endingPage": "194",
+    "dc:identifier": [
+     {
+      "@type": "cir:NDL_BIB_ID",
+      "@value": "7131842"
+     },
+     {
+      "@type": "cir:URI",
+      "@value": "http://id.ndl.go.jp/bib/7131842"
+     },
+     {
+      "@type": "cir:URI",
+      "@value": "https://ndlsearch.ndl.go.jp/books/R000000004-I7131842"
+     },
+     {
+      "@type": "cir:URI",
+      "@value": "https://dl.ndl.go.jp/pid/10638526"
+     },
+     {
+      "@type": "cir:NAID",
+      "@value": "110009694880"
+     },
+     {
+      "@type": "cir:URI",
+      "@value": "http://id.ndl.go.jp/digimeta/10638526"
+     },
+     {
+      "@type": "cir:URI",
+      "@value": "http://dl.ndl.go.jp/info:ndljp/pid/10638526"
+     }
+    ],
+    "description": "コレクション : 国立国会図書館デジタルコレクション > 電子書籍・電子雑誌 > 学術機関 > 学協会"
+   }
+  },
+  "log": [
+   "cinii opensearch: 1 items, best 1.0"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=%E3%83%95%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%83%E3%82%B7%E3%83%A5%E3%82%B3%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%88%E3%81%AE%E8%AB%B8%E6%80%A7%E8%B3%AA%E3%81%AB%E5%8F%8A%E3%81%BC%E3%81%99%E3%83%95%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%83%E3%82%B7%E3%83%A5%E3%81%AE%E7%A8%AE%E9%A1%9E%E3%81%8A%E3%82%88%E3%81%B3%E7%BD%AE%E6%8F%9B%E7%8E%87%E3%81%AE%E5%BD%B1%E9%9F%BF"
+  ]
+ },
+ {
+  "idx": 207,
+  "title": "2012 セメント硬化体中のフライアッシュのポゾラン反応率と各種要因の影響(セメント,混和材料)",
+  "result": {
+   "route": "cinii-opensearch",
+   "url": "https://cir.nii.ac.jp/crid/1573668924921644032",
+   "match": 1.0,
+   "meta": {
+    "title": "セメント硬化体中のフライアッシュのポゾラン反応率と各種要因の影響",
+    "dc:creator": [
+     "小早川真"
+    ],
+    "prism:publicationName": "コンクリート工学年次論文集",
+    "prism:publicationDate": "2000",
+    "prism:volume": "22",
+    "prism:number": "2",
+    "prism:startingPage": "67",
+    "prism:endingPage": "72",
+    "dc:identifier": [
+     {
+      "@type": "cir:NAID",
+      "@value": "10012485704"
+     }
+    ]
+   }
+  },
+  "log": [
+   "cinii opensearch: 2 items, best 1.0"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=%E3%82%BB%E3%83%A1%E3%83%B3%E3%83%88%E7%A1%AC%E5%8C%96%E4%BD%93%E4%B8%AD%E3%81%AE%E3%83%95%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%83%E3%82%B7%E3%83%A5%E3%81%AE%E3%83%9D%E3%82%BE%E3%83%A9%E3%83%B3%E5%8F%8D%E5%BF%9C%E7%8E%87%E3%81%A8%E5%90%84%E7%A8%AE%E8%A6%81%E5%9B%A0%E3%81%AE%E5%BD%B1%E9%9F%BF"
+  ]
+ },
+ {
+  "idx": 209,
+  "title": "Różnice między PN-88/B-06250 Beton zwykły i PN-EN 206-1:2003 Beton. Część 1: Wymagania, właściwości, produkcja i zgodność",
+  "result": {
+   "route": "wayback",
+   "url": "https://web.archive.org/web/20170815024453/http://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BTB2-0044-0122/c/Bundyra-Oracz.pdf",
+   "original": "http://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BTB2-0044-0122/c/Bundyra-Oracz.pdf",
+   "snapshot": "20170815024453",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "pdf": true,
+    "pdfText": "PRACE INSTYTUTU TECHNIKI BUDOWLANEJ - KWARTALNIK nr 2 (146) 2008\nB U I L D I N G R E S E A R C H INSTITUTE - Q U A R T E R L Y No 2 (146) 2008\n\nARTYKUŁY-REPORTS\n\nGrażyna Bundyra-Oracz*\n\nRÓŻNICE MIĘDZY PN-88/B-06250 BETON ZWYKŁY\nI PN-EN 206-1:2003 BETON. CZĘŚĆ 1: WYMAGANIA,\nWŁAŚCIWOŚCI, PRODUKCJA I ZGODNOŚĆ\nW artykule przedstawiono różnice pomiędzy dwiema normami: PN-88/B-06250 oraz PN-EN\n206-1:2003 poprzez porównanie wybranych obszarów tematycznych, które są istotne przy projektowaniu składu betonu i deklarowaniu jego właściwości. Specjalną uwagę zwrócono na szczegółowość podejścia w PN-88/B-06250 do projektowania składu betonu, co w istotnym stopniu odróżnia\nten dokument od normy PN-EN 206-1. Artykuł stanowi przegląd wielu zagadnień użytecznych dla\ntechnologa i projektanta betonu.\n\n1. Wstęp\nW niniejszym artykule zawarto analizę porównawczą pomiędzy normami PN-88/B-06250\n[1 ] i PN-EN 206-1 w odniesieniu do wybranych obszarów związanych z technologią oraz\nprojektowaniem betonu. PN-EN 206-1:2003 Beton. Część 1: Wymagania,\nwłaściwości,\nprodukcja i zgodność[ 2], zastąpiła od stycznia 2004 r. PN-88/B-06250 Beton zwykły i spowodowała wprowadzenie istotnych zmian w stosunku do normy poprzedniej, zarówno\nw nomenklaturze, klasyfikacji, wymaganiach względem betonu, jak i w sposobie postępowania. Wynika to z faktu, że przejście do normalizacji europejskiej wiąże się z wdrożeniem\nlicznych zmian i przekształceń.\nStruktura normy PN-EN 206-1 w zasadniczy sposób różni się od PN-88/B-06250, co\nprzedstawiono na wykresie (rys. 1). Niektóre elementy tego wykresu zostaną omówione\nw dalszej części referatu.\nMetody badań, którym w PN-88/B-06250 poświęcono 50% tekstu, w obecnej normie\nnie są w ogóle omówione, a jedynie wymienia się normy, według których należy\nprowadzić poszczególne badania. Na rysunku 2 schematycznie przedstawiono wybrane\nnormy badawcze w odniesieniu do składników betonu, mieszanki betonowej i betonu,\npowołane w PN-EN 206-1:2003.\n* dr inż. - Zakład Betonu ITB\n\n3\n\n\f4\n\n\fZastosowanie normy jest ograniczone do określonych rodzajów betonu, niemniej\npewne obszary, między innymi dotyczące zasad prowadzenia kontroli jakości, można\npotraktować jako uniwersalne w produkcji każdego rodzaju betonu.\nNorma PN-EN ma zastosowanie do:\n• mieszanki betonowej zagęszczanej w celu usunięcia zawartego w niej powietrza,\nnie pochodzącego z napowietrzania,\n• betonu zwykłego, betonu ciężkiego i betonu lekkiego.\nNormy tej nie stosuje się w przypadku:\n• betonu komórkowego,\n• betonu spienionego,\n• betonu o otwartej strukturze (betonu jamistego),\n• betonu o gęstości mniejszej niż 800 kg/m 3 ,\n• betonu żaroodpornego.\nNorma nie obejmuje wymagań dotyczących ochrony zdrowia i bezpieczeństwa pracowników w czasie produkcji i dostarczania betonu.\n\n2. Porównanie wybranych obszarów tematycznych\n2.1. Kryteria zgodności wytrzymałości na ściskanie\nPodstawowym parametrem betonu jest jego wytrzymałość na ściskanie. Wynika to z faktu, że ma ona bezpośredni wpływ na właściwości konstrukcji. Norma P"
+   },
+   "snippet": "roznice miedzy pn 88 b 06250 beton zwykły i pn en 206 1 2003 beton czesc 1 wymagania własciwosci produkcja i zgodnosc w artykule przedstawiono roznice pomiedzy dwiema normami pn 88 b 06250 oraz pn en 206 1 2003 poprzez porownanie wybranych obszarow tematycznych ktore sa istotne przy projektowaniu składu betonu i deklarowaniu jego własciwosci specjalna uwage zwrocono na szczegołowosc podejscia w pn 88 b 06250 do projektowania składu betonu co w istotnym stopniu odroznia ten dokument od normy pn en 206 1 artykuł stanowi przeglad wielu zagadnien uzytecznych dla technologa i projektanta betonu 1 w",
+   "evidenceFile": "ev/roznicemiedzypn88b06250betonzwykłyipnen2-cdx.bin",
+   "cdx": true
+  },
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BTB2-0044-0122/c/Bundyra-Oracz.pdf -> 403 match=0.00",
+   "wayback cdx yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BTB2-0044-0122/c/Bundyra-Oracz.pdf (exact): 1 captures",
+   "wayback raw https://web.archive.org/web/20170815024453id_/http://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BTB2-0044-0122/c/Bundyra-Oracz.pdf -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=R%C3%B3%C5%BCnice%20mi%C4%99dzy%20PN-88/B-06250%20Beton%20zwyk%C5%82y%20i%20PN-EN%20206-1%3A2003%20Beton.%20Cz%C4%99%C5%9B%C4%87%201%3A%20Wymagania%2C%20w%C5%82a%C5%9Bciwo%C5%9Bci%2C%20produkcja%20i%20zgodno%C5%9B%C4%87",
+   "https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BTB2-0044-0122/c/Bundyra-Oracz.pdf",
+   "https://web.archive.org/cdx/search/cdx?url=yadda.icm.edu.pl%2Fyadda%2Felement%2Fbwmeta1.element.baztech-article-BTB2-0044-0122%2Fc%2FBundyra-Oracz.pdf&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/web/20170815024453id_/http://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BTB2-0044-0122/c/Bundyra-Oracz.pdf"
+  ]
+ },
+ {
+  "idx": 210,
+  "title": "Beton zwykły a samozagęszczalny analiza porównawcza nakładów wykonania",
+  "result": null,
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BPW6-0009-0048 -> 403 match=0.00",
+   "wayback cdx yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BPW6-0009-0048 (exact): 0 captures",
+   "openalex title search: 1 results, 1 title matches",
+   "dnb sru: 0 records, no match",
+   "bnf sru: 0 records, no match",
+   "internet archive search: 0 docs, no match",
+   "datacite query: 0, no match",
+   "europe pmc: no match"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Beton%20zwyk%C5%82y%20a%20samozag%C4%99szczalny%20analiza%20por%C3%B3wnawcza%20nak%C5%82ad%C3%B3w%20wykonania",
+   "https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BPW6-0009-0048",
+   "https://web.archive.org/cdx/search/cdx?url=yadda.icm.edu.pl%2Fyadda%2Felement%2Fbwmeta1.element.baztech-article-BPW6-0009-0048&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://api.openalex.org/works?per-page=8&mailto=research@example.org&search=Beton%20zwyk%C5%82y%20a%20samozag%C4%99szczalny%20analiza%20por%C3%B3wnawcza%20nak%C5%82ad%C3%B3w%20wykonania",
+   "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&maximumRecords=10&query=tit%3DBeton%20and%20tit%3Dzwyk%C5%82y%20and%20tit%3Dsamozag%C4%99szczalny%20and%20tit%3Danaliza%20and%20tit%3Dpor%C3%B3wnawcza%20and%20tit%3Dnak%C5%82ad%C3%B3w",
+   "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=10&query=bib.title%20all%20%22Beton%20zwyk%C5%82y%20samozag%C4%99szczalny%20analiza%20por%C3%B3wnawcza%20nak%C5%82ad%C3%B3w%22",
+   "https://archive.org/advancedsearch.php?q=title%3A%28Beton%20zwyk%C5%82y%20samozag%C4%99szczalny%20analiza%20por%C3%B3wnawcza%20nak%C5%82ad%C3%B3w%29&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=year&fl[]=publisher&fl[]=mediatype&rows=10&output=json",
+   "https://api.datacite.org/dois?page[size]=5&query=titles.title%3A%22Beton%20zwyk%C5%82y%20a%20samozag%C4%99szczalny%20analiza%20por%C3%B3wnawcza%20nak%C5%82ad%C3%B3w%20wykonania%22",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&query=TITLE%3A%22Beton%20zwyk%C5%82y%20a%20samozag%C4%99szczalny%20analiza%20por%C3%B3wnawcza%20nak%C5%82ad%C3%B3w%20wykonania%22"
+  ]
+ },
+ {
+  "idx": 211,
+  "title": "Beton zwykły na kruszywie wtórnym - podstawowe właściwości techniczne",
+  "result": null,
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BPB1-0033-0005 -> 403 match=0.00",
+   "wayback cdx yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BPB1-0033-0005 (exact): 0 captures",
+   "openalex title search: 2 results, 1 title matches",
+   "dnb sru: 0 records, no match",
+   "bnf sru: 0 records, no match",
+   "internet archive search: 0 docs, no match",
+   "datacite query: 0, no match",
+   "europe pmc: no match"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Beton%20zwyk%C5%82y%20na%20kruszywie%20wt%C3%B3rnym%20-%20podstawowe%20w%C5%82a%C5%9Bciwo%C5%9Bci%20techniczne",
+   "https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BPB1-0033-0005",
+   "https://web.archive.org/cdx/search/cdx?url=yadda.icm.edu.pl%2Fyadda%2Felement%2Fbwmeta1.element.baztech-article-BPB1-0033-0005&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://api.openalex.org/works?per-page=8&mailto=research@example.org&search=Beton%20zwyk%C5%82y%20na%20kruszywie%20wt%C3%B3rnym%20%20%20podstawowe%20w%C5%82a%C5%9Bciwo%C5%9Bci%20techniczne",
+   "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&maximumRecords=10&query=tit%3DBeton%20and%20tit%3Dzwyk%C5%82y%20and%20tit%3Dkruszywie%20and%20tit%3Dwt%C3%B3rnym%20and%20tit%3Dpodstawowe%20and%20tit%3Dw%C5%82a%C5%9Bciwo%C5%9Bci",
+   "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=10&query=bib.title%20all%20%22Beton%20zwyk%C5%82y%20kruszywie%20wt%C3%B3rnym%20podstawowe%20w%C5%82a%C5%9Bciwo%C5%9Bci%22",
+   "https://archive.org/advancedsearch.php?q=title%3A%28Beton%20zwyk%C5%82y%20kruszywie%20wt%C3%B3rnym%20podstawowe%20w%C5%82a%C5%9Bciwo%C5%9Bci%29&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=year&fl[]=publisher&fl[]=mediatype&rows=10&output=json",
+   "https://api.datacite.org/dois?page[size]=5&query=titles.title%3A%22Beton%20zwyk%C5%82y%20na%20kruszywie%20wt%C3%B3rnym%20-%20podstawowe%20w%C5%82a%C5%9Bciwo%C5%9Bci%20techniczne%22",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&query=TITLE%3A%22Beton%20zwyk%C5%82y%20na%20kruszywie%20wt%C3%B3rnym%20-%20podstawowe%20w%C5%82a%C5%9Bciwo%C5%9Bci%20techniczne%22"
+  ]
+ },
+ {
+  "idx": 217,
+  "title": "Beton Karışım Suyundaki Magnezyum Sülfat, Sodyum Sülfat Ve Sodyum Sülfür Tuzlarının Taze Ve Sertleşmiş Çimento Harcı Özelliklerine Etkisi",
+  "result": {
+   "route": "direct",
+   "url": "https://polen.itu.edu.tr/server/api/core/bitstreams/8c41a4cc-feb5-4650-8492-b7f948f002e4/content",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "pdf": true,
+    "pdfText": "İSTANBUL TEKNİK ÜNİVERSİTESİ  FEN BİLİMLERİ ENSTİTÜSÜ\n\nBETON KARIŞIM SUYUNDAKİ MAGNEZYUM SÜLFAT, SODYUM\nSÜLFAT VE SODYUM SÜLFÜR TUZLARININ TAZE VE\nSERTLEŞMİŞ ÇİMENTO HARCI ÖZELLİKLERİNE ETKİSİ\n\nYÜKSEK LİSANS TEZİ\nİnş. Müh. Kadir KILINÇ\n\nAnabilim Dalı : İnşaat Mühendisliği\nProgramı : Yapı Mühendisliği\n\nHAZİRAN 2003\n\n\fİSTANBUL TEKNİK ÜNİVERSİTESİ  FEN BİLİMLERİ ENSTİTÜSÜ\n\nBETON KARIŞIM SUYUNDAKİ MAGNEZYUM SÜLFAT, SODYUM\nSÜLFAT VE SODYUM SÜLFÜR TUZLARININ TAZE VE\nSERTLEŞMİŞ ÇİMENTO HARCI ÖZELLİKLERİNE ETKİSİ\n\nYÜKSEK LİSANS TEZİ\nİnş. Müh. Kadir KILINÇ\n(501001242)\n\nTezin Enstitüye Verildiği Tarih : 5 Mayıs 2003\nTezin Savunulduğu Tarih : 28 Mayıs 2003\n\nTez Danışmanı :\n\nProf.Dr. Mehmet UYAN\n\nDiğer Jüri Üyeleri\n\nProf.Dr. Hulusi ÖZKUL (İ.T.Ü.)\nProf.Dr. Fevziye AKÖZ (Y.T.Ü.)\n\nHAZİRAN 2003\n\n\fÖNSÖZ\nYüksek lisans tezimin hazırlanmasında deneyimleriyle ve değerli fikirleriyle bana\nyol gösteren, çalışmanın her aşamasında yardım ve hoşgörüsünü esirgemeyen\ndanışman hocam Sayın Prof. Dr. Mehmet UYAN’a teşekkürlerimi sunarım.\nİ.T.Ü. İnşaat Fakültesi Yapı Malzemesi Anabilim Dalı’ndaki araştırma görevlisi\narkadaşlarıma ve laboratuar personeline samimi yardım ve desteklerinden dolayı\nayrıca teşekkür ederim.\nÖğrenimimin bu aşamasına gelmemde ailemin göstermiş oldukları ilgi, şefkat ve\nmaddi manevi her türlü yardımlarından dolayı sonsuz teşekkürlerimi sunarım.\nKadir KILINÇ\n\nHaziran 2003\n\nii\n\n\fİÇİNDEKİLER\nÖNSÖZ\nİÇİNDEKİLER\nKISALTMALAR\nTABLO LİSTESİ\nŞEKİL LİSTESİ\nSEMBOL LİSTESİ\nÖZET\nSUMMARY\n\nii\niii\nv\nvi\nvii\nx\nxi\nxii\n\n1. GİRİŞ\n1.1. Giriş ve Çalışmanın Amacı\n\n1\n1\n\n2. GENEL BİLGİLER\n2.1. Karışım Suyu\n\n3\n3\n\n2.1.1. Karışım suyu uygunluğu\n\n3\n\n2.1.2. Karışım suyundaki yabancı maddeler\n7\n2.1.3. Karışım suyundaki yabancı maddelerin ölçü birimleri\n7\n2.1.4. Karışım suyundaki yabancı maddelerin Türk ve yabancı standartlardaki\nbulunabilecek maksimum konsantrasyon değerleri\n8\n2.1.5. Karışım suyundaki yabancı maddelerin taze beton özelliklerine etkisi 10\n2.1.6. Karışım suyundaki yabancı maddelerin sertleşmiş beton özelliklerine\netkisi\n11\n2.1.7. Bu çalışmada kullanılan tuzların etki mekanizması\n15\n2.2. Bu Konuda Yapılmış Çalışmalar\n20\n2.3. Araştırmanın Amacı ve Gerekçesi\n25\n2.4. Araştırmanın Kapsamı\n26\n3. DENEYSEL ÇALIŞMALAR\n3.1. Deneylerde Kullanılan Malzemeler\n3.1.1. Kum\n3.1.2. Çimento\n3.1.3. Su\n3.1.4. Magnezyum sülfat Heptahidrat ( MgSO4 . 7H2O )\n3.1.5. Sodyum sülfat anhidrat ( Na2SO4 )\n3.1.6. Sodyum sülfür nonahidrat ( Na2S . 9H2O )\n3.2. Harç Karışımları\n3.3. Harç Üretimi, Karıştırma, Yerleştirme, Saklama, Numune Boyutları\n3.4. Deneylerin Tanımlanması, Yöntemler\n\niv\n\n27\n27\n27\n28\n29\n29\n30\n30\n30\n32\n33\n\n\f"
+   },
+   "snippet": "beton karisim suyundaki magnezyum sulfat sodyum sulfat ve sodyum sulfur tuzlarinin taze ve sertlesmis cimento harci ozelliklerine etkisi yuksek lisans tezi ins muh kadir kilinc anabilim dalı insaat muhendisligi programı yapı muhendisligi haziran 2003 istanbul teknik universitesi fen bilimleri enstitusu beton karisim suyundaki magnezyum sulfat sodyum sulfat ve sodyum sulfur tuzlarinin taze ve sertlesmis cimento harci ozelliklerine etkisi yuksek lisans tezi ins muh kadir kilinc 501001242 tezin enstituye verildigi tarih 5 mayıs 2003 tezin savunuldugu tarih 28 mayıs 2003 tez danısmanı prof dr mehm",
+   "evidenceFile": "ev/betonkarısımsuyundakimagnezyumsulfatsody-d.bin"
+  },
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "openlibrary: no match",
+   "direct https://polen.itu.edu.tr/bitstream/11527/10858/1/1357.pdf -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Beton%20Kar%C4%B1%C5%9F%C4%B1m%20Suyundaki%20Magnezyum%20S%C3%BClfat%2C%20Sodyum%20S%C3%BClfat%20Ve%20Sodyum%20S%C3%BClf%C3%BCr%20Tuzlar%C4%B1n%C4%B1n%20Taze%20Ve%20Sertle%C5%9Fmi%C5%9F%20%C3%87imento%20Harc%C4%B1%20%C3%96zelliklerine%20Etkisi",
+   "https://openlibrary.org/search.json?limit=10&title=Beton%20Kar%C4%B1%C5%9F%C4%B1m%20Suyundaki%20Magnezyum%20S%C3%BClfat",
+   "https://polen.itu.edu.tr/bitstream/11527/10858/1/1357.pdf"
+  ]
+ },
+ {
+  "idx": 218,
+  "title": "针对JC/T 853-1999《硅酸盐水泥熟料》的看法及几点建议",
+  "result": null,
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://www.cqvip.com/QK/80982X/201528/666240512.html -> 200 match=0.00",
+   "wayback cdx www.cqvip.com/QK/80982X/201528/666240512.html (exact): 0 captures",
+   "openalex title search: 1 results, 1 title matches",
+   "j-stage api: 1 entries, no match",
+   "ndl opensearch: 0 items, no match",
+   "dnb sru: 0 records, no match",
+   "bnf sru: 0 records, no match",
+   "internet archive search: 0 docs, no match",
+   "datacite query: 0, no match",
+   "europe pmc: no match"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=%E9%92%88%E5%AF%B9JC/T%20853-1999%E3%80%8A%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E3%80%8B%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE",
+   "https://www.cqvip.com/QK/80982X/201528/666240512.html",
+   "https://web.archive.org/cdx/search/cdx?url=www.cqvip.com%2FQK%2F80982X%2F201528%2F666240512.html&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://api.openalex.org/works?per-page=8&mailto=research@example.org&search=%E9%92%88%E5%AF%B9JC%20T%20853%201999%20%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%20%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE",
+   "https://api.jstage.jst.go.jp/searchapi/do?service=3&count=10&article=%E9%92%88%E5%AF%B9JC/T%20853-1999%E3%80%8A%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E3%80%8B%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE",
+   "https://ndlsearch.ndl.go.jp/api/opensearch?cnt=10&title=%E9%92%88%E5%AF%B9JC/T%20853-1999%E3%80%8A%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E3%80%8B%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE",
+   "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&maximumRecords=10&query=tit%3D%E9%92%88%E5%AF%B9JC%20and%20tit%3D1999%20and%20tit%3D%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%20and%20tit%3D%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE",
+   "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=10&query=bib.title%20all%20%22%E9%92%88%E5%AF%B9JC%201999%20%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%20%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE%22",
+   "https://archive.org/advancedsearch.php?q=title%3A%28%E9%92%88%E5%AF%B9JC%201999%20%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%20%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE%29&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=year&fl[]=publisher&fl[]=mediatype&rows=10&output=json",
+   "https://api.datacite.org/dois?page[size]=5&query=titles.title%3A%22%E9%92%88%E5%AF%B9JC/T%20853-1999%E3%80%8A%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E3%80%8B%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE%22",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&query=TITLE%3A%22%E9%92%88%E5%AF%B9JC/T%20853-1999%E3%80%8A%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E3%80%8B%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE%22"
+  ]
+ },
+ {
+  "idx": 219,
+  "title": "含C 4 A 3 S矿物硅酸盐水泥熟料体系研究进展",
+  "result": null,
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://www.cqvip.com/QK/90370X/2008S2/1004014581.html -> 200 match=0.00",
+   "wayback cdx www.cqvip.com/QK/90370X/2008S2/1004014581.html (exact): 0 captures",
+   "openalex title search: 8 results, 1 title matches",
+   "j-stage api: 1 entries, no match",
+   "ndl opensearch: 0 items, no match",
+   "dnb sru: 0 records, no match",
+   "bnf sru: 0 records, no match",
+   "internet archive search: 0 docs, no match",
+   "datacite query: 0, no match",
+   "europe pmc: no match"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=%E5%90%ABC%204%20A%203%20S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95",
+   "https://www.cqvip.com/QK/90370X/2008S2/1004014581.html",
+   "https://web.archive.org/cdx/search/cdx?url=www.cqvip.com%2FQK%2F90370X%2F2008S2%2F1004014581.html&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://api.openalex.org/works?per-page=8&mailto=research@example.org&search=%E5%90%ABC%204%20A%203%20S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95",
+   "https://api.jstage.jst.go.jp/searchapi/do?service=3&count=10&article=%E5%90%ABC%204%20A%203%20S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95",
+   "https://ndlsearch.ndl.go.jp/api/opensearch?cnt=10&title=%E5%90%ABC%204%20A%203%20S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95",
+   "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&maximumRecords=10&query=tit%3DS%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95",
+   "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=10&query=bib.title%20all%20%22S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95%22",
+   "https://archive.org/advancedsearch.php?q=title%3A%28S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95%29&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=year&fl[]=publisher&fl[]=mediatype&rows=10&output=json",
+   "https://api.datacite.org/dois?page[size]=5&query=titles.title%3A%22%E5%90%ABC%204%20A%203%20S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95%22",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&query=TITLE%3A%22%E5%90%ABC%204%20A%203%20S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95%22"
+  ]
+ },
+ {
+  "idx": 220,
+  "title": "用Φ3.3m×52m预分解窑煅烧抗硫酸盐硅酸盐水泥熟料",
+  "result": null,
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://www.cqvip.com/QK/95146X/200702/23733353.html -> 200 match=0.00",
+   "wayback cdx www.cqvip.com/QK/95146X/200702/23733353.html (exact): 0 captures",
+   "openalex title search: 0 results, 0 title matches",
+   "j-stage api: 1 entries, no match",
+   "ndl opensearch: 0 items, no match",
+   "dnb sru: 0 records, no match",
+   "bnf sru: 0 records, no match",
+   "internet archive search: 0 docs, no match",
+   "datacite query: 0, no match",
+   "europe pmc: no match"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=%E7%94%A8%CE%A63.3m%C3%9752m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99",
+   "https://www.cqvip.com/QK/95146X/200702/23733353.html",
+   "https://web.archive.org/cdx/search/cdx?url=www.cqvip.com%2FQK%2F95146X%2F200702%2F23733353.html&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://api.openalex.org/works?per-page=8&mailto=research@example.org&search=%E7%94%A8%CE%A63%203m%2052m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99",
+   "https://api.jstage.jst.go.jp/searchapi/do?service=3&count=10&article=%E7%94%A8%CE%A63.3m%C3%9752m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99",
+   "https://ndlsearch.ndl.go.jp/api/opensearch?cnt=10&title=%E7%94%A8%CE%A63.3m%C3%9752m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99",
+   "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&maximumRecords=10&query=tit%3D52m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99",
+   "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=10&query=bib.title%20all%20%2252m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%22",
+   "https://archive.org/advancedsearch.php?q=title%3A%2852m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%29&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=year&fl[]=publisher&fl[]=mediatype&rows=10&output=json",
+   "https://api.datacite.org/dois?page[size]=5&query=titles.title%3A%22%E7%94%A8%CE%A63.3m%C3%9752m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%22",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&query=TITLE%3A%22%E7%94%A8%CE%A63.3m%C3%9752m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%22"
+  ]
+ },
+ {
+  "idx": 224,
+  "title": "Restraint factors and partial coefficients for crack risk analyses of early age concrete structures",
+  "result": null,
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "openlibrary: no match",
+   "direct https://urn.kb.se/resolve?urn=urn:nbn:se:ltu:diva-26527 -> 200 match=0.00",
+   "wayback cdx urn.kb.se/resolve?urn=urn:nbn:se:ltu:diva-26527 (exact): 0 captures",
+   "openalex title search: 8 results, 2 title matches",
+   "openalex location http://epubl.ltu.se/1402-1544/2003/19/LTU-DT-0319-SE.pdf (W2189520713) -> 000 match=0.00",
+   "openalex location http://urn.kb.se/resolve?urn=urn:nbn:se:ltu:diva-25464 (W2836962522) -> 200 match=0.00",
+   "openalex location http://www.diva-portal.org/smash/record.jsf?pid=diva2:998516 (W2836962522) -> 200 match=0.00",
+   "dnb sru: 0 records, no match",
+   "bnf sru: 0 records, no match",
+   "internet archive search: 0 docs, no match",
+   "datacite query: 0, no match",
+   "europe pmc: no match",
+   "aggregator only: OpenAlex W2836962522 (title match, no openable location)"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Restraint%20factors%20and%20partial%20coefficients%20for%20crack%20risk%20analyses%20of%20early%20age%20concrete%20structures",
+   "https://openlibrary.org/search.json?limit=10&title=Restraint%20factors%20and%20partial%20coefficients%20for%20crack%20risk%20analyses%20of%20early%20age%20concrete%20structures",
+   "https://urn.kb.se/resolve?urn=urn:nbn:se:ltu:diva-26527",
+   "https://web.archive.org/cdx/search/cdx?url=urn.kb.se%2Fresolve%3Furn%3Durn%3Anbn%3Ase%3Altu%3Adiva-26527&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://api.openalex.org/works?per-page=8&mailto=research@example.org&search=Restraint%20factors%20and%20partial%20coefficients%20for%20crack%20risk%20analyses%20of%20early%20age%20concrete%20structures",
+   "https://epubl.ltu.se/1402-1544/2003/19/LTU-DT-0319-SE.pdf",
+   "https://urn.kb.se/resolve?urn=urn:nbn:se:ltu:diva-25464",
+   "https://www.diva-portal.org/smash/record.jsf?pid=diva2:998516",
+   "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&maximumRecords=10&query=tit%3DRestraint%20and%20tit%3Dfactors%20and%20tit%3Dpartial%20and%20tit%3Dcoefficients%20and%20tit%3Dcrack%20and%20tit%3Drisk",
+   "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=10&query=bib.title%20all%20%22Restraint%20factors%20partial%20coefficients%20crack%20risk%22",
+   "https://archive.org/advancedsearch.php?q=title%3A%28Restraint%20factors%20partial%20coefficients%20crack%20risk%29&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=year&fl[]=publisher&fl[]=mediatype&rows=10&output=json",
+   "https://api.datacite.org/dois?page[size]=5&query=titles.title%3A%22Restraint%20factors%20and%20partial%20coefficients%20for%20crack%20risk%20analyses%20of%20early%20age%20concrete%20structures%22",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&query=TITLE%3A%22Restraint%20factors%20and%20partial%20coefficients%20for%20crack%20risk%20analyses%20of%20early%20age%20concrete%20structures%22"
+  ]
+ },
+ {
+  "idx": 242,
+  "title": "THE STRENGTH OF CONCRETE - ITS RELATION TO THE CEMENT, AGGREGATES AND WATER",
+  "result": {
+   "route": "cinii-opensearch",
+   "url": "https://cir.nii.ac.jp/crid/1571135649080936960",
+   "match": 1.0,
+   "meta": {
+    "title": "The Strength of Concrete. Its Relation to the Cement, Aggregates and Water",
+    "dc:creator": [
+     "TALBOT A. N."
+    ],
+    "prism:publicationName": "Bulletin University of Illinois, Engineering Experiment Station",
+    "prism:publicationDate": "1923",
+    "prism:number": "137",
+    "dc:identifier": [
+     {
+      "@type": "cir:NAID",
+      "@value": "10003174089"
+     }
+    ]
+   }
+  },
+  "log": [
+   "cinii opensearch: 10 items, best 1.0"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=THE%20STRENGTH%20OF%20CONCRETE%20-%20ITS%20RELATION%20TO%20THE%20CEMENT%2C%20AGGREGATES%20AND%20WATER"
+  ]
+ }
+]

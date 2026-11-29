@@ -1,0 +1,1937 @@
+{
+ "log": [
+  {
+   "topic": "apps",
+   "mode": "title.search",
+   "query": "prestressed concrete railway sleepers",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "apps",
+   "mode": "title.search",
+   "query": "concrete pipe culvert",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "apps",
+   "mode": "title.search",
+   "query": "concrete floor slab on grade",
+   "period": null,
+   "language": null,
+   "n": 8,
+   "errors": [],
+   "returned": 8
+  },
+  {
+   "topic": "apps",
+   "mode": "title.search",
+   "query": "post-tensioned slab",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "apps",
+   "mode": "title.search",
+   "query": "concrete masonry units production",
+   "period": null,
+   "language": null,
+   "n": 8,
+   "errors": [],
+   "returned": 8
+  },
+  {
+   "topic": "apps",
+   "mode": "title.search",
+   "query": "segmental bridge construction concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "apps",
+   "mode": "title.search",
+   "query": "concrete piles driven",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "apps",
+   "mode": "title.search",
+   "query": "concrete tank water retaining",
+   "period": null,
+   "language": null,
+   "n": 1,
+   "errors": [],
+   "returned": 1
+  },
+  {
+   "topic": "mix",
+   "mode": "title.search",
+   "query": "mixture proportioning method concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "mix",
+   "mode": "title.search",
+   "query": "aggregate gradation packing density",
+   "period": null,
+   "language": null,
+   "n": 1,
+   "errors": [],
+   "returned": 1
+  },
+  {
+   "topic": "mix",
+   "mode": "title.search",
+   "query": "paste volume concrete mixture",
+   "period": null,
+   "language": null,
+   "n": 7,
+   "errors": [],
+   "returned": 9
+  },
+  {
+   "topic": "mix",
+   "mode": "title.search",
+   "query": "mix design high-volume fly ash",
+   "period": null,
+   "language": null,
+   "n": 20,
+   "errors": [],
+   "returned": 21
+  },
+  {
+   "topic": "mix",
+   "mode": "title.search",
+   "query": "concrete mixture optimization performance",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "mix",
+   "mode": "title.search",
+   "query": "w/cm ratio durability mixture",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "mix",
+   "mode": "title.search",
+   "query": "mortar mix proportions sand",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "mix",
+   "mode": "title.search",
+   "query": "concrete mixture design ACI 211",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "mix",
+   "mode": "title.search",
+   "query": "particle packing cementitious",
+   "period": null,
+   "language": null,
+   "n": 16,
+   "errors": [],
+   "returned": 16
+  },
+  {
+   "topic": "field",
+   "mode": "title.search",
+   "query": "concrete finishing troweling",
+   "period": null,
+   "language": null,
+   "n": 4,
+   "errors": [],
+   "returned": 4
+  },
+  {
+   "topic": "field",
+   "mode": "title.search",
+   "query": "concrete curing compound",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "field",
+   "mode": "title.search",
+   "query": "plastic shrinkage cracking field",
+   "period": null,
+   "language": null,
+   "n": 1,
+   "errors": [],
+   "returned": 1
+  },
+  {
+   "topic": "field",
+   "mode": "title.search",
+   "query": "concrete placement vibration consolidation",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "field",
+   "mode": "title.search",
+   "query": "concrete delivery time ready-mixed",
+   "period": null,
+   "language": null,
+   "n": 1,
+   "errors": [],
+   "returned": 1
+  },
+  {
+   "topic": "field",
+   "mode": "title.search",
+   "query": "concrete surface defects scaling",
+   "period": null,
+   "language": null,
+   "n": 1,
+   "errors": [],
+   "returned": 1
+  },
+  {
+   "topic": "field",
+   "mode": "title.search",
+   "query": "concrete sampling testing field quality",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "field",
+   "mode": "title.search",
+   "query": "concrete bleeding finishing delay",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "supply",
+   "mode": "title.search",
+   "query": "cement plant energy fuel kiln",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "supply",
+   "mode": "title.search",
+   "query": "supplementary cementitious materials availability supply",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "supply",
+   "mode": "title.search",
+   "query": "cement market demand",
+   "period": null,
+   "language": null,
+   "n": 7,
+   "errors": [],
+   "returned": 7
+  },
+  {
+   "topic": "supply",
+   "mode": "title.search",
+   "query": "ready-mixed concrete industry",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "supply",
+   "mode": "title.search",
+   "query": "alternative fuels cement kiln",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "supply",
+   "mode": "title.search",
+   "query": "cement transport logistics",
+   "period": null,
+   "language": null,
+   "n": 1,
+   "errors": [],
+   "returned": 1
+  },
+  {
+   "topic": "supply",
+   "mode": "title.search",
+   "query": "coal ash supply decline",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "supply",
+   "mode": "title.search",
+   "query": "aggregate resources quarry sustainability",
+   "period": null,
+   "language": null,
+   "n": 2,
+   "errors": [],
+   "returned": 2
+  },
+  {
+   "topic": "supply",
+   "mode": "title.search",
+   "query": "cement import",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "supply",
+   "mode": "title.search",
+   "query": "clinker production capacity",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "intl",
+   "mode": "title.search",
+   "query": "Canadian concrete practice",
+   "period": null,
+   "language": null,
+   "n": 4,
+   "errors": [],
+   "returned": 4
+  },
+  {
+   "topic": "intl",
+   "mode": "title.search",
+   "query": "European cement standards EN 197",
+   "period": null,
+   "language": null,
+   "n": 1,
+   "errors": [],
+   "returned": 1
+  },
+  {
+   "topic": "intl",
+   "mode": "title.search",
+   "query": "Nordic concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "intl",
+   "mode": "title.search",
+   "query": "UK concrete specification BS 8500",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "intl",
+   "mode": "title.search",
+   "query": "German concrete DIN 1045",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "intl",
+   "mode": "title.search",
+   "query": "Swiss cement concrete",
+   "period": null,
+   "language": null,
+   "n": 1,
+   "errors": [],
+   "returned": 1
+  },
+  {
+   "topic": "intl",
+   "mode": "title.search",
+   "query": "Australian concrete standard",
+   "period": null,
+   "language": null,
+   "n": 17,
+   "errors": [],
+   "returned": 17
+  },
+  {
+   "topic": "intl",
+   "mode": "title.search",
+   "query": "Eurocode 2 concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "intl",
+   "mode": "title.search",
+   "query": "Canadian cement CSA A3000",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "intl",
+   "mode": "title.search",
+   "query": "concrete Scandinavia frost",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "microcracking",
+   "mode": "title.search",
+   "query": "interfacial transition zone concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "microcracking",
+   "mode": "title.search",
+   "query": "microcracking concrete acoustic emission",
+   "period": null,
+   "language": null,
+   "n": 9,
+   "errors": [],
+   "returned": 9
+  },
+  {
+   "topic": "microcracking",
+   "mode": "title.search",
+   "query": "microcrack aggregate cement paste",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "microcracking",
+   "mode": "title.search",
+   "query": "ITZ thickness microstructure",
+   "period": null,
+   "language": null,
+   "n": 2,
+   "errors": [],
+   "returned": 2
+  },
+  {
+   "topic": "microcracking",
+   "mode": "title.search",
+   "query": "microstructure fracture process zone",
+   "period": null,
+   "language": null,
+   "n": 6,
+   "errors": [],
+   "returned": 6
+  },
+  {
+   "topic": "microcracking",
+   "mode": "title.search",
+   "query": "X-ray tomography cracks cement",
+   "period": null,
+   "language": null,
+   "n": 6,
+   "errors": [],
+   "returned": 6
+  },
+  {
+   "topic": "microcracking",
+   "mode": "title.search",
+   "query": "nanoindentation interfacial transition zone",
+   "period": null,
+   "language": null,
+   "n": 7,
+   "errors": [],
+   "returned": 8
+  },
+  {
+   "topic": "microcracking",
+   "mode": "title.search",
+   "query": "drying shrinkage microcracks",
+   "period": null,
+   "language": null,
+   "n": 18,
+   "errors": [],
+   "returned": 18
+  },
+  {
+   "topic": "microcracking",
+   "mode": "title.search",
+   "query": "thermal microcracking heated concrete",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "mass",
+   "mode": "title.search",
+   "query": "thermal stress massive concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "mass",
+   "mode": "title.search",
+   "query": "heat of hydration prediction",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "mass",
+   "mode": "title.search",
+   "query": "concrete block temperature gradient",
+   "period": null,
+   "language": null,
+   "n": 1,
+   "errors": [],
+   "returned": 1
+  },
+  {
+   "topic": "mass",
+   "mode": "title.search",
+   "query": "early age cracking restraint",
+   "period": null,
+   "language": null,
+   "n": 18,
+   "errors": [],
+   "returned": 18
+  },
+  {
+   "topic": "mass",
+   "mode": "title.search",
+   "query": "foundation mat concrete thermal",
+   "period": null,
+   "language": null,
+   "n": 2,
+   "errors": [],
+   "returned": 2
+  },
+  {
+   "topic": "mass",
+   "mode": "title.search",
+   "query": "pre-cooling concrete aggregates ice",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "mass",
+   "mode": "title.search",
+   "query": "maturity method temperature mass concrete",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "cross-supply-region",
+   "mode": "title.search",
+   "query": "regional cement market",
+   "period": null,
+   "language": null,
+   "n": 1,
+   "errors": [],
+   "returned": 1
+  },
+  {
+   "topic": "cross-supply-region",
+   "mode": "title.search",
+   "query": "supplementary materials regional availability",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "cross-supply-region",
+   "mode": "title.search",
+   "query": "cement industry Middle East",
+   "period": null,
+   "language": null,
+   "n": 1,
+   "errors": [],
+   "returned": 1
+  },
+  {
+   "topic": "cross-supply-region",
+   "mode": "title.search",
+   "query": "cement production Southeast Asia",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "cross-supply-region",
+   "mode": "title.search",
+   "query": "Latin America cement concrete industry",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "cross-supply-region",
+   "mode": "title.search",
+   "query": "Russia cement production",
+   "period": null,
+   "language": null,
+   "n": 6,
+   "errors": [],
+   "returned": 6
+  },
+  {
+   "topic": "cross-supply-region",
+   "mode": "title.search",
+   "query": "Nigeria cement",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-supply-region",
+   "mode": "title.search",
+   "query": "Pakistan cement industry",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-supply-region",
+   "mode": "title.search",
+   "query": "Mexico cement",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-supply-region",
+   "mode": "title.search",
+   "query": "natural cement regional deposits",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "cross-failure-repair",
+   "mode": "title.search",
+   "query": "concrete bridge collapse",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-failure-repair",
+   "mode": "title.search",
+   "query": "alkali-silica reaction field structures",
+   "period": null,
+   "language": null,
+   "n": 2,
+   "errors": [],
+   "returned": 2
+  },
+  {
+   "topic": "cross-failure-repair",
+   "mode": "title.search",
+   "query": "deterioration concrete parking structures",
+   "period": null,
+   "language": null,
+   "n": 2,
+   "errors": [],
+   "returned": 2
+  },
+  {
+   "topic": "cross-failure-repair",
+   "mode": "title.search",
+   "query": "concrete corrosion repair case study",
+   "period": null,
+   "language": null,
+   "n": 4,
+   "errors": [],
+   "returned": 4
+  },
+  {
+   "topic": "cross-failure-repair",
+   "mode": "title.search",
+   "query": "concrete dam deterioration",
+   "period": null,
+   "language": null,
+   "n": 21,
+   "errors": [],
+   "returned": 21
+  },
+  {
+   "topic": "cross-failure-repair",
+   "mode": "title.search",
+   "query": "concrete sulfate attack field",
+   "period": null,
+   "language": null,
+   "n": 12,
+   "errors": [],
+   "returned": 12
+  },
+  {
+   "topic": "cross-failure-repair",
+   "mode": "title.search",
+   "query": "cracking diagnosis concrete structures",
+   "period": null,
+   "language": null,
+   "n": 8,
+   "errors": [],
+   "returned": 8
+  },
+  {
+   "topic": "cross-failure-repair",
+   "mode": "title.search",
+   "query": "concrete spalling fire",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "binder-portland",
+   "mode": "title.search",
+   "query": "Portland cement clinker phases",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "binder-portland",
+   "mode": "title.search",
+   "query": "alite hydration",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "binder-portland",
+   "mode": "title.search",
+   "query": "tricalcium aluminate gypsum",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "binder-portland",
+   "mode": "title.search",
+   "query": "Portland cement history",
+   "period": null,
+   "language": null,
+   "n": 15,
+   "errors": [],
+   "returned": 15
+  },
+  {
+   "topic": "binder-portland",
+   "mode": "title.search",
+   "query": "clinker microstructure",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "binder-portland",
+   "mode": "title.search",
+   "query": "cement fineness strength",
+   "period": null,
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "binder-portland",
+   "mode": "title.search",
+   "query": "belite cement",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "binder-portland",
+   "mode": "title.search",
+   "query": "cement kiln dust",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "binder-portland",
+   "mode": "title.search",
+   "query": "Bogue calculation clinker",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "binder-portland",
+   "mode": "title.search",
+   "query": "Portland cement manufacture energy",
+   "period": null,
+   "language": null,
+   "n": 4,
+   "errors": [],
+   "returned": 4
+  },
+  {
+   "topic": "concrete-fibers",
+   "mode": "title.search",
+   "query": "fibre pullout bond concrete",
+   "period": null,
+   "language": null,
+   "n": 1,
+   "errors": [],
+   "returned": 1
+  },
+  {
+   "topic": "concrete-fibers",
+   "mode": "title.search",
+   "query": "synthetic macro fibre concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-fibers",
+   "mode": "title.search",
+   "query": "fibre orientation concrete",
+   "period": null,
+   "language": null,
+   "n": 23,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-fibers",
+   "mode": "title.search",
+   "query": "natural fibre cement composite",
+   "period": null,
+   "language": null,
+   "n": 22,
+   "errors": [],
+   "returned": 22
+  },
+  {
+   "topic": "concrete-fibers",
+   "mode": "title.search",
+   "query": "carbon fibre cementitious",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-fibers",
+   "mode": "title.search",
+   "query": "hybrid fibre reinforced concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "scm-flyash",
+   "mode": "title.search",
+   "query": "fly ash concrete strength",
+   "period": null,
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "scm-flyash",
+   "mode": "title.search",
+   "query": "high calcium fly ash",
+   "period": null,
+   "language": null,
+   "n": 23,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "scm-flyash",
+   "mode": "title.search",
+   "query": "fly ash classification",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "scm-flyash",
+   "mode": "title.search",
+   "query": "fly ash alkali silica reaction",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "scm-flyash",
+   "mode": "title.search",
+   "query": "fly ash beneficiation",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "scm-flyash",
+   "mode": "title.search",
+   "query": "fly ash pozzolanic reactivity",
+   "period": null,
+   "language": null,
+   "n": 19,
+   "errors": [],
+   "returned": 21
+  },
+  {
+   "topic": "scm-flyash",
+   "mode": "title.search",
+   "query": "fly ash sulfate resistance",
+   "period": null,
+   "language": null,
+   "n": 23,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "scm-flyash",
+   "mode": "title.search",
+   "query": "fly ash blended cement",
+   "period": null,
+   "language": null,
+   "n": 21,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "scm-flyash",
+   "mode": "title.search",
+   "query": "coal combustion products concrete",
+   "period": null,
+   "language": null,
+   "n": 7,
+   "errors": [],
+   "returned": 7
+  },
+  {
+   "topic": "concrete-hpc",
+   "mode": "title.search",
+   "query": "high-performance concrete bridge",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-hpc",
+   "mode": "title.search",
+   "query": "ultra-high performance concrete",
+   "period": null,
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-hpc",
+   "mode": "title.search",
+   "query": "high strength concrete column",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-hpc",
+   "mode": "title.search",
+   "query": "UHPC connection",
+   "period": null,
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-hpc",
+   "mode": "title.search",
+   "query": "very high strength concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-hpc",
+   "mode": "title.search",
+   "query": "high performance concrete mixture proportioning",
+   "period": null,
+   "language": null,
+   "n": 7,
+   "errors": [],
+   "returned": 11
+  },
+  {
+   "topic": "concrete-hpc",
+   "mode": "title.search",
+   "query": "UHPC fibre durability",
+   "period": null,
+   "language": null,
+   "n": 1,
+   "errors": [],
+   "returned": 1
+  },
+  {
+   "topic": "concrete-hpc",
+   "mode": "title.search",
+   "query": "high strength concrete fire spalling",
+   "period": null,
+   "language": null,
+   "n": 21,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-construction",
+   "mode": "title.search",
+   "query": "slipform paving construction",
+   "period": null,
+   "language": null,
+   "n": 13,
+   "errors": [],
+   "returned": 13
+  },
+  {
+   "topic": "cross-construction",
+   "mode": "title.search",
+   "query": "concrete pumping pressure",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-construction",
+   "mode": "title.search",
+   "query": "concrete construction productivity",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-construction",
+   "mode": "title.search",
+   "query": "concrete placement tremie underwater",
+   "period": null,
+   "language": null,
+   "n": 3,
+   "errors": [],
+   "returned": 3
+  },
+  {
+   "topic": "cross-construction",
+   "mode": "title.search",
+   "query": "post-tensioning construction practice",
+   "period": null,
+   "language": null,
+   "n": 4,
+   "errors": [],
+   "returned": 4
+  },
+  {
+   "topic": "cross-construction",
+   "mode": "title.search",
+   "query": "concrete cover reinforcement construction",
+   "period": null,
+   "language": null,
+   "n": 4,
+   "errors": [],
+   "returned": 4
+  },
+  {
+   "topic": "cross-construction",
+   "mode": "title.search",
+   "query": "concrete robotics construction",
+   "period": null,
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 24
+  },
+  {
+   "topic": "guides",
+   "mode": "title.search",
+   "query": "concrete practice guide",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "guides",
+   "mode": "title.search",
+   "query": "cement training handbook",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "guides",
+   "mode": "title.search",
+   "query": "concrete technology textbook",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "guides",
+   "mode": "title.search",
+   "query": "design and control of concrete mixtures",
+   "period": null,
+   "language": null,
+   "n": 14,
+   "errors": [],
+   "returned": 14
+  },
+  {
+   "topic": "guides",
+   "mode": "title.search",
+   "query": "concrete manual field",
+   "period": null,
+   "language": null,
+   "n": 3,
+   "errors": [],
+   "returned": 3
+  },
+  {
+   "topic": "guides",
+   "mode": "title.search",
+   "query": "inspector concrete certification",
+   "period": null,
+   "language": null,
+   "n": 3,
+   "errors": [],
+   "returned": 3
+  },
+  {
+   "topic": "guides",
+   "mode": "title.search",
+   "query": "concrete problems and solutions guide",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "apps",
+   "mode": "title_and_abstract.search",
+   "query": "prestressed concrete",
+   "period": ":1965",
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "mix",
+   "mode": "title_and_abstract.search",
+   "query": "concrete mix design",
+   "period": ":1960",
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "field",
+   "mode": "title_and_abstract.search",
+   "query": "concrete finishing",
+   "period": ":1970",
+   "language": null,
+   "n": 23,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "supply",
+   "mode": "title_and_abstract.search",
+   "query": "cement industry",
+   "period": ":1960",
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "intl",
+   "mode": "title_and_abstract.search",
+   "query": "cement and concrete practice abroad",
+   "period": ":1960",
+   "language": null,
+   "n": 1,
+   "errors": [],
+   "returned": 1
+  },
+  {
+   "topic": "microcracking",
+   "mode": "title_and_abstract.search",
+   "query": "bond between aggregate and cement paste",
+   "period": ":1975",
+   "language": null,
+   "n": 19,
+   "errors": [],
+   "returned": 19
+  },
+  {
+   "topic": "mass",
+   "mode": "title_and_abstract.search",
+   "query": "heat of hydration cement",
+   "period": ":1955",
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-failure-repair",
+   "mode": "title_and_abstract.search",
+   "query": "concrete failures",
+   "period": ":1970",
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "binder-portland",
+   "mode": "title_and_abstract.search",
+   "query": "portland cement constitution",
+   "period": ":1950",
+   "language": null,
+   "n": 19,
+   "errors": [],
+   "returned": 19
+  },
+  {
+   "topic": "concrete-fibers",
+   "mode": "title_and_abstract.search",
+   "query": "fiber reinforced concrete",
+   "period": ":1975",
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "scm-flyash",
+   "mode": "title_and_abstract.search",
+   "query": "fly ash in concrete",
+   "period": ":1970",
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-hpc",
+   "mode": "title_and_abstract.search",
+   "query": "high strength concrete",
+   "period": ":1980",
+   "language": null,
+   "n": 21,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-construction",
+   "mode": "title_and_abstract.search",
+   "query": "concrete construction methods",
+   "period": ":1960",
+   "language": null,
+   "n": 20,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-de",
+   "mode": "title.search",
+   "query": "Frischbeton",
+   "period": null,
+   "language": "de",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-de",
+   "mode": "title.search",
+   "query": "Hochleistungsbeton",
+   "period": null,
+   "language": "de",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-fr",
+   "mode": "title.search",
+   "query": "b\u00e9ton arm\u00e9",
+   "period": null,
+   "language": "fr",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-fr",
+   "mode": "title.search",
+   "query": "ciment Portland clinker",
+   "period": null,
+   "language": "fr",
+   "n": 12,
+   "errors": [],
+   "returned": 12
+  },
+  {
+   "topic": "lang-es",
+   "mode": "title.search",
+   "query": "hormig\u00f3n armado durabilidad",
+   "period": null,
+   "language": "es",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-es",
+   "mode": "title.search",
+   "query": "cemento Portland adiciones",
+   "period": null,
+   "language": "es",
+   "n": 20,
+   "errors": [],
+   "returned": 20
+  },
+  {
+   "topic": "lang-pt",
+   "mode": "title.search",
+   "query": "concreto armado",
+   "period": null,
+   "language": "pt",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-pt",
+   "mode": "title.search",
+   "query": "cimento Portland",
+   "period": null,
+   "language": "pt",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-ru",
+   "mode": "title.search",
+   "query": "\u0442\u044f\u0436\u0451\u043b\u044b\u0439 \u0431\u0435\u0442\u043e\u043d",
+   "period": null,
+   "language": "ru",
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "lang-ru",
+   "mode": "title.search",
+   "query": "\u043f\u043e\u0440\u0442\u043b\u0430\u043d\u0434\u0446\u0435\u043c\u0435\u043d\u0442",
+   "period": null,
+   "language": "ru",
+   "n": 15,
+   "errors": [],
+   "returned": 15
+  },
+  {
+   "topic": "lang-zh",
+   "mode": "title.search",
+   "query": "\u7c89\u7164\u7070\u6df7\u51dd\u571f",
+   "period": null,
+   "language": "zh",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-zh",
+   "mode": "title.search",
+   "query": "\u7845\u9178\u76d0\u6c34\u6ce5\u719f\u6599",
+   "period": null,
+   "language": "zh",
+   "n": 7,
+   "errors": [],
+   "returned": 7
+  },
+  {
+   "topic": "lang-ja",
+   "mode": "title.search",
+   "query": "\u30d7\u30ec\u30b9\u30c8\u30ec\u30b9\u30c8\u30b3\u30f3\u30af\u30ea\u30fc\u30c8",
+   "period": null,
+   "language": "ja",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-ja",
+   "mode": "title.search",
+   "query": "\u30d5\u30e9\u30a4\u30a2\u30c3\u30b7\u30e5",
+   "period": null,
+   "language": "ja",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-it",
+   "mode": "title.search",
+   "query": "calcestruzzo armato",
+   "period": null,
+   "language": "it",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-tr",
+   "mode": "title.search",
+   "query": "\u00e7imento harc\u0131",
+   "period": null,
+   "language": "tr",
+   "n": 13,
+   "errors": [],
+   "returned": 13
+  },
+  {
+   "topic": "lang-pl",
+   "mode": "title.search",
+   "query": "beton zwyk\u0142y",
+   "period": null,
+   "language": "pl",
+   "n": 6,
+   "errors": [],
+   "returned": 6
+  },
+  {
+   "topic": "lang-id",
+   "mode": "title.search",
+   "query": "beton mutu tinggi",
+   "period": null,
+   "language": "id",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-vi",
+   "mode": "title.search",
+   "query": "xi m\u0103ng po\u00f3c l\u0103ng",
+   "period": null,
+   "language": "vi",
+   "n": 11,
+   "errors": [],
+   "returned": 11
+  },
+  {
+   "topic": "lang-ar",
+   "mode": "title.search",
+   "query": "\u062e\u0631\u0633\u0627\u0646\u0629",
+   "period": null,
+   "language": "ar",
+   "n": 23,
+   "errors": [],
+   "returned": 23
+  },
+  {
+   "topic": "lang-fa",
+   "mode": "title.search",
+   "query": "\u0628\u062a\u0646",
+   "period": null,
+   "language": "fa",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "concrete",
+   "period": "2026-11-26:",
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "cement",
+   "period": "2026-11-26:",
+   "language": null,
+   "n": 23,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "mortar",
+   "period": "2026-11-26:",
+   "language": null,
+   "n": 21,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "fly ash",
+   "period": "2026-10-15:",
+   "language": null,
+   "n": 18,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "high-performance concrete",
+   "period": "2026-10-15:",
+   "language": null,
+   "n": 21,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "precast concrete",
+   "period": "2026-10-15:",
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "fibre reinforced concrete",
+   "period": "2026-10-15:",
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "portland cement",
+   "period": "2026-10-01:",
+   "language": null,
+   "n": 16,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "microcracking",
+   "period": "2026-09-01:",
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "thermal cracking concrete",
+   "period": "2026-09-01:",
+   "language": null,
+   "n": 23,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "concrete bridge",
+   "period": "2026-10-15:",
+   "language": null,
+   "n": 20,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "cement kiln",
+   "period": "2026-10-01:",
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "hot weather concreting",
+   "period": "2026-09-01:",
+   "language": null,
+   "n": 11,
+   "errors": [],
+   "returned": 11
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "mix design",
+   "period": "2026-10-15:",
+   "language": null,
+   "n": 21,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "geopolymer",
+   "period": "2026-11-26:",
+   "language": null,
+   "n": 13,
+   "errors": [],
+   "returned": 19
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "calcined clay",
+   "period": "2026-11-26:",
+   "language": null,
+   "n": 3,
+   "errors": [],
+   "returned": 7
+  }
+ ],
+ "skippedRepeats": [
+  [
+   "apps",
+   "precast concrete bridge girders",
+   null,
+   null
+  ],
+  [
+   "apps",
+   "marine concrete structures",
+   null,
+   null
+  ],
+  [
+   "field",
+   "hot weather concreting",
+   null,
+   null
+  ],
+  [
+   "field",
+   "cold weather concreting",
+   null,
+   null
+  ],
+  [
+   "mass",
+   "adiabatic temperature rise concrete",
+   null,
+   null
+  ],
+  [
+   "mass",
+   "delayed ettringite formation mass concrete",
+   null,
+   null
+  ],
+  [
+   "cross-failure-repair",
+   "concrete structure failure investigation",
+   null,
+   null
+  ],
+  [
+   "cross-failure-repair",
+   "concrete forensic engineering",
+   null,
+   null
+  ],
+  [
+   "concrete-fibers",
+   "steel fibre reinforced concrete flexural",
+   null,
+   null
+  ],
+  [
+   "concrete-fibers",
+   "polypropylene fibre concrete",
+   null,
+   null
+  ],
+  [
+   "concrete-fibers",
+   "basalt fibre concrete",
+   null,
+   null
+  ],
+  [
+   "concrete-fibers",
+   "glass fibre reinforced cement",
+   null,
+   null
+  ],
+  [
+   "scm-flyash",
+   "fly ash carbon content air entrainment",
+   null,
+   null
+  ],
+  [
+   "concrete-hpc",
+   "reactive powder concrete",
+   null,
+   null
+  ],
+  [
+   "cross-construction",
+   "formwork pressure concrete",
+   null,
+   null
+  ],
+  [
+   "cross-construction",
+   "construction joints concrete",
+   null,
+   null
+  ],
+  [
+   "lang-ko",
+   "\ucf58\ud06c\ub9ac\ud2b8 \uade0\uc5f4",
+   null,
+   "ko"
+  ],
+  [
+   "lang-nl",
+   "beton",
+   null,
+   "nl"
+  ],
+  [
+   "lang-sv",
+   "betong",
+   null,
+   "sv"
+  ],
+  [
+   "lang-cs",
+   "beton",
+   null,
+   "cs"
+  ],
+  [
+   "lang-uk",
+   "\u0431\u0435\u0442\u043e\u043d",
+   null,
+   "uk"
+  ]
+ ],
+ "chase": {
+  "seeds": 1741,
+  "seedsInOpenAlex": 1739,
+  "refs": 3774,
+  "refsFetched": 3652,
+  "backwardKept": 2084,
+  "forwardSeeds": [
+   "R1438",
+   "R1442",
+   "R1664",
+   "R3691",
+   "R285",
+   "R3228",
+   "R186",
+   "R1265",
+   "R3230",
+   "R1578",
+   "R1194",
+   "R1568",
+   "R1569",
+   "R2254",
+   "R3749",
+   "R1302",
+   "R4191",
+   "R201",
+   "R2720",
+   "R2117",
+   "R1473",
+   "R1443",
+   "R2218",
+   "R188",
+   "R2207",
+   "R5332",
+   "R5333",
+   "R5334",
+   "R5335",
+   "R5336",
+   "R5337",
+   "R5338",
+   "R5339",
+   "R5340",
+   "R5341"
+  ],
+  "forwardKept": 222
+ }
+}

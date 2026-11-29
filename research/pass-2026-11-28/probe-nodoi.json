@@ -1,0 +1,317 @@
+[
+ {
+  "idx": 2,
+  "url": "https://ci.nii.ac.jp/ncid/BA35529923",
+  "title": "The ultimate-load theory applied to the design of reinforced & prestressed concrete frames",
+  "http": "200 https://ci.nii.ac.jp/ncid/BA35529923",
+  "match": 1.0,
+  "size": 2591,
+  "status": "ok"
+ },
+ {
+  "idx": 6,
+  "url": "https://ci.nii.ac.jp/ncid/BA1990336X",
+  "title": "Prestressed concrete : design and construction",
+  "http": "200 https://ci.nii.ac.jp/ncid/BA1990336X",
+  "match": 1.0,
+  "size": 2616,
+  "status": "ok"
+ },
+ {
+  "idx": 8,
+  "url": "https://ci.nii.ac.jp/ncid/BA25089314",
+  "title": "CONSTRUCTION AND DESIGN OF PRESTRESSED CONCRETE SEGMENTAL BRIDGES (WILEY SERIES OF PRACTICAL CONSTRUCTION GUIDES)",
+  "http": "200 https://ci.nii.ac.jp/ncid/BA25089314",
+  "match": 1.0,
+  "size": 2336,
+  "status": "ok"
+ },
+ {
+  "idx": 9,
+  "url": "https://fipak.areeo.ac.ir/site/catalogue/18311326",
+  "title": "Design of Prestressed Concrete Structures",
+  "http": "000 https://fipak.areeo.ac.ir/site/catalogue/18311326",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 38,
+  "url": "https://cedb.asce.org/CEDBsearch/record.jsp?dockey=0094379",
+  "title": "Toughness of Fibre Reinforced Shotcrete",
+  "http": "200 https://www.asce.org/publications-and-news/cedb?dockey=0094379",
+  "match": 0.0,
+  "size": 5104,
+  "status": "fail"
+ },
+ {
+  "idx": 47,
+  "url": "https://ci.nii.ac.jp/ncid/BA27915717",
+  "title": "Concrete at High Temperatures: Material Properties and Mathematical Models",
+  "http": "200 https://ci.nii.ac.jp/ncid/BA27915717",
+  "match": 1.0,
+  "size": 2287,
+  "status": "ok"
+ },
+ {
+  "idx": 74,
+  "url": "https://www.researchgate.net/profile/Ali_Nazari2/publication/228634954_Influence_of_Al2O3_nanoparticles_on_the_compressive_strength_and_workability_of_blended_concrete/links/02bfe50d07ca02dc20000000.pdf",
+  "title": "Influence of Al 2 O 3 nanoparticles on the compressive strength and workability of blended concrete",
+  "status": "skipped-host"
+ },
+ {
+  "idx": 96,
+  "url": "https://rosap.ntl.bts.gov/view/dot/38714",
+  "title": "Material Property Characterization of Ultra-High Performance Concrete",
+  "http": "403 https://rosap.ntl.bts.gov/view/dot/38714",
+  "match": 0.0,
+  "size": 215,
+  "status": "fail"
+ },
+ {
+  "idx": 162,
+  "url": "https://trid.trb.org/view/697944",
+  "title": "A REVIEW OF THE CURING COMPOUNDS AND APPLICATION TECHNIQUES USED BY THE MINNESOTA DEPARTMENT OF TRANSPORTATION FOR CONCRETE PAVEMENTS",
+  "status": "skipped-host"
+ },
+ {
+  "idx": 165,
+  "url": "https://ci.nii.ac.jp/ncid/BB10892603",
+  "title": "Concrete materials and practice",
+  "http": "200 https://ci.nii.ac.jp/ncid/BB10892603",
+  "match": 1.0,
+  "size": 1788,
+  "status": "ok"
+ },
+ {
+  "idx": 170,
+  "url": "https://trid.trb.org/view/1120874",
+  "title": "Design and Control of Concrete Mixtures: The guide to applications, methods, and materials",
+  "status": "skipped-host"
+ },
+ {
+  "idx": 171,
+  "url": "https://trid.trb.org/view/1482534",
+  "title": "Design and Control of Concrete Mixtures, 16th Edition",
+  "status": "skipped-host"
+ },
+ {
+  "idx": 174,
+  "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915472",
+  "title": "NEHRP Seismic Design Technical Brief No. 6 - Seismic Design of Cast-in-Place Concrete Special Structural Walls and Coupling Beams: A Guide for Practicing Engineers | NIST",
+  "http": "200 https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915472",
+  "match": 0.25,
+  "size": 1360096,
+  "status": "fail"
+ },
+ {
+  "idx": 176,
+  "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915468",
+  "title": "NEHRP Seismic Design Technical Brief No. 3 - Seismic Design of Cast-in-Place Concrete Diaphragms, Chords, and Collectors: A Guide for Practicing Engineers | NIST",
+  "http": "200 https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915468",
+  "match": 1.0,
+  "size": 438180,
+  "status": "ok"
+ },
+ {
+  "idx": 178,
+  "url": "https://ci.nii.ac.jp/ncid/BB09721465",
+  "title": "The use of concrete in maritime engineering : - a guide to good practice",
+  "http": "200 https://ci.nii.ac.jp/ncid/BB09721465",
+  "match": 1.0,
+  "size": 1865,
+  "status": "ok"
+ },
+ {
+  "idx": 187,
+  "url": "https://researchbank.swinburne.edu.au/items/8ee76c7a-a725-4a8d-b43b-39b659feaeda/1/",
+  "title": "A review of the current Australian standard test for shrinkage of modern concretes and its relevance in concrete specifications",
+  "http": "200 https://commons.swinburne.edu.au/file/df14f5d3-94c0-42d0-83c3-d47af3c1f798/1/srb_has_moved.html",
+  "match": 0.125,
+  "size": 640,
+  "status": "fail"
+ },
+ {
+  "idx": 189,
+  "url": "https://trid.trb.org/view/1196209",
+  "title": "Shear and torsion design in the new Australian standard for concrete structures",
+  "status": "skipped-host"
+ },
+ {
+  "idx": 192,
+  "url": "https://publications.rwth-aachen.de/record/53027",
+  "title": "Zum Schubrissverhalten von Stahlbeton- und Spannbetonbalken aus Normal- und Hochleistungsbeton",
+  "http": "200 https://publications.rwth-aachen.de/record/53027",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 194,
+  "url": "https://rtyc.utn.edu.ar/index.php/rtyc/article/view/1160",
+  "title": "Aprovechamiento de Residuos de la Depuración del Carbón Mineral: Obtención de Adiciones Puzolánicas para el Cemento Portland",
+  "http": "200 https://rtyc.utn.edu.ar/index.php/rtyc/article/view/1160",
+  "match": 1.0,
+  "size": 4746,
+  "status": "ok"
+ },
+ {
+  "idx": 196,
+  "url": "https://doaj.org/article/088fe703894043aeb681d0a4fa60bb59",
+  "title": "Estudio de la durabilidad del hormigón de árido reciclado en su aplicación como hormigón armado",
+  "http": "403 https://doaj.org/article/088fe703894043aeb681d0a4fa60bb59",
+  "match": 0.0,
+  "size": 55,
+  "status": "fail"
+ },
+ {
+  "idx": 197,
+  "url": "https://hal.science/hal-04103815",
+  "title": "L'invention du béton armé ; Hennebique, 1890-1914",
+  "http": "200 https://hal.science/hal-04103815",
+  "match": 0.0,
+  "size": 1403,
+  "status": "fail"
+ },
+ {
+  "idx": 198,
+  "url": "https://trid.trb.org/view/958956",
+  "title": "Etat des lieux et reflexions sur la carbonatation du beton arme",
+  "status": "skipped-host"
+ },
+ {
+  "idx": 201,
+  "url": "https://www.neliti.com/publications/97267/pengujian-kuat-tekan-beton-mutu-tinggi",
+  "title": "Pengujian Kuat Tekan Beton Mutu Tinggi",
+  "http": "403 https://www.neliti.com/publications/97267/pengujian-kuat-tekan-beton-mutu-tinggi",
+  "match": 0.0,
+  "size": 539,
+  "status": "fail"
+ },
+ {
+  "idx": 203,
+  "url": "https://www.iris.unisa.it/handle/11386/1632824",
+  "title": "Considerazioni a margine del CNR-DT 203/2006: Istruzioni per la progettazione, l’esecuzione ed il controllo di strutture di calcestruzzo armato con barre di materiale composito fibrorinforzato",
+  "http": "522 https://www.iris.unisa.it/handle/11386/1632824",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 206,
+  "url": "https://ci.nii.ac.jp/naid/110009694880",
+  "title": "1022 フライアッシュコンクリートの諸性質に及ぼすフライアッシュの種類および置換率の影響(混和材料)",
+  "http": "202 https://cir.nii.ac.jp/crid/1523388080988342144",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 207,
+  "url": "https://ci.nii.ac.jp/naid/110009692468",
+  "title": "2012 セメント硬化体中のフライアッシュのポゾラン反応率と各種要因の影響(セメント,混和材料)",
+  "http": "202 https://cir.nii.ac.jp/crid/2051714791915665280",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 209,
+  "url": "https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BTB2-0044-0122/c/Bundyra-Oracz.pdf",
+  "title": "Różnice między PN-88/B-06250 Beton zwykły i PN-EN 206-1:2003 Beton. Część 1: Wymagania, właściwości, produkcja i zgodność",
+  "http": "403 https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BTB2-0044-0122/c/Bundyra-Oracz.pdf",
+  "match": 0.0,
+  "size": 1502,
+  "status": "fail"
+ },
+ {
+  "idx": 210,
+  "url": "https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BPW6-0009-0048",
+  "title": "Beton zwykły a samozagęszczalny analiza porównawcza nakładów wykonania",
+  "http": "403 https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BPW6-0009-0048",
+  "match": 0.0,
+  "size": 1502,
+  "status": "fail"
+ },
+ {
+  "idx": 211,
+  "url": "https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BPB1-0033-0005",
+  "title": "Beton zwykły na kruszywie wtórnym - podstawowe właściwości techniczne",
+  "http": "403 https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-article-BPB1-0033-0005",
+  "match": 0.0,
+  "size": 1502,
+  "status": "fail"
+ },
+ {
+  "idx": 213,
+  "url": "https://repositorio.unb.br/handle/10482/37057",
+  "title": "Desenvolvimento de metodologia para manutenção de estruturas de concreto armado",
+  "http": "200 https://repositorio.unb.br/handle/10482/37057",
+  "match": 1.0,
+  "size": 5006,
+  "status": "ok"
+ },
+ {
+  "idx": 214,
+  "url": "https://repositorio.usp.br/item/001758507",
+  "title": "Cálculo e detalhamento de estruturas usuais de concreto armado",
+  "http": "200 https://repositorio.usp.br/item/001758507",
+  "match": 1.0,
+  "size": 4705,
+  "status": "ok"
+ },
+ {
+  "idx": 215,
+  "url": "https://cyberleninka.ru/article/n/vliyanie-dobavok-v-portlandtsement-prokalennoy-i-molotoy-gliny-s-soderzhaniem-40-kaolinita-na-prochnost-tsementnogo-kamnya",
+  "title": "Влияние добавок в портландцемент прокаленной и молотой глины с содержанием 40% каолинита на прочность цементного камня",
+  "http": "200 https://cyberleninka.ru/article/n/vliyanie-dobavok-v-portlandtsement-prokalennoy-i-molotoy-gliny-s-soderzhaniem-40-kaolinita-na-prochnost-tsementnogo-kamnya",
+  "match": 1.0,
+  "size": 14531,
+  "status": "ok"
+ },
+ {
+  "idx": 217,
+  "url": "https://polen.itu.edu.tr/bitstream/11527/10858/1/1357.pdf",
+  "title": "Beton Karışım Suyundaki Magnezyum Sülfat, Sodyum Sülfat Ve Sodyum Sülfür Tuzlarının Taze Ve Sertleşmiş Çimento Harcı Özelliklerine Etkisi",
+  "http": "200 https://polen.itu.edu.tr/server/api/core/bitstreams/8c41a4cc-feb5-4650-8492-b7f948f002e4/content",
+  "match": 0.0,
+  "size": 359613,
+  "status": "fail"
+ },
+ {
+  "idx": 218,
+  "url": "https://www.cqvip.com/QK/80982X/201528/666240512.html",
+  "title": "针对JC/T 853-1999《硅酸盐水泥熟料》的看法及几点建议",
+  "status": "skipped-host"
+ },
+ {
+  "idx": 219,
+  "url": "https://www.cqvip.com/QK/90370X/2008S2/1004014581.html",
+  "title": "含C 4 A 3 S矿物硅酸盐水泥熟料体系研究进展",
+  "status": "skipped-host"
+ },
+ {
+  "idx": 220,
+  "url": "https://www.cqvip.com/QK/95146X/200702/23733353.html",
+  "title": "用Φ3.3m×52m预分解窑煅烧抗硫酸盐硅酸盐水泥熟料",
+  "status": "skipped-host"
+ },
+ {
+  "idx": 224,
+  "url": "https://urn.kb.se/resolve?urn=urn:nbn:se:ltu:diva-26527",
+  "title": "Restraint factors and partial coefficients for crack risk analyses of early age concrete structures",
+  "http": "200 https://ltu.diva-portal.org/smash/record.jsf?pid=diva2:999690",
+  "match": 0.0,
+  "size": 1046,
+  "status": "fail"
+ },
+ {
+  "idx": 242,
+  "url": "https://hdl.handle.net/2142/4483",
+  "title": "THE STRENGTH OF CONCRETE - ITS RELATION TO THE CEMENT, AGGREGATES AND WATER",
+  "http": "403 https://www.ideals.illinois.edu/items/5096",
+  "match": 0.0,
+  "size": 27,
+  "status": "fail"
+ }
+]

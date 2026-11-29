@@ -1,0 +1,110 @@
+{
+ "KDOT PQL 1 – Air-entraining admixtures": {
+  "idx": 127,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/1184/639208358333170000",
+  "date": "2026-07-24",
+  "read": "LIST OF PREQUALIFIED AIR-ENTRAINING ADMIXTURES FOR CONCRETE [2015 – SS 1401], \"PQL – 1 REVISED – 07/24/26\", AWP material category 041; manufacturers and brand names tabulated with AASHTO tested years"
+ },
+ "KDOT PQL 2 – Chemical admixtures": {
+  "idx": 128,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/1186/639283567281100000",
+  "date": "2026-10-23",
+  "read": "LIST OF PREQUALIFIED CHEMICAL ADMIXTURES FOR CONCRETE [2015 – SS 1402], \"PQL – 2 REVISED – 10/23/26\", AWP material code group 042; product types A–G, S, I per manufacturer, plus a zero-slump admixture list"
+ },
+ "KDOT PQL 3.1 – Non-reactive siliceous aggregate (wetting & drying, KTMR-23)": {
+  "idx": 129,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/118/639208358885570000",
+  "date": "2026-07-24",
+  "read": "prequalified siliceous aggregate sources, \"PQL – 3.1 REVISED – 07/24/2026\" (3 pages: Kansas counties, general river areas, out-of-state sources)"
+ },
+ "KDOT PQL 3.2 – Lightweight aggregate for concrete": {
+  "idx": 130,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/120/639208359223730000",
+  "date": "2026-07-24",
+  "read": "LIST OF LIGHTWEIGHT AGGREGATE FOR CONCRETE (MODIFIED LIGHTWEIGHT AGGREGATE) [2015 – SS 1102], \"PQL – 3.2 REVISED – 07/24/2026\" (the page footer reads \"PQL – 3.3\"); three sources listed"
+ },
+ "KDOT PQL 3.4 – On-grade concrete aggregate (OGCA, freeze-thaw resistant)": {
+  "idx": 131,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/124/639283567735070000",
+  "date": "2026-11-24",
+  "read": "LIST OF FREEZE/THAW RESISTANT COARSE AGGREGATE SOURCES FOR ON-GRADE CONCRETE (OGCA LIST) [2015 – SS 1116], \"PQL – 3.4 REVISED – 11/24/26\" with quarry numbers, geoclass, beds and last-completed QPS/inspection dates"
+ },
+ "KDOT PQL 3.6 – Polymer overlay aggregate / HFS": {
+  "idx": 132,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/128/639208360401970000",
+  "date": "2026-07-24",
+  "read": "LIST OF AGGREGATE FOR POLYMER CONCRETE OVERLAY & HIGH FRICTION SURFACE [SMS 2015 – 1102], \"PQL – 3.6 REVISED – 07/24/2026\", AWP material code group 105"
+ },
+ "KDOT PQL 30 – Curing compounds": {
+  "idx": 133,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/268/639050146011100000",
+  "date": "2026-01-23",
+  "read": "LIST OF PREQUALIFIED LIQUID MEMBRANE FORMING COMPOUNDS [2015 – SS 1404], \"PQL – 30 REVISED – 01/23/26\", AWP material code group 046"
+ },
+ "KDOT PQL 36 – Precure finishing aid / evaporation retarder": {
+  "idx": 134,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/300/639258421828700000",
+  "date": "2026-09-24",
+  "read": "LIST OF PREQUALIFIED EVAPORATION RETARDER [2015 – SS 1403], \"PQL – 36 REVISED – 09/24/26\""
+ },
+ "KDOT PQL 43 – Fibrous reinforcement": {
+  "idx": 135,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/318/639283572335900000",
+  "date": "2026-11-24",
+  "read": "LIST OF PREQUALIFIED FIBROUS REINFORCEMENT FOR CONCRETE [2015 – SS 1722], \"PQL – 43 REVISED – 11/24/26\" (macro and micro fibers, minimum dosages)"
+ },
+ "KDOT PQL 5.1 – Portland and blended hydraulic cement": {
+  "idx": 136,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/134/639258420288470000",
+  "date": "2026-09-24",
+  "read": "LIST OF PREQUALIFIED PORTLAND CEMENT & BLENDED HYDRAULIC CEMENT [2015 – SS 2001], \"PQL – 5.1 REVISED – 09/24/26\", AWP material code group 161 (plants, cement types and AASHTO audit dates)"
+ },
+ "KDOT PQL 5.2 – Slag cement": {
+  "idx": 137,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/136/639076035961930000",
+  "date": "2022-04-22",
+  "read": "LIST OF PREQUALIFIED SLAG CEMENT FOR USE IN CONCRETE AND MORTARS [2015 – SS 2007], \"PQL – 5.2 REVISED – 04/22/22\""
+ },
+ "KDOT PQL 5.6 – Shotcrete": {
+  "idx": 138,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/144/639100270836630000",
+  "date": "2026-03-24",
+  "read": "LIST OF PREQUALIFIED SHOTCRETE CONCRETE [2015 – SS 1727], \"PQL – 5.6 REVISED – 03/24/26\", AWP material code 114"
+ },
+ "KDOT PQL 5.7 – Silica fume": {
+  "idx": 139,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/146/638943142530930000",
+  "date": "2025-04-23",
+  "read": "LIST OF PREQUALIFIED SILICA FUME [2015 – SS 2006], \"PQL – 5.7 REVISED – 04/23/25\""
+ },
+ "KDOT PQL 5.9 – Rapid hardening cement": {
+  "idx": 140,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/150/638943147559870000",
+  "date": "2024-01-24",
+  "read": "LIST OF PREQUALIFIED RAPID HARDENING HYDRAULIC CEMENT [2015 – SS 2009 (15–20003)], \"PQL – 5.9 REVISED – 01/24/24\" (one plant listed)"
+ },
+ "KDOT PQL 7.2 – Fly ash for concrete": {
+  "idx": 141,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/168/639100271387930000",
+  "date": "2026-11-24",
+  "read": "LIST OF PREQUALIFIED FLY ASH FOR USE IN CONCRETE [2015 – SS 2004], \"PQL – 7.2 REVISED – 11/24/26\", AWP material code group 164 (sources and ASTM C618 classes)"
+ },
+ "Special Provision 15-04003, Section 403 Concrete Pavement mixes": {
+  "idx": 142,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/10038/638942160798000000",
+  "date": "2017-01-09",
+  "read": "Special Provision to the 2015 Standard Specifications that deletes Section 403 and replaces it with \"SECTION 403 ON GRADE CONCRETE\" (mix design, air-void spacing/AVA, permeability tables); the pages carry the identifier 15-04003 and a revision-history line \"01-09-17 R (DAM) Dec-17 Letting\""
+ },
+ "Special Provision 15-11004-R03, Section 1116 Aggregates for On-Grade Concrete": {
+  "idx": 143,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/14903/639096087935830000",
+  "date": "2026-02-04",
+  "read": "Special Provision to the 2015 Standard Specifications that deletes Section 1116 and replaces it with \"AGGREGATES FOR ON GRADE CONCRETE\"; closing line \"2-4-2026 C&M (CWL) MAY 2026 Letting\". The document identifier (15-11004-R03) did not appear in the text returned by the fetch tool"
+ },
+ "Special Provision 15-20001-R02, Section 2001 Hydraulic Cement": {
+  "idx": 144,
+  "url": "https://www.ksdot.gov/home/showpublisheddocument/13342/638941547990770000",
+  "date": "2025-03-27",
+  "read": "Special Provision to the 2015 Standard Specifications that deletes Section 2001 and replaces it with \"SECTION 2001 PORTLAND CEMENT AND BLENDED HYDRAULIC CEMENT\"; closing line \"3-27-2025 C&M (CL) August 2025 Letting\". The document identifier (15-20001-R02) did not appear in the text returned by the fetch tool"
+ }
+}

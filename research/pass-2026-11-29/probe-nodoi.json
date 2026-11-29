@@ -1,0 +1,299 @@
+[
+ {
+  "idx": 3,
+  "url": "https://www.research-collection.ethz.ch/handle/20.500.11850/96203",
+  "title": "Rheological design of zero-cement self-flow castables",
+  "http": "500 https://www.research-collection.ethz.ch/handle/20.500.11850/96203",
+  "match": 0.0,
+  "size": 417,
+  "status": "fail"
+ },
+ {
+  "idx": 18,
+  "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal/m/details/id/217",
+  "title": "ACI Defines High-Performance Concrete",
+  "http": "200 https://www.concrete.org/publications/internationalconcreteabstractsportal/m/details/id/217",
+  "match": 1.0,
+  "size": 7259,
+  "status": "ok"
+ },
+ {
+  "idx": 29,
+  "url": "https://hdl.handle.net/1808/20404",
+  "title": "Bond of Epoxy-Coated Reinforcement to Concrete: Bar Parameters",
+  "http": "200 https://kuscholarworks.ku.edu/entities/publication/5042543c-f128-4b61-a0d9-445651371443",
+  "match": 1.0,
+  "size": 3067,
+  "status": "ok"
+ },
+ {
+  "idx": 72,
+  "url": "https://www.italcementi.it/NR/rdonlyres/71A317A5-C938-46B7-ABA0-E8940A77199D/0/doc_WhiteCement.pdf",
+  "title": "WHITE CEMENT FOR ARCHITECTURAL CONCRETE, POSSESSING PHOTOCATALYTIC PROPERTIES",
+  "http": "404 https://www.heidelbergmaterials.it/NR/rdonlyres/71A317A5-C938-46B7-ABA0-E8940A77199D/0/doc_WhiteCement.pdf",
+  "match": 0.14285714285714285,
+  "size": 1587,
+  "status": "fail"
+ },
+ {
+  "idx": 77,
+  "url": "https://www.geopolymer.org/dl/?get=GP-AIRPORT.pdf",
+  "title": "EFC geopolymer concrete aircraft pavements at Brisbane West Wellcamp Airport",
+  "http": "200 https://www.geopolymer.org/dl/?get=GP-AIRPORT.pdf",
+  "match": 0.0,
+  "size": 245914,
+  "status": "fail"
+ },
+ {
+  "idx": 104,
+  "url": "https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=1537831",
+  "title": "Self-compacting concrete. Development, present use and future",
+  "http": "000 https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=1537831",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 120,
+  "url": "https://ci.nii.ac.jp/ncid/BA08497777",
+  "title": "Punching of concrete slabs without shear reinforcement",
+  "http": "200 https://ci.nii.ac.jp/ncid/BA08497777",
+  "match": 1.0,
+  "size": 2110,
+  "status": "ok"
+ },
+ {
+  "idx": 122,
+  "url": "https://www.csuchico.edu/structural/documents/dissertations/dissertationpeer.pdf",
+  "title": "Assessing seismic collapse safety of modern reinforced concrete moment frame buildings",
+  "http": "404 https://www.csuchico.edu/structural/documents/dissertations/dissertationpeer.pdf",
+  "match": 0.125,
+  "size": 4339,
+  "status": "fail"
+ },
+ {
+  "idx": 174,
+  "url": "https://ci.nii.ac.jp/naid/10012330481",
+  "title": "The evaluation of Poisson's ratio and the modulus of materials of low tensile resistance by the Brazilian (Indirect tensile) test with particular reference to concrete",
+  "http": "202 https://cir.nii.ac.jp/crid/1572543025020982528",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 192,
+  "url": "https://eprints.whiterose.ac.uk/id/eprint/248363/3/Mass%20transport%20properties_text%20-%20accepted.pdf",
+  "title": "Towards utilising low-grade clays in limestone calcined clay cements: effects on rheology, hydration, strength and mass transport properties",
+  "http": "200 https://eprints.whiterose.ac.uk/id/eprint/248363/3/Mass%20transport%20properties_text%20-%20accepted.pdf",
+  "match": 0.0,
+  "size": 103893,
+  "status": "fail"
+ },
+ {
+  "idx": 201,
+  "url": "https://joset.com.ng/index.php/home/article/view/93",
+  "title": "Synergistic Effects of Cement Kiln Dust and Superplasticizer on the Rheological Properties of Self-Compacting Concrete",
+  "http": "406 https://joset.com.ng/index.php/home/article/view/93",
+  "match": 0.0,
+  "size": 123,
+  "status": "fail"
+ },
+ {
+  "idx": 217,
+  "url": "https://www.auric.or.kr/User/Rdoc/DocRdoc.aspx?returnVal=RD_R&dn=213704",
+  "title": "Guidelines for Fire Resistance Design of Concrete-Filled Steel HSS Columns-State-of-the-Art and Research Needs",
+  "http": "200 https://www.auric.or.kr/User/Rdoc/DocRdoc.aspx?returnVal=RD_R&dn=213704",
+  "match": 1.0,
+  "size": 1961,
+  "status": "ok"
+ },
+ {
+  "idx": 224,
+  "url": "https://publikationen.bibliothek.kit.edu/1000025742",
+  "title": "Betontechnologie, Werkstoffmechanik, Dauerhaftigkeit. Forschung und Lehre am Lehrstuhl für Baustoffe und Betonbau",
+  "http": "000 https://publikationen.bibliothek.kit.edu/1000025742",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 228,
+  "url": "https://hdl.handle.net/10068/749112",
+  "title": "Étude expérimentale du comportement de pâtes de ciment au très jeune âge : hydratation, retraits, propriétés thermophysiques",
+  "http": "500 https://hdl.handle.net/10068/749112",
+  "match": 0.0,
+  "size": 698,
+  "status": "fail"
+ },
+ {
+  "idx": 229,
+  "url": "https://hdl.handle.net/10068/722214",
+  "title": "Interaction des silicates de calcium hydratés (C-S-H), principaux constituants du ciment, avec les chlorures d'alcalins. Analogie avec les argiles",
+  "http": "500 https://hdl.handle.net/10068/722214",
+  "match": 0.0,
+  "size": 698,
+  "status": "fail"
+ },
+ {
+  "idx": 230,
+  "url": "https://hdl.handle.net/10068/766878",
+  "title": "Etude des phases silicatées du ciment hydraté sous haute pression et haute température",
+  "http": "500 https://hdl.handle.net/10068/766878",
+  "match": 0.0,
+  "size": 698,
+  "status": "fail"
+ },
+ {
+  "idx": 231,
+  "url": "https://download.portalgaruda.org/article.php?article=262343&val=1013&title=KUAT%20TEKAN%20BETON%20GEOPOLYMER%20BERBAHAN%20DASAR%20%20ABU%20TERBANG%20(FLY%20ASH)",
+  "title": "KUAT TEKAN BETON GEOPOLYMER BERBAHAN DASAR ABU TERBANG (FLY ASH)",
+  "http": "000 https://download.portalgaruda.org/article.php?article=262343&val=1013&title=KUAT%20TEKAN%20BETON%20GEOPOLYMER%20BERBAHAN%20DASAR%20%20ABU%20TERBANG%20(FLY%20ASH)",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 232,
+  "url": "https://journal.ubb.ac.id/index.php/sipil/article/download/281/204",
+  "title": "ANALISIS PENGGUNAAN PASIR PANTAI SAMPUR SEBAGAI AGREGAT HALUS TERHADAP KUAT TEKAN BETON",
+  "http": "200 https://journal.ubb.ac.id/index.php/sipil/article/download/281/204",
+  "match": 0.0,
+  "size": 73,
+  "status": "fail"
+ },
+ {
+  "idx": 234,
+  "url": "https://hdl.handle.net/11583/2381331",
+  "title": "Il calcestruzzo strutturale in ambiente marino. L'impiego del mix design a garanzia della durabilità",
+  "http": "200 https://iris.polito.it/handle/11583/2381331",
+  "match": 1.0,
+  "size": 3322,
+  "status": "ok"
+ },
+ {
+  "idx": 235,
+  "url": "https://hdl.handle.net/11379/46100",
+  "title": "Garantire durabilità e controllo della fessurazione in elementi in c.a. con l’utilizzo del calcestruzzo fibro-rinforzato: studio sperimentale",
+  "http": "200 https://iris.unibs.it/handle/11379/46100",
+  "match": 1.0,
+  "size": 2847,
+  "status": "ok"
+ },
+ {
+  "idx": 236,
+  "url": "https://hdl.handle.net/11587/343172",
+  "title": "Durabilità del confinamento mediante GFRP di colonne in calcestruzzo soggette ad ambiente fortemente aggressivo.",
+  "http": "200 https://iris.unisalento.it/handle/11587/343172",
+  "match": 0.875,
+  "size": 5945,
+  "status": "ok"
+ },
+ {
+  "idx": 237,
+  "url": "https://ci.nii.ac.jp/naid/110009710844",
+  "title": "[45] コンクリート中の鉄筋腐食がRC部材の力学的性状に及ぼす影響(コンクリート及びコンクリート構造物の耐久性I)",
+  "http": "202 https://cir.nii.ac.jp/crid/2050870366985381376",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 238,
+  "url": "https://ci.nii.ac.jp/ncid/BB19117081",
+  "title": "構造物表面のコンクリート品質と耐久性能検証システム研究小委員会(335委員会)成果報告書およびシンポジウム講演概要集",
+  "http": "200 https://ci.nii.ac.jp/ncid/BB19117081",
+  "match": 1.0,
+  "size": 2292,
+  "status": "ok"
+ },
+ {
+  "idx": 239,
+  "url": "https://ci.nii.ac.jp/naid/110009710845",
+  "title": "[46] 経年RC構造物におけるコンクリートの中性化と鉄筋の腐食(コンクリート及びコンクリート構造物の耐久性I)",
+  "http": "202 https://cir.nii.ac.jp/crid/2050307417031960192",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 240,
+  "url": "https://hdl.handle.net/1854/LU-351350",
+  "title": "Brandwerendheid van betonconstructies volgens de Eurocodes",
+  "http": "200 https://biblio.ugent.be/publication/351350",
+  "match": 1.0,
+  "size": 2204,
+  "status": "ok"
+ },
+ {
+  "idx": 241,
+  "url": "https://resolver.tno.nl/uuid:af47000c-15d1-4066-b1e0-194c55a833fc",
+  "title": "Bepaling restlevensduur urgent. Preadvies opgesteld voor bepalingsmethode restlevensduur betonconstructies",
+  "http": "200 https://repository.tno.nl/SingleDoc?find=UID%20af47000c-15d1-4066-b1e0-194c55a833fc",
+  "match": 1.0,
+  "size": 1862,
+  "status": "ok"
+ },
+ {
+  "idx": 242,
+  "url": "https://resolver.tno.nl/uuid:9110a61e-7061-41df-9f95-9a6ce076659c",
+  "title": "Levensduurberekeningen voor betonconstructies",
+  "http": "200 https://repository.tno.nl/SingleDoc?find=UID%209110a61e-7061-41df-9f95-9a6ce076659c",
+  "match": 1.0,
+  "size": 1979,
+  "status": "ok"
+ },
+ {
+  "idx": 244,
+  "url": "https://scielo.pt/scielo.php?script=sci_arttext&pid=S0870-83122009000200006",
+  "title": "Estudo de Argamassas de Base Cimentícia por Microscopia Electrónica de Varrimento",
+  "http": "200 https://scielo.pt/scielo.php?script=sci_arttext&pid=S0870-83122009000200006",
+  "match": 1.0,
+  "size": 20073,
+  "status": "ok"
+ },
+ {
+  "idx": 246,
+  "url": "https://rep.bntu.by/handle/data/155865",
+  "title": "Электронный учебно-методический комплекс по учебной дисциплине «Железобетонные конструкции» для специальности 1-70 01 01 «Производство строительных изделий и конструкций»",
+  "http": "000 https://rep.bntu.by/handle/data/155865",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 248,
+  "url": "https://rep.bntu.by/handle/data/63493",
+  "title": "Электронный учебно-методический комплекс по учебной дисциплине \"Железобетонные конструкции\" для специальности 1-70 07 01 \"Строительство тепловых и атомных электростанций\"",
+  "http": "000 https://rep.bntu.by/handle/data/63493",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 249,
+  "url": "https://reposit.nupp.edu.ua/handle/PoltNTU/6430",
+  "title": "High performarmace concrete in civil engineering = Високоякісний залізобетон у цивільному будівництві",
+  "http": "200 https://reposit.nupp.edu.ua/item/6123",
+  "match": 1.0,
+  "size": 2337,
+  "status": "ok"
+ },
+ {
+  "idx": 254,
+  "url": "https://www.cqvip.com/Main/Detail.aspx?id=32968957",
+  "title": "《普通混凝土长期性能和耐久性能试验方法标准》GB/T50082-2009简介",
+  "status": "skipped-host"
+ },
+ {
+  "idx": 255,
+  "url": "https://www.cqvip.com/QK/95610A/201509/666036830.html",
+  "title": "混凝土耐久性在线监测（II）：含水量变化",
+  "status": "skipped-host"
+ },
+ {
+  "idx": 256,
+  "url": "https://www.cqvip.com/QK/95610D/201312/48250808.html",
+  "title": "钢-混凝土复合的新模式——超高性能混凝土（UHPC／UHPFRC） 之三：收缩与裂缝，耐高温性能，渗透性与耐久性，设计指南",
+  "status": "skipped-host"
+ }
+]

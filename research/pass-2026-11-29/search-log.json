@@ -1,0 +1,2069 @@
+{
+ "log": [
+  {
+   "topic": "news",
+   "mode": "title.search",
+   "query": "cement industry news announcement",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "news",
+   "mode": "title.search",
+   "query": "concrete industry outlook market report",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "news",
+   "mode": "title.search",
+   "query": "cement plant decarbonisation announcement",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "news",
+   "mode": "title.search",
+   "query": "low-carbon cement commercialisation",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "news",
+   "mode": "title.search",
+   "query": "cement tariff trade imports",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "gaps",
+   "mode": "title.search",
+   "query": "research gaps cement concrete review",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "gaps",
+   "mode": "title.search",
+   "query": "knowledge gaps concrete durability",
+   "period": null,
+   "language": null,
+   "n": 1,
+   "errors": [],
+   "returned": 1
+  },
+  {
+   "topic": "gaps",
+   "mode": "title.search",
+   "query": "open questions cement hydration",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "gaps",
+   "mode": "title.search",
+   "query": "future research directions concrete",
+   "period": null,
+   "language": null,
+   "n": 13,
+   "errors": [],
+   "returned": 13
+  },
+  {
+   "topic": "gaps",
+   "mode": "title.search",
+   "query": "state of the art concrete research needs",
+   "period": null,
+   "language": null,
+   "n": 7,
+   "errors": [],
+   "returned": 7
+  },
+  {
+   "topic": "concrete-structural",
+   "mode": "title.search",
+   "query": "reinforced concrete column confinement",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-structural",
+   "mode": "title.search",
+   "query": "prestressed concrete beam flexure",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-structural",
+   "mode": "title.search",
+   "query": "concrete slab punching shear",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-structural",
+   "mode": "title.search",
+   "query": "reinforced concrete frame seismic",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-structural",
+   "mode": "title.search",
+   "query": "concrete deep beam strut and tie",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-structural",
+   "mode": "title.search",
+   "query": "bond reinforcement concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-structural",
+   "mode": "title.search",
+   "query": "concrete flat plate",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-structural",
+   "mode": "title.search",
+   "query": "composite steel concrete beam",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-structural",
+   "mode": "title.search",
+   "query": "concrete shear wall",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-structural",
+   "mode": "title.search",
+   "query": "reinforced concrete torsion",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-structural",
+   "mode": "title.search",
+   "query": "prestress losses concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-tests-codes",
+   "mode": "title.search",
+   "query": "concrete compressive strength test cylinder",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-tests-codes",
+   "mode": "title.search",
+   "query": "cement test method standard",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-tests-codes",
+   "mode": "title.search",
+   "query": "concrete code provisions comparison",
+   "period": null,
+   "language": null,
+   "n": 14,
+   "errors": [],
+   "returned": 14
+  },
+  {
+   "topic": "cross-tests-codes",
+   "mode": "title.search",
+   "query": "rapid chloride permeability test",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-tests-codes",
+   "mode": "title.search",
+   "query": "slump test accuracy",
+   "period": null,
+   "language": null,
+   "n": 2,
+   "errors": [],
+   "returned": 2
+  },
+  {
+   "topic": "cross-tests-codes",
+   "mode": "title.search",
+   "query": "non-destructive testing concrete rebound hammer",
+   "period": null,
+   "language": null,
+   "n": 6,
+   "errors": [],
+   "returned": 6
+  },
+  {
+   "topic": "cross-tests-codes",
+   "mode": "title.search",
+   "query": "core test concrete in-place strength",
+   "period": null,
+   "language": null,
+   "n": 2,
+   "errors": [],
+   "returned": 2
+  },
+  {
+   "topic": "cross-tests-codes",
+   "mode": "title.search",
+   "query": "concrete quality control acceptance",
+   "period": null,
+   "language": null,
+   "n": 8,
+   "errors": [],
+   "returned": 8
+  },
+  {
+   "topic": "cross-tests-codes",
+   "mode": "title.search",
+   "query": "ACI 318 provisions",
+   "period": null,
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-tests-codes",
+   "mode": "title.search",
+   "query": "cement strength test mortar prism",
+   "period": null,
+   "language": null,
+   "n": 6,
+   "errors": [],
+   "returned": 6
+  },
+  {
+   "topic": "cross-environment-cost",
+   "mode": "title.search",
+   "query": "life cycle assessment concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-environment-cost",
+   "mode": "title.search",
+   "query": "cement CO2 emissions",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-environment-cost",
+   "mode": "title.search",
+   "query": "carbon capture cement",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-environment-cost",
+   "mode": "title.search",
+   "query": "concrete cost analysis",
+   "period": null,
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-environment-cost",
+   "mode": "title.search",
+   "query": "recycled aggregate environmental impact",
+   "period": null,
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-environment-cost",
+   "mode": "title.search",
+   "query": "supplementary cementitious materials carbon footprint",
+   "period": null,
+   "language": null,
+   "n": 8,
+   "errors": [],
+   "returned": 8
+  },
+  {
+   "topic": "cross-environment-cost",
+   "mode": "title.search",
+   "query": "cement alternative fuels",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-environment-cost",
+   "mode": "title.search",
+   "query": "concrete sustainability assessment",
+   "period": null,
+   "language": null,
+   "n": 21,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-environment-cost",
+   "mode": "title.search",
+   "query": "carbon uptake concrete carbonation",
+   "period": null,
+   "language": null,
+   "n": 8,
+   "errors": [],
+   "returned": 8
+  },
+  {
+   "topic": "cross-environment-cost",
+   "mode": "title.search",
+   "query": "environmental product declaration cement",
+   "period": null,
+   "language": null,
+   "n": 4,
+   "errors": [],
+   "returned": 4
+  },
+  {
+   "topic": "cross-environment-cost",
+   "mode": "title.search",
+   "query": "cost-benefit pavement concrete",
+   "period": null,
+   "language": null,
+   "n": 4,
+   "errors": [],
+   "returned": 4
+  },
+  {
+   "topic": "cross-chemistry",
+   "mode": "title.search",
+   "query": "C-S-H structure",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-chemistry",
+   "mode": "title.search",
+   "query": "hydration kinetics cement",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-chemistry",
+   "mode": "title.search",
+   "query": "calcium aluminate hydration",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-chemistry",
+   "mode": "title.search",
+   "query": "ettringite formation",
+   "period": null,
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-chemistry",
+   "mode": "title.search",
+   "query": "C3S hydration",
+   "period": null,
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-chemistry",
+   "mode": "title.search",
+   "query": "pore solution chemistry",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-chemistry",
+   "mode": "title.search",
+   "query": "gypsum dehydration cement",
+   "period": null,
+   "language": null,
+   "n": 7,
+   "errors": [],
+   "returned": 7
+  },
+  {
+   "topic": "cross-chemistry",
+   "mode": "title.search",
+   "query": "clinker burning chemistry",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "cross-chemistry",
+   "mode": "title.search",
+   "query": "cement admixture interaction chemistry",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "cross-chemistry",
+   "mode": "title.search",
+   "query": "calcium silicate hydrate molecular simulation",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-chemistry",
+   "mode": "title.search",
+   "query": "sulfate balance cement",
+   "period": null,
+   "language": null,
+   "n": 6,
+   "errors": [],
+   "returned": 6
+  },
+  {
+   "topic": "cross-mix",
+   "mode": "title.search",
+   "query": "mix proportioning high performance",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mix",
+   "mode": "title.search",
+   "query": "superplasticizer compatibility cement",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mix",
+   "mode": "title.search",
+   "query": "aggregate shape concrete mixture",
+   "period": null,
+   "language": null,
+   "n": 8,
+   "errors": [],
+   "returned": 8
+  },
+  {
+   "topic": "cross-mix",
+   "mode": "title.search",
+   "query": "retarder admixture concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mix",
+   "mode": "title.search",
+   "query": "shrinkage reducing admixture",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mix",
+   "mode": "title.search",
+   "query": "viscosity modifying admixture",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mix",
+   "mode": "title.search",
+   "query": "recycled aggregate concrete mix",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mix",
+   "mode": "title.search",
+   "query": "sand gradation mortar",
+   "period": null,
+   "language": null,
+   "n": 14,
+   "errors": [],
+   "returned": 14
+  },
+  {
+   "topic": "cross-mix",
+   "mode": "title.search",
+   "query": "lightweight aggregate concrete mix",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mix",
+   "mode": "title.search",
+   "query": "cement paste volume mix",
+   "period": null,
+   "language": null,
+   "n": 3,
+   "errors": [],
+   "returned": 3
+  },
+  {
+   "topic": "cross-mix",
+   "mode": "title.search",
+   "query": "water reducing admixture",
+   "period": null,
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mechanics",
+   "mode": "title.search",
+   "query": "creep of concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mechanics",
+   "mode": "title.search",
+   "query": "drying shrinkage concrete",
+   "period": null,
+   "language": null,
+   "n": 21,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mechanics",
+   "mode": "title.search",
+   "query": "tensile strength concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mechanics",
+   "mode": "title.search",
+   "query": "fracture energy concrete",
+   "period": null,
+   "language": null,
+   "n": 22,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mechanics",
+   "mode": "title.search",
+   "query": "elastic modulus concrete prediction",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mechanics",
+   "mode": "title.search",
+   "query": "fatigue concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mechanics",
+   "mode": "title.search",
+   "query": "early age strength development",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mechanics",
+   "mode": "title.search",
+   "query": "concrete under impact loading",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mechanics",
+   "mode": "title.search",
+   "query": "compressive stress strain curve concrete",
+   "period": null,
+   "language": null,
+   "n": 23,
+   "errors": [],
+   "returned": 23
+  },
+  {
+   "topic": "cross-mechanics",
+   "mode": "title.search",
+   "query": "thermal expansion concrete coefficient",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mechanics",
+   "mode": "title.search",
+   "query": "restrained shrinkage cracking",
+   "period": null,
+   "language": null,
+   "n": 22,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "scm-limestone",
+   "mode": "title.search",
+   "query": "limestone calcined clay cement",
+   "period": null,
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "scm-limestone",
+   "mode": "title.search",
+   "query": "Portland limestone cement",
+   "period": null,
+   "language": null,
+   "n": 23,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "scm-limestone",
+   "mode": "title.search",
+   "query": "limestone powder mortar strength",
+   "period": null,
+   "language": null,
+   "n": 21,
+   "errors": [],
+   "returned": 21
+  },
+  {
+   "topic": "scm-limestone",
+   "mode": "title.search",
+   "query": "limestone cement sulfate resistance",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "scm-limestone",
+   "mode": "title.search",
+   "query": "limestone cement durability",
+   "period": null,
+   "language": null,
+   "n": 23,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "scm-limestone",
+   "mode": "title.search",
+   "query": "carboaluminate hydration",
+   "period": null,
+   "language": null,
+   "n": 5,
+   "errors": [],
+   "returned": 5
+  },
+  {
+   "topic": "scm-limestone",
+   "mode": "title.search",
+   "query": "Type IL cement",
+   "period": null,
+   "language": null,
+   "n": 18,
+   "errors": [],
+   "returned": 18
+  },
+  {
+   "topic": "scm-limestone",
+   "mode": "title.search",
+   "query": "limestone cement standard",
+   "period": null,
+   "language": null,
+   "n": 1,
+   "errors": [],
+   "returned": 1
+  },
+  {
+   "topic": "scm-limestone",
+   "mode": "title.search",
+   "query": "ground limestone concrete",
+   "period": null,
+   "language": null,
+   "n": 21,
+   "errors": [],
+   "returned": 21
+  },
+  {
+   "topic": "cross-durability",
+   "mode": "title.search",
+   "query": "chloride ingress concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-durability",
+   "mode": "title.search",
+   "query": "carbonation depth concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-durability",
+   "mode": "title.search",
+   "query": "freeze-thaw resistance concrete",
+   "period": null,
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-durability",
+   "mode": "title.search",
+   "query": "sulfate attack concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-durability",
+   "mode": "title.search",
+   "query": "alkali-silica reaction mitigation",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-durability",
+   "mode": "title.search",
+   "query": "reinforcement corrosion concrete",
+   "period": null,
+   "language": null,
+   "n": 23,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-durability",
+   "mode": "title.search",
+   "query": "concrete abrasion resistance",
+   "period": null,
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-durability",
+   "mode": "title.search",
+   "query": "acid attack cement",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-durability",
+   "mode": "title.search",
+   "query": "concrete permeability durability",
+   "period": null,
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-durability",
+   "mode": "title.search",
+   "query": "marine environment concrete durability",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-polymer-refractory",
+   "mode": "title.search",
+   "query": "polymer concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-polymer-refractory",
+   "mode": "title.search",
+   "query": "refractory castable",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-polymer-refractory",
+   "mode": "title.search",
+   "query": "epoxy resin concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-polymer-refractory",
+   "mode": "title.search",
+   "query": "refractory concrete high temperature",
+   "period": null,
+   "language": null,
+   "n": 20,
+   "errors": [],
+   "returned": 20
+  },
+  {
+   "topic": "concrete-polymer-refractory",
+   "mode": "title.search",
+   "query": "calcium aluminate cement refractory",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-polymer-refractory",
+   "mode": "title.search",
+   "query": "resin mortar",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-polymer-refractory",
+   "mode": "title.search",
+   "query": "polymer cement composite",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-scc",
+   "mode": "title.search",
+   "query": "self-consolidating concrete mix design",
+   "period": null,
+   "language": null,
+   "n": 14,
+   "errors": [],
+   "returned": 15
+  },
+  {
+   "topic": "concrete-scc",
+   "mode": "title.search",
+   "query": "SCC formwork pressure",
+   "period": null,
+   "language": null,
+   "n": 14,
+   "errors": [],
+   "returned": 14
+  },
+  {
+   "topic": "concrete-scc",
+   "mode": "title.search",
+   "query": "SCC segregation resistance",
+   "period": null,
+   "language": null,
+   "n": 3,
+   "errors": [],
+   "returned": 3
+  },
+  {
+   "topic": "concrete-scc",
+   "mode": "title.search",
+   "query": "SCC strength durability",
+   "period": null,
+   "language": null,
+   "n": 12,
+   "errors": [],
+   "returned": 12
+  },
+  {
+   "topic": "concrete-scc",
+   "mode": "title.search",
+   "query": "SCC powder content",
+   "period": null,
+   "language": null,
+   "n": 2,
+   "errors": [],
+   "returned": 3
+  },
+  {
+   "topic": "concrete-scc",
+   "mode": "title.search",
+   "query": "SCC precast",
+   "period": null,
+   "language": null,
+   "n": 10,
+   "errors": [],
+   "returned": 11
+  },
+  {
+   "topic": "concrete-scc",
+   "mode": "title.search",
+   "query": "self-compacting concrete fibres",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-scc",
+   "mode": "title.search",
+   "query": "SCC viscosity modifying",
+   "period": null,
+   "language": null,
+   "n": 5,
+   "errors": [],
+   "returned": 6
+  },
+  {
+   "topic": "concrete-scc",
+   "mode": "title.search",
+   "query": "self-compacting concrete test methods",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-architectural",
+   "mode": "title.search",
+   "query": "architectural concrete finish",
+   "period": null,
+   "language": null,
+   "n": 10,
+   "errors": [],
+   "returned": 10
+  },
+  {
+   "topic": "concrete-architectural",
+   "mode": "title.search",
+   "query": "exposed aggregate concrete",
+   "period": null,
+   "language": null,
+   "n": 22,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-architectural",
+   "mode": "title.search",
+   "query": "white cement concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-architectural",
+   "mode": "title.search",
+   "query": "coloured concrete pigments",
+   "period": null,
+   "language": null,
+   "n": 4,
+   "errors": [],
+   "returned": 4
+  },
+  {
+   "topic": "concrete-architectural",
+   "mode": "title.search",
+   "query": "textured concrete formliner",
+   "period": null,
+   "language": null,
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "concrete-architectural",
+   "mode": "title.search",
+   "query": "polished concrete floor",
+   "period": null,
+   "language": null,
+   "n": 10,
+   "errors": [],
+   "returned": 10
+  },
+  {
+   "topic": "concrete-architectural",
+   "mode": "title.search",
+   "query": "translucent concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-pavement-pervious",
+   "mode": "title.search",
+   "query": "pervious concrete pavement",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-pavement-pervious",
+   "mode": "title.search",
+   "query": "concrete pavement design",
+   "period": null,
+   "language": null,
+   "n": 22,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-pavement-pervious",
+   "mode": "title.search",
+   "query": "jointed plain concrete pavement",
+   "period": null,
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-pavement-pervious",
+   "mode": "title.search",
+   "query": "concrete pavement overlay",
+   "period": null,
+   "language": null,
+   "n": 23,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-pavement-pervious",
+   "mode": "title.search",
+   "query": "porous concrete mix",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-pavement-pervious",
+   "mode": "title.search",
+   "query": "continuously reinforced concrete pavement",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-pavement-pervious",
+   "mode": "title.search",
+   "query": "airport concrete pavement",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-pavement-pervious",
+   "mode": "title.search",
+   "query": "concrete road surface texture",
+   "period": null,
+   "language": null,
+   "n": 18,
+   "errors": [],
+   "returned": 18
+  },
+  {
+   "topic": "concrete-precast-insitu-print",
+   "mode": "title.search",
+   "query": "3D printing concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-precast-insitu-print",
+   "mode": "title.search",
+   "query": "additive manufacturing cementitious",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-precast-insitu-print",
+   "mode": "title.search",
+   "query": "cast in place concrete construction",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-precast-insitu-print",
+   "mode": "title.search",
+   "query": "extrusion printable concrete",
+   "period": null,
+   "language": null,
+   "n": 5,
+   "errors": [],
+   "returned": 5
+  },
+  {
+   "topic": "concrete-precast-insitu-print",
+   "mode": "title.search",
+   "query": "precast concrete production energy",
+   "period": null,
+   "language": null,
+   "n": 7,
+   "errors": [],
+   "returned": 7
+  },
+  {
+   "topic": "concrete-precast-insitu-print",
+   "mode": "title.search",
+   "query": "printable mortar rheology",
+   "period": null,
+   "language": null,
+   "n": 3,
+   "errors": [],
+   "returned": 3
+  },
+  {
+   "topic": "concrete-precast-insitu-print",
+   "mode": "title.search",
+   "query": "precast prestressed hollow-core",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-precast-insitu-print",
+   "mode": "title.search",
+   "query": "digital fabrication concrete",
+   "period": null,
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-chemistry",
+   "mode": "title_and_abstract.search",
+   "query": "hydration of cement",
+   "period": ":1960",
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mix",
+   "mode": "title_and_abstract.search",
+   "query": "concrete aggregates",
+   "period": ":1955",
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-mechanics",
+   "mode": "title_and_abstract.search",
+   "query": "strength of concrete",
+   "period": ":1950",
+   "language": null,
+   "n": 17,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-durability",
+   "mode": "title_and_abstract.search",
+   "query": "durability of concrete",
+   "period": ":1965",
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-tests-codes",
+   "mode": "title_and_abstract.search",
+   "query": "concrete testing",
+   "period": ":1960",
+   "language": null,
+   "n": 19,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-structural",
+   "mode": "title_and_abstract.search",
+   "query": "reinforced concrete design",
+   "period": ":1950",
+   "language": null,
+   "n": 22,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-pavement-pervious",
+   "mode": "title_and_abstract.search",
+   "query": "concrete pavements",
+   "period": ":1960",
+   "language": null,
+   "n": 19,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-polymer-refractory",
+   "mode": "title_and_abstract.search",
+   "query": "refractory concrete",
+   "period": ":1975",
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "scm-limestone",
+   "mode": "title_and_abstract.search",
+   "query": "limestone in cement",
+   "period": ":1980",
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-environment-cost",
+   "mode": "title_and_abstract.search",
+   "query": "cost of concrete construction",
+   "period": ":1980",
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-precast-insitu-print",
+   "mode": "title_and_abstract.search",
+   "query": "precast concrete",
+   "period": ":1970",
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-scc",
+   "mode": "title_and_abstract.search",
+   "query": "self-compacting concrete",
+   "period": ":2000",
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "concrete-architectural",
+   "mode": "title_and_abstract.search",
+   "query": "architectural concrete",
+   "period": ":1990",
+   "language": null,
+   "n": 23,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-chemistry",
+   "mode": "title_and_abstract.search",
+   "query": "cement chemistry",
+   "period": ":1950",
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "cross-durability",
+   "mode": "title_and_abstract.search",
+   "query": "concrete deterioration",
+   "period": ":1975",
+   "language": null,
+   "n": 22,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-de",
+   "mode": "title.search",
+   "query": "Betonbau Dauerhaftigkeit",
+   "period": null,
+   "language": "de",
+   "n": 2,
+   "errors": [],
+   "returned": 2
+  },
+  {
+   "topic": "lang-fr",
+   "mode": "title.search",
+   "query": "hydratation du ciment",
+   "period": null,
+   "language": "fr",
+   "n": 16,
+   "errors": [],
+   "returned": 16
+  },
+  {
+   "topic": "lang-es",
+   "mode": "title.search",
+   "query": "hormig\u00f3n autocompactante",
+   "period": null,
+   "language": "es",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-pt",
+   "mode": "title.search",
+   "query": "argamassa ciment\u00edcia",
+   "period": null,
+   "language": "pt",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-ru",
+   "mode": "title.search",
+   "query": "\u0446\u0435\u043c\u0435\u043d\u0442\u043d\u044b\u0439 \u043a\u0430\u043c\u0435\u043d\u044c",
+   "period": null,
+   "language": "ru",
+   "n": 7,
+   "errors": [],
+   "returned": 7
+  },
+  {
+   "topic": "lang-ru",
+   "mode": "title.search",
+   "query": "\u0436\u0435\u043b\u0435\u0437\u043e\u0431\u0435\u0442\u043e\u043d\u043d\u044b\u0435 \u043a\u043e\u043d\u0441\u0442\u0440\u0443\u043a\u0446\u0438\u0438",
+   "period": null,
+   "language": "ru",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-zh",
+   "mode": "title.search",
+   "query": "\u6df7\u51dd\u571f\u8010\u4e45\u6027",
+   "period": null,
+   "language": "zh",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-zh",
+   "mode": "title.search",
+   "query": "\u6c34\u6ce5\u6c34\u5316",
+   "period": null,
+   "language": "zh",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-ja",
+   "mode": "title.search",
+   "query": "\u30b3\u30f3\u30af\u30ea\u30fc\u30c8\u306e\u8010\u4e45\u6027",
+   "period": null,
+   "language": "ja",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-ja",
+   "mode": "title.search",
+   "query": "\u6c34\u548c\u53cd\u5fdc \u30bb\u30e1\u30f3\u30c8",
+   "period": null,
+   "language": "ja",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-it",
+   "mode": "title.search",
+   "query": "durabilit\u00e0 del calcestruzzo",
+   "period": null,
+   "language": "it",
+   "n": 8,
+   "errors": [],
+   "returned": 8
+  },
+  {
+   "topic": "lang-tr",
+   "mode": "title.search",
+   "query": "beton dayan\u0131kl\u0131l\u0131\u011f\u0131",
+   "period": null,
+   "language": "tr",
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "lang-id",
+   "mode": "title.search",
+   "query": "kuat tekan beton",
+   "period": null,
+   "language": "id",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-vi",
+   "mode": "title.search",
+   "query": "b\u00ea t\u00f4ng c\u01b0\u1eddng \u0111\u1ed9 cao",
+   "period": null,
+   "language": "vi",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-nl",
+   "mode": "title.search",
+   "query": "betonconstructies",
+   "period": null,
+   "language": "nl",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-sv",
+   "mode": "title.search",
+   "query": "cement betong h\u00e5llfasthet",
+   "period": null,
+   "language": "sv",
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "lang-cs",
+   "mode": "title.search",
+   "query": "cement hydratace",
+   "period": null,
+   "language": "cs",
+   "n": 0,
+   "errors": [],
+   "returned": 0
+  },
+  {
+   "topic": "lang-uk",
+   "mode": "title.search",
+   "query": "\u0437\u0430\u043b\u0456\u0437\u043e\u0431\u0435\u0442\u043e\u043d",
+   "period": null,
+   "language": "uk",
+   "n": 3,
+   "errors": [],
+   "returned": 3
+  },
+  {
+   "topic": "lang-ar",
+   "mode": "title.search",
+   "query": "\u0625\u0633\u0645\u0646\u062a",
+   "period": null,
+   "language": "ar",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "lang-fa",
+   "mode": "title.search",
+   "query": "\u0633\u06cc\u0645\u0627\u0646",
+   "period": null,
+   "language": "fa",
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "concrete",
+   "period": "2026-11-28:",
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "cement",
+   "period": "2026-11-28:",
+   "language": null,
+   "n": 23,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "mortar",
+   "period": "2026-11-28:",
+   "language": null,
+   "n": 9,
+   "errors": [],
+   "returned": 13
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "limestone calcined clay",
+   "period": "2026-10-15:",
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "self-compacting concrete",
+   "period": "2026-10-01:",
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "3D printed concrete",
+   "period": "2026-10-15:",
+   "language": null,
+   "n": 24,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "pervious concrete",
+   "period": "2026-10-01:",
+   "language": null,
+   "n": 25,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "carbon concrete life cycle",
+   "period": "2026-10-15:",
+   "language": null,
+   "n": 18,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "durability concrete",
+   "period": "2026-10-15:",
+   "language": null,
+   "n": 21,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "shrinkage concrete",
+   "period": "2026-10-01:",
+   "language": null,
+   "n": 18,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "compressive strength concrete",
+   "period": "2026-10-15:",
+   "language": null,
+   "n": 12,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "cement hydration",
+   "period": "2026-10-01:",
+   "language": null,
+   "n": 20,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "reinforced concrete",
+   "period": "2026-10-15:",
+   "language": null,
+   "n": 14,
+   "errors": [],
+   "returned": 25
+  },
+  {
+   "topic": "current-2026",
+   "mode": "title_and_abstract.search",
+   "query": "concrete pavement",
+   "period": "2026-10-01:",
+   "language": null,
+   "n": 19,
+   "errors": [],
+   "returned": 25
+  }
+ ],
+ "skippedRepeats": [
+  [
+   "concrete-structural",
+   "reinforced concrete beam shear strength",
+   null,
+   null
+  ],
+  [
+   "cross-tests-codes",
+   "ultrasonic pulse velocity concrete",
+   null,
+   null
+  ],
+  [
+   "cross-tests-codes",
+   "Eurocode 2 concrete",
+   null,
+   null
+  ],
+  [
+   "cross-environment-cost",
+   "embodied carbon concrete",
+   null,
+   null
+  ],
+  [
+   "cross-chemistry",
+   "portlandite carbonation",
+   null,
+   null
+  ],
+  [
+   "cross-mix",
+   "air entraining admixture",
+   null,
+   null
+  ],
+  [
+   "cross-mechanics",
+   "autogenous shrinkage",
+   null,
+   null
+  ],
+  [
+   "scm-limestone",
+   "limestone filler cement hydration",
+   null,
+   null
+  ],
+  [
+   "cross-durability",
+   "service life prediction concrete",
+   null,
+   null
+  ],
+  [
+   "cross-durability",
+   "delayed ettringite formation",
+   null,
+   null
+  ],
+  [
+   "concrete-polymer-refractory",
+   "polymer modified concrete",
+   null,
+   null
+  ],
+  [
+   "concrete-polymer-refractory",
+   "latex modified concrete",
+   null,
+   null
+  ],
+  [
+   "concrete-polymer-refractory",
+   "polymer impregnated concrete",
+   null,
+   null
+  ],
+  [
+   "concrete-scc",
+   "self-compacting concrete rheology",
+   null,
+   null
+  ],
+  [
+   "concrete-architectural",
+   "decorative concrete",
+   null,
+   null
+  ],
+  [
+   "concrete-architectural",
+   "fair-faced concrete",
+   null,
+   null
+  ],
+  [
+   "concrete-architectural",
+   "glass fibre reinforced concrete cladding",
+   null,
+   null
+  ],
+  [
+   "concrete-pavement-pervious",
+   "roller compacted concrete pavement",
+   null,
+   null
+  ],
+  [
+   "concrete-pavement-pervious",
+   "pervious concrete clogging",
+   null,
+   null
+  ],
+  [
+   "concrete-pavement-pervious",
+   "concrete pavement faulting",
+   null,
+   null
+  ],
+  [
+   "concrete-pavement-pervious",
+   "permeable pavement stormwater concrete",
+   null,
+   null
+  ],
+  [
+   "concrete-precast-insitu-print",
+   "precast concrete connections",
+   null,
+   null
+  ],
+  [
+   "concrete-precast-insitu-print",
+   "tilt-up concrete",
+   null,
+   null
+  ],
+  [
+   "lang-de",
+   "Zement Hydratation",
+   null,
+   "de"
+  ],
+  [
+   "lang-fr",
+   "durabilit\u00e9 des b\u00e9tons",
+   null,
+   "fr"
+  ],
+  [
+   "lang-es",
+   "durabilidad del hormig\u00f3n",
+   null,
+   "es"
+  ],
+  [
+   "lang-pt",
+   "durabilidade do concreto",
+   null,
+   "pt"
+  ],
+  [
+   "lang-pl",
+   "cement portlandzki",
+   null,
+   "pl"
+  ],
+  [
+   "lang-ko",
+   "\uc2dc\uba58\ud2b8 \uc218\ud654",
+   null,
+   "ko"
+  ],
+  [
+   "lang-fi",
+   "betoni",
+   null,
+   "fi"
+  ],
+  [
+   "lang-hr",
+   "beton",
+   null,
+   "hr"
+  ],
+  [
+   "lang-hu",
+   "beton",
+   null,
+   "hu"
+  ],
+  [
+   "lang-ro",
+   "beton",
+   null,
+   "ro"
+  ]
+ ],
+ "chase": {
+  "seeds": 4091,
+  "seedsInOpenAlex": 4087,
+  "refs": 8184,
+  "refsFetched": 7834,
+  "backwardKept": 4843,
+  "forwardSeeds": [
+   "R3140",
+   "R347",
+   "R1438",
+   "R2716",
+   "R4952",
+   "R3339",
+   "R348",
+   "R3317",
+   "R3340",
+   "R1664",
+   "R3227",
+   "R3748",
+   "R234",
+   "R2717",
+   "R4610",
+   "R3142",
+   "R2113",
+   "R3228",
+   "R3229",
+   "R3141",
+   "R1439",
+   "R2115",
+   "R2635",
+   "R3318",
+   "R2206",
+   "R5872",
+   "R5755",
+   "R5782",
+   "R5783",
+   "R5736",
+   "R5784",
+   "R5737",
+   "R5738",
+   "R5873",
+   "R5801"
+  ],
+  "forwardKept": 225
+ }
+}
