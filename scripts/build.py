@@ -39,6 +39,7 @@ REVIEW_PATH = ROOT / "research" / "review-retry.jsonl"
 REACTIONS_PATH = ROOT / "data" / "reactions.json"
 PRICES_PATH = ROOT / "data" / "prices.json"
 QPL_PATH = ROOT / "data" / "dot-qpl.json"
+GRADATION_JS = ROOT / "js" / "gradation.js"
 PRICE_KINDS = {"unit value", "bid price", "list price", "index"}
 PRICE_LEVELS = {"national", "state", "region", "district", "city"}
 PRICE_PERIOD = re.compile(r"^(\d{4}|\d{4}-\d{2}|\d{4}-\d{2}-\d{2}|\d{4}-Q[1-4]|\d{4}-\d{2}/\d{4}-\d{2})$")
@@ -574,6 +575,8 @@ class Site:
             items.append(("dot-qpl/", "DOT QPLs"))
         if REACTIONS_PATH.exists():
             items.extend((("reactions/", "Reactions"), ("calculator/", "Calculator")))
+        if GRADATION_JS.exists():
+            items.append(("gradation/", "Gradation"))
         links = "\n".join(f'<a href="{prefix}{href}">{label}</a>' for href, label in items)
         return (
             '<nav class="site-nav" id="section-nav" aria-label="Sections">\n'
@@ -592,6 +595,8 @@ class Site:
             review += f' · <a href="{prefix}dot-qpl/">DOT qualified products</a>'
         if REACTIONS_PATH.exists():
             review += f' · <a href="{prefix}reactions/">Reaction stoichiometry</a> · <a href="{prefix}calculator/">Batch calculator</a>'
+        if GRADATION_JS.exists():
+            review += f' · <a href="{prefix}gradation/">Gradation simulator</a>'
         return f"""<footer class="site-footer">
 <div class="wrap">
 <p>{e(d['title'])}. Last updated {time_el(d['lastUpdated'], True)}.</p>
@@ -1225,6 +1230,126 @@ class Site:
 </html>
 """
 
+    def gradation_page(self):
+        prefix, url = "../", f"{self.base}gradation/"
+        title = self.doc_title("Aggregate gradation simulator")
+        desc = (
+            "Client-side plant and blend gradation simulator for crushed stone, sand and gravel. "
+            "Enter sieve results, run a theoretical crushing and screening circuit, and compare a blend "
+            "to a published specification band. Defaults are generic examples, not producer data."
+        )
+        ld = {"@context": "https://schema.org", "@type": "WebPage", "url": url, "name": title,
+              "description": desc, "isPartOf": {"@id": self.base + "#website"}}
+        css = """
+#grad-tabs{display:flex;gap:.15rem;flex-wrap:wrap;margin:1rem 0 0}
+#grad-tabs button{border:1px solid var(--line);border-bottom:none;background:var(--chip);color:var(--ink);padding:.45rem .9rem;font:inherit;font-size:.95rem;border-radius:6px 6px 0 0;cursor:pointer;min-height:0;width:auto}
+#grad-tabs button.on{background:var(--bg-elev);font-weight:600;color:var(--link)}
+#grad-app{background:var(--bg-elev);border:1px solid var(--line);border-top:none;padding:.9rem 1rem 1.1rem;min-height:60vh}
+#grad-app section{display:none}
+#grad-app section.on{display:block}
+#grad-app,#grad-tabs{font-size:.95rem;line-height:1.4}
+#grad-app input,#grad-app select,#grad-app button,#grad-tabs button{font:inherit;font-size:.9rem;padding:.2rem .4rem;border:1px solid var(--line);border-radius:4px;background:var(--bg-elev);color:var(--ink);width:auto;min-height:0}
+#grad-app input.n{width:4.2rem;text-align:right}
+#grad-app input.p{width:3.8rem;text-align:right}
+#grad-app table{border-collapse:collapse;font-size:.9rem;width:auto;min-width:0}
+#grad-app th,#grad-app td{border:1px solid var(--line);padding:.25rem .4rem;text-align:center;vertical-align:middle;text-transform:none;letter-spacing:normal;font-weight:inherit;background:transparent;position:static}
+#grad-app th{background:var(--header-bg);font-weight:600}
+#grad-app td.l,#grad-app th.l{text-align:left}
+#grad-app .grid{display:grid;grid-template-columns:minmax(320px,1fr) minmax(320px,1.2fr);gap:1rem}
+@media(max-width:900px){#grad-app .grid{grid-template-columns:1fr}}
+#grad-app .card{border:1px solid var(--line);border-radius:6px;padding:.7rem .8rem;margin-bottom:.85rem;background:var(--bg)}
+#grad-app .card h3{margin:0 0 .5rem;font-size:1.05rem}
+#grad-app .row{display:flex;gap:.65rem;align-items:center;flex-wrap:wrap;margin:.35rem 0}
+#grad-app .btn{background:var(--link);color:var(--bg-elev);border:none;border-radius:4px;padding:.35rem .75rem;cursor:pointer}
+#grad-app .btn.g{background:var(--muted);color:var(--bg-elev)}
+#grad-app .btn.s{padding:.15rem .5rem;font-size:.85rem}
+#grad-app .pass{color:#1b7a3a;font-weight:600}
+#grad-app .fail{color:#b3261e;font-weight:600}
+#grad-app .muted{color:var(--muted);font-size:.9rem}
+#grad-app .warn{background:var(--chip);border:1px solid var(--line);padding:.4rem .7rem;border-radius:4px;margin:.4rem 0}
+#grad-app canvas{width:100%;height:360px;border:1px solid var(--line);border-radius:4px;background:var(--bg-elev)}
+#grad-app .scroll{overflow-x:auto}
+#grad-app .legend span{display:inline-block;margin-right:12px;font-size:.85rem}
+#grad-app .legend i{display:inline-block;width:14px;height:4px;margin-right:4px;vertical-align:middle}
+@media (prefers-color-scheme: dark){
+  #grad-app .pass{color:#7dcb93}
+  #grad-app .fail{color:#f0a8a3}
+  #grad-app .btn{color:#fff}
+  #grad-app .btn.g{color:#fff}
+}
+"""
+        return f"""{self.head(title=title, description=desc, canonical=url, prefix=prefix, jsonld=ld)}
+<style>{css}</style>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead slim" id="top">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{prefix}">{e(self.name)}</a> <span aria-hidden="true">›</span> <span>Gradation simulator</span></nav>
+<h1>Aggregate gradation simulator</h1>
+<p class="meta-line">Runs in your browser; nothing is sent anywhere. Default curves are generic examples, not producer or quarry data.</p>
+</div>
+</header>
+{self.site_nav(prefix)}<main id="main"><div id="content"><section><div class="wrap">
+<div class="notice" role="note"><p><strong>Theoretical model only. Not a substitute for plant sampling, a certified sieve analysis, or a job specification.</strong> The crusher uses a Whiten classification and breakage model. Calibrate the crusher type, setting and fines factor against a measured product gradation before relying on predictions. Default materials are mid-band points of published ASTM C33 limits, or an invented pit-run curve labeled as an example. Specification bands are ASTM C33/C33M and FAA AC 150/5370-10H ranges.</p></div>
+<noscript><p class="notice">This simulator needs JavaScript. You can still read the method note above and enter sieve data in a spreadsheet.</p></noscript>
+<nav id="grad-tabs" aria-label="Simulator sections">
+<button type="button" data-t="grad-mat" class="on">Materials</button>
+<button type="button" data-t="grad-plant">Plant</button>
+<button type="button" data-t="grad-blend">Blend</button>
+<button type="button" data-t="grad-spec">Specs</button>
+<button type="button" data-t="grad-file">Save / Load</button>
+</nav>
+<div id="grad-app">
+<section id="grad-mat" class="on">
+ <div class="row"><button class="btn" type="button" id="addMat">+ Material</button><span class="muted">Enter % passing. Blank cells are interpolated (shown grey) on a log-size scale.</span></div>
+ <div class="scroll"><table id="matTbl"></table></div>
+</section>
+<section id="grad-plant"><div class="grid"><div>
+ <div class="card"><h3>1. Feed</h3><div id="feedRows"></div>
+  <div class="row"><button class="btn s" type="button" id="addFeed">+ Feed material</button> Rate <input class="n" id="tph"> tph</div></div>
+ <div class="card"><h3>2. Scalper / grizzly (ahead of crusher)</h3>
+  <div class="row"><label><input type="checkbox" id="scOn"> In use</label> Opening <input class="n" id="scOpen"> in
+   Eff <input class="n" id="scEff"> %</div>
+  <div class="row">Undersize goes to <select id="scDest"></select></div></div>
+ <div class="card"><h3>3. Crusher</h3>
+  <div class="row"><label><input type="checkbox" id="crOn"> In use</label> Type <select id="crType">
+   <option value="jaw">Jaw</option><option value="cone">Cone</option><option value="hsi">HSI (impactor)</option><option value="vsi">VSI</option></select></div>
+  <div class="row">Setting (CSS / apron gap) <input class="n" id="crSet"> in
+   <input type="range" id="crSlide" min="0.1" max="6" step="0.0625" style="width:180px"><span class="muted">finer ↔ coarser</span></div>
+  <div class="row">Rock fines factor <input class="n" id="crFines"> <span class="muted">1.0 = typical; &gt;1 friable/soft (more fines), &lt;1 hard/tough</span></div></div>
+ <div class="card"><h3>4. Wash / spray bars (on screen feed)</h3>
+  <div class="row"><label><input type="checkbox" id="waOn"> In use</label> Remove <input class="n" id="waEff"> % of material finer than <select id="waCut"></select></div></div>
+ <div class="card"><h3>5. Screen decks (top to bottom)</h3><div id="deckRows"></div>
+  <div class="row"><button class="btn s" type="button" id="addDeck">+ Deck</button></div>
+  <div class="row">Product names: <input id="pn1" style="width:120px"><input id="pn2" style="width:120px"><input id="pn3" style="width:120px"></div></div>
+</div><div>
+ <div id="plantWarn"></div>
+ <div class="card"><h3>Results</h3><div id="balance" class="muted"></div><div class="scroll"><table id="plantTbl"></table></div></div>
+ <div class="card"><h3>Chart</h3><div class="row">Overlay measured: <select id="overlay"></select> <span id="fitTxt" class="muted"></span></div>
+  <canvas id="plantChart"></canvas><div class="legend" id="plantLeg"></div></div>
+</div></div></section>
+<section id="grad-blend"><div class="grid"><div>
+ <div class="card"><h3>Components</h3><div id="blendRows"></div>
+  <div class="row"><button class="btn s" type="button" id="addBlend">+ Component</button> Total <b id="blendTot"></b> %</div>
+  <div class="row">Spec <select id="blendSpec"></select></div>
+  <div class="row"><button class="btn" type="button" id="optBtn">Optimize to target</button><label><input type="checkbox" id="optStrict" checked> Keep inside band where possible</label></div>
+  <div id="optTxt" class="muted"></div></div>
+</div><div>
+ <div class="card"><h3>Blended gradation</h3><div class="scroll"><table id="blendTbl"></table></div><div id="blendVerdict"></div></div>
+ <div class="card"><canvas id="blendChart"></canvas><div class="legend" id="blendLeg"></div></div>
+</div></div></section>
+<section id="grad-spec"><div class="row">Spec <select id="specSel"></select> <button class="btn s" type="button" id="specNew">+ New</button> <button class="btn s g" type="button" id="specDel">Delete</button> Name <input id="specName" style="width:320px"></div>
+ <p class="muted">Min / Max are % passing limits; Target is optional (blank = midpoint). Leave a sieve blank to ignore it.</p>
+ <div class="scroll"><table id="specTbl"></table></div><p id="specNote" class="muted"></p></section>
+<section id="grad-file"><div class="row"><button class="btn" type="button" id="exp">Export JSON</button><label class="btn g">Import JSON<input type="file" id="imp" accept=".json" hidden></label>
+ <button class="btn g" type="button" id="reset">Reset to defaults</button></div>
+ <p class="muted">Work is kept in this browser automatically. Export to keep a copy or share a scenario. Reset restores the generic example materials and published specification bands.</p></section>
+</div>
+<p class="evidence-note">Theoretical model: Whiten crusher classification and breakage with a simple screen partition. ASTM C33/C33M size-number and fine-aggregate limits, and the FAA P-209 and P-154 design ranges, are included as starting specification bands. Replace the example curves with your own sieve results.</p>
+</div></section></div></main>
+{self.footer(prefix)}<script src="{prefix}js/gradation.js" defer></script></body>
+</html>
+"""
+
     # ------------------------------------------------------------------ sitemap, llms.txt
     def sitemap(self):
         d = self.d
@@ -1255,6 +1380,7 @@ class Site:
                   f"- [Source notes as JSON]({self.base}data/resource-notes.json)",
                   f"- [Material prices]({self.base}prices/)",
                   f"- [DOT qualified product lists]({self.base}dot-qpl/)",
+                  f"- [Aggregate gradation simulator]({self.base}gradation/)",
                   f"- [Daily digest feed]({self.base}feed-daily.xml)",
                   f"- [Weekly digest feed]({self.base}feed-weekly.xml)", ""]
         return "\n".join(lines)
@@ -1399,6 +1525,8 @@ def main():
     if QPL_PATH.exists():
         qpl = json.loads(QPL_PATH.read_text(encoding="utf-8"))
         write("dot-qpl/index.html", s.qpl_page(qpl))
+    if GRADATION_JS.exists():
+        write("gradation/index.html", s.gradation_page())
     sm, urls = s.sitemap()
     write("sitemap.xml", sm)
     write("llms.txt", s.llms())

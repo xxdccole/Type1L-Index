@@ -129,6 +129,22 @@ for rel_name, data_name in (("prices/index.html", "data/prices.json"), ("dot-qpl
         else:
             errors.append(f"{rel_name} is missing although {data_name} exists")
 
+if (ROOT / "js/gradation.js").exists():
+    f = ROOT / "gradation/index.html"
+    if f.exists():
+        extra_pages[f] = parse(f)
+    else:
+        errors.append("gradation/index.html is missing although js/gradation.js exists")
+    banned = ("KVE", "Kaw Valley", "Huber", "H25T0171", "Lab 2430", "GC Regional",
+              "Taxiway", "Garden City", "cowork-logic", "kve-gradsim")
+    for path in (ROOT / "js/gradation.js", f):
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        for s in banned:
+            if s in text:
+                errors.append(f"{path.relative_to(ROOT).as_posix()} still contains producer data: {s!r}")
+
 price_rows = json.loads((ROOT / "data/prices.json").read_text(encoding="utf-8")) if (ROOT / "data/prices.json").exists() else None
 if isinstance(price_rows, list):
     price_ids = [r.get("id") for r in price_rows]
@@ -159,11 +175,25 @@ if isinstance(qpl_rows, list):
 home_nav = (ROOT / "index.html").read_text(encoding="utf-8") if (ROOT / "index.html").exists() else ""
 if 'href="prices/"' not in home_nav or 'href="dot-qpl/"' not in home_nav:
     errors.append("home page header is missing Prices or DOT QPLs")
+if (ROOT / "js/gradation.js").exists() and 'href="gradation/"' not in home_nav:
+    errors.append("home page header is missing Gradation")
 topic_sample = next((ROOT / "topics").glob("*/index.html"), None)
 if topic_sample:
     topic_nav = topic_sample.read_text(encoding="utf-8")
     if 'href="../../prices/"' not in topic_nav or 'href="../../dot-qpl/"' not in topic_nav:
         errors.append(f"{topic_sample.relative_to(ROOT).as_posix()} header is missing Prices or DOT QPLs")
+    if (ROOT / "js/gradation.js").exists() and 'href="../../gradation/"' not in topic_nav:
+        errors.append(f"{topic_sample.relative_to(ROOT).as_posix()} header is missing Gradation")
+
+if (ROOT / "js/gradation.js").exists():
+    for f in extra_pages:
+        rel = f.relative_to(ROOT).as_posix()
+        text = f.read_text(encoding="utf-8")
+        if rel == "gradation/index.html":
+            if 'id="section-nav"' not in text or "Gradation" not in text:
+                errors.append("gradation page is missing the site nav")
+        elif 'href="../gradation/"' not in text:
+            errors.append(f"{rel} header is missing Gradation")
 
 for f, p in list(pages.items()) + list(extra_pages.items()):
     rel = f.relative_to(ROOT).as_posix()
