@@ -1,0 +1,125 @@
+[
+ {
+  "idx": 7,
+  "url": "https://lirias.kuleuven.be/handle/123456789/313779",
+  "title": "Lime-pozzolan-cement grouts and their structural effects on composite masonry walls",
+  "http": "200 https://kuleuven.limo.libis.be/discovery/search?query=any,contains,LIRIAS1772545&tab=LIRIAS&search_scope=lirias_profile&vid=32KUL_KUL:Lirias&offset=0",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 23,
+  "url": "https://hdl.handle.net/11250/3614126",
+  "title": "Sustainable Construction: Use of recycled concrete aggregate",
+  "http": "200 https://nva.sikt.no/registration/0198cc721a04-5923ee7a-143a-4a16-b8ed-b21a3c797507",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 24,
+  "url": "https://publikationen.bibliothek.kit.edu/269093",
+  "title": "Ancient and new lime mortars: the correlation between their composition, structure and properties",
+  "http": "000 https://publikationen.bibliothek.kit.edu/269093",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 27,
+  "url": "https://cedb.asce.org/CEDBsearch/record.jsp?dockey=0116197",
+  "title": "THE USE OF HIGH REACTIVITY METAKAOLIN IN HIGH PERFORMANCE CONCRETE",
+  "http": "200 https://www.asce.org/publications-and-news/cedb?dockey=0116197",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 34,
+  "url": "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=200902191575775529",
+  "title": "Fly Ash, Slag, Silica Fume, and Rice Husk Ash in Concrete: A Review",
+  "http": "503 https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=200902191575775529",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 40,
+  "url": "https://ci.nii.ac.jp/ncid/BA18185908",
+  "title": "Recycling of demolished concrete and masonry : report of",
+  "http": "200 https://ci.nii.ac.jp/ncid/BA18185908",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 43,
+  "url": "https://trid.trb.org/view/351977",
+  "title": "Using microsilica to increase concrete's resistance to aggressive chemicals",
+  "status": "skipped-host"
+ },
+ {
+  "idx": 48,
+  "url": "https://trid.trb.org/view/295304",
+  "title": "DURABILITY OF CONCRETE IN ACIDIC SOILS AND WATERS",
+  "status": "skipped-host"
+ },
+ {
+  "idx": 50,
+  "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal/m/details/id/7283",
+  "title": "Use of Recycled Aggregate in Plain Fiber-Reinforced Shotcrete",
+  "http": "200 https://www.concrete.org/publications/internationalconcreteabstractsportal/m/details/id/7283",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 51,
+  "url": "https://www.branz.co.nz/cms_show_download.php?id=c8d8ccd966ba4636fbc8941919f40a63e5552062",
+  "title": "Recycled Concrete Construction Rubble as Aggregate for New Concrete",
+  "http": "404 https://www.branz.co.nz/cms_show_download.php?id=c8d8ccd966ba4636fbc8941919f40a63e5552062",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 59,
+  "url": "https://rosap.ntl.bts.gov/view/dot/19885",
+  "title": "Latex modified Portland cement overlays : an analysis of samples removed from a bridge deck.",
+  "http": "403 https://rosap.ntl.bts.gov/view/dot/19885",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 82,
+  "url": "https://journals.co.za/content/sl_jeteas/1/1/EJC156734",
+  "title": "Compressive strength of concrete utilizing waste tire rubber",
+  "http": "403 https://journals.co.za/content/sl_jeteas/1/1/EJC156734",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 159,
+  "url": "https://trid.trb.org/view.aspx?id=460887",
+  "title": "USE OF CRUSHED CONCRETE PRODUCTS IN MINNESOTA PAVEMENT FOUNDATIONS",
+  "status": "skipped-host"
+ },
+ {
+  "idx": 199,
+  "url": "https://avesis.gazi.edu.tr/advisingTheses/details/86a012d7-6b52-41a7-96f0-37abbb5114a7/oai",
+  "title": "Farklı Kalıp Yağlarının Yapay Puzolan Katkılı Yüksek Dayanımlı Betonlardaki Etkileri",
+  "http": "200 https://avesis.gazi.edu.tr/advisingTheses/details/86a012d7-6b52-41a7-96f0-37abbb5114a7/oai",
+  "match": 0.0,
+  "size": 0,
+  "status": "fail"
+ },
+ {
+  "idx": 208,
+  "url": "https://trid.trb.org/view/104894",
+  "title": "COMPUTATION OF STRESSES IN CONCRETE ROADS",
+  "status": "skipped-host"
+ }
+]

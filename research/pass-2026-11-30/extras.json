@@ -1,0 +1,2258 @@
+[
+ {
+  "key": "rosap:24188",
+  "rec": {
+   "title": "Measurement of the pore size distribution of limestone aggregates in concrete pavement cores : phase I",
+   "authors": [
+    "Kyle A Riding",
+    "Asad Esmaeily",
+    "Mohammadreza Mirzahosseini"
+   ],
+   "publisher": "Kansas State University. Civil Engineering Dept. (publisher: Kansas. Dept. of Transportation)",
+   "type": "Report",
+   "date": "2012-04",
+   "url": "https://rosap.ntl.bts.gov/view/dot/24188",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/24188",
+    "reportNumber": "KS-12-1",
+    "corporateContributors": "Kansas. Dept. of Transportation. Bureau of Materials & Research"
+   },
+   "topics": [
+    "pavement",
+    "durability",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Freeze-thaw damage is one of the common forms of distress for concrete pavements in Kansas. D-Cracking is a form of freeze-thaw damage caused by aggregates with poor freeze-thaw durability. It is believed that pores in the aggregates below 10 μm in diameter contribute to this poor durability. In this Phase I study, a methodology for preparing limestone coarse aggregates taken from concrete cores for examination by…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search D-cracking Kansas limestone pavements) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "pavement",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: D-cracking Kansas limestone pavements"
+  }
+ },
+ {
+  "key": "rosap:39559",
+  "rec": {
+   "title": "Freezing and Thawing Testing of Field and Lab Concretes With the Same Aggregates",
+   "authors": [
+    "Jennifer A. Distlehorst"
+   ],
+   "publisher": "Kansas. Dept. of Transportation. Bureau of Research",
+   "type": "Report",
+   "date": "2015-10",
+   "url": "https://rosap.ntl.bts.gov/view/dot/39559",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/39559",
+    "reportNumber": "FHWA-KS-15-08"
+   },
+   "topics": [
+    "durability",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Concrete and aggregates sampled on 20 field visits to Kansas Department of Transportation concrete paving projects constructed between 2010 and 2012 were tested to compare the KTMR-22 freeze-thaw durability of field-cast specimens with standard lab-cast specimens made with the same aggregates. No consistent differences were found between the field and lab specimen results, indicating that the results of the KTMR-22…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search D-cracking Kansas limestone pavements) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "durability",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: D-cracking Kansas limestone pavements"
+  }
+ },
+ {
+  "key": "rosap:28820",
+  "rec": {
+   "title": "Calibrating the mechanistic-empirical pavement design guide for Kansas",
+   "authors": [
+    "Xiaohui Sun",
+    "Jie Han",
+    "Robert L. Parsons",
+    "Anil Misra",
+    "Jitendra K. Thakur"
+   ],
+   "publisher": "University of Kansas. Dept. of Civil, Environmental and Architectural Engineering (publisher: Kansas. Dept. of Transportation. Bureau of Materials & Research)",
+   "type": "Report",
+   "date": "2015-04",
+   "url": "https://rosap.ntl.bts.gov/view/dot/28820",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/28820",
+    "reportNumber": "KS-14-17"
+   },
+   "topics": [
+    "pavement",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "The Kansas Department of Transportation (KDOT) is moving toward the implementation of the new American Association of State Highway and Transportation Officials (AASHTO) Mechanistic-Empirical Pavement Design Guide (MEPDG) for pavement design. The MEPDG provides a rational pavement design framework based on mechanistic-empirical principles to characterize the effects of climate, traffic, and material properties on…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search D-cracking Kansas limestone pavements) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "pavement",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: D-cracking Kansas limestone pavements"
+  }
+ },
+ {
+  "key": "rosap:28878",
+  "rec": {
+   "title": "Investigation of the impact of nanotechnology on the freeze-thaw durability of concrete containing d-cracking aggregates",
+   "authors": [
+    "Kyle A Riding",
+    "Brett Blackwell",
+    "Jon Varner",
+    "Feraidon Ataie"
+   ],
+   "publisher": "Kansas State University. Transportation Center (publisher: Kansas. Dept. of Transportation. Bureau of Materials & Research)",
+   "type": "Report",
+   "date": "2015-05",
+   "url": "https://rosap.ntl.bts.gov/view/dot/28878",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/28878",
+    "reportNumber": "KS-15-02"
+   },
+   "topics": [
+    "durability",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Freezing and thawing damage is the most common cause of distress in Kansas pavements. Many locally available aggregates in Kansas do not meet current standards for use in concrete pavements because of poor freeze-thaw durability. The use of nanotechnology to potentially improve the performance of aggregates with poor freeze-thaw durability in concrete was explored. Aggregates were impregnated by silica, alumina, and…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search D-cracking Kansas limestone pavements) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "durability",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: D-cracking Kansas limestone pavements"
+  }
+ },
+ {
+  "key": "rosap:24468",
+  "rec": {
+   "title": "Evaluation of Canadian unconfined aggregate freeze-thaw tests for identifying nondurable aggregates",
+   "authors": [
+    "Santosh K. Mummaneni",
+    "Kyle A Riding"
+   ],
+   "publisher": "Kansas State University. Transportation Center; Kansas State University. Department of Civil Engineering (publisher: Kansas. Dept. of Transportation)",
+   "type": "Report",
+   "date": "2012-06",
+   "url": "https://rosap.ntl.bts.gov/view/dot/24468",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/24468",
+    "reportNumber": "K-TRAN: KSU-10-9",
+    "corporateContributors": "Kansas. Dept. of Transportation. Bureau of Materials & Research; University of Kansas. Transportation Center"
+   },
+   "topics": [
+    "durability",
+    "standards"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Concrete is the most widely used material in construction. Aggregates contribute 60% to 75% of the total volume of concrete. The aggregates play a key role in concrete durability. The U.S. Midwest has many aggregates that can show distress in the field under freezing and thawing conditions. The objective of this research was to determine if the Test Method for the Resistance of Unconfined Coarse Aggregate to…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search D-cracking Kansas limestone pavements) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "durability",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: D-cracking Kansas limestone pavements"
+  }
+ },
+ {
+  "key": "rosap:39162",
+  "rec": {
+   "title": "Quantifying Coefficient of Thermal Expansion Values of Typical Hydraulic Cement Concrete Paving Mixtures",
+   "authors": [
+    "Neeraj Buch",
+    "Shervin Jahangirnejad"
+   ],
+   "publisher": "Michigan State University. Dept. of Civil and Environmental Engineering (publisher: Michigan. Dept. of Transportation. Construction and Technology Division)",
+   "type": "Report",
+   "date": "2008",
+   "url": "https://rosap.ntl.bts.gov/view/dot/39162",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/39162",
+    "reportNumber": "RC-1503",
+    "corporateContributors": "Michigan. Dept. of Transportation"
+   },
+   "topics": [
+    "pavement",
+    "cross-tests-codes"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "A laboratory investigation was conducted to determine the coefficient of thermal expansion (CTE) of a typical MDOT concrete paving mixture made with coarse aggregate from eight different sources. The primary aggregate class included limestone, dolomite, slag, gravel and trap rock. The CTE was determined using the provisional AASHTO TP60 protocol. Three replicate test specimens were fabricated for each mixture-age…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search D-cracking Kansas limestone pavements) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "pavement",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: D-cracking Kansas limestone pavements"
+  }
+ },
+ {
+  "key": "rosap:16652",
+  "rec": {
+   "title": "Implementation of the 2002 AASHTO design guide for pavement structures in KDOT",
+   "authors": [
+    "Taslima Khanum",
+    "James N Mulandi",
+    "Mustaque Hossain"
+   ],
+   "publisher": "Kansas State University; Kansas. Dept. of Transportation",
+   "type": "Report",
+   "date": "2008-11",
+   "url": "https://rosap.ntl.bts.gov/view/dot/16652",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/16652",
+    "reportNumber": "KTRAN: KSU-04-4"
+   },
+   "topics": [
+    "pavement",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "The AASHTO Guide for the Design of Pavement Structures is the primary document used by state highway agencies to design new and rehabilitated highway pavements. Currently the Kansas Department of Transportation (KDOT) uses the 1993 edition of the AASHTO pavement design guide, based on empirical performance equations, for the design of Jointed Plain Concrete Pavements (JPCP). However, the newly released…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search D-cracking Kansas limestone pavements) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "pavement",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: D-cracking Kansas limestone pavements"
+  }
+ },
+ {
+  "key": "rosap:66792",
+  "rec": {
+   "title": "Methods to Increase Durability of Reactive (“D” Cracking) Coarse Aggregate in Portland Cement Concrete",
+   "authors": [
+    "Ronald D Less"
+   ],
+   "publisher": "Ames Laboratory; Iowa State Highway Commission",
+   "type": "Report",
+   "date": "2015-08",
+   "url": "https://rosap.ntl.bts.gov/view/dot/66792",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/66792",
+    "reportNumber": "R-259"
+   },
+   "topics": [
+    "durability",
+    "pavement"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "The coarse aggregates used for Portland Cement concrete in southwest Iowa have exhibited a poor serviceability. This early failure is attributed to a characteristic commonly referred as \"D\" cracking. \"D\" line cracking is a discolored area of concrete caused by many fine, parallel hairline cracks. \"D\" line cracking is primarily caused by the movement of water in and through coarse aggregate with a unique pore…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search D-cracking Kansas limestone pavements) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed. Date as catalogued by ROSA P (likely the digitisation/cataloguing date of an older Iowa State Highway Commission report, R-259); the original issue date was not verified.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "durability",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: D-cracking Kansas limestone pavements"
+  }
+ },
+ {
+  "key": "rosap:89156",
+  "rec": {
+   "title": "Effect of Y-cracking on CRCP Performance: Annual Report for FY 2011",
+   "authors": [
+    "M. Tyler Ley",
+    "Spencer Woestman",
+    "Kyle Riding",
+    "Anders Nyberg"
+   ],
+   "publisher": "Oklahoma State University. Department of Civil and Environmental Engineering; Kansas State University. Seaton Hall. Civil Engineering Department (publisher: Oklahoma. Department of Transportation)",
+   "type": "Report",
+   "date": "2011-10",
+   "url": "https://rosap.ntl.bts.gov/view/dot/89156",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/89156",
+    "corporateContributors": "Oklahoma. Department of Transportation. Planning & Research Division; United States. Department of Transportation. Federal Highway Administration"
+   },
+   "topics": [
+    "pavement"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "This document is an update of the progress of the research on Oklahoma Department of Transportation (ODOT) project 2230 “Effect of Y-cracking on CRCP Performance (PS-14)”. This report summarizes the work that was completed at Oklahoma State University between October 1st, 2010, and September 30th, 2011. The focus of this project is to determine if a correlation exists between Y-cracking and the subsequent…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search D-cracking Kansas limestone pavements) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "pavement",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: D-cracking Kansas limestone pavements"
+  }
+ },
+ {
+  "key": "rosap:60693",
+  "rec": {
+   "title": "Phase II - Reducing Portland Cement Content and Improving Concrete Durability",
+   "authors": [
+    "Mang Tia",
+    "Hung-Wen Chung",
+    "Thanachart Subgranon"
+   ],
+   "publisher": "University of Florida. Dept. of Civil and Coastal Engineering (publisher: Florida. Department of Transportation)",
+   "type": "Report",
+   "date": "2021-04",
+   "url": "https://rosap.ntl.bts.gov/view/dot/60693",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/60693",
+    "reportNumber": "P1024150",
+    "corporateContributors": "Florida. Department of Transportation; United States. Department of Transportation. Federal Highway Administration"
+   },
+   "topics": [
+    "scm-limestone",
+    "binder-blended",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "This study evaluated the effects of (1) reducing the cementitious paste volume (CPV) and (2) the use of optimized aggregate gradation (OAG) technique on Florida Class II, Class II - Bridge Deck, Class IV, and Class V concretes using portland limestone cement (PLC). The main findings from this study are as follows. (1) PLC concrete can provide similar properties as the concrete using ordinary portland cement. (2) The…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"portland limestone cement\" Kansas) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "scm-limestone",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"portland limestone cement\" Kansas"
+  }
+ },
+ {
+  "key": "rosap:35575",
+  "rec": {
+   "title": "Identifying Best Practices in Pavement Design, Materials, Construction, and Maintenance in Wet-Freeze Climates Similar to Michigan",
+   "authors": [
+    "Zhanping You",
+    "C. Gilbertson",
+    "Thomas Van Dam"
+   ],
+   "publisher": "Michigan Technological University. Dept. of Civil and Environmental Engineering; Michigan. Dept. of Transportation (publisher: Michigan Technological University)",
+   "type": "Report",
+   "date": "2018-02-28",
+   "url": "https://rosap.ntl.bts.gov/view/dot/35575",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/35575",
+    "reportNumber": "SPR-1666"
+   },
+   "topics": [
+    "pavement",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "The intent of this research is to identify best practices for pavements in wet-freeze climates. For the purposes of this report, a best practice is a procedure that has been shown by research or experience to produce improved results and that is established or proposed as a standard suitable for widespread implementation. This project identified the criteria used to determine locations around the country and the…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"portland limestone cement\" Kansas) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "pavement",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"portland limestone cement\" Kansas"
+  }
+ },
+ {
+  "key": "rosap:89874",
+  "rec": {
+   "title": "Low Shrinkage Concrete Mixtures for Arkansas",
+   "authors": [
+    "Shuyah Ouoba",
+    "Cameron D. Murray",
+    "Micah W. Hale",
+    "Casey Jones"
+   ],
+   "publisher": "University of Arkansas, Fayetteville. Department of Civil Engineering (publisher: Arkansas. Department of Transportation)",
+   "type": "Report",
+   "date": "2025-05",
+   "url": "https://rosap.ntl.bts.gov/view/dot/89874",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/89874",
+    "reportNumber": "TRC2203",
+    "corporateContributors": "Arkansas. Department of Transportation"
+   },
+   "topics": [
+    "dot",
+    "mix"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Drying shrinkage-induced cracking is a major concern for concrete bridge decks, compromising both durability and service life. This study, conducted for the Arkansas Department of Transportation (ARDOT), aimed to develop and evaluate low-shrinkage concrete mixtures using locally available aggregates. A literature review identified effective shrinkage mitigation strategies, including mixture optimization and the use…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"portland limestone cement\" Kansas) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "dot",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"portland limestone cement\" Kansas"
+  }
+ },
+ {
+  "key": "rosap:57045",
+  "rec": {
+   "title": "Durable and Sustainable Concrete Through Performance Engineered Concrete Mixtures",
+   "authors": [
+    "Tara L Cavalline",
+    "Brett Q Tempest",
+    "Robert Blake Biggers",
+    "Austin J Lukavsky",
+    "Memoree S McEntyre",
+    "Ross A Newsome"
+   ],
+   "publisher": "University of North Carolina at Charlotte. Department of Civil and Environmental Engineering; University of North Carolina at Charlotte. Department of Construction Management and Engineering Technology (publisher: North Carolina. Dept. of Transportation)",
+   "type": "Report",
+   "date": "2020-07-13",
+   "url": "https://rosap.ntl.bts.gov/view/dot/57045",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/57045",
+    "reportNumber": "FHWA/NC/2018-14",
+    "corporateContributors": "North Carolina Department of Transportation. Research and Development Unit; United States. Department of Transportation. Federal Highway Administration"
+   },
+   "topics": [
+    "dot",
+    "durability",
+    "mix"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "As funds to construct, maintain, and preserve our highway infrastructure become increasingly stretched, it is imperative that the criteria for selection of concrete mixtures and acceptance of placed concrete reliably ensure durability. Over the past several decades, research has led to new understanding of deterioration mechanisms, advancements in concrete mixture design, and better field and laboratory tests to aid…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"portland limestone cement\" Kansas) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "dot",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"portland limestone cement\" Kansas"
+  }
+ },
+ {
+  "key": "rosap:32313",
+  "rec": {
+   "title": "Economical and crack-free high-performance concrete for pavement and transportation infrastructure construction",
+   "authors": [
+    "Kamal H. Khayat",
+    "Iman Mehdipour"
+   ],
+   "publisher": "Missouri University of Science and Technology. Center for Transportation Infrastructure and Safety (publisher: Missouri. Department of Transportation)",
+   "type": "Report",
+   "date": "2017-05",
+   "url": "https://rosap.ntl.bts.gov/view/dot/32313",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/32313",
+    "reportNumber": "cmr 17-007",
+    "corporateContributors": "Missouri. Dept. of Transportation. Division of Construction and Materials; United States. Federal Highway Administration"
+   },
+   "topics": [
+    "concrete-hpc",
+    "pavement"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "The main objective of this research is to develop and validate the behavior of a new class of environmentally friendly and costeffective high-performance concrete (HPC) referred to herein as Eco-HPC. The proposed project aimed at developing two classes of Eco-HPC for the following applications: (i) HPC for pavement construction (Eco-Pave-Crete); and (ii) HPC for bridge infrastructure construction (Eco-Bridge-Crete).…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"portland limestone cement\" Kansas) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-hpc",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"portland limestone cement\" Kansas"
+  }
+ },
+ {
+  "key": "rosap:73676",
+  "rec": {
+   "title": "Accelerating the Mix Design for Cement-Treated Bases",
+   "authors": [
+    "Stephen Sebesta",
+    "Jinho Kim",
+    "Ross Taylor",
+    "Tom Scullion"
+   ],
+   "publisher": "Texas A&M Transportation Institute",
+   "type": "Report",
+   "date": "2024-03",
+   "url": "https://rosap.ntl.bts.gov/view/dot/73676",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/73676",
+    "reportNumber": "FHWA/TX-23/0-7027-R1",
+    "corporateContributors": "Texas Department of Transportation. Research and Technology Implementation Office; United States. Department of Transportation. Federal Highway Administration"
+   },
+   "topics": [
+    "pavement",
+    "mix"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Cement treatment of roadway or stockpile materials enhances the strength and stiffness properties of pavement base layers to meet structural requirements in a cost-effective and sustainable manner. Historically, cement stabilization mixture design criteria relied on compressive strength test results; depending on the treatment and test method, tests could take nearly a month to complete. In this project, researchers…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"portland limestone cement\" Kansas) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "pavement",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"portland limestone cement\" Kansas"
+  }
+ },
+ {
+  "key": "rosap:26334",
+  "rec": {
+   "title": "Concrete pavement mixture design and analysis (MDA)",
+   "authors": [
+    "Shiraz Tayabji",
+    "Gary Fick",
+    "Peter Taylor"
+   ],
+   "publisher": "Iowa State University. National Concrete Pavement Technology Center (publisher: Iowa State University. Institute for Transportation)",
+   "type": "Report",
+   "date": "2012-10",
+   "url": "https://rosap.ntl.bts.gov/view/dot/26334",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/26334",
+    "reportNumber": "InTrans Project 09-353",
+    "corporateContributors": "United States. Federal Highway Administration"
+   },
+   "topics": [
+    "pavement",
+    "mix"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "A guide specification and commentary have been prepared that lay out current state-of-the art thinking with respect to materials and mixture selection, proportioning, and acceptance. These documents take into account the different environments, practices, and materials in use across the US and allow optional inputs for local application.",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"portland limestone cement\" Kansas) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "pavement",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"portland limestone cement\" Kansas"
+  }
+ },
+ {
+  "key": "rosap:26877",
+  "rec": {
+   "title": "Concrete pavement mixture design and analysis (MDA) guide specification for highway concrete pavements : commentary",
+   "authors": [
+    "Shiraz Tayabji",
+    "Gary Fick",
+    "Peter Taylor"
+   ],
+   "publisher": "Iowa State University. National Concrete Pavement Technology Center (publisher: Iowa State University. Institute for Transportation)",
+   "type": "Report",
+   "date": "2012-10",
+   "url": "https://rosap.ntl.bts.gov/view/dot/26877",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/26877",
+    "reportNumber": "DTFH61-06-H-00011 Work Plan 25;InTrans Project 09-353",
+    "corporateContributors": "United States. Federal Highway Administration; Iowa. Dept. of Transportation"
+   },
+   "topics": [
+    "pavement",
+    "standards"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "A guide specification and commentary have been prepared that lay out current state-of-the art thinking with respect to materials and mixture selection, proportioning, and acceptance. These documents take into account the different environments, practices, and materials in use across the US and allow optional inputs for local application.",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"portland limestone cement\" Kansas) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "pavement",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"portland limestone cement\" Kansas"
+  }
+ },
+ {
+  "key": "rosap:80867",
+  "rec": {
+   "title": "Increase the Allowable Content of Recycled Crushed Concrete Aggregate in Class P Concrete",
+   "authors": [
+    "Thanos Drimalas",
+    "Racheal D Lute",
+    "Kevin J. Folliard"
+   ],
+   "publisher": "University of Texas at Austin. Center for Transportation Research",
+   "type": "Report",
+   "date": "2023-08",
+   "url": "https://rosap.ntl.bts.gov/view/dot/80867",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/80867",
+    "reportNumber": "FHWA/TX-24/0-7074-1",
+    "corporateContributors": "Texas Department of Transportation. Research and Technology Implementation Office"
+   },
+   "topics": [
+    "concrete-circular",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Over 140 million tons of recycled concrete aggregate (RCA) are produced in the United States per year (ACPA, 2009), and this material has been used in a host of transportation infrastructure applications, including fills, embankments, bases, subbases, and concrete pavements. Currently, TxDOT limits the maximum amount of recycled crushed concrete fine aggregate (RCFA) allowed in Class P paving concrete to 20% (by…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"portland limestone cement\" Kansas) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-circular",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"portland limestone cement\" Kansas"
+  }
+ },
+ {
+  "key": "rosap:77739",
+  "rec": {
+   "title": "In-Service Performance of Concrete Airport Pavements Constructed Using State Highway Specifications",
+   "authors": [
+    "David G. Peshkin",
+    "Tanvir Quasem",
+    "C Khachaturian",
+    "J. E. Bruinsma",
+    "Derek Tompkins"
+   ],
+   "publisher": "Applied Pavement Technology, Inc. (publisher: United States. Department of Transportation. Federal Aviation Administration. William J. Hughes Technical Center)",
+   "type": "Report",
+   "date": "2024-09",
+   "url": "https://rosap.ntl.bts.gov/view/dot/77739",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/77739",
+    "corporateContributors": "United States. Department of Transportation. Federal Aviation Administration. Office of Airport Safety and Standards"
+   },
+   "topics": [
+    "pavement",
+    "standards"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "The Federal Aviation Administration (FAA) Reauthorization Act of 2018, Section 136 requires the FAA to allow the use of state highway specifications for airfield pavement construction at non-primary airports serving aircraft with a gross weight less than 60,000 lb if requested by the state. To confirm that state highway specifications provide an acceptable level of performance when used on airport pavements, the FAA…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"portland limestone cement\" Kansas) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "pavement",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"portland limestone cement\" Kansas"
+  }
+ },
+ {
+  "key": "rosap:73548",
+  "rec": {
+   "title": "Recommendations for Future Specifications to Ensure Durable Next Generation of Concrete",
+   "authors": [
+    "Kimberly E Kurtis",
+    "Lauren K Stewart",
+    "Emily A Grubert",
+    "Renee T Rios",
+    "Francesca Lolli",
+    "Tobias Kopp",
+    "Tom Rigaud",
+    "Devon Golden",
+    "Samuel Paredes"
+   ],
+   "publisher": "Georgia Institute of Technology (publisher: Georgia. Department of Transportation. Office of Performance-Based Management & Research)",
+   "type": "Report",
+   "date": "2024-02",
+   "url": "https://rosap.ntl.bts.gov/view/dot/73548",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/73548",
+    "reportNumber": "FHWA-GA-24-2019",
+    "corporateContributors": "Georgia. Department of Transportation. Office of Performance-Based Management & Research; United States. Department of Transportation. Federal Highway Administration"
+   },
+   "topics": [
+    "standards",
+    "dot",
+    "durability"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Current Georgia Department of Transportation (GDOT) specifications for concrete rely on prescribing the materials and their proportions as well as minimum strength and workability requirements to indirectly control long-term performance. An alternative method, performance-based specifications (PBS), uses direct measures of long-term durability and performance through performance metrics or tests. Research presented…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"portland limestone cement\" Kansas) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "standards",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"portland limestone cement\" Kansas"
+  }
+ },
+ {
+  "key": "rosap:41370",
+  "rec": {
+   "title": "Long-Life Concrete Pavements in Europe and Canada",
+   "authors": null,
+   "publisher": "United States. Federal Highway Association. Office of International Programs (publisher: United States. Federal Highway Administration)",
+   "type": "Report",
+   "date": "2007",
+   "url": "https://rosap.ntl.bts.gov/view/dot/41370",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/41370",
+    "reportNumber": "FHWA-PL-07-027",
+    "corporateContributors": "American Trade Initiatives, Inc.; American Association of State Highway and Transportation Officials (AASHTO); National Cooperative Highway Research Program"
+   },
+   "topics": [
+    "pavement",
+    "intl"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Technical report catalogued in ROSA P (2007); content beyond catalogue metadata not reviewed.",
+   "access": "catalog_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"portland limestone cement\" Kansas) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date and RIS export. Full text (PDF) not reviewed. No personal authors on the record (unknown).",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "pavement",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"portland limestone cement\" Kansas"
+  }
+ },
+ {
+  "key": "rosap:90107",
+  "rec": {
+   "title": "Exploring the Stress-Strain Relationship of Lightweight Concrete to Enhance the Lifecycle Performance of Transportation Highways and Bridges",
+   "authors": [
+    "Fariborz M. Tehrani"
+   ],
+   "publisher": "San Jose State University. College of Business. Mineta Transportation Institute",
+   "type": "Report",
+   "date": "2026-03",
+   "url": "https://rosap.ntl.bts.gov/view/dot/90107",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/90107",
+    "corporateContributors": "State of California SB1 2017/2018, Trustees of the California State University Sponsored Programs Administration; United States. Department of Transportation. University Transportation Centers (UTC) Program; United States. Department of Transportation. Office of the Assistant Secretary for Research and Technology"
+   },
+   "topics": [
+    "concrete-lightweight",
+    "strength"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Concrete is the primary construction material of bridges, roads, and other transportation infrastructure across the United States, but conventional normal-weight concrete (NWC) is heavy, prone to cracking, and expensive to maintain over time. This study examines the mechanical properties, durability, and lifecycle performance of lightweight aggregate concrete (LWC) and internally cured concrete (ICC) as alternatives…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"portland limestone cement\" Kansas) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-lightweight",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"portland limestone cement\" Kansas"
+  }
+ },
+ {
+  "key": "rosap:82350",
+  "rec": {
+   "title": "Identification of Likely Alternative Supplementary Cementitious Materials in California: A Review of Supplies, Technical Performance in Concrete, Economic, and Climatic Considerations",
+   "authors": [
+    "Somayeh Nassiri",
+    "Ali A Butt",
+    "Angel Mateos",
+    "Souvik Roy",
+    "Iyanuoluwa Filani",
+    "Ali Zarei",
+    "Gandhar Pandit",
+    "Md Mostofa Haider",
+    "John T Harvey"
+   ],
+   "publisher": "University of California (System). Pavement Research Center (publisher: California. Department of Transportation)",
+   "type": "Report",
+   "date": "2023-10",
+   "url": "https://rosap.ntl.bts.gov/view/dot/82350",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/82350",
+    "corporateContributors": "California Department of Transportation. Division of Research, Innovation and System Information"
+   },
+   "topics": [
+    "scm",
+    "scm-emerging",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "This report is a comprehensive review of natural and human-made materials with the potential to reduce cement content in concrete by partially replacing Portland cement or as additives. The review aims to reveal possible source materials as alternative supplementary cementitious materials (ASCMs) to coal-burned fly ash and ground granulated blast furnace slag as these SCMs supplies rapidly decline. Information…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"portland limestone cement\" Kansas) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "scm",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"portland limestone cement\" Kansas"
+  }
+ },
+ {
+  "key": "rosap:42061",
+  "rec": {
+   "title": "Evaluation of Corrosion Protection Methods for Reinforced Concrete Highway Structures",
+   "authors": [
+    "Jennifer L. Kepler",
+    "David Darwin",
+    "Carl E. Locke"
+   ],
+   "publisher": "University of Kansas. Center for Research (publisher: Kansas. Dept. of Transportation)",
+   "type": "Report",
+   "date": "2000-05",
+   "url": "https://rosap.ntl.bts.gov/view/dot/42061",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/42061",
+    "reportNumber": "K-TRAN: KU-99-6",
+    "corporateContributors": "Kansas. Dept. of Transportation; National Science Foundation (U.S.)"
+   },
+   "topics": [
+    "durability",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Since the 1970s, research projects and field studies have been conducted on different methods for protecting reinforced concrete bridges from corrosion damage. The methods include alternative reinforcement and slab design, barrier methods, electrochemical methods, and corrosion inhibitors. Each method and its underlying principles are described, performance results of laboratory and/or field trials are reviewed, and…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search silica fume bridge deck overlay experimental installation) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "durability",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: silica fume bridge deck overlay experimental installation"
+  }
+ },
+ {
+  "key": "rosap:36265",
+  "rec": {
+   "title": "Design and Performance of Cost-Effective Ultra High Performance Concrete for Bridge Deck Overlays",
+   "authors": [
+    "Kamal H. Khayat",
+    "Mahdi Valipour"
+   ],
+   "publisher": "Missouri University of Science and Technology. Department of Civil, Architectural, and Environmental Engineering; Missouri University of Science and Technology. Center for Infrastructure Engineering Studies (publisher: Missouri. Department of Transportation. Construction and Materials Division)",
+   "type": "Report",
+   "date": "2018-04",
+   "url": "https://rosap.ntl.bts.gov/view/dot/36265",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/36265",
+    "reportNumber": "cmr 18-006",
+    "corporateContributors": "Missouri. Department of Transportation. Construction and Materials Division"
+   },
+   "topics": [
+    "concrete-repair-grout-overlay",
+    "concrete-hpc"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "The main objective of this research was to develop a cost-effective ultra-high performance concrete (UHPC) for bonded bridge deck overlays. The high durability and mechanical properties of such repair material can offer shorter traffic closures and prolong the service life of the bridge deck. The UHPC was optimized using supplementary cementitious materials (SCMs), proper combinations of sands, and adequate…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search silica fume bridge deck overlay experimental installation) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-repair-grout-overlay",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: silica fume bridge deck overlay experimental installation"
+  }
+ },
+ {
+  "key": "rosap:56394",
+  "rec": {
+   "title": "Guidelines for The Use of Lithium to Mitigate Or Prevent Alkali-Silica Reaction",
+   "authors": [
+    "Kevin J. Folliard",
+    "Michael D. A. Thomas",
+    "Kimberly E Kurtis"
+   ],
+   "publisher": "The Transtec Group, Inc. (publisher: U.S. Department of Transportation. Federal Highway Administration, Research, Development, and Technology. Turner-Fairbank Highway Research Center)",
+   "type": "Report",
+   "date": "2003-07",
+   "url": "https://rosap.ntl.bts.gov/view/dot/56394",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/56394",
+    "reportNumber": "FHWA-RD-03-047",
+    "corporateContributors": "United States. Department of Transportation. Federal Highway Administration. Turner-Fairbank Highway Research Center"
+   },
+   "topics": [
+    "durability",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Alkali-silica reaction (ASR) is a significant durability problem that has resulted in premature deterioration of various types of concrete structures in the United States and throughout the world. Although several viable methods exist to prevent AST-induced damage in new concrete structures, very few methods mitigate further damage in structures already affected by ASR-induced expansion and cracking. Lithium…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search silica fume bridge deck overlay experimental installation) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "durability",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: silica fume bridge deck overlay experimental installation"
+  }
+ },
+ {
+  "key": "rosap:26746",
+  "rec": {
+   "title": "Implementation of performance-based bridge deck protective systems",
+   "authors": [
+    "Robert J. Frosch",
+    "Michael E. Kreger",
+    "Brad V. Strandquist"
+   ],
+   "publisher": "Purdue University. Joint Transportation Research Program",
+   "type": "Report",
+   "date": "2013-06",
+   "url": "https://rosap.ntl.bts.gov/view/dot/26746",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/26746",
+    "reportNumber": "FHWA/IN/JTRP-2013/12",
+    "corporateContributors": "United States. Federal Highway Administration; Indiana. Dept. of Transportation"
+   },
+   "topics": [
+    "concrete-repair-grout-overlay",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "When considering the durability of a bridge, the concrete deck is often the most vulnerable component and can be the limiting factor affecting service life. To enhance the durability of both new and existing bridge decks, a protective system is often provided to prevent or delay the ingress of chlorides and moisture to the reinforcing steel. In the state of Indiana, this protective system typically comes in the form…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search silica fume bridge deck overlay experimental installation) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-repair-grout-overlay",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: silica fume bridge deck overlay experimental installation"
+  }
+ },
+ {
+  "key": "rosap:27955",
+  "rec": {
+   "title": "Design of ultra high performance concrete as an overlay in pavements and bridge decks",
+   "authors": [
+    "Kamal H. Khayat",
+    "Mahdi Valipour"
+   ],
+   "publisher": "Missouri University of Science and Technology. Center for Transportation Infrastructure and Safety",
+   "type": "Report",
+   "date": "2014-08",
+   "url": "https://rosap.ntl.bts.gov/view/dot/27955",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/27955",
+    "reportNumber": "NUTC R321;Project #00040520",
+    "corporateContributors": "United States. Department of Transportation. Research and Innovative Technology Administration"
+   },
+   "topics": [
+    "concrete-repair-grout-overlay",
+    "concrete-hpc"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "The main objective of this research was to develop ultra-high performance concrete (UHPC) as a reliable, economic, low carbon foot print and durable concrete overlay material that can offer shorter traffic closures due to faster construction. The UHPC was optimized using supplementary cementitious materials (SCMs), proper combinations of aggregates, and adequate selection of fiber types and contents. Three types of…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search silica fume bridge deck overlay experimental installation) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-repair-grout-overlay",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: silica fume bridge deck overlay experimental installation"
+  }
+ },
+ {
+  "key": "rosap:54794",
+  "rec": {
+   "title": "Nondestructive Evaluation of Concrete Bridge Decks with Overlays",
+   "authors": [
+    "Shibin Lin",
+    "Hoda Azari",
+    "Dewei Meng",
+    "Sadegh Shams"
+   ],
+   "publisher": "United States. Department of Transportation. Federal Highway Administration. Office of Infrastructure Research and Development",
+   "type": "Report",
+   "date": "2021-03",
+   "url": "https://rosap.ntl.bts.gov/view/dot/54794",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/54794",
+    "reportNumber": "FHWA-HRT-21-023",
+    "corporateContributors": "Engineering and Software Consultants, Inc."
+   },
+   "topics": [
+    "concrete-repair-grout-overlay",
+    "cross-tests-codes"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Concrete bridge deck overlays have been used in the United States since 1960 to extend the service life of deteriorated concrete bridge decks and improve reliability. Concrete bridge decks with overlays suffer various types of deterioration, so it is necessary to identify and assess the effectiveness of different nondestructive evaluation (NDE) technologies in the laboratory under controlled conditions and in the…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search silica fume bridge deck overlay experimental installation) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-repair-grout-overlay",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: silica fume bridge deck overlay experimental installation"
+  }
+ },
+ {
+  "key": "rosap:19109",
+  "rec": {
+   "title": "Investigation of concrete containing condensed silica fume",
+   "authors": [
+    "H. Celik Ozyildirim"
+   ],
+   "publisher": "Virginia Highway & Transportation Research Council (publisher: Virginia Transportation Research Council (VTRC))",
+   "type": "Report",
+   "date": "1986",
+   "url": "https://rosap.ntl.bts.gov/view/dot/19109",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/19109",
+    "reportNumber": "FHWA/VA-86/R25"
+   },
+   "topics": [
+    "scm-silica",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "The properties of hydraulic cement concretes containing silica fume were investigated to assess their suitability for use in overlays with s minimum thickness of 1 1/4 in. The properties studied were compressive and flexural strengths, bond strength, modulus of elasticity, permeability, freeze-thaw resistance, thermal expansion, and drying shrinkage. The characteristics of sir voids in the hardened concrete were…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search silica fume bridge deck overlay experimental installation) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "scm-silica",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: silica fume bridge deck overlay experimental installation"
+  }
+ },
+ {
+  "key": "rosap:19328",
+  "rec": {
+   "title": "A field investigation of a concrete overlay containing silica fume on Route 50 over Opequon Creek",
+   "authors": [
+    "H. Celik Ozyildirim"
+   ],
+   "publisher": "Virginia Transportation Research Council (VTRC)",
+   "type": "Report",
+   "date": "1993",
+   "url": "https://rosap.ntl.bts.gov/view/dot/19328",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/19328",
+    "reportNumber": "FHWA-VA-93-R15"
+   },
+   "topics": [
+    "scm-silica",
+    "concrete-repair-grout-overlay"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "This study evaluated concretes containing silica fume for use in overlays as a suitable alternative to the widely used latex-modified concrete (LMC). A two-lane, four-span bridge deck was overlaid with concrete containing silica fume at 7 percent or 10 percent by mass of the Portland cement as an additional cementitious material. The results of laboratory tests on field concretes containing silica fume were…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search silica fume bridge deck overlay experimental installation) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "scm-silica",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: silica fume bridge deck overlay experimental installation"
+  }
+ },
+ {
+  "key": "rosap:68183",
+  "rec": {
+   "title": "High Performance Concretes: An Annotated Bibliography (1989-1994)",
+   "authors": [
+    "Paul Zia",
+    "Shuaib Ahmad",
+    "Michael Leming"
+   ],
+   "publisher": "United States. Department of Transportation. Federal Highway Administration",
+   "type": "Report",
+   "date": "1996-06",
+   "url": "https://rosap.ntl.bts.gov/view/dot/68183",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/68183",
+    "reportNumber": "FHWA-RD-96-112",
+    "corporateContributors": "United States. Department of Transportation. Federal Highway Administration"
+   },
+   "topics": [
+    "concrete-hpc",
+    "guides"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "This document is a sequel to a previous bibliography which was compiled by the authors in 1989 as the first part of their research on high performance concrete sponsored by the Strategic Highway Research Program of the National Research Council. The previous bibliography was based on an extensive literature search to identify gaps in the existing knowledge on the subject and covered a period of 15 years beginning in…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search silica fume bridge deck overlay experimental installation) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-hpc",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: silica fume bridge deck overlay experimental installation"
+  }
+ },
+ {
+  "key": "rosap:64339",
+  "rec": {
+   "title": "Development of Specifications for High-Performance Fiber Concrete for Nevada",
+   "authors": [
+    "Joe Malloy",
+    "Chungwook Sim",
+    "Ying Tian",
+    "Jiong Hu"
+   ],
+   "publisher": "University of Nebraska-Lincoln. Department of Civil and Environmental Engineering (publisher: Nevada. Dept. of Transportation)",
+   "type": "Report",
+   "date": "2020-07",
+   "url": "https://rosap.ntl.bts.gov/view/dot/64339",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/64339",
+    "reportNumber": "P366-16-803",
+    "corporateContributors": "Nevada. Department of Transportation"
+   },
+   "topics": [
+    "concrete-fibers",
+    "standards"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "The project stated with an extensive summary of construction practices and experiences from different state agencies. Besides, a detailed summary of state DOT specifications was included in the report. The main objective of this study was to develop a mix design adjustment method for High-Performance Fiber Reinforced Concrete (FRC) that would maintain appropriate workability while improving hardened concrete…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search silica fume bridge deck overlay experimental installation) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-fibers",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: silica fume bridge deck overlay experimental installation"
+  }
+ },
+ {
+  "key": "rosap:56419",
+  "rec": {
+   "title": "High-Performance Concretes, A State-Of-Art Report (1989-1994)",
+   "authors": [
+    "Paul Zia",
+    "Shuaib Ahmad",
+    "Michael Leming"
+   ],
+   "publisher": "U.S. Department of Transportation. Federal Highway Administration, Research, Development, and Technology. Turner-Fairbank Highway Research Center",
+   "type": "Report",
+   "date": "1997",
+   "url": "https://rosap.ntl.bts.gov/view/dot/56419",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/56419",
+    "reportNumber": "FHWA-RD-97-030",
+    "corporateContributors": "United States. Department of Transportation. Federal Highway Administration. Turner-Fairbank Highway Research Center"
+   },
+   "topics": [
+    "concrete-hpc",
+    "guides"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "This report is a sequel to a previous state-of-the-art published by the Strategic Highway Research Program (SHRP) in 1991 and is based on review of selected literature on high performance concrete (HPC) with particular reference to highway applications. It covers primarily a six-year period from 1989 to 1994 for which the authors have recently compiled an updated annotated bibliography, which has been published by…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search silica fume bridge deck overlay experimental installation) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-hpc",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: silica fume bridge deck overlay experimental installation"
+  }
+ },
+ {
+  "key": "rosap:20194",
+  "rec": {
+   "title": "Condition of concrete overlays on Route 60 over Lynnhaven Inlet after 10 years",
+   "authors": [
+    "Michael M Sprinkel"
+   ],
+   "publisher": "Virginia. Dept. of Transportation; Virginia Transportation Research Council (VTRC)",
+   "type": "Report",
+   "date": "2009",
+   "url": "https://rosap.ntl.bts.gov/view/dot/20194",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/20194",
+    "reportNumber": "FHWA/VTRC 09-R13"
+   },
+   "topics": [
+    "concrete-repair-grout-overlay",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "In 1996, 16 high performance concrete overlays were placed on two 28-span bridges on Route 60 over the Lynnhaven Inlet in Virginia Beach, Virginia. Thirteen concrete mixtures included a variety of combinations of silica fume (SF), fly ash, slag, latex, corrosion-inhibiting admixtures, a shrinkage-reducing admixture, and fibers; one overlay was constructed with a thickness of only 0.75 in (19 mm), and spans were…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search silica fume bridge deck overlay experimental installation) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-repair-grout-overlay",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: silica fume bridge deck overlay experimental installation"
+  }
+ },
+ {
+  "key": "rosap:19518",
+  "rec": {
+   "title": "A manual for the repair and protection of hydraulic cement concrete bridge decks",
+   "authors": [
+    "Michael M Sprinkel"
+   ],
+   "publisher": "Virginia Transportation Research Council (VTRC)",
+   "type": "Report",
+   "date": "1990",
+   "url": "https://rosap.ntl.bts.gov/view/dot/19518",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/19518",
+    "reportNumber": "VTRC 90-TAR2"
+   },
+   "topics": [
+    "concrete-repair-grout-overlay",
+    "guides"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Technical report catalogued in ROSA P (1990); content beyond catalogue metadata not reviewed.",
+   "access": "catalog_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search silica fume bridge deck overlay experimental installation) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-repair-grout-overlay",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: silica fume bridge deck overlay experimental installation"
+  }
+ },
+ {
+  "key": "rosap:20123",
+  "rec": {
+   "title": "State-of-the-art report on rapid repair techniques for bridge decks",
+   "authors": [
+    "Michael M Sprinkel",
+    "Angela R Sellars"
+   ],
+   "publisher": "Virginia Transportation Research Council (VTRC)",
+   "type": "Report",
+   "date": "1990",
+   "url": "https://rosap.ntl.bts.gov/view/dot/20123",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/20123",
+    "reportNumber": "VTRC 91-IR3"
+   },
+   "topics": [
+    "concrete-repair-grout-overlay",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Bridges that are candidates for rapid repair techniques have peak-hour traffic volumes that are so high that it is not practical to close a lane to repair the deck or to install a deck protection system except during off-peak traffic periods. This report summarizes the results of the first 25 months of a 55-month project (Task 4 of SHRP Project CI03) to investigate rapid techniques for the protection,…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search silica fume bridge deck overlay experimental installation) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-repair-grout-overlay",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: silica fume bridge deck overlay experimental installation"
+  }
+ },
+ {
+  "key": "rosap:19310",
+  "rec": {
+   "title": "Effect of calcium nitrite on the properties of concrete used in bridge decks",
+   "authors": [
+    "H. Celik Ozyildirim"
+   ],
+   "publisher": "Virginia Transportation Research Council (VTRC)",
+   "type": "Report",
+   "date": "1992",
+   "url": "https://rosap.ntl.bts.gov/view/dot/19310",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/19310",
+    "reportNumber": "FHWA/VA-93-R4"
+   },
+   "topics": [
+    "durability",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Chloride-induced corrosion of the reinforcing steel in bridge decks can impair its structural integrity and cause spalling, which reduces the ride quality of the deck. One system to prevent corrosion involves the use of corrosion inhibitors in freshly mixed concrete. This study evaluates the properties of field concretes containing the inhibitor, DCI (calcium nitrite) and assesses their field performance over a…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search silica fume bridge deck overlay experimental installation) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "durability",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: silica fume bridge deck overlay experimental installation"
+  }
+ },
+ {
+  "key": "rosap:75495",
+  "rec": {
+   "title": "Production of Cast-in-Place UHPC for Bridge Applications",
+   "authors": [
+    "Jiong Hu",
+    "George Morcous",
+    "Akbota Aitbayeva"
+   ],
+   "publisher": "University of Nebraska-Lincoln; University of Nebraska--Lincoln. Nebraska Transportation Center (publisher: Nebraska. Department of Transportation)",
+   "type": "Report",
+   "date": "2023-12",
+   "url": "https://rosap.ntl.bts.gov/view/dot/75495",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/75495",
+    "corporateContributors": "Nebraska. Department of Transportation; United States. Department of Transportation. Federal Highway Administration"
+   },
+   "topics": [
+    "concrete-hpc"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "This project presents a comprehensive overview of the essential aspects associated with the cast-in-place application of UHPC, including formwork requirements, surface preparation, mixing procedures, placing methods, curing techniques, grinding specifications, and mockup construction. Each section provides in-depth insights into specific guidelines and practices outlined by various regulatory bodies. The research…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search silica fume bridge deck overlay experimental installation) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-hpc",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: silica fume bridge deck overlay experimental installation"
+  }
+ },
+ {
+  "key": "rosap:80082",
+  "rec": {
+   "title": "Evaluation of High Performance Concrete in Four Bridge Decks as Well as Prestressed Girders for Two Bridges",
+   "authors": [
+    "V. Ramakrishnan",
+    "Arden Sigl"
+   ],
+   "publisher": "North Dakota Mines; South Dakota State University. Department of Civil and Environmental Engineering (publisher: South Dakota. Department of Transportation. Office of Research)",
+   "type": "Report",
+   "date": "2001-12-31",
+   "url": "https://rosap.ntl.bts.gov/view/dot/80082",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/80082",
+    "reportNumber": "SD1998-06-F",
+    "corporateContributors": "South Dakota. Department of Transportation. Office of Research; United States. Department of Transportation. Federal Highway Administration"
+   },
+   "topics": [
+    "concrete-hpc",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "The South Dakota Department of Transportation constructed two three span high-performance concrete (HPC) bridges in the summers of 1999 and 2000. The twin prestressed girder bridges are located along Interstate 29 near Sioux Falls, South Dakota. In each bridge instrumentation was installed in two end span girders and in the deck of an end span of these structures. This report presents the results of the laboratory…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"testing of fly ash for use in concrete\") verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-hpc",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"testing of fly ash for use in concrete\""
+  }
+ },
+ {
+  "key": "rosap:85460",
+  "rec": {
+   "title": "Properties of Lightweight Concrete: Bibliography",
+   "authors": null,
+   "publisher": "Texas Transportation Institute. Texas A&M University",
+   "type": "Report",
+   "date": "1966",
+   "url": "https://rosap.ntl.bts.gov/view/dot/85460",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/85460",
+    "corporateContributors": "Texas Highway Department; United States. Department of Commerce. Bureau of Public Roads"
+   },
+   "topics": [
+    "concrete-lightweight",
+    "guides"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "This bibliography of journal articles, proceedings, and research studies focuses on properties of lightweight concrete.",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"testing of fly ash for use in concrete\") verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed. No personal authors on the record (unknown).",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-lightweight",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"testing of fly ash for use in concrete\""
+  }
+ },
+ {
+  "key": "rosap:85450",
+  "rec": {
+   "title": "Manufacture of Structural Lightweight Concrete: Bibliography",
+   "authors": null,
+   "publisher": "Texas Transportation Institute. Texas A&M University",
+   "type": "Report",
+   "date": "1964-02",
+   "url": "https://rosap.ntl.bts.gov/view/dot/85450",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/85450",
+    "corporateContributors": "Texas Highway Department; United States. Department of Commerce. Bureau of Public Roads"
+   },
+   "topics": [
+    "concrete-lightweight",
+    "guides"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "This bibliography of journal articles, proceedings, and research studies published between 1936 and 1964 focuses on the manufacture of structural lightweight concrete and the use of fly ash. Many of the entries are annotated or contain excerpts.",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"testing of fly ash for use in concrete\") verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed. No personal authors on the record (unknown).",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-lightweight",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"testing of fly ash for use in concrete\""
+  }
+ },
+ {
+  "key": "rosap:28896",
+  "rec": {
+   "title": "Alkali Content of Fly Ash : Measuring and Testing Strategies for Compliance",
+   "authors": [
+    "Scott M. Schlorholtz"
+   ],
+   "publisher": "Iowa State University. Materials Analysis and Research Laboratory",
+   "type": "Report",
+   "date": "2015-04",
+   "url": "https://rosap.ntl.bts.gov/view/dot/28896",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/28896",
+    "reportNumber": "IHRB Project TR-628",
+    "corporateContributors": "Iowa. Dept. of Transportation; Iowa. Highway Research Board"
+   },
+   "topics": [
+    "scm-flyash",
+    "standards"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Sodium and potassium are the common alkalis present in fly ash. Excessive amounts of fly ash alkalis can cause efflorescence problems in concrete products and raise concern about the effectiveness of the fly ash to mitigate alkali-silica reaction (ASR). The available alkali test, which is commonly used to measure fly ash alkali, takes approximately 35 days for execution and reporting. Hence, in many instances the…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"testing of fly ash for use in concrete\") verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "scm-flyash",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"testing of fly ash for use in concrete\""
+  }
+ },
+ {
+  "key": "rosap:36924",
+  "rec": {
+   "title": "Impact of Curling and Warping on Concrete Pavement",
+   "authors": [
+    "Halil Ceylan",
+    "Kasthurirangan Gopalakrishnan",
+    "Sunghwan Kim",
+    "Peter Taylor",
+    "Ahmad Alhasan",
+    "Shuo Yang"
+   ],
+   "publisher": "Iowa State University. Institute for Transportation (publisher: Iowa State University. National Concrete Pavement Technology Center)",
+   "type": "Report",
+   "date": "2016-07-04",
+   "url": "https://rosap.ntl.bts.gov/view/dot/36924",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/36924",
+    "reportNumber": "IHRB Project TR-668",
+    "corporateContributors": "Iowa Highway Research Board; United States. Federal Highway Administration"
+   },
+   "topics": [
+    "pavement"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Portland cement concrete (PCC) pavement undergoes repeated environmental load-related deflection resulting from temperature and moisture variations across the pavement depth. This phenomenon, referred to as PCC pavement curling and warping, has been known and studied since the mid-1920s. Slab curvature can be further magnified under repeated traffic loads and may ultimately lead to fatigue failures, including…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"Type IL\" cement concrete pavement) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "pavement",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"Type IL\" cement concrete pavement"
+  }
+ },
+ {
+  "key": "rosap:53552",
+  "rec": {
+   "title": "Development of an Improved Design Procedure for Unbonded Concrete Overlays",
+   "authors": [
+    "Lev Khazanovich",
+    "Julie Vandenbossche",
+    "John DeSantis",
+    "Steve Sachs"
+   ],
+   "publisher": "University of Pittsburgh. Dept. of Civil & Environmental Engineering (publisher: Minnesota. Dept. of Transportation. Office of Policy Analysis, Research & Innovation)",
+   "type": "Report",
+   "date": "2020-02",
+   "url": "https://rosap.ntl.bts.gov/view/dot/53552",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/53552",
+    "reportNumber": "MN 2020-08",
+    "corporateContributors": "Minnesota. Dept. of Transportation. Office of Policy Analysis, Research & Innovation"
+   },
+   "topics": [
+    "pavement",
+    "concrete-repair-grout-overlay"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "An unbonded portland cement concrete overlay of concrete pavements (UBOL) is a rehabilitation technique in which the new overlay is isolated from the existing distressed pavement using a separator layer. Typically, a 1-to 2-in asphalt separator layer (or interlayer) is used. Recent innovations in the unbonded overlay technology have led to the adoption of new types of interlayers, such as non-woven geotextile…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"Type IL\" cement concrete pavement) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "pavement",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"Type IL\" cement concrete pavement"
+  }
+ },
+ {
+  "key": "rosap:29390",
+  "rec": {
+   "title": "Guidelines for PCC inputs to AASHTOWare Pavement ME",
+   "authors": [
+    "Chetana Rao"
+   ],
+   "publisher": "Rao Research and Consulting, LLC (publisher: Mississippi. Dept. of Transportation)",
+   "type": "Report",
+   "date": "2014-12",
+   "url": "https://rosap.ntl.bts.gov/view/dot/29390",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/29390",
+    "corporateContributors": "United States. Federal Highway Administration"
+   },
+   "topics": [
+    "pavement",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "The objective of this research study was to develop guidelines for portland cement concrete (PCC) material inputs to the AASHTOWare Pavement ME Design program. The AASHTOWare Pavement ME Design is the software program used by the Mississippi Department of Transportation (MDOT) to develop pavement design alternatives based on the mechanistic-empirical pavement design guide (MEPDG) procedure originally developed under…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"Type IL\" cement concrete pavement) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "pavement",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"Type IL\" cement concrete pavement"
+  }
+ },
+ {
+  "key": "rosap:79702",
+  "rec": {
+   "title": "Improving Concrete Patching Practices on Iowa Roadways",
+   "authors": [
+    "Todd D. Nelson",
+    "Le T. Pham",
+    "Mohamed K. ElBatanouny",
+    "Elizabeth I. Wagner",
+    "Douglas W Deno"
+   ],
+   "publisher": "Wiss Janney Elstner Associates (WJE) (publisher: Iowa Highway Research Board)",
+   "type": "Report",
+   "date": "2022-07-08",
+   "url": "https://rosap.ntl.bts.gov/view/dot/79702",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/79702",
+    "reportNumber": "TR-731;WJE No. 2017.3375",
+    "corporateContributors": "Iowa Highway Research Board; Iowa. Department of Transportation"
+   },
+   "topics": [
+    "concrete-repair-grout-overlay",
+    "pavement"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "This research effort aims to improve pavement patching practices in Iowa by identifying best practices used for portland cement concrete (PCC) pavement repairs in the upper Midwestern United States and by developing guidelines and tools for improved materials selection, repair installation, and quality assurance and quality control (QA/QC) of full-depth and partial-depth PCC pavement repairs. This project included a…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"Type IL\" cement concrete pavement) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "concrete-repair-grout-overlay",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"Type IL\" cement concrete pavement"
+  }
+ },
+ {
+  "key": "rosap:38347",
+  "rec": {
+   "title": "Strategies for Improving the Sustainability of Concrete Pavements : [techbrief]",
+   "authors": [
+    "Mark B. Snyder",
+    "Thomas J. Van Dam",
+    "Jeffery R. Roesler",
+    "John Harvey"
+   ],
+   "publisher": "United States. Federal Highway Administration. Office of Asset Management, Pavements, and Construction",
+   "type": "Report",
+   "date": "2016-04",
+   "url": "https://rosap.ntl.bts.gov/view/dot/38347",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/38347",
+    "reportNumber": "FHWA-HIF-16-013",
+    "corporateContributors": "Applied Pavement Technology, Inc."
+   },
+   "topics": [
+    "pavement",
+    "carbon"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "This Tech Brief summarizes guidance to the pavement community on sustainability considerations for concrete pavement systems, as presented in greater detail in the recently published Towards Sustainable Pavement Systems: A Reference Document (FHWA 2015). Sustainability considerations throughout the entire pavement life cycle are examined (from material extraction and processing through the design, construction, use,…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"Type IL\" cement concrete pavement) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "pavement",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"Type IL\" cement concrete pavement"
+  }
+ },
+ {
+  "key": "rosap:76971",
+  "rec": {
+   "title": "Early Age Concrete Acceptance",
+   "authors": [
+    "Benjamin Mohr",
+    "M. Shariful Islam",
+    "Pramashis Kar"
+   ],
+   "publisher": "Tennessee Technological University (publisher: Tennessee. Department of Transportation)",
+   "type": "Report",
+   "date": "2024-06-30",
+   "url": "https://rosap.ntl.bts.gov/view/dot/76971",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/76971",
+    "corporateContributors": "Tennessee Department of Transportation. Long Range Planning Research Office; United States. Department of Transportation. Federal Highway Administration"
+   },
+   "topics": [
+    "strength",
+    "standards"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "The Tennessee Department of Transportation (TDOT) is administering more early strength requirements due to accelerated project delivery timelines. Therefore, the main objective of the current study was to establish a non-destructive procedure to predict the strength at an early age. For this, the Nurse-Saul maturity function was considered with a datum temperature of 32 oF (0 oC). Locally available materials were…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"Type IL\" cement concrete pavement) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "strength",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"Type IL\" cement concrete pavement"
+  }
+ },
+ {
+  "key": "rosap:80142",
+  "rec": {
+   "title": "A Roadmap for Missouri: Assessing Needs an Implementation Framework for Incorporating Environmental Product Declarations",
+   "authors": [
+    "John T. Kevern",
+    "William G. Buttlar",
+    "Punyaslok Rath",
+    "Nandita Gettu",
+    "Iain Blair"
+   ],
+   "publisher": "University of Missouri--Kansas City; University of Missouri--Columbia (publisher: Missouri. Department of Transportation)",
+   "type": "Report",
+   "date": "2025-02",
+   "url": "https://rosap.ntl.bts.gov/view/dot/80142",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/80142",
+    "reportNumber": "cmr 25-002",
+    "corporateContributors": "Missouri. Department of Transportation. Construction and Materials Division; United States. Department of Transportation. Federal Highway Administration"
+   },
+   "topics": [
+    "carbon",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "This report details the Missouri Department of Transportation’s activities within the Federal Highway Administration’s Climate Challenge program. The purpose of the program was three-fold, 1) to increase knowledge of environmental product declarations (EPDs) within the Missouri asphalt and concrete industry, 2) to assess the current state of Missouri EPDs and compare with appropriate regional and national…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"Type IL\" cement concrete pavement) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "carbon",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"Type IL\" cement concrete pavement"
+  }
+ },
+ {
+  "key": "rosap:89816",
+  "rec": {
+   "title": "Practical Implementation of Superabsorbent Polymers (SAP) for Internally Cured Concrete",
+   "authors": [
+    "Chibueze Ajuonuma",
+    "Raikhan Tokpatayeva",
+    "Akul N. Seshadri",
+    "Alberto Castillo",
+    "Jan Olek",
+    "Kendra A. Erk"
+   ],
+   "publisher": "Purdue University. Joint Transportation Research Program",
+   "type": "Report",
+   "date": "2025-07-17",
+   "url": "https://rosap.ntl.bts.gov/view/dot/89816",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/89816",
+    "reportNumber": "FHWA/IN/JTRP-2025/19",
+    "corporateContributors": "Indiana Department of Transportation; United States. Department of Transportation. Federal Highway Administration"
+   },
+   "topics": [
+    "field",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Laboratory investigations and results from a year-long field trial demonstrated that plain Type IL cement and slag cement concrete that was internally cured by superabsorbent polymer (SAP) has increased strength and durability compared to SAP-free mixtures, mixtures containing colloidal nanosilica, and mixtures that were externally cured with a surface-applied curing compound. SAP was successfully delivered to fresh…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"Type IL\" cement concrete pavement) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "field",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"Type IL\" cement concrete pavement"
+  }
+ },
+ {
+  "key": "rosap:62607",
+  "rec": {
+   "title": "Internal Curing of Bridge Decks and Concrete Pavement To Reduce Cracking",
+   "authors": [
+    "Jose Pacheco",
+    "Pavan Vaddey",
+    "Kamran Amini",
+    "Jan Vosahlik"
+   ],
+   "publisher": "Construction Technology Laboratories, Inc. (CTLGroup) (publisher: Wisconsin. Dept. of Transportation. Research and Library Unit)",
+   "type": "Report",
+   "date": "2021-10",
+   "url": "https://rosap.ntl.bts.gov/view/dot/62607",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/62607",
+    "reportNumber": "WHRP 0092-19-02",
+    "corporateContributors": "Wisconsin. Dept. of Transportation. Research and Library Unit; United States. Department of Transportation. Federal Highway Administration; Wisconsin Highway Research Program"
+   },
+   "topics": [
+    "field",
+    "durability"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "This research project focused on evaluating the performance of internally cured concrete mixtures for bridge deck and pavement with the aim of reducing volumetric changes, i.e., cracking and warping. The specific tasks conducted in this project include a literature review of internal curing technology and experiences in the US, a survey of existing bridge decks using internal curing in the state of Illinois, an…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"Type IL\" cement concrete pavement) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "field",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"Type IL\" cement concrete pavement"
+  }
+ },
+ {
+  "key": "rosap:82293",
+  "rec": {
+   "title": "Influence of Coarse Aggregate in Portland Cement Concrete on Spalling of Concrete Pavements",
+   "authors": [
+    "Sanjaya P. Senadheera",
+    "Dan G. Zollinger"
+   ],
+   "publisher": "Texas Transportation Institute. Texas A&M University",
+   "type": "Report",
+   "date": "1995-11",
+   "url": "https://rosap.ntl.bts.gov/view/dot/82293",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/82293",
+    "reportNumber": "FHWA/TX-97 /1244-11",
+    "corporateContributors": "Texas. Dept. of Transportation. Research and Technology Transfer Office; United States. Department of Transportation. Federal Highway Administration"
+   },
+   "topics": [
+    "pavement",
+    "durability"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Spalling is a form of distress in concrete pavements. However, the current state of knowledge and the available prediction models on spalling indicate a lack of understanding of the spalling mechanism. This research attempts to fill the need to develop a framework to incorporate spalling in the design of concrete pavements based on a mechanistic approach. The report presents results from a comprehensive field survey…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"Type IL\" cement concrete pavement) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "pavement",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"Type IL\" cement concrete pavement"
+  }
+ },
+ {
+  "key": "rosap:28651",
+  "rec": {
+   "title": "Liability of concrete performance-based specification for Georgia DOT projects",
+   "authors": [
+    "Kimberly E Kurtis",
+    "Lawrence F. Kahn",
+    "Elizabeth Nadelman"
+   ],
+   "publisher": "Georgia Institute of Technology (publisher: Georgia. Department of Transportation. Office of Research)",
+   "type": "Report",
+   "date": "2013-12",
+   "url": "https://rosap.ntl.bts.gov/view/dot/28651",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/28651",
+    "reportNumber": "FHWA-GA-14-1208",
+    "corporateContributors": "United States. Federal Highway Administration"
+   },
+   "topics": [
+    "standards",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Performance-based specifications provide an alternative means of designing concrete to meet specific performance-related goals. Instead of specifying materials, means, and proportions, as current prescriptive specifications do, a performance-based specification instead indicates the functional requirements for concrete in the plastic and hardened states and allows the concrete producer to design a mixture that meets…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"Type IL\" cement concrete pavement) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "standards",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"Type IL\" cement concrete pavement"
+  }
+ },
+ {
+  "key": "rosap:89383",
+  "rec": {
+   "title": "Factors That Influence the Variability of Concrete Surface Resistivity of Field Cast Samples",
+   "authors": [
+    "Alvaro Mendoza Grisales",
+    "Christopher C. Ferraro",
+    "Kyle A. Riding"
+   ],
+   "publisher": "University of Florida (Gainesville). Engineering School of Sustainable Infrastructure and Environment (publisher: Florida. Department of Transportation)",
+   "type": "Report",
+   "date": "2024-02",
+   "url": "https://rosap.ntl.bts.gov/view/dot/89383",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/89383",
+    "reportNumber": "BED05",
+    "corporateContributors": "Florida. Department of Transportation"
+   },
+   "topics": [
+    "durability",
+    "cross-tests-codes"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Before specifications can be developed for use of electrical resistivity in quality control programs, potential differences between field- and laboratory-made samples must be quantified. The present research was conducted to provide a better understanding of the effect of each of the factors studied in the variability observed between field-fabricated and laboratory-fabricated samples, to establish expected…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: ROSA P catalogue search \"Type IL\" cement concrete pavement) verified same day: ROSA P record read via the WebFetch tool (a public-page reader that runs outside the box network; rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, corporate creators/publisher, date, abstract and RIS export. Full text (PDF) not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "durability",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search: \"Type IL\" cement concrete pavement"
+  }
+ },
+ {
+  "key": "rosap:24405",
+  "rec": {
+   "title": "Class C fly ash in pavements",
+   "authors": [
+    "Kromel E. Hanna",
+    "George Morcous",
+    "Maher K. Tadros"
+   ],
+   "publisher": "University of Nebraska–Lincoln, Dept. of Civil Engineering for Nebraska Dept. of Roads",
+   "type": "Report",
+   "date": "2010-07",
+   "url": "https://rosap.ntl.bts.gov/view/dot/24405",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/24405",
+    "funding": "SPR501 (funding)"
+   },
+   "topics": [
+    "scm-flyash",
+    "pavement",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Portland cement is the most dominant material used in concrete pavements in the state of Nebraska. In order to improve performance, reduce cost, and advance sustainability, a percentage of the Portland cement is replaced with a recycled material known as fly ash. In recent years, Nebraska Department of Roads (NDOR) began noticing premature deterioration in many Portland cement concrete pavements (PCCP). A…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery) verified same day: ROSA P record page read via the WebFetch tool (rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, publisher, date, report/funding number and description. Full text (PDF) not reviewed.",
+   "edition": "Final report (per the ROSA P record).",
+   "rights": null
+  },
+  "lead": {
+   "topic": "scm-flyash",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search while retrying the Duracem (limestone calcined clay cement) review-list lead"
+  }
+ },
+ {
+  "key": "rosap:75584",
+  "rec": {
+   "title": "Development of Mix Designs and Matrix of Materials for MnROAD Low Carbon Concrete Test Site",
+   "authors": [
+    "Nick Weitzel",
+    "Sarah Lopez",
+    "Tom Van Dam",
+    "Larry Sutter"
+   ],
+   "publisher": "NCE; National Road Research Alliance for Minnesota Department of Transportation",
+   "type": "Report",
+   "date": "2024-03",
+   "url": "https://rosap.ntl.bts.gov/view/dot/75584",
+   "doi": null,
+   "ids": {
+    "rosap": "https://rosap.ntl.bts.gov/view/dot/75584",
+    "reportNumber": "MN NRRA202401"
+   },
+   "topics": [
+    "carbon",
+    "pavement",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "To address climate change mitigation goals, alternative concrete paving mixtures are being investigated that are claimed to have a lower global warming potential (GWP) at time of construction with equal or better long-term performance compared to conventional concrete paving mixtures currently in use by the Minnesota Department of Transportation (MnDOT). The objectives of this study are to develop a final matrix of…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery) verified same day: ROSA P record page read via the WebFetch tool (rosap.ntl.bts.gov answers HTTP 403 to the box) — title, creators, publisher, date, report/funding number and description. Full text (PDF) not reviewed.",
+   "edition": "Final report (per the ROSA P record).",
+   "rights": null
+  },
+  "lead": {
+   "topic": "carbon",
+   "venue": "ROSA P (USDOT National Transportation Library)",
+   "sourceApi": "rosap-webfetch",
+   "query": "ROSA P search while retrying the Duracem (limestone calcined clay cement) review-list lead"
+  }
+ },
+ {
+  "key": "krex:2097/47563",
+  "rec": {
+   "title": "Evaluation of prestressing strand bond with Type IL cement",
+   "authors": [
+    "Jannat Ara Jabin"
+   ],
+   "publisher": "Kansas State University, Department of Civil Engineering (sponsor: Kansas Department of Transportation)",
+   "type": "Report",
+   "date": "2026",
+   "url": "https://hdl.handle.net/2097/47563",
+   "doi": null,
+   "ids": {
+    "handle": "2097/47563",
+    "degree": "Master of Science (K-State MS report; graduation December 2026)"
+   },
+   "topics": [
+    "binder-blended",
+    "apps",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "In response to the cement industry’s ongoing efforts to reduce carbon emissions, Type IL cement has emerged as a sustainable alternative to traditional Type I/II cement. However, limited research has examined the influence of Type IL cementitious systems on the bond strength between seven-wire prestressing strands and surrounding grout or mortar—an essential factor in the performance of prestressed concrete. This…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: K-REx search for Type IL cement work sponsored by KDOT, while retrying the KSU-25-1 review-list lead) verified same day: K-State Research Exchange record read via the DSpace 7 REST API (title, author, advisors Parth Panchmatia and Robert J. Peterman, degree, KDOT sponsorship, abstract). The PDF is embargoed until 2028-12-20 (HTTP 401) and was not read. The record does not name a KDOT project number, so it is not treated as the KSU-25-1 final report.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "binder-blended",
+   "venue": "K-State Research Exchange",
+   "sourceApi": "dspace7-rest",
+   "query": "K-REx discover: \"Type IL\" prestress"
+  }
+ },
+ {
+  "key": "krex:2097/45284",
+  "rec": {
+   "title": "Admixture compatibility and freeze-thaw resistance of concrete prepared using commercially produced limestone calcined clay cements",
+   "authors": [
+    "Ahmed Gara"
+   ],
+   "publisher": "Kansas State University, Department of Civil Engineering",
+   "type": "Thesis",
+   "date": "2025",
+   "url": "https://hdl.handle.net/2097/45284",
+   "doi": null,
+   "ids": {
+    "handle": "2097/45284",
+    "degree": "Master of Science (graduation August 2025)"
+   },
+   "topics": [
+    "binder-lc3",
+    "scm-clay",
+    "durability"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Admixture compatibility and fresh, hardened, and durability properties of mortars and concrete prepared using commercially produced limestone calcined clay cements (LC3s) were evaluated during this study. Incompatibility was evaluated for commercially available high range water reducers (HRWRs) and air entraining agents (AEAs) by studying the impact on flow diameters and initial setting time of mortars.…",
+   "access": "abstract_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: K-REx search for limestone calcined clay cement work while retrying the Duracem review-list lead) verified same day: K-State Research Exchange record read via the DSpace 7 REST discover API (title, author, advisor Parth Panchmatia, degree, subjects, abstract). Full text not reviewed. Not the Duracem report itself, which stays on the review list.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "binder-lc3",
+   "venue": "K-State Research Exchange",
+   "sourceApi": "dspace7-rest",
+   "query": "K-REx discover: limestone calcined clay cement"
+  }
+ },
+ {
+  "key": "doi:10.1617/s11527-013-0200-8",
+  "rec": {
+   "title": "Purdocement: application of alkali-activated slag cement in Belgium in the 1950s",
+   "authors": [
+    "Anja Buchwald",
+    "Maarten Vanooteghem",
+    "Elke Gruyaert",
+    "Harald Hilbig",
+    "Nele De Belie"
+   ],
+   "publisher": "Springer (Materials and Structures)",
+   "type": "Paper",
+   "date": "2013-10-22",
+   "url": "https://doi.org/10.1617/s11527-013-0200-8",
+   "doi": "10.1617/s11527-013-0200-8",
+   "ids": {
+    "journal": "Materials and Structures 48(1-2):501-511"
+   },
+   "topics": [
+    "binder-activated",
+    "scm-slag"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "History of Purdocement, an alkali-activated slag cement used in Belgium in the 1950s (Crossref metadata; abstract not registered).",
+   "access": "doi_metadata",
+   "evidence": "New lead (pass-2026-11-30 discovery: UGent Biblio record 7096157 found while retrying a review-list lead) verified same day: Crossref metadata inspected 2026-11-30 (title, five authors, Materials and Structures 48(1-2):501-511, issued 2013-10-22 online); full text not reviewed.",
+   "edition": null,
+   "rights": null
+  },
+  "lead": {
+   "topic": "binder-activated",
+   "venue": "Materials and Structures",
+   "sourceApi": "ugent-biblio+crossref",
+   "query": "UGent Biblio API: alkali-activated slag cement Belgium"
+  }
+ }
+]

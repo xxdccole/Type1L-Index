@@ -1,0 +1,120 @@
+[
+ {
+  "title": "Durability of sprayed concrete : steel fibre corrosion in cracks",
+  "result": {
+   "route": "diva-mods",
+   "url": "https://ltu.diva-portal.org/smash/record.jsf?pid=diva2:991171",
+   "apiUrl": "https://ltu.diva-portal.org/smash/references?referenceFormat=MODS&pids=[diva2:991171]&fileName=export.xml",
+   "meta": {
+    "title": "Durability of sprayed concrete",
+    "subTitle": "steel fibre corrosion in cracks",
+    "author": [
+     "Erik Nordström"
+    ],
+    "dateIssued": [
+     "2005"
+    ],
+    "publisher": [
+     "Luleå tekniska universitet"
+    ],
+    "genre": [
+     "comprehensiveDoctoralThesis"
+    ],
+    "language": [
+     "eng"
+    ],
+    "series": [
+     "Doctoral thesis / Luleå University of Technology"
+    ],
+    "urn": [],
+    "abstract": "<p>A combination of sprayed concrete technique and steel fibre technology gives obvious advantages when saving the work needed to place conventional reinforcement. In rock strengthening applications this is most accentuated.     Sprayed concrete in general, made by skilled workmen, will generally be of high quality and good durability. Durability requirements can also be found in today’s regulations with demands on service-life of more than 100 years. Since steel fibre reinforcement in wet-mix sprayed concrete has been common practice only since the late 1980s questions could be raised regarding its resistance to corrosion.     It has previously been proved that steel fibres show an excellent durability against corrosion in homogenous concrete. In conditions where conventional reinforcement shows high rates of corrosion the steel fibres may still be unaffected. Fibres have a smaller size than conventional reinforcement and they seem therefore to be better protected by the alkaline environment provided by the concrete. A smaller cathode area compared to the anode area is another argument for better resistance to corrosion.     However, the high quality combined with relatively thin layers applied in sprayed concrete structures give rise to deformations imposed by shrinkage, which is a common cause of cracks. In the design of steel fibre reinforced sprayed concrete (SFRSC) for e.g. rock strengthening purposes the fibres are used both to minimize crack widths from shrinkage and "
+   },
+   "evidenceFile": "ev/durabilityofsprayedconcretesteelfibrecor-diva.xml"
+  },
+  "urlsTried": [
+   "https://urn.kb.se/resolve?urn=urn:nbn:se:ltu:diva-18164",
+   "https://ltu.diva-portal.org/smash/references?referenceFormat=MODS&pids=[diva2:991171]&fileName=export.xml"
+  ],
+  "log": [
+   "urn.kb.se resolver page: https://ltu.diva-portal.org/smash/record.jsf?pid=diva2:991171",
+   "diva mods (ltu.diva-portal.org): 0.65"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Valorisation des boues de papeterie comme matières premières secondaires dans les mortiers de ciment Portland : incidence des conditions d’incinération sur la résistance mécanique des mortiers .",
+  "result": {
+   "route": "hal-api",
+   "url": "https://hal.science/hal-04799890v1",
+   "apiUrl": "https://api.archives-ouvertes.fr/search/?wt=json&q=halId_s:hal-04799890&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s",
+   "meta": {
+    "title_s": [
+     "Valorisation des boues de papeterie comme matières premières secondaires dans les mortiers de ciment Portland : incidence des conditions d’incinération sur la résistance mécanique des mortiers ."
+    ],
+    "journalTitle_s": "J. Mater. Environ. Sci.",
+    "authFullName_s": [
+     "Ahmed Bouamrane",
+     "Dounia Chahidi El Ouazzani",
+     "L. Tiruta-Barna",
+     "K.H. Mansouri"
+    ],
+    "language_s": [
+     "fr"
+    ],
+    "halId_s": "hal-04799890",
+    "uri_s": "https://hal.science/hal-04799890v1",
+    "docType_s": "ART",
+    "producedDateY_i": 2014
+   }
+  },
+  "urlsTried": [
+   "https://api.archives-ouvertes.fr/search/?wt=json&q=halId_s:hal-04799890&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s"
+  ],
+  "log": [
+   "hal api by halId: 1.0"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Restraint factors and partial coefficients for crack risk analyses of early age concrete structures",
+  "result": {
+   "route": "diva-mods",
+   "url": "https://ltu.diva-portal.org/smash/record.jsf?pid=diva2:999690",
+   "apiUrl": "https://ltu.diva-portal.org/smash/references?referenceFormat=MODS&pids=[diva2:999690]&fileName=export.xml",
+   "meta": {
+    "title": "Restraint factors and partial coefficients for crack risk analyses of early age concrete structures",
+    "subTitle": null,
+    "author": [
+     "Martin Nilsson"
+    ],
+    "dateIssued": [
+     "2003"
+    ],
+    "publisher": [
+     "Luleå tekniska universitet"
+    ],
+    "genre": [
+     "comprehensiveDoctoralThesis"
+    ],
+    "language": [
+     "eng"
+    ],
+    "series": [
+     "Doctoral thesis / Luleå University of Technology"
+    ],
+    "urn": [],
+    "abstract": "<p>It is well known for contractors that due to volume change during the hydration phase in concrete structures, large stresses can arise if the structures are restrained, stresses that may cause extensive cracking. Crack risk estimation of early age concrete structures can be based on five steps. Firstly, the type of structure, the material proportions and possible measures to avoid cracking have to be chosen. Secondly, the temperature development has to be determined, and thirdly the restraint situation. Fourthly, structural calculation of the stress or strain ratios follows, which in the fifth step are compared to stated partial coefficients that should not be exceeded.   The restraint situation is one of the crucial factors in the crack risk analyses. A semi-analytical method has been derived for the determination of the restraint variation in early age concrete structures and especially for the case wall on slab. The method is derived using compensated line theory. The model depends on the geometry of the structure, the boundary restraint situation, and the location of the young parts on the old parts. The model is supplemented with the effects of high walls and the effects of short structures and/or possible slip failure in the ends of the joint between the young and the old concrete. The model is by regression technique compared to almost 3000 3D elastic FEM calculations of the restraint variation in walls on slabs with different dimensions and base restraint situation"
+   },
+   "evidenceFile": "ev/restraintfactorsandpartialcoefficientsfo-diva.xml"
+  },
+  "urlsTried": [
+   "https://urn.kb.se/resolve?urn=urn:nbn:se:ltu:diva-26527",
+   "https://ltu.diva-portal.org/smash/references?referenceFormat=MODS&pids=[diva2:999690]&fileName=export.xml"
+  ],
+  "log": [
+   "urn.kb.se resolver page: https://ltu.diva-portal.org/smash/record.jsf?pid=diva2:999690",
+   "diva mods (ltu.diva-portal.org): 1.0"
+  ],
+  "agg": []
+ }
+]

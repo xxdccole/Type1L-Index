@@ -1,0 +1,111 @@
+[
+ {
+  "title": "A Criterion for Selection of Natural Aggregates in Concrete",
+  "result": {
+   "route": "direct",
+   "url": "https://www.gsjournal.ir/article_42136.html?lang=en",
+   "http": "200",
+   "meta": {
+    "description": [
+     "By fast growing of structures and need for aggregates materials, more quarry resources should be provided and rapid identification and exploration of these resources should be introduced. Because of the importance of engineering geology parameters in exploration of aggregate quarries sources, based to in-situ and laboratory studies in this research, the parameters and criteria were determined and the results are presented as a simple applicable criterion. For this purpose, first site investigation was carried out and then samples and specimens from different selected mines were taken. Laboratory tests were carried out in accordance with relevant standards, and finally concrete samples were prepared using these materials. The results of tests on aggregates and concrete have been analyzed, and parameters involved in the quality of the concrete were classified and presented as a criterion. According to accuracy and ease application of this criterion, it is applicable for selecting the materials with minimum experiments, the desirable mines identification and an estimate of the ultimate strength of concrete will be provided for the engineers. The criteria according to type and kinds of the samples, is applicable with a broad scope in different geographical areas."
+    ],
+    "citation_title": [
+     "A Criterion for Selection of Natural Aggregates in Concrete"
+    ],
+    "citation_author": [
+     "Sharifi, J",
+     "Nikudel, M.R"
+    ],
+    "citation_author_institution": [
+     "M. Sc., Deparetment of Engineering Geology, Tarbiat Modares University, Tehran, Iran",
+     "Assistant Professor, Deparetment of Engineering Geology, Tarbiat Modares University, Tehran, Iran"
+    ],
+    "citation_abstract": [
+     "By fast growing of structures and need for aggregates materials, more quarry resources should be provided and rapid identification and exploration of these resources should be introduced. Because of the importance of engineering geology parameters in exploration of aggregate quarries sources, based to in-situ and laboratory studies in this research, the parameters and criteria were determined and the results are presented as a simple applicable criterion. For this purpose, first site investigation was carried out and then samples and specimens from different selected mines were taken. Laboratory tests were carried out in accordance with relevant standards, and finally concrete samples were prepared using these materials. The results of tests on aggregates and concrete have been analyzed, and parameters involved in the quality of the concrete were classified and presented as a criterion. According to accuracy and ease application of this criterion, it is applicable for selecting the materials with minimum experiments, the desirable mines identification and an estimate of the ultimate strength of concrete will be provided for the engineers. The criteria according to type and kinds of the samples, is applicable with a broad scope in different geographical areas."
+    ],
+    "citation_id": [
+     "42136"
+    ],
+    "citation_publication_date": [
+     "2015/05/22"
+    ],
+    "citation_date": [
+     "2015-05-22"
+    ],
+    "citation_journal_title": [
+     "Scientific Quarterly Journal of Geosciences"
+    ],
+    "citation_issn": [
+     "1023-7429"
+    ],
+    "citation_volume": [
+     "24"
+    ],
+    "citation_issue": [
+     "95"
+    ],
+    "citation_firstpage": [
+     "3"
+    ],
+    "citation_lastpage": [
+     "16"
+    ],
+    "citation_publisher": [
+     "Geological Survey of Iran"
+    ],
+    "citation_doi": [
+     "10.22071/gsj.2016.42136"
+    ],
+    "DC.Identifier": [
+     "10.22071/gsj.2016.42136"
+    ],
+    "citation_abstract_html_url": [
+     "http://www.gsjournal.ir/article_42136_en.html"
+    ],
+    "citation_fulltext_html_url": [
+     "http://www.gsjournal.ir/article_42136_en.html"
+    ],
+    "citation_pdf_url": [
+     "http://www.gsjournal.ir/article_42136_5c335556246f05fe8350184f12f178d6.pdf"
+    ],
+    "DC.Title": [
+     "A Criterion for Selection of Natural Aggregates in Concrete"
+    ],
+    "DC.Source": [
+     "Scientific Quarterly Journal of Geosciences"
+    ],
+    "DC.Date": [
+     "22/05/2015"
+    ],
+    "DC.Date.issued": [
+     "2015-05-22"
+    ],
+    "DC.Format": [
+     "application/pdf"
+    ],
+    "DC.Contributor": [
+     "Sharifi, J",
+     "Nikudel, M.R"
+    ],
+    "og:title": [
+     "A Criterion for Selection of Natural Aggregates in Concrete"
+    ],
+    "html_title": [
+     "A Criterion for Selection of Natural Aggregates in Concrete"
+    ]
+   },
+   "evidenceFile": "ev/gsj-42136-en.html",
+   "note": "English record page of the article (the lead URL was a PDF link with another hash that did not open); DOI 10.22071/gsj.2016.42136 resolves at doi.org to this page (not in Crossref/DataCite)."
+  },
+  "urlsTried": [
+   "https://www.gsjournal.ir/article_42136.html",
+   "https://www.gsjournal.ir/article_42136.html?lang=en",
+   "https://doi.org/10.22071/gsj.2016.42136",
+   "WebFetch tool: https://www.gsjournal.ir/article_42136.html"
+  ],
+  "log": [
+   "doi.org 302 -> http://www.gsjournal.ir/article_42136.html; record page read from the box (Persian and English versions); WebFetch also opened it"
+  ],
+  "agg": []
+ }
+]

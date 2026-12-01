@@ -1,0 +1,34 @@
+{
+ "recs": {},
+ "dropRecs": {},
+ "promoteLeads": {
+  "https://openalex.org/w2570371159": {
+   "title": "Use of Crushed Concrete Products in Minnesota Pavement Foundations",
+   "authors": [
+    "Mark B. Snyder"
+   ],
+   "publisher": "Minnesota Department of Transportation",
+   "type": "Report",
+   "date": "1995-03",
+   "url": "https://hdl.handle.net/20.500.14153/mndot.13564",
+   "doi": null,
+   "ids": {
+    "mndotDigitalLibrary": "https://mdl.mndot.gov/items/199612",
+    "handle": "20.500.14153/mndot.13564",
+    "reportNumber": "96-12 (MnROAD series)"
+   },
+   "topics": [
+    "concrete-circular",
+    "pavement",
+    "dot"
+   ],
+   "geo": null,
+   "lang": "en",
+   "desc": "Review of eleven field and laboratory studies on recycled concrete aggregate in pavement foundations: all RCA produces some calcium carbonate precipitate (related to freshly exposed mortar), which can impair drains; grading, blending with virgin aggregate, washing and high-permittivity filter fabrics reduce the problem; recommends specification revisions.",
+   "access": "landing_page_inspected",
+   "evidence": "New lead (pass-2026-11-30 discovery) verified same day: OpenAlex lists no landing page; MnDOT Digital Library record read from the box (creator, date 1995-03, publisher, description, report number 96-12, persistent handle) and the first pages of the PDF (https://mdl.mndot.gov/_flysystem/fedora/2023-05/199612.pdf) read with pdftotext (title page: Mark B. Snyder, Minnesota Department of Transportation). Full text not reviewed.",
+   "edition": null
+  }
+ },
+ "rejectLeads": {}
+}

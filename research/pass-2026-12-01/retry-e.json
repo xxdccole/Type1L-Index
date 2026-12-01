@@ -1,0 +1,2015 @@
+[
+ {
+  "title": "ALKALI-ACTIVATED SLAG",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=ALKALI-ACTIVATED%20SLAG",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=ALKALI-ACTIVATED%20SLAG",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=ALKALI-ACTIVATED%20SLAG",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=ALKALI-ACTIVATED%20SLAG&query.author=Andersson"
+  ],
+  "log": [
+   "openlibrary q-search: 9 docs, no match",
+   "krex dspace7 discover: 10 objects, no match",
+   "kuscholarworks dspace7 discover: 10 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Duurzaamheid van beton met alkali-geactiveerde slak uit de jaren 50 - Het Purdocement",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Duurzaamheid%20van%20beton%20met%20alkali-geactiveerde%20slak%20uit%20de%20jaren%2050%20-%20Het%20Purdocement",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Duurzaamheid%20van%20beton%20met%20alkali-geactiveerde%20slak%20uit%20de%20jaren%2050%20-%20Het%20Purdocement",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Duurzaamheid%20van%20beton%20met%20alkali-geactiveerde%20slak%20uit%20de%20jaren%2050%20-%20Het%20Purdocement",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Duurzaamheid%20van%20beton%20met%20alkali-geactiveerde%20slak%20uit%20de%20jaren%2050%20-%20Het%20Purdocement&query.author=Vanooteghem"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 4 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Hydration Characteristics of Sodium Sulfate Slag Cement System",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Hydration%20Characteristics%20of%20Sodium%20Sulfate%20Slag%20Cement%20System",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Hydration%20Characteristics%20of%20Sodium%20Sulfate%20Slag%20Cement%20System",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Hydration%20Characteristics%20of%20Sodium%20Sulfate%20Slag%20Cement%20System",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Hydration%20Characteristics%20of%20Sodium%20Sulfate%20Slag%20Cement%20System&query.author=%E9%99%88%E5%8F%8B%E6%B2%BB"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 7 objects, no match",
+   "kuscholarworks dspace7 discover: 4 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Research on Hydration of Steel Slag Cement Activatedwith Waterglass",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Research%20on%20Hydration%20of%20Steel%20Slag%20Cement%20Activatedwith%20Waterglass",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Research%20on%20Hydration%20of%20Steel%20Slag%20Cement%20Activatedwith%20Waterglass",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Research%20on%20Hydration%20of%20Steel%20Slag%20Cement%20Activatedwith%20Waterglass",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Research%20on%20Hydration%20of%20Steel%20Slag%20Cement%20Activatedwith%20Waterglass&query.author=%E8%83%A1%E6%9B%99%E5%85%89"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Utilization of Concrete Waste Aggregates Using Geopolymer Cement",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Utilization%20of%20Concrete%20Waste%20Aggregates%20Using%20Geopolymer%20Cement",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Utilization%20of%20Concrete%20Waste%20Aggregates%20Using%20Geopolymer%20Cement",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Utilization%20of%20Concrete%20Waste%20Aggregates%20Using%20Geopolymer%20Cement",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Utilization%20of%20Concrete%20Waste%20Aggregates%20Using%20Geopolymer%20Cement&query.author=Sotya"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "NUMERICAL METHOD AND RANDOM ANALYSIS OF CEMENT CONCRETE EXPANSION",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=NUMERICAL%20METHOD%20AND%20RANDOM%20ANALYSIS%20OF%20CEMENT%20CONCRETE%20EXPANSION",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=NUMERICAL%20METHOD%20AND%20RANDOM%20ANALYSIS%20OF%20CEMENT%20CONCRETE%20EXPANSION",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=NUMERICAL%20METHOD%20AND%20RANDOM%20ANALYSIS%20OF%20CEMENT%20CONCRETE%20EXPANSION",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=NUMERICAL%20METHOD%20AND%20RANDOM%20ANALYSIS%20OF%20CEMENT%20CONCRETE%20EXPANSION&query.author=%E7%AE%A1%E6%98%8C%E7%94%9F"
+  ],
+  "log": [
+   "openlibrary q-search: 2 docs, no match",
+   "krex dspace7 discover: 10 objects, no match",
+   "kuscholarworks dspace7 discover: 10 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Lime-pozzolan-cement grouts and their structural effects on composite masonry walls",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Lime-pozzolan-cement%20grouts%20and%20their%20structural%20effects%20on%20composite%20masonry%20walls",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Lime-pozzolan-cement%20grouts%20and%20their%20structural%20effects%20on%20composite%20masonry%20walls",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Lime-pozzolan-cement%20grouts%20and%20their%20structural%20effects%20on%20composite%20masonry%20walls",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Lime-pozzolan-cement%20grouts%20and%20their%20structural%20effects%20on%20composite%20masonry%20walls&query.author=Toumbakari"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "A review of the current Australian standard test for shrinkage of modern concretes and its relevance in concrete specifications",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=A%20review%20of%20the%20current%20Australian%20standard%20test%20for%20shrinkage%20of%20modern%20concretes%20and%20its%20relevance%20in%20concrete%20specifications",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=A%20review%20of%20the%20current%20Australian%20standard%20test%20for%20shrinkage%20of%20modern%20concretes%20and%20its%20relevance%20in%20concrete%20specifications",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=A%20review%20of%20the%20current%20Australian%20standard%20test%20for%20shrinkage%20of%20modern%20concretes%20and%20its%20relevance%20in%20concrete%20specifications",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=A%20review%20of%20the%20current%20Australian%20standard%20test%20for%20shrinkage%20of%20modern%20concretes%20and%20its%20relevance%20in%20concrete%20specifications&query.author=Sanjayan"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Shear and torsion design in the new Australian standard for concrete structures",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures&query.author=Rangan"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 1 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "钢-混凝土复合的新模式——超高性能混凝土（UHPC／UHPFRC） 之三：收缩与裂缝，耐高温性能，渗透性与耐久性，设计指南",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E9%92%A2-%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%E2%80%94%E2%80%94%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88UHPC%EF%BC%8FUHPFRC%EF%BC%89%20%E4%B9%8B%E4%B8%89%EF%BC%9A%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%EF%BC%8C%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD%EF%BC%8C%E6%B8%97%E9%80%8F%E6%80%A7%E4%B8%8E%E8%80%90%E4%B9%85%E6%80%A7%EF%BC%8C%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=%E9%92%A2-%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%E2%80%94%E2%80%94%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88UHPC%EF%BC%8FUHPFRC%EF%BC%89%20%E4%B9%8B%E4%B8%89%EF%BC%9A%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%EF%BC%8C%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD%EF%BC%8C%E6%B8%97%E9%80%8F%E6%80%A7%E4%B8%8E%E8%80%90%E4%B9%85%E6%80%A7%EF%BC%8C%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=%E9%92%A2-%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%E2%80%94%E2%80%94%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88UHPC%EF%BC%8FUHPFRC%EF%BC%89%20%E4%B9%8B%E4%B8%89%EF%BC%9A%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%EF%BC%8C%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD%EF%BC%8C%E6%B8%97%E9%80%8F%E6%80%A7%E4%B8%8E%E8%80%90%E4%B9%85%E6%80%A7%EF%BC%8C%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=%E9%92%A2-%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%E2%80%94%E2%80%94%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88UHPC%EF%BC%8FUHPFRC%EF%BC%89%20%E4%B9%8B%E4%B8%89%EF%BC%9A%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%EF%BC%8C%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD%EF%BC%8C%E6%B8%97%E9%80%8F%E6%80%A7%E4%B8%8E%E8%80%90%E4%B9%85%E6%80%A7%EF%BC%8C%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97&query.author=%E8%B5%B5%E7%AD%A0"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "高性能混凝土（HPC）配合比设计新法——全计算法",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88HPC%EF%BC%89%E9%85%8D%E5%90%88%E6%AF%94%E8%AE%BE%E8%AE%A1%E6%96%B0%E6%B3%95%E2%80%94%E2%80%94%E5%85%A8%E8%AE%A1%E7%AE%97%E6%B3%95"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Identification of parameters of concrete damage plasticity constitutive model",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Identification%20of%20parameters%20of%20concrete%20damage%20plasticity%20constitutive%20model",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Identification%20of%20parameters%20of%20concrete%20damage%20plasticity%20constitutive%20model",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Identification%20of%20parameters%20of%20concrete%20damage%20plasticity%20constitutive%20model",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Identification%20of%20parameters%20of%20concrete%20damage%20plasticity%20constitutive%20model&query.author=Jankowiak"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 10 objects, no match",
+   "kuscholarworks dspace7 discover: 10 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "碾压混凝土（RCC）在不同水力梯度下渗透和溶蚀特性研究",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E7%A2%BE%E5%8E%8B%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88RCC%EF%BC%89%E5%9C%A8%E4%B8%8D%E5%90%8C%E6%B0%B4%E5%8A%9B%E6%A2%AF%E5%BA%A6%E4%B8%8B%E6%B8%97%E9%80%8F%E5%92%8C%E6%BA%B6%E8%9A%80%E7%89%B9%E6%80%A7%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Balok Dan Pelat Beton Bertulang",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Balok%20Dan%20Pelat%20Beton%20Bertulang",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Balok%20Dan%20Pelat%20Beton%20Bertulang",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Balok%20Dan%20Pelat%20Beton%20Bertulang",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Balok%20Dan%20Pelat%20Beton%20Bertulang&query.author=Asroni"
+  ],
+  "log": [
+   "openlibrary q-search: 1 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "CHLORIDE PERMEABILITIES OF RIGID CONCRETE BRIDGE DECK OVERLAYS",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=CHLORIDE%20PERMEABILITIES%20OF%20RIGID%20CONCRETE%20BRIDGE%20DECK%20OVERLAYS",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=CHLORIDE%20PERMEABILITIES%20OF%20RIGID%20CONCRETE%20BRIDGE%20DECK%20OVERLAYS",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=CHLORIDE%20PERMEABILITIES%20OF%20RIGID%20CONCRETE%20BRIDGE%20DECK%20OVERLAYS",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=CHLORIDE%20PERMEABILITIES%20OF%20RIGID%20CONCRETE%20BRIDGE%20DECK%20OVERLAYS&query.author=Whiting"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 4 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Evaluating a 50 year Old Concrete Bridge",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Evaluating%20a%2050%20year%20Old%20Concrete%20Bridge",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Evaluating%20a%2050%20year%20Old%20Concrete%20Bridge",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Evaluating%20a%2050%20year%20Old%20Concrete%20Bridge",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Evaluating%20a%2050%20year%20Old%20Concrete%20Bridge&query.author=Shroff"
+  ],
+  "log": [
+   "openlibrary q-search: 2 docs, no match",
+   "krex dspace7 discover: 10 objects, no match",
+   "kuscholarworks dspace7 discover: 10 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "PERFORMANCE OF BRIDGE DECK CONCRETE OVERLAYS. EXTENDING THE LIFE OF BRIDGES--SYMPOSIUM, LAKE BUENA VISTA, FLORIDA, DECEMBER 5, 1989",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=PERFORMANCE%20OF%20BRIDGE%20DECK%20CONCRETE%20OVERLAYS.%20EXTENDING%20THE%20LIFE%20OF%20BRIDGES--SYMPOSIUM%2C%20LAKE%20BUENA%20VISTA%2C%20FLORIDA%2C%20DECEMBER%205%2C%201989",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=PERFORMANCE%20OF%20BRIDGE%20DECK%20CONCRETE%20OVERLAYS.%20EXTENDING%20THE%20LIFE%20OF%20BRIDGES--SYMPOSIUM%2C%20LAKE%20BUENA%20VISTA%2C%20FLORIDA%2C%20DECEMBER%205%2C%201989",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=PERFORMANCE%20OF%20BRIDGE%20DECK%20CONCRETE%20OVERLAYS.%20EXTENDING%20THE%20LIFE%20OF%20BRIDGES--SYMPOSIUM%2C%20LAKE%20BUENA%20VISTA%2C%20FLORIDA%2C%20DECEMBER%205%2C%201989",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=PERFORMANCE%20OF%20BRIDGE%20DECK%20CONCRETE%20OVERLAYS.%20EXTENDING%20THE%20LIFE%20OF%20BRIDGES--SYMPOSIUM%2C%20LAKE%20BUENA%20VISTA%2C%20FLORIDA%2C%20DECEMBER%205%2C%201989&query.author=Babaei"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 2 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "《高层建筑混凝土结构技术规程（JGJ3—2002）》的学习体会",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E3%80%8A%E9%AB%98%E5%B1%82%E5%BB%BA%E7%AD%91%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%EF%BC%88JGJ3%E2%80%942002%EF%BC%89%E3%80%8B%E7%9A%84%E5%AD%A6%E4%B9%A0%E4%BD%93%E4%BC%9A"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "纤维增强复合材料(FRP)约束混凝土矩形柱应力-应变关系的研究",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E7%BA%A4%E7%BB%B4%E5%A2%9E%E5%BC%BA%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99%28FRP%29%E7%BA%A6%E6%9D%9F%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%9F%A9%E5%BD%A2%E6%9F%B1%E5%BA%94%E5%8A%9B-%E5%BA%94%E5%8F%98%E5%85%B3%E7%B3%BB%E7%9A%84%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "纳米SiO 2 改性聚合物水泥基复合材料早期微观结构及性能",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E7%BA%B3%E7%B1%B3SiO%202%20%E6%94%B9%E6%80%A7%E8%81%9A%E5%90%88%E7%89%A9%E6%B0%B4%E6%B3%A5%E5%9F%BA%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99%E6%97%A9%E6%9C%9F%E5%BE%AE%E8%A7%82%E7%BB%93%E6%9E%84%E5%8F%8A%E6%80%A7%E8%83%BD"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Análisis de las propiedades mecánicas de adoquines permeables de hormigón cumpliendo la Normativa NTE INEN 3040 para tránsito peatonal",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=An%C3%A1lisis%20de%20las%20propiedades%20mec%C3%A1nicas%20de%20adoquines%20permeables%20de%20hormig%C3%B3n%20cumpliendo%20la%20Normativa%20NTE%20INEN%203040%20para%20tr%C3%A1nsito%20peatonal",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=An%C3%A1lisis%20de%20las%20propiedades%20mec%C3%A1nicas%20de%20adoquines%20permeables%20de%20hormig%C3%B3n%20cumpliendo%20la%20Normativa%20NTE%20INEN%203040%20para%20tr%C3%A1nsito%20peatonal",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=An%C3%A1lisis%20de%20las%20propiedades%20mec%C3%A1nicas%20de%20adoquines%20permeables%20de%20hormig%C3%B3n%20cumpliendo%20la%20Normativa%20NTE%20INEN%203040%20para%20tr%C3%A1nsito%20peatonal",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=An%C3%A1lisis%20de%20las%20propiedades%20mec%C3%A1nicas%20de%20adoquines%20permeables%20de%20hormig%C3%B3n%20cumpliendo%20la%20Normativa%20NTE%20INEN%203040%20para%20tr%C3%A1nsito%20peatonal&query.author=Huera"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Estudio técnico del diseño y dosificación de hormigón permeable modificado con propiedades de impermeabilización",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Estudio%20t%C3%A9cnico%20del%20dise%C3%B1o%20y%20dosificaci%C3%B3n%20de%20hormig%C3%B3n%20permeable%20modificado%20con%20propiedades%20de%20impermeabilizaci%C3%B3n",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Estudio%20t%C3%A9cnico%20del%20dise%C3%B1o%20y%20dosificaci%C3%B3n%20de%20hormig%C3%B3n%20permeable%20modificado%20con%20propiedades%20de%20impermeabilizaci%C3%B3n",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Estudio%20t%C3%A9cnico%20del%20dise%C3%B1o%20y%20dosificaci%C3%B3n%20de%20hormig%C3%B3n%20permeable%20modificado%20con%20propiedades%20de%20impermeabilizaci%C3%B3n",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Estudio%20t%C3%A9cnico%20del%20dise%C3%B1o%20y%20dosificaci%C3%B3n%20de%20hormig%C3%B3n%20permeable%20modificado%20con%20propiedades%20de%20impermeabilizaci%C3%B3n&query.author=C%C3%A1rdenas"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Influence on the performance of road cement concrete of coarse aggregate content",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Influence%20on%20the%20performance%20of%20road%20cement%20concrete%20of%20coarse%20aggregate%20content",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Influence%20on%20the%20performance%20of%20road%20cement%20concrete%20of%20coarse%20aggregate%20content",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Influence%20on%20the%20performance%20of%20road%20cement%20concrete%20of%20coarse%20aggregate%20content",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Influence%20on%20the%20performance%20of%20road%20cement%20concrete%20of%20coarse%20aggregate%20content&query.author=Guo-nin"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 10 objects, no match",
+   "kuscholarworks dspace7 discover: 10 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Optimización del diseño de una mezcla de hormigón permeable a partir de tres distintas graduaciones.",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Optimizaci%C3%B3n%20del%20dise%C3%B1o%20de%20una%20mezcla%20de%20hormig%C3%B3n%20permeable%20a%20partir%20de%20tres%20distintas%20graduaciones.",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Optimizaci%C3%B3n%20del%20dise%C3%B1o%20de%20una%20mezcla%20de%20hormig%C3%B3n%20permeable%20a%20partir%20de%20tres%20distintas%20graduaciones.",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Optimizaci%C3%B3n%20del%20dise%C3%B1o%20de%20una%20mezcla%20de%20hormig%C3%B3n%20permeable%20a%20partir%20de%20tres%20distintas%20graduaciones.",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Optimizaci%C3%B3n%20del%20dise%C3%B1o%20de%20una%20mezcla%20de%20hormig%C3%B3n%20permeable%20a%20partir%20de%20tres%20distintas%20graduaciones.&query.author=Altamirano"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "PE01《连锁混凝土路面砖透水路面设计和施工指南》（下）",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=PE01%E3%80%8A%E8%BF%9E%E9%94%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E7%A0%96%E9%80%8F%E6%B0%B4%E8%B7%AF%E9%9D%A2%E8%AE%BE%E8%AE%A1%E5%92%8C%E6%96%BD%E5%B7%A5%E6%8C%87%E5%8D%97%E3%80%8B%EF%BC%88%E4%B8%8B%EF%BC%89"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "REPAIR OF CONCRETE PAVEMENTS USING SYNTHETIC RESINS",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=REPAIR%20OF%20CONCRETE%20PAVEMENTS%20USING%20SYNTHETIC%20RESINS",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=REPAIR%20OF%20CONCRETE%20PAVEMENTS%20USING%20SYNTHETIC%20RESINS",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=REPAIR%20OF%20CONCRETE%20PAVEMENTS%20USING%20SYNTHETIC%20RESINS",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=REPAIR%20OF%20CONCRETE%20PAVEMENTS%20USING%20SYNTHETIC%20RESINS&query.author=Ghosh"
+  ],
+  "log": [
+   "openlibrary q-search: 1 docs, no match",
+   "krex dspace7 discover: 3 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "《透水水泥混凝土路面技术规程》CJJ/T135-2009编制与研究",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E3%80%8A%E9%80%8F%E6%B0%B4%E6%B0%B4%E6%B3%A5%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%E3%80%8BCJJ/T135-2009%E7%BC%96%E5%88%B6%E4%B8%8E%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "聚丙烯仿钢纤维（PPTF）透水混凝土试验研究",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%EF%BC%88PPTF%EF%BC%89%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%EF%BC%88PPTF%EF%BC%89%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%EF%BC%88PPTF%EF%BC%89%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%EF%BC%88PPTF%EF%BC%89%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6&query.author=%E9%AB%98%E6%B6%A6%E4%B8%9C"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "透水混凝土應用在港灣構造物設施與公路路面成效評估之研究(2/2)",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%87%89%E7%94%A8%E5%9C%A8%E6%B8%AF%E7%81%A3%E6%A7%8B%E9%80%A0%E7%89%A9%E8%A8%AD%E6%96%BD%E8%88%87%E5%85%AC%E8%B7%AF%E8%B7%AF%E9%9D%A2%E6%88%90%E6%95%88%E8%A9%95%E4%BC%B0%E4%B9%8B%E7%A0%94%E7%A9%B6%282/2%29"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "CRACKS IN LATEX-MODIFIED CONCRETE OVERLAYS--HOW THEY GET THERE, HOW SERIOUS THEY ARE, AND WHAT TO DO ABOUT THEM",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=CRACKS%20IN%20LATEX-MODIFIED%20CONCRETE%20OVERLAYS--HOW%20THEY%20GET%20THERE%2C%20HOW%20SERIOUS%20THEY%20ARE%2C%20AND%20WHAT%20TO%20DO%20ABOUT%20THEM",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=CRACKS%20IN%20LATEX-MODIFIED%20CONCRETE%20OVERLAYS--HOW%20THEY%20GET%20THERE%2C%20HOW%20SERIOUS%20THEY%20ARE%2C%20AND%20WHAT%20TO%20DO%20ABOUT%20THEM",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=CRACKS%20IN%20LATEX-MODIFIED%20CONCRETE%20OVERLAYS--HOW%20THEY%20GET%20THERE%2C%20HOW%20SERIOUS%20THEY%20ARE%2C%20AND%20WHAT%20TO%20DO%20ABOUT%20THEM",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=CRACKS%20IN%20LATEX-MODIFIED%20CONCRETE%20OVERLAYS--HOW%20THEY%20GET%20THERE%2C%20HOW%20SERIOUS%20THEY%20ARE%2C%20AND%20WHAT%20TO%20DO%20ABOUT%20THEM&query.author=Kuhlmann"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "SEISMIC DESIGN AND PERFORMANCE OF PRECAST CONCRETE SEGMENTAL BRIDGE COLUMNS",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=SEISMIC%20DESIGN%20AND%20PERFORMANCE%20OF%20PRECAST%20CONCRETE%20SEGMENTAL%20BRIDGE%20COLUMNS",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=SEISMIC%20DESIGN%20AND%20PERFORMANCE%20OF%20PRECAST%20CONCRETE%20SEGMENTAL%20BRIDGE%20COLUMNS",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=SEISMIC%20DESIGN%20AND%20PERFORMANCE%20OF%20PRECAST%20CONCRETE%20SEGMENTAL%20BRIDGE%20COLUMNS",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=SEISMIC%20DESIGN%20AND%20PERFORMANCE%20OF%20PRECAST%20CONCRETE%20SEGMENTAL%20BRIDGE%20COLUMNS&query.author=Hewes"
+  ],
+  "log": [
+   "openlibrary q-search: 3 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 5 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "An investigation on the scope and applications of recycled aggregates in the Hong Kong construction industry",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=An%20investigation%20on%20the%20scope%20and%20applications%20of%20recycled%20aggregates%20in%20the%20Hong%20Kong%20construction%20industry",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=An%20investigation%20on%20the%20scope%20and%20applications%20of%20recycled%20aggregates%20in%20the%20Hong%20Kong%20construction%20industry",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=An%20investigation%20on%20the%20scope%20and%20applications%20of%20recycled%20aggregates%20in%20the%20Hong%20Kong%20construction%20industry",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=An%20investigation%20on%20the%20scope%20and%20applications%20of%20recycled%20aggregates%20in%20the%20Hong%20Kong%20construction%20industry&query.author=Poon"
+  ],
+  "log": [
+   "openlibrary q-search: 1 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 2 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Drying shrinkage behavior of recycled aggregate concrete",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Drying%20shrinkage%20behavior%20of%20recycled%20aggregate%20concrete",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Drying%20shrinkage%20behavior%20of%20recycled%20aggregate%20concrete",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Drying%20shrinkage%20behavior%20of%20recycled%20aggregate%20concrete",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Drying%20shrinkage%20behavior%20of%20recycled%20aggregate%20concrete&query.author=Tavakoli"
+  ],
+  "log": [
+   "openlibrary q-search: 1 docs, no match",
+   "krex dspace7 discover: 10 objects, no match",
+   "kuscholarworks dspace7 discover: 5 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Grundlagen fuer die Verwendung von Recyclingbeton aus Betongranulat",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Grundlagen%20fuer%20die%20Verwendung%20von%20Recyclingbeton%20aus%20Betongranulat",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Grundlagen%20fuer%20die%20Verwendung%20von%20Recyclingbeton%20aus%20Betongranulat",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Grundlagen%20fuer%20die%20Verwendung%20von%20Recyclingbeton%20aus%20Betongranulat",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Grundlagen%20fuer%20die%20Verwendung%20von%20Recyclingbeton%20aus%20Betongranulat&query.author=Schubert"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "The Properties of Recycled Concrete",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=The%20Properties%20of%20Recycled%20Concrete",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=The%20Properties%20of%20Recycled%20Concrete",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=The%20Properties%20of%20Recycled%20Concrete",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=The%20Properties%20of%20Recycled%20Concrete&query.author=Rashwan"
+  ],
+  "log": [
+   "openlibrary q-search: 10 docs, no match",
+   "krex dspace7 discover: 10 objects, no match",
+   "kuscholarworks dspace7 discover: 10 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "天然与再生骨料混凝土水灰比统一定则（I）——粗骨料强度的影响",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E5%A4%A9%E7%84%B6%E4%B8%8E%E5%86%8D%E7%94%9F%E9%AA%A8%E6%96%99%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%B0%B4%E7%81%B0%E6%AF%94%E7%BB%9F%E4%B8%80%E5%AE%9A%E5%88%99%EF%BC%88I%EF%BC%89%E2%80%94%E2%80%94%E7%B2%97%E9%AA%A8%E6%96%99%E5%BC%BA%E5%BA%A6%E7%9A%84%E5%BD%B1%E5%93%8D"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "FRP材料加固混凝土结构应用的新领域——嵌入式（NSM）加固法",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=FRP%E6%9D%90%E6%96%99%E5%8A%A0%E5%9B%BA%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E5%BA%94%E7%94%A8%E7%9A%84%E6%96%B0%E9%A2%86%E5%9F%9F%E2%80%94%E2%80%94%E5%B5%8C%E5%85%A5%E5%BC%8F%EF%BC%88NSM%EF%BC%89%E5%8A%A0%E5%9B%BA%E6%B3%95"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Propietats en estat fresc i endurit del formigó autocompactant amb substitució parcial de ciment per pols de vidre",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Propietats%20en%20estat%20fresc%20i%20endurit%20del%20formig%C3%B3%20autocompactant%20amb%20substituci%C3%B3%20parcial%20de%20ciment%20per%20pols%20de%20vidre",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Propietats%20en%20estat%20fresc%20i%20endurit%20del%20formig%C3%B3%20autocompactant%20amb%20substituci%C3%B3%20parcial%20de%20ciment%20per%20pols%20de%20vidre",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Propietats%20en%20estat%20fresc%20i%20endurit%20del%20formig%C3%B3%20autocompactant%20amb%20substituci%C3%B3%20parcial%20de%20ciment%20per%20pols%20de%20vidre",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Propietats%20en%20estat%20fresc%20i%20endurit%20del%20formig%C3%B3%20autocompactant%20amb%20substituci%C3%B3%20parcial%20de%20ciment%20per%20pols%20de%20vidre&query.author=Bachiller"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "28 d和90 d粉煤灰混凝土性能的对比分析",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=28%20d%E5%92%8C90%20d%E7%B2%89%E7%85%A4%E7%81%B0%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%80%A7%E8%83%BD%E7%9A%84%E5%AF%B9%E6%AF%94%E5%88%86%E6%9E%90"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "A 10-YEAR REPORT ON PERFORMANCE OF BONDED CONCRETE RESURFACINGS",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=A%2010-YEAR%20REPORT%20ON%20PERFORMANCE%20OF%20BONDED%20CONCRETE%20RESURFACINGS",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=A%2010-YEAR%20REPORT%20ON%20PERFORMANCE%20OF%20BONDED%20CONCRETE%20RESURFACINGS",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=A%2010-YEAR%20REPORT%20ON%20PERFORMANCE%20OF%20BONDED%20CONCRETE%20RESURFACINGS",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=A%2010-YEAR%20REPORT%20ON%20PERFORMANCE%20OF%20BONDED%20CONCRETE%20RESURFACINGS&query.author=Gillette"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 10 objects, no match",
+   "kuscholarworks dspace7 discover: 10 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Accélération de ciment au laitier par du ciment sulfo-alumineux",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Acc%C3%A9l%C3%A9ration%20de%20ciment%20au%20laitier%20par%20du%20ciment%20sulfo-alumineux",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Acc%C3%A9l%C3%A9ration%20de%20ciment%20au%20laitier%20par%20du%20ciment%20sulfo-alumineux",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Acc%C3%A9l%C3%A9ration%20de%20ciment%20au%20laitier%20par%20du%20ciment%20sulfo-alumineux",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Acc%C3%A9l%C3%A9ration%20de%20ciment%20au%20laitier%20par%20du%20ciment%20sulfo-alumineux&query.author=Michel"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "ANALISIS MEKANIS BETON BUSA DENGAN KOMBINASI SERAT SABUT KELAPA SERTA BAHAN TAMBAHAN ABU SEKAM PADI DAN SERBUK CANGKANG TELUR",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=ANALISIS%20MEKANIS%20BETON%20BUSA%20DENGAN%20KOMBINASI%20SERAT%20SABUT%20KELAPA%20SERTA%20BAHAN%20TAMBAHAN%20ABU%20SEKAM%20PADI%20DAN%20SERBUK%20CANGKANG%20TELUR",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=ANALISIS%20MEKANIS%20BETON%20BUSA%20DENGAN%20KOMBINASI%20SERAT%20SABUT%20KELAPA%20SERTA%20BAHAN%20TAMBAHAN%20ABU%20SEKAM%20PADI%20DAN%20SERBUK%20CANGKANG%20TELUR",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=ANALISIS%20MEKANIS%20BETON%20BUSA%20DENGAN%20KOMBINASI%20SERAT%20SABUT%20KELAPA%20SERTA%20BAHAN%20TAMBAHAN%20ABU%20SEKAM%20PADI%20DAN%20SERBUK%20CANGKANG%20TELUR",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=ANALISIS%20MEKANIS%20BETON%20BUSA%20DENGAN%20KOMBINASI%20SERAT%20SABUT%20KELAPA%20SERTA%20BAHAN%20TAMBAHAN%20ABU%20SEKAM%20PADI%20DAN%20SERBUK%20CANGKANG%20TELUR&query.author=Riza"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Beton wałowany jako nawierzchnia dróg lokalnych",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Beton%20wa%C5%82owany%20jako%20nawierzchnia%20dr%C3%B3g%20lokalnych",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Beton%20wa%C5%82owany%20jako%20nawierzchnia%20dr%C3%B3g%20lokalnych",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Beton%20wa%C5%82owany%20jako%20nawierzchnia%20dr%C3%B3g%20lokalnych",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Beton%20wa%C5%82owany%20jako%20nawierzchnia%20dr%C3%B3g%20lokalnych&query.author=Woyciechowski"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 1 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Beton zwykły a samozagęszczalny analiza porównawcza nakładów wykonania",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Beton%20zwyk%C5%82y%20a%20samozag%C4%99szczalny%20analiza%20por%C3%B3wnawcza%20nak%C5%82ad%C3%B3w%20wykonania",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Beton%20zwyk%C5%82y%20a%20samozag%C4%99szczalny%20analiza%20por%C3%B3wnawcza%20nak%C5%82ad%C3%B3w%20wykonania",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Beton%20zwyk%C5%82y%20a%20samozag%C4%99szczalny%20analiza%20por%C3%B3wnawcza%20nak%C5%82ad%C3%B3w%20wykonania",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Beton%20zwyk%C5%82y%20a%20samozag%C4%99szczalny%20analiza%20por%C3%B3wnawcza%20nak%C5%82ad%C3%B3w%20wykonania&query.author=Stolarczyk"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 1 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Beton zwykły na kruszywie wtórnym - podstawowe właściwości techniczne",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Beton%20zwyk%C5%82y%20na%20kruszywie%20wt%C3%B3rnym%20-%20podstawowe%20w%C5%82a%C5%9Bciwo%C5%9Bci%20techniczne",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Beton%20zwyk%C5%82y%20na%20kruszywie%20wt%C3%B3rnym%20-%20podstawowe%20w%C5%82a%C5%9Bciwo%C5%9Bci%20techniczne",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Beton%20zwyk%C5%82y%20na%20kruszywie%20wt%C3%B3rnym%20-%20podstawowe%20w%C5%82a%C5%9Bciwo%C5%9Bci%20techniczne",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Beton%20zwyk%C5%82y%20na%20kruszywie%20wt%C3%B3rnym%20-%20podstawowe%20w%C5%82a%C5%9Bciwo%C5%9Bci%20techniczne&query.author=Bo%C5%82tryk"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 0 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Cement portlandzki popiołowy CEM II/B-V 32,5 R",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Cement%20portlandzki%20popio%C5%82owy%20CEM%20II/B-V%2032%2C5%20R",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Cement%20portlandzki%20popio%C5%82owy%20CEM%20II/B-V%2032%2C5%20R",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Cement%20portlandzki%20popio%C5%82owy%20CEM%20II/B-V%2032%2C5%20R",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Cement%20portlandzki%20popio%C5%82owy%20CEM%20II/B-V%2032%2C5%20R&query.author=Giergiczny"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Cement portlandzki wieloskładnikowy CEM II/B-M (V-W) 32,5R - skład, właściwości i możliwości zastosowania w budownictwie",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Cement%20portlandzki%20wielosk%C5%82adnikowy%20CEM%20II/B-M%20%28V-W%29%2032%2C5R%20-%20sk%C5%82ad%2C%20w%C5%82a%C5%9Bciwo%C5%9Bci%20i%20mo%C5%BCliwo%C5%9Bci%20zastosowania%20w%20budownictwie",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Cement%20portlandzki%20wielosk%C5%82adnikowy%20CEM%20II/B-M%20%28V-W%29%2032%2C5R%20-%20sk%C5%82ad%2C%20w%C5%82a%C5%9Bciwo%C5%9Bci%20i%20mo%C5%BCliwo%C5%9Bci%20zastosowania%20w%20budownictwie",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Cement%20portlandzki%20wielosk%C5%82adnikowy%20CEM%20II/B-M%20%28V-W%29%2032%2C5R%20-%20sk%C5%82ad%2C%20w%C5%82a%C5%9Bciwo%C5%9Bci%20i%20mo%C5%BCliwo%C5%9Bci%20zastosowania%20w%20budownictwie",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Cement%20portlandzki%20wielosk%C5%82adnikowy%20CEM%20II/B-M%20%28V-W%29%2032%2C5R%20-%20sk%C5%82ad%2C%20w%C5%82a%C5%9Bciwo%C5%9Bci%20i%20mo%C5%BCliwo%C5%9Bci%20zastosowania%20w%20budownictwie&query.author=Dziuk"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 1 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Cement portlandzki wieloskładnikowy CEM V/A (S-V) 32,5R-LH",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Cement%20portlandzki%20wielosk%C5%82adnikowy%20CEM%20V/A%20%28S-V%29%2032%2C5R-LH",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Cement%20portlandzki%20wielosk%C5%82adnikowy%20CEM%20V/A%20%28S-V%29%2032%2C5R-LH",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Cement%20portlandzki%20wielosk%C5%82adnikowy%20CEM%20V/A%20%28S-V%29%2032%2C5R-LH",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Cement%20portlandzki%20wielosk%C5%82adnikowy%20CEM%20V/A%20%28S-V%29%2032%2C5R-LH&query.author=Pu%C5%BCak"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 1 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Cement portlandzki żużlowy CEM II/B-S 42,5",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Cement%20portlandzki%20%C5%BCu%C5%BClowy%20CEM%20II/B-S%2042%2C5",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Cement%20portlandzki%20%C5%BCu%C5%BClowy%20CEM%20II/B-S%2042%2C5",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Cement%20portlandzki%20%C5%BCu%C5%BClowy%20CEM%20II/B-S%2042%2C5",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Cement%20portlandzki%20%C5%BCu%C5%BClowy%20CEM%20II/B-S%2042%2C5&query.author=Giergiczny"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Cement portlandzki żużlowy składnikiem betonu w budowie drogi Zimna Wódka - Ujazd",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Cement%20portlandzki%20%C5%BCu%C5%BClowy%20sk%C5%82adnikiem%20betonu%20w%20budowie%20drogi%20Zimna%20W%C3%B3dka%20-%20Ujazd",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Cement%20portlandzki%20%C5%BCu%C5%BClowy%20sk%C5%82adnikiem%20betonu%20w%20budowie%20drogi%20Zimna%20W%C3%B3dka%20-%20Ujazd",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Cement%20portlandzki%20%C5%BCu%C5%BClowy%20sk%C5%82adnikiem%20betonu%20w%20budowie%20drogi%20Zimna%20W%C3%B3dka%20-%20Ujazd",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Cement%20portlandzki%20%C5%BCu%C5%BClowy%20sk%C5%82adnikiem%20betonu%20w%20budowie%20drogi%20Zimna%20W%C3%B3dka%20-%20Ujazd&query.author=Giergiczny"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 2 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Comportamento del calcestruzzo riciclato sotto carichi ciclici",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Comportamento%20del%20calcestruzzo%20riciclato%20sotto%20carichi%20ciclici",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Comportamento%20del%20calcestruzzo%20riciclato%20sotto%20carichi%20ciclici",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Comportamento%20del%20calcestruzzo%20riciclato%20sotto%20carichi%20ciclici",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Comportamento%20del%20calcestruzzo%20riciclato%20sotto%20carichi%20ciclici&query.author=Gonz%C3%A0lez"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Contribution à l'étude de la Stabilisation de Déchets par du Ciment Sulfo-alumineux",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Contribution%20%C3%A0%20l%27%C3%A9tude%20de%20la%20Stabilisation%20de%20D%C3%A9chets%20par%20du%20Ciment%20Sulfo-alumineux",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Contribution%20%C3%A0%20l%27%C3%A9tude%20de%20la%20Stabilisation%20de%20D%C3%A9chets%20par%20du%20Ciment%20Sulfo-alumineux",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Contribution%20%C3%A0%20l%27%C3%A9tude%20de%20la%20Stabilisation%20de%20D%C3%A9chets%20par%20du%20Ciment%20Sulfo-alumineux",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Contribution%20%C3%A0%20l%27%C3%A9tude%20de%20la%20Stabilisation%20de%20D%C3%A9chets%20par%20du%20Ciment%20Sulfo-alumineux&query.author=Peysson"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "ETTRINGITE ET THAUMASITE DANS LE MORTIER DE LA DIGUE DU LARGE DU PORT DE CHERBOURG",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=ETTRINGITE%20ET%20THAUMASITE%20DANS%20LE%20MORTIER%20DE%20LA%20DIGUE%20DU%20LARGE%20DU%20PORT%20DE%20CHERBOURG",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=ETTRINGITE%20ET%20THAUMASITE%20DANS%20LE%20MORTIER%20DE%20LA%20DIGUE%20DU%20LARGE%20DU%20PORT%20DE%20CHERBOURG",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=ETTRINGITE%20ET%20THAUMASITE%20DANS%20LE%20MORTIER%20DE%20LA%20DIGUE%20DU%20LARGE%20DU%20PORT%20DE%20CHERBOURG",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=ETTRINGITE%20ET%20THAUMASITE%20DANS%20LE%20MORTIER%20DE%20LA%20DIGUE%20DU%20LARGE%20DU%20PORT%20DE%20CHERBOURG&query.author=Regourd"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Etude des phases silicatées du ciment hydraté sous haute pression et haute température",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Etude%20des%20phases%20silicat%C3%A9es%20du%20ciment%20hydrat%C3%A9%20sous%20haute%20pression%20et%20haute%20temp%C3%A9rature",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Etude%20des%20phases%20silicat%C3%A9es%20du%20ciment%20hydrat%C3%A9%20sous%20haute%20pression%20et%20haute%20temp%C3%A9rature",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Etude%20des%20phases%20silicat%C3%A9es%20du%20ciment%20hydrat%C3%A9%20sous%20haute%20pression%20et%20haute%20temp%C3%A9rature",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Etude%20des%20phases%20silicat%C3%A9es%20du%20ciment%20hydrat%C3%A9%20sous%20haute%20pression%20et%20haute%20temp%C3%A9rature&query.author=M%C3%A9ducin"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 0 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Etude du comportement des chapes autonivelantes en ciment sulfo-alumineux : outils expérimentaux et de modélisation",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Etude%20du%20comportement%20des%20chapes%20autonivelantes%20en%20ciment%20sulfo-alumineux%20%3A%20outils%20exp%C3%A9rimentaux%20et%20de%20mod%C3%A9lisation",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Etude%20du%20comportement%20des%20chapes%20autonivelantes%20en%20ciment%20sulfo-alumineux%20%3A%20outils%20exp%C3%A9rimentaux%20et%20de%20mod%C3%A9lisation",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Etude%20du%20comportement%20des%20chapes%20autonivelantes%20en%20ciment%20sulfo-alumineux%20%3A%20outils%20exp%C3%A9rimentaux%20et%20de%20mod%C3%A9lisation",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Etude%20du%20comportement%20des%20chapes%20autonivelantes%20en%20ciment%20sulfo-alumineux%20%3A%20outils%20exp%C3%A9rimentaux%20et%20de%20mod%C3%A9lisation&query.author=Bihan"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Interaction des silicates de calcium hydratés (C-S-H), principaux constituants du ciment, avec les chlorures d'alcalins. Analogie avec les argiles",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Interaction%20des%20silicates%20de%20calcium%20hydrat%C3%A9s%20%28C-S-H%29%2C%20principaux%20constituants%20du%20ciment%2C%20avec%20les%20chlorures%20d%27alcalins.%20Analogie%20avec%20les%20argiles",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Interaction%20des%20silicates%20de%20calcium%20hydrat%C3%A9s%20%28C-S-H%29%2C%20principaux%20constituants%20du%20ciment%2C%20avec%20les%20chlorures%20d%27alcalins.%20Analogie%20avec%20les%20argiles",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Interaction%20des%20silicates%20de%20calcium%20hydrat%C3%A9s%20%28C-S-H%29%2C%20principaux%20constituants%20du%20ciment%2C%20avec%20les%20chlorures%20d%27alcalins.%20Analogie%20avec%20les%20argiles",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Interaction%20des%20silicates%20de%20calcium%20hydrat%C3%A9s%20%28C-S-H%29%2C%20principaux%20constituants%20du%20ciment%2C%20avec%20les%20chlorures%20d%27alcalins.%20Analogie%20avec%20les%20argiles&query.author=Terrisse"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "INTERACTION ENTRE LES REDUCTEURS D'EAU-PLASTIFIANTS ET LES CIMENTS. EXPERIENCE TIREE DES CHAUSSEES EN BETON",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=INTERACTION%20ENTRE%20LES%20REDUCTEURS%20D%27EAU-PLASTIFIANTS%20ET%20LES%20CIMENTS.%20EXPERIENCE%20TIREE%20DES%20CHAUSSEES%20EN%20BETON",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=INTERACTION%20ENTRE%20LES%20REDUCTEURS%20D%27EAU-PLASTIFIANTS%20ET%20LES%20CIMENTS.%20EXPERIENCE%20TIREE%20DES%20CHAUSSEES%20EN%20BETON",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=INTERACTION%20ENTRE%20LES%20REDUCTEURS%20D%27EAU-PLASTIFIANTS%20ET%20LES%20CIMENTS.%20EXPERIENCE%20TIREE%20DES%20CHAUSSEES%20EN%20BETON",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=INTERACTION%20ENTRE%20LES%20REDUCTEURS%20D%27EAU-PLASTIFIANTS%20ET%20LES%20CIMENTS.%20EXPERIENCE%20TIREE%20DES%20CHAUSSEES%20EN%20BETON&query.author=Paillere"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Interracial Interaction of Aggregate-Cement Paste in Concrete",
+  "result": {
+   "route": "crossref-search",
+   "url": "https://doi.org/10.1007/s11595-015-1111-z",
+   "doi": "10.1007/s11595-015-1111-z",
+   "meta": {
+    "DOI": "10.1007/s11595-015-1111-z",
+    "title": [
+     "Interfacial interaction of aggregate-cement paste in concrete"
+    ],
+    "author": [
+     {
+      "given": "Lijuan",
+      "family": "Kong",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yuanbo",
+      "family": "Du",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       1,
+       31
+      ]
+     ]
+    },
+    "container-title": [
+     "Journal of Wuhan University of Technology-Mater. Sci. Ed."
+    ],
+    "type": "journal-article"
+   }
+  },
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Interracial%20Interaction%20of%20Aggregate-Cement%20Paste%20in%20Concrete",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Interracial%20Interaction%20of%20Aggregate-Cement%20Paste%20in%20Concrete",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Interracial%20Interaction%20of%20Aggregate-Cement%20Paste%20in%20Concrete",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Interracial%20Interaction%20of%20Aggregate-Cement%20Paste%20in%20Concrete&query.author=Kong"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 1 objects, no match",
+   "crossref bibliographic+author: 5 items, DOI 10.1007/s11595-015-1111-z"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "JC714快硬硫铝酸盐水泥、JC435快硬铁铝酸盐水泥和JC／T 659低碱度硫铝酸盐水泥产品标准修订内容介绍",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=JC714%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%81JC435%E5%BF%AB%E7%A1%AC%E9%93%81%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E5%92%8CJC%EF%BC%8FT%20659%E4%BD%8E%E7%A2%B1%E5%BA%A6%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E4%BA%A7%E5%93%81%E6%A0%87%E5%87%86%E4%BF%AE%E8%AE%A2%E5%86%85%E5%AE%B9%E4%BB%8B%E7%BB%8D"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "JC／T《硫铝酸钙改性硅酸盐水泥》行业标准介绍",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=JC%EF%BC%8FT%E3%80%8A%E7%A1%AB%E9%93%9D%E9%85%B8%E9%92%99%E6%94%B9%E6%80%A7%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%8B%E8%A1%8C%E4%B8%9A%E6%A0%87%E5%87%86%E4%BB%8B%E7%BB%8D"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "KARAKTERISTIK BETON BUSA YANG MENGALAMI BEBAN TEKAN",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=KARAKTERISTIK%20BETON%20BUSA%20YANG%20MENGALAMI%20BEBAN%20TEKAN",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=KARAKTERISTIK%20BETON%20BUSA%20YANG%20MENGALAMI%20BEBAN%20TEKAN",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=KARAKTERISTIK%20BETON%20BUSA%20YANG%20MENGALAMI%20BEBAN%20TEKAN",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=KARAKTERISTIK%20BETON%20BUSA%20YANG%20MENGALAMI%20BEBAN%20TEKAN&query.author=Tumpu"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 3 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "L'ERODABILITE DES MATERIAUX DE LA COUCHE DE FONDATION ET DE LA COUCHE DE FORME DES CHAUSSEES EN BETON",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=L%27ERODABILITE%20DES%20MATERIAUX%20DE%20LA%20COUCHE%20DE%20FONDATION%20ET%20DE%20LA%20COUCHE%20DE%20FORME%20DES%20CHAUSSEES%20EN%20BETON",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=L%27ERODABILITE%20DES%20MATERIAUX%20DE%20LA%20COUCHE%20DE%20FONDATION%20ET%20DE%20LA%20COUCHE%20DE%20FORME%20DES%20CHAUSSEES%20EN%20BETON",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=L%27ERODABILITE%20DES%20MATERIAUX%20DE%20LA%20COUCHE%20DE%20FONDATION%20ET%20DE%20LA%20COUCHE%20DE%20FORME%20DES%20CHAUSSEES%20EN%20BETON",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=L%27ERODABILITE%20DES%20MATERIAUX%20DE%20LA%20COUCHE%20DE%20FONDATION%20ET%20DE%20LA%20COUCHE%20DE%20FORME%20DES%20CHAUSSEES%20EN%20BETON&query.author=Phu"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "ODOT EXPERIENCE WITH SILICA-FUME CONCRETE",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=ODOT%20EXPERIENCE%20WITH%20SILICA-FUME%20CONCRETE",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=ODOT%20EXPERIENCE%20WITH%20SILICA-FUME%20CONCRETE",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=ODOT%20EXPERIENCE%20WITH%20SILICA-FUME%20CONCRETE",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=ODOT%20EXPERIENCE%20WITH%20SILICA-FUME%20CONCRETE&query.author=Bunke"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 3 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 4 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "PENGARUH PEMAKAIAN SERAT IJUK DAN FOAM-AGENT TERHADAP SIFAT MEKANIK BETON BUSA",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=PENGARUH%20PEMAKAIAN%20SERAT%20IJUK%20DAN%20FOAM-AGENT%20TERHADAP%20SIFAT%20MEKANIK%20BETON%20BUSA",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=PENGARUH%20PEMAKAIAN%20SERAT%20IJUK%20DAN%20FOAM-AGENT%20TERHADAP%20SIFAT%20MEKANIK%20BETON%20BUSA",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=PENGARUH%20PEMAKAIAN%20SERAT%20IJUK%20DAN%20FOAM-AGENT%20TERHADAP%20SIFAT%20MEKANIK%20BETON%20BUSA",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=PENGARUH%20PEMAKAIAN%20SERAT%20IJUK%20DAN%20FOAM-AGENT%20TERHADAP%20SIFAT%20MEKANIK%20BETON%20BUSA&query.author=Rommel"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "REVETEMENTS EN BETON. PARTENARIAT CIMBETON, SPECBEA, SNBPE POUR LE DEVELOPPEMENT DU BETON DE CIMENT DANS LES CHAUSSEES",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=REVETEMENTS%20EN%20BETON.%20PARTENARIAT%20CIMBETON%2C%20SPECBEA%2C%20SNBPE%20POUR%20LE%20DEVELOPPEMENT%20DU%20BETON%20DE%20CIMENT%20DANS%20LES%20CHAUSSEES",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=REVETEMENTS%20EN%20BETON.%20PARTENARIAT%20CIMBETON%2C%20SPECBEA%2C%20SNBPE%20POUR%20LE%20DEVELOPPEMENT%20DU%20BETON%20DE%20CIMENT%20DANS%20LES%20CHAUSSEES",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=REVETEMENTS%20EN%20BETON.%20PARTENARIAT%20CIMBETON%2C%20SPECBEA%2C%20SNBPE%20POUR%20LE%20DEVELOPPEMENT%20DU%20BETON%20DE%20CIMENT%20DANS%20LES%20CHAUSSEES",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=REVETEMENTS%20EN%20BETON.%20PARTENARIAT%20CIMBETON%2C%20SPECBEA%2C%20SNBPE%20POUR%20LE%20DEVELOPPEMENT%20DU%20BETON%20DE%20CIMENT%20DANS%20LES%20CHAUSSEES&query.author=Sainton"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "SO3对阿利特—硫铝酸盐水泥熟料中C3S,C4A3S^—矿物形成影响？…",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=SO3%E5%AF%B9%E9%98%BF%E5%88%A9%E7%89%B9%E2%80%94%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%B8%ADC3S%2CC4A3S%5E%E2%80%94%E7%9F%BF%E7%89%A9%E5%BD%A2%E6%88%90%E5%BD%B1%E5%93%8D%EF%BC%9F%E2%80%A6"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Studio di conglomeranti cementizi contenenti differenti percentuali di calcestruzzo riciclato",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Studio%20di%20conglomeranti%20cementizi%20contenenti%20differenti%20percentuali%20di%20calcestruzzo%20riciclato",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Studio%20di%20conglomeranti%20cementizi%20contenenti%20differenti%20percentuali%20di%20calcestruzzo%20riciclato",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Studio%20di%20conglomeranti%20cementizi%20contenenti%20differenti%20percentuali%20di%20calcestruzzo%20riciclato",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Studio%20di%20conglomeranti%20cementizi%20contenenti%20differenti%20percentuali%20di%20calcestruzzo%20riciclato&query.author=P%C3%A9rez"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "UNTERSUCHUNGEN VON MASSENBETON IN DER TEMPERATURSPANNUNGS-PRUEFMASCHINE",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=UNTERSUCHUNGEN%20VON%20MASSENBETON%20IN%20DER%20TEMPERATURSPANNUNGS-PRUEFMASCHINE",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=UNTERSUCHUNGEN%20VON%20MASSENBETON%20IN%20DER%20TEMPERATURSPANNUNGS-PRUEFMASCHINE",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=UNTERSUCHUNGEN%20VON%20MASSENBETON%20IN%20DER%20TEMPERATURSPANNUNGS-PRUEFMASCHINE",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=UNTERSUCHUNGEN%20VON%20MASSENBETON%20IN%20DER%20TEMPERATURSPANNUNGS-PRUEFMASCHINE&query.author=Schoeppel"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 3 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Utilización de hormigón celular como base y subbase en la construcción de carreteras",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Utilizaci%C3%B3n%20de%20hormig%C3%B3n%20celular%20como%20base%20y%20subbase%20en%20la%20construcci%C3%B3n%20de%20carreteras",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Utilizaci%C3%B3n%20de%20hormig%C3%B3n%20celular%20como%20base%20y%20subbase%20en%20la%20construcci%C3%B3n%20de%20carreteras",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Utilizaci%C3%B3n%20de%20hormig%C3%B3n%20celular%20como%20base%20y%20subbase%20en%20la%20construcci%C3%B3n%20de%20carreteras",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Utilizaci%C3%B3n%20de%20hormig%C3%B3n%20celular%20como%20base%20y%20subbase%20en%20la%20construcci%C3%B3n%20de%20carreteras&query.author=Espinosa"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Étude expérimentale du comportement de pâtes de ciment au très jeune âge : hydratation, retraits, propriétés thermophysiques",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%C3%89tude%20exp%C3%A9rimentale%20du%20comportement%20de%20p%C3%A2tes%20de%20ciment%20au%20tr%C3%A8s%20jeune%20%C3%A2ge%20%3A%20hydratation%2C%20retraits%2C%20propri%C3%A9t%C3%A9s%20thermophysiques",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=%C3%89tude%20exp%C3%A9rimentale%20du%20comportement%20de%20p%C3%A2tes%20de%20ciment%20au%20tr%C3%A8s%20jeune%20%C3%A2ge%20%3A%20hydratation%2C%20retraits%2C%20propri%C3%A9t%C3%A9s%20thermophysiques",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=%C3%89tude%20exp%C3%A9rimentale%20du%20comportement%20de%20p%C3%A2tes%20de%20ciment%20au%20tr%C3%A8s%20jeune%20%C3%A2ge%20%3A%20hydratation%2C%20retraits%2C%20propri%C3%A9t%C3%A9s%20thermophysiques",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=%C3%89tude%20exp%C3%A9rimentale%20du%20comportement%20de%20p%C3%A2tes%20de%20ciment%20au%20tr%C3%A8s%20jeune%20%C3%A2ge%20%3A%20hydratation%2C%20retraits%2C%20propri%C3%A9t%C3%A9s%20thermophysiques&query.author=Mounanga"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "三掺（S95矿粉＋II级粉煤灰＋石屑）配制C30抗渗P6泵送混凝土在污水处理厂生化池（CASS池）的应用实例",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E4%B8%89%E6%8E%BA%EF%BC%88S95%E7%9F%BF%E7%B2%89%EF%BC%8BII%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%EF%BC%8B%E7%9F%B3%E5%B1%91%EF%BC%89%E9%85%8D%E5%88%B6C30%E6%8A%97%E6%B8%97P6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%EF%BC%88CASS%E6%B1%A0%EF%BC%89%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=%E4%B8%89%E6%8E%BA%EF%BC%88S95%E7%9F%BF%E7%B2%89%EF%BC%8BII%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%EF%BC%8B%E7%9F%B3%E5%B1%91%EF%BC%89%E9%85%8D%E5%88%B6C30%E6%8A%97%E6%B8%97P6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%EF%BC%88CASS%E6%B1%A0%EF%BC%89%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=%E4%B8%89%E6%8E%BA%EF%BC%88S95%E7%9F%BF%E7%B2%89%EF%BC%8BII%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%EF%BC%8B%E7%9F%B3%E5%B1%91%EF%BC%89%E9%85%8D%E5%88%B6C30%E6%8A%97%E6%B8%97P6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%EF%BC%88CASS%E6%B1%A0%EF%BC%89%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=%E4%B8%89%E6%8E%BA%EF%BC%88S95%E7%9F%BF%E7%B2%89%EF%BC%8BII%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%EF%BC%8B%E7%9F%B3%E5%B1%91%EF%BC%89%E9%85%8D%E5%88%B6C30%E6%8A%97%E6%B8%97P6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%EF%BC%88CASS%E6%B1%A0%EF%BC%89%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B&query.author=%E5%BC%A0%E6%B5%B7%E6%B3%A2"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "低温变温（5℃→-3℃）养护下不同水灰比混凝土抗氯离子渗透性试验研究",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E4%BD%8E%E6%B8%A9%E5%8F%98%E6%B8%A9%EF%BC%885%E2%84%83%E2%86%92-3%E2%84%83%EF%BC%89%E5%85%BB%E6%8A%A4%E4%B8%8B%E4%B8%8D%E5%90%8C%E6%B0%B4%E7%81%B0%E6%AF%94%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%8A%97%E6%B0%AF%E7%A6%BB%E5%AD%90%E6%B8%97%E9%80%8F%E6%80%A7%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "含C 4 A 3 S矿物硅酸盐水泥熟料体系研究进展",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E5%90%ABC%204%20A%203%20S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "快硬硫铝酸盐水泥（R．SAC）在路面工程中的应用",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%EF%BC%88R%EF%BC%8ESAC%EF%BC%89%E5%9C%A8%E8%B7%AF%E9%9D%A2%E5%B7%A5%E7%A8%8B%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "用Φ3.3m×52m预分解窑煅烧抗硫酸盐硅酸盐水泥熟料",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E7%94%A8%CE%A63.3m%C3%9752m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "硫（铁）铝酸盐水泥生料在Φ10m×20m储库中的沉降离析分析",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E7%A1%AB%EF%BC%88%E9%93%81%EF%BC%89%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%94%9F%E6%96%99%E5%9C%A8%CE%A610m%C3%9720m%E5%82%A8%E5%BA%93%E4%B8%AD%E7%9A%84%E6%B2%89%E9%99%8D%E7%A6%BB%E6%9E%90%E5%88%86%E6%9E%90"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "纳米SiO2与水泥硬化浆体中Ca（OH）2的反应",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E7%BA%B3%E7%B1%B3SiO2%E4%B8%8E%E6%B0%B4%E6%B3%A5%E7%A1%AC%E5%8C%96%E6%B5%86%E4%BD%93%E4%B8%ADCa%EF%BC%88OH%EF%BC%892%E7%9A%84%E5%8F%8D%E5%BA%94"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "超大掺量粉煤灰在大体积底板混凝土中的研究应用——深圳平安金融中心4.5m厚大体积底板",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E8%B6%85%E5%A4%A7%E6%8E%BA%E9%87%8F%E7%B2%89%E7%85%A4%E7%81%B0%E5%9C%A8%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF%E6%B7%B7%E5%87%9D%E5%9C%9F%E4%B8%AD%E7%9A%84%E7%A0%94%E7%A9%B6%E5%BA%94%E7%94%A8%E2%80%94%E2%80%94%E6%B7%B1%E5%9C%B3%E5%B9%B3%E5%AE%89%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%834.5m%E5%8E%9A%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "针对JC/T 853-1999《硅酸盐水泥熟料》的看法及几点建议",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E9%92%88%E5%AF%B9JC/T%20853-1999%E3%80%8A%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E3%80%8B%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "CARBONATION IN REINFORCED CONCRETE: A BIBLIOGRAPHY",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=CARBONATION%20IN%20REINFORCED%20CONCRETE%3A%20A%20BIBLIOGRAPHY",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=CARBONATION%20IN%20REINFORCED%20CONCRETE%3A%20A%20BIBLIOGRAPHY",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=CARBONATION%20IN%20REINFORCED%20CONCRETE%3A%20A%20BIBLIOGRAPHY",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=CARBONATION%20IN%20REINFORCED%20CONCRETE%3A%20A%20BIBLIOGRAPHY&query.author=Parrott"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "DURABILITE DES BETONS : CAS DES GRANULATS REACTIFS",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=DURABILITE%20DES%20BETONS%20%3A%20CAS%20DES%20GRANULATS%20REACTIFS",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=DURABILITE%20DES%20BETONS%20%3A%20CAS%20DES%20GRANULATS%20REACTIFS",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=DURABILITE%20DES%20BETONS%20%3A%20CAS%20DES%20GRANULATS%20REACTIFS",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=DURABILITE%20DES%20BETONS%20%3A%20CAS%20DES%20GRANULATS%20REACTIFS&query.author=Poitevin"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Estudio de la durabilidad del hormigón de árido reciclado en su aplicación como hormigón armado",
+  "result": null,
+  "urlsTried": [
+   "https://doaj.org/api/articles/088fe703894043aeb681d0a4fa60bb59",
+   "https://openlibrary.org/search.json?limit=10&q=Estudio%20de%20la%20durabilidad%20del%20hormig%C3%B3n%20de%20%C3%A1rido%20reciclado%20en%20su%20aplicaci%C3%B3n%20como%20hormig%C3%B3n%20armado",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Estudio%20de%20la%20durabilidad%20del%20hormig%C3%B3n%20de%20%C3%A1rido%20reciclado%20en%20su%20aplicaci%C3%B3n%20como%20hormig%C3%B3n%20armado",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Estudio%20de%20la%20durabilidad%20del%20hormig%C3%B3n%20de%20%C3%A1rido%20reciclado%20en%20su%20aplicaci%C3%B3n%20como%20hormig%C3%B3n%20armado",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Estudio%20de%20la%20durabilidad%20del%20hormig%C3%B3n%20de%20%C3%A1rido%20reciclado%20en%20su%20aplicaci%C3%B3n%20como%20hormig%C3%B3n%20armado&query.author=Oliveira"
+  ],
+  "log": [
+   "doaj api:  (ref: 3bada9f8-ed81-11f1-9d18-d20722a4a44e)",
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "HOW CHLORIDES AFFECT CONCRETE USED WITH REINFORCING STEEL",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=HOW%20CHLORIDES%20AFFECT%20CONCRETE%20USED%20WITH%20REINFORCING%20STEEL",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=HOW%20CHLORIDES%20AFFECT%20CONCRETE%20USED%20WITH%20REINFORCING%20STEEL",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=HOW%20CHLORIDES%20AFFECT%20CONCRETE%20USED%20WITH%20REINFORCING%20STEEL",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=HOW%20CHLORIDES%20AFFECT%20CONCRETE%20USED%20WITH%20REINFORCING%20STEEL&query.author=Stratfull"
+  ],
+  "log": [
+   "openlibrary q-search: 1 docs, no match",
+   "krex dspace7 discover: 10 objects, no match",
+   "kuscholarworks dspace7 discover: 10 objects, no match",
+   "crossref bibliographic+author: 2 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Influenţa coroziunii elementelor din beton asupra stabilităţii construcţiilor",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Influen%C5%A3a%20coroziunii%20elementelor%20din%20beton%20asupra%20stabilit%C4%83%C5%A3ii%20construc%C5%A3iilor",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Influen%C5%A3a%20coroziunii%20elementelor%20din%20beton%20asupra%20stabilit%C4%83%C5%A3ii%20construc%C5%A3iilor",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Influen%C5%A3a%20coroziunii%20elementelor%20din%20beton%20asupra%20stabilit%C4%83%C5%A3ii%20construc%C5%A3iilor",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Influen%C5%A3a%20coroziunii%20elementelor%20din%20beton%20asupra%20stabilit%C4%83%C5%A3ii%20construc%C5%A3iilor&query.author=Gheorghe"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "LONGTIME STUDY OF CONCRETE DURABILITY IN SULFATE SOILS",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=LONGTIME%20STUDY%20OF%20CONCRETE%20DURABILITY%20IN%20SULFATE%20SOILS",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=LONGTIME%20STUDY%20OF%20CONCRETE%20DURABILITY%20IN%20SULFATE%20SOILS",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=LONGTIME%20STUDY%20OF%20CONCRETE%20DURABILITY%20IN%20SULFATE%20SOILS",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=LONGTIME%20STUDY%20OF%20CONCRETE%20DURABILITY%20IN%20SULFATE%20SOILS&query.author=Stark"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Ocena zagrożenia korozją zbrojenia konstrukcji żelbetowych. Cz. 1 - badania właściwości ochronnych betonu",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Ocena%20zagro%C5%BCenia%20korozj%C4%85%20zbrojenia%20konstrukcji%20%C5%BCelbetowych.%20Cz.%201%20-%20badania%20w%C5%82a%C5%9Bciwo%C5%9Bci%20ochronnych%20betonu",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Ocena%20zagro%C5%BCenia%20korozj%C4%85%20zbrojenia%20konstrukcji%20%C5%BCelbetowych.%20Cz.%201%20-%20badania%20w%C5%82a%C5%9Bciwo%C5%9Bci%20ochronnych%20betonu",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Ocena%20zagro%C5%BCenia%20korozj%C4%85%20zbrojenia%20konstrukcji%20%C5%BCelbetowych.%20Cz.%201%20-%20badania%20w%C5%82a%C5%9Bciwo%C5%9Bci%20ochronnych%20betonu",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Ocena%20zagro%C5%BCenia%20korozj%C4%85%20zbrojenia%20konstrukcji%20%C5%BCelbetowych.%20Cz.%201%20-%20badania%20w%C5%82a%C5%9Bciwo%C5%9Bci%20ochronnych%20betonu&query.author=Zybura"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 1 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "PENETRATION OF CHLORIDE INTO CONCRETE",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=PENETRATION%20OF%20CHLORIDE%20INTO%20CONCRETE",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=PENETRATION%20OF%20CHLORIDE%20INTO%20CONCRETE",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=PENETRATION%20OF%20CHLORIDE%20INTO%20CONCRETE",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=PENETRATION%20OF%20CHLORIDE%20INTO%20CONCRETE&query.author=Ost"
+  ],
+  "log": [
+   "openlibrary q-search: 3 docs, no match",
+   "krex dspace7 discover: 10 objects, no match",
+   "kuscholarworks dspace7 discover: 10 objects, no match",
+   "crossref bibliographic+author: 2 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "《普通混凝土长期性能和耐久性能试验方法标准》GB/T50082-2009简介",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E3%80%8A%E6%99%AE%E9%80%9A%E6%B7%B7%E5%87%9D%E5%9C%9F%E9%95%BF%E6%9C%9F%E6%80%A7%E8%83%BD%E5%92%8C%E8%80%90%E4%B9%85%E6%80%A7%E8%83%BD%E8%AF%95%E9%AA%8C%E6%96%B9%E6%B3%95%E6%A0%87%E5%87%86%E3%80%8BGB/T50082-2009%E7%AE%80%E4%BB%8B"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "混凝土耐久性在线监测（II）：含水量变化",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%80%90%E4%B9%85%E6%80%A7%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%B5%8B%EF%BC%88II%EF%BC%89%EF%BC%9A%E5%90%AB%E6%B0%B4%E9%87%8F%E5%8F%98%E5%8C%96"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "ENVIRONMENTAL IMPACT ASSESSMENT OF CEMENT-CONCRETE SYSTEM",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=ENVIRONMENTAL%20IMPACT%20ASSESSMENT%20OF%20CEMENT-CONCRETE%20SYSTEM",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=ENVIRONMENTAL%20IMPACT%20ASSESSMENT%20OF%20CEMENT-CONCRETE%20SYSTEM",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=ENVIRONMENTAL%20IMPACT%20ASSESSMENT%20OF%20CEMENT-CONCRETE%20SYSTEM",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=ENVIRONMENTAL%20IMPACT%20ASSESSMENT%20OF%20CEMENT-CONCRETE%20SYSTEM&query.author=%E5%88%98%E9%A1%BA%E5%A6%AE"
+  ],
+  "log": [
+   "openlibrary q-search: 5 docs, no match",
+   "krex dspace7 discover: 10 objects, no match",
+   "kuscholarworks dspace7 discover: 10 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Bergkrossmaterial som ballast i Betong",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Bergkrossmaterial%20som%20ballast%20i%20Betong",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Bergkrossmaterial%20som%20ballast%20i%20Betong",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Bergkrossmaterial%20som%20ballast%20i%20Betong",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Bergkrossmaterial%20som%20ballast%20i%20Betong&query.author=Lagerblad"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 0 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "CONTRIBUTION TO THE STUDY OF FRESH CONCRETE RHEOLOGY",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=CONTRIBUTION%20TO%20THE%20STUDY%20OF%20FRESH%20CONCRETE%20RHEOLOGY",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=CONTRIBUTION%20TO%20THE%20STUDY%20OF%20FRESH%20CONCRETE%20RHEOLOGY",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=CONTRIBUTION%20TO%20THE%20STUDY%20OF%20FRESH%20CONCRETE%20RHEOLOGY",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=CONTRIBUTION%20TO%20THE%20STUDY%20OF%20FRESH%20CONCRETE%20RHEOLOGY&query.author=Legrand"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 10 objects, no match",
+   "kuscholarworks dspace7 discover: 10 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Influence of Al 2 O 3 nanoparticles on the compressive strength and workability of blended concrete",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Influence%20of%20Al%202%20O%203%20nanoparticles%20on%20the%20compressive%20strength%20and%20workability%20of%20blended%20concrete",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Influence%20of%20Al%202%20O%203%20nanoparticles%20on%20the%20compressive%20strength%20and%20workability%20of%20blended%20concrete",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Influence%20of%20Al%202%20O%203%20nanoparticles%20on%20the%20compressive%20strength%20and%20workability%20of%20blended%20concrete",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Influence%20of%20Al%202%20O%203%20nanoparticles%20on%20the%20compressive%20strength%20and%20workability%20of%20blended%20concrete&query.author=Nazari"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 1 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Tradycyjne i współczesne domieszki do betonu zmniejszające ilość wody zarobowej",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Tradycyjne%20i%20wsp%C3%B3%C5%82czesne%20domieszki%20do%20betonu%20zmniejszaj%C4%85ce%20ilo%C5%9B%C4%87%20wody%20zarobowej",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Tradycyjne%20i%20wsp%C3%B3%C5%82czesne%20domieszki%20do%20betonu%20zmniejszaj%C4%85ce%20ilo%C5%9B%C4%87%20wody%20zarobowej",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Tradycyjne%20i%20wsp%C3%B3%C5%82czesne%20domieszki%20do%20betonu%20zmniejszaj%C4%85ce%20ilo%C5%9B%C4%87%20wody%20zarobowej",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Tradycyjne%20i%20wsp%C3%B3%C5%82czesne%20domieszki%20do%20betonu%20zmniejszaj%C4%85ce%20ilo%C5%9B%C4%87%20wody%20zarobowej&query.author=Kucharska"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "THERMAL TREATMENT OF CONCRETE",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=THERMAL%20TREATMENT%20OF%20CONCRETE",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=THERMAL%20TREATMENT%20OF%20CONCRETE",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=THERMAL%20TREATMENT%20OF%20CONCRETE",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=THERMAL%20TREATMENT%20OF%20CONCRETE&query.author=Calleja"
+  ],
+  "log": [
+   "openlibrary q-search: 10 docs, no match",
+   "krex dspace7 discover: 10 objects, no match",
+   "kuscholarworks dspace7 discover: 10 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "ANALISIS PENGGUNAAN PASIR PANTAI SAMPUR SEBAGAI AGREGAT HALUS TERHADAP KUAT TEKAN BETON",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=ANALISIS%20PENGGUNAAN%20PASIR%20PANTAI%20SAMPUR%20SEBAGAI%20AGREGAT%20HALUS%20TERHADAP%20KUAT%20TEKAN%20BETON",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=ANALISIS%20PENGGUNAAN%20PASIR%20PANTAI%20SAMPUR%20SEBAGAI%20AGREGAT%20HALUS%20TERHADAP%20KUAT%20TEKAN%20BETON",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=ANALISIS%20PENGGUNAAN%20PASIR%20PANTAI%20SAMPUR%20SEBAGAI%20AGREGAT%20HALUS%20TERHADAP%20KUAT%20TEKAN%20BETON",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=ANALISIS%20PENGGUNAAN%20PASIR%20PANTAI%20SAMPUR%20SEBAGAI%20AGREGAT%20HALUS%20TERHADAP%20KUAT%20TEKAN%20BETON&query.author=Dumyati"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 1 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "The Long Term Creep of the Wylfa P.V. Concrete for Loading Ages up to 12 1/2 Years",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=The%20Long%20Term%20Creep%20of%20the%20Wylfa%20P.V.%20Concrete%20for%20Loading%20Ages%20up%20to%2012%201/2%20Years",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=The%20Long%20Term%20Creep%20of%20the%20Wylfa%20P.V.%20Concrete%20for%20Loading%20Ages%20up%20to%2012%201/2%20Years",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=The%20Long%20Term%20Creep%20of%20the%20Wylfa%20P.V.%20Concrete%20for%20Loading%20Ages%20up%20to%2012%201/2%20Years",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=The%20Long%20Term%20Creep%20of%20the%20Wylfa%20P.V.%20Concrete%20for%20Loading%20Ages%20up%20to%2012%201/2%20Years&query.author=Browne"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "用ANSYS Solid 65单元分析混凝土组合构件复杂应力",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=%E7%94%A8ANSYS%20Solid%2065%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=%E7%94%A8ANSYS%20Solid%2065%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=%E7%94%A8ANSYS%20Solid%2065%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=%E7%94%A8ANSYS%20Solid%2065%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B&query.author=Lu"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Deneysel Sonuçların Analizinde Yapay Sinir Ağları Kullanımı Ve Beton Dayanım Testi İçin Bir Uygulama",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Deneysel%20Sonu%C3%A7lar%C4%B1n%20Analizinde%20Yapay%20Sinir%20A%C4%9Flar%C4%B1%20Kullan%C4%B1m%C4%B1%20Ve%20Beton%20Dayan%C4%B1m%20Testi%20%C4%B0%C3%A7in%20Bir%20Uygulama",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Deneysel%20Sonu%C3%A7lar%C4%B1n%20Analizinde%20Yapay%20Sinir%20A%C4%9Flar%C4%B1%20Kullan%C4%B1m%C4%B1%20Ve%20Beton%20Dayan%C4%B1m%20Testi%20%C4%B0%C3%A7in%20Bir%20Uygulama",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Deneysel%20Sonu%C3%A7lar%C4%B1n%20Analizinde%20Yapay%20Sinir%20A%C4%9Flar%C4%B1%20Kullan%C4%B1m%C4%B1%20Ve%20Beton%20Dayan%C4%B1m%20Testi%20%C4%B0%C3%A7in%20Bir%20Uygulama",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Deneysel%20Sonu%C3%A7lar%C4%B1n%20Analizinde%20Yapay%20Sinir%20A%C4%9Flar%C4%B1%20Kullan%C4%B1m%C4%B1%20Ve%20Beton%20Dayan%C4%B1m%20Testi%20%C4%B0%C3%A7in%20Bir%20Uygulama&query.author=Hasg%C3%BCl"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 2 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Der heutige Stand der Festigkeitsprüfung von Zement nach Normen und deren Wert für die Praxis der Beton- und Eisenbeton-Bauweise",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Der%20heutige%20Stand%20der%20Festigkeitspr%C3%BCfung%20von%20Zement%20nach%20Normen%20und%20deren%20Wert%20f%C3%BCr%20die%20Praxis%20der%20Beton-%20und%20Eisenbeton-Bauweise",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Der%20heutige%20Stand%20der%20Festigkeitspr%C3%BCfung%20von%20Zement%20nach%20Normen%20und%20deren%20Wert%20f%C3%BCr%20die%20Praxis%20der%20Beton-%20und%20Eisenbeton-Bauweise",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Der%20heutige%20Stand%20der%20Festigkeitspr%C3%BCfung%20von%20Zement%20nach%20Normen%20und%20deren%20Wert%20f%C3%BCr%20die%20Praxis%20der%20Beton-%20und%20Eisenbeton-Bauweise",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Der%20heutige%20Stand%20der%20Festigkeitspr%C3%BCfung%20von%20Zement%20nach%20Normen%20und%20deren%20Wert%20f%C3%BCr%20die%20Praxis%20der%20Beton-%20und%20Eisenbeton-Bauweise&query.author=Ro%C5%A1"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Ocena wytrzymałości betonu na ściskanie w konstrukcjach na podstawie badania odwiertów rdzeniowych w świetle nowej normy europejskiej EN 13791:2007",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Ocena%20wytrzyma%C5%82o%C5%9Bci%20betonu%20na%20%C5%9Bciskanie%20w%20konstrukcjach%20na%20podstawie%20badania%20odwiert%C3%B3w%20rdzeniowych%20w%20%C5%9Bwietle%20nowej%20normy%20europejskiej%20EN%2013791%3A2007",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Ocena%20wytrzyma%C5%82o%C5%9Bci%20betonu%20na%20%C5%9Bciskanie%20w%20konstrukcjach%20na%20podstawie%20badania%20odwiert%C3%B3w%20rdzeniowych%20w%20%C5%9Bwietle%20nowej%20normy%20europejskiej%20EN%2013791%3A2007",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Ocena%20wytrzyma%C5%82o%C5%9Bci%20betonu%20na%20%C5%9Bciskanie%20w%20konstrukcjach%20na%20podstawie%20badania%20odwiert%C3%B3w%20rdzeniowych%20w%20%C5%9Bwietle%20nowej%20normy%20europejskiej%20EN%2013791%3A2007",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Ocena%20wytrzyma%C5%82o%C5%9Bci%20betonu%20na%20%C5%9Bciskanie%20w%20konstrukcjach%20na%20podstawie%20badania%20odwiert%C3%B3w%20rdzeniowych%20w%20%C5%9Bwietle%20nowej%20normy%20europejskiej%20EN%2013791%3A2007&query.author=Moczko"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 1 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "LIME-CLAY MINERAL REACTION PRODUCTS",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=LIME-CLAY%20MINERAL%20REACTION%20PRODUCTS",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=LIME-CLAY%20MINERAL%20REACTION%20PRODUCTS",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=LIME-CLAY%20MINERAL%20REACTION%20PRODUCTS",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=LIME-CLAY%20MINERAL%20REACTION%20PRODUCTS&query.author=Glenn"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 10 objects, no match",
+   "kuscholarworks dspace7 discover: 10 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "X-ray diffraction studies on the transformation of kaolinite into metakaolin: I. Variability of interlayer spacings",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=X-ray%20diffraction%20studies%20on%20the%20transformation%20of%20kaolinite%20into%20metakaolin%3A%20I.%20Variability%20of%20interlayer%20spacings",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=X-ray%20diffraction%20studies%20on%20the%20transformation%20of%20kaolinite%20into%20metakaolin%3A%20I.%20Variability%20of%20interlayer%20spacings",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=X-ray%20diffraction%20studies%20on%20the%20transformation%20of%20kaolinite%20into%20metakaolin%3A%20I.%20Variability%20of%20interlayer%20spacings",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=X-ray%20diffraction%20studies%20on%20the%20transformation%20of%20kaolinite%20into%20metakaolin%3A%20I.%20Variability%20of%20interlayer%20spacings&query.author=Mitra"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Odpady ceramiki sanitarnej jako kruszywo do betonu",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Odpady%20ceramiki%20sanitarnej%20jako%20kruszywo%20do%20betonu",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Odpady%20ceramiki%20sanitarnej%20jako%20kruszywo%20do%20betonu",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Odpady%20ceramiki%20sanitarnej%20jako%20kruszywo%20do%20betonu",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Odpady%20ceramiki%20sanitarnej%20jako%20kruszywo%20do%20betonu&query.author=Halicka"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "KUAT TEKAN BETON GEOPOLYMER BERBAHAN DASAR ABU TERBANG (FLY ASH)",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=KUAT%20TEKAN%20BETON%20GEOPOLYMER%20BERBAHAN%20DASAR%20ABU%20TERBANG%20%28FLY%20ASH%29",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=KUAT%20TEKAN%20BETON%20GEOPOLYMER%20BERBAHAN%20DASAR%20ABU%20TERBANG%20%28FLY%20ASH%29",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=KUAT%20TEKAN%20BETON%20GEOPOLYMER%20BERBAHAN%20DASAR%20ABU%20TERBANG%20%28FLY%20ASH%29",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=KUAT%20TEKAN%20BETON%20GEOPOLYMER%20BERBAHAN%20DASAR%20ABU%20TERBANG%20%28FLY%20ASH%29&query.author=Manuahe"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 0 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "STRENGTH EFFECT OF F MINERAL ADMIXTURE ON CEMENT CONCRETE",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=STRENGTH%20EFFECT%20OF%20F%20MINERAL%20ADMIXTURE%20ON%20CEMENT%20CONCRETE",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=STRENGTH%20EFFECT%20OF%20F%20MINERAL%20ADMIXTURE%20ON%20CEMENT%20CONCRETE",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=STRENGTH%20EFFECT%20OF%20F%20MINERAL%20ADMIXTURE%20ON%20CEMENT%20CONCRETE",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=STRENGTH%20EFFECT%20OF%20F%20MINERAL%20ADMIXTURE%20ON%20CEMENT%20CONCRETE&query.author=%E5%86%AF%E4%B9%83%E8%B0%A6"
+  ],
+  "log": [
+   "openlibrary q-search: 3 docs, no match",
+   "krex dspace7 discover: 10 objects, no match",
+   "kuscholarworks dspace7 discover: 10 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "EXPERIMENTAL INSTALLATION OF A CONCRETE BRIDGE-DECK OVERLAY CONTAINING SILICA FUME",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=EXPERIMENTAL%20INSTALLATION%20OF%20A%20CONCRETE%20BRIDGE-DECK%20OVERLAY%20CONTAINING%20SILICA%20FUME",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=EXPERIMENTAL%20INSTALLATION%20OF%20A%20CONCRETE%20BRIDGE-DECK%20OVERLAY%20CONTAINING%20SILICA%20FUME",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=EXPERIMENTAL%20INSTALLATION%20OF%20A%20CONCRETE%20BRIDGE-DECK%20OVERLAY%20CONTAINING%20SILICA%20FUME",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=EXPERIMENTAL%20INSTALLATION%20OF%20A%20CONCRETE%20BRIDGE-DECK%20OVERLAY%20CONTAINING%20SILICA%20FUME&query.author=Ozyildrim"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 2 objects, no match",
+   "kuscholarworks dspace7 discover: 3 objects, no match",
+   "crossref bibliographic+author: 0 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "MICROSILICA IN CONCRETE",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=MICROSILICA%20IN%20CONCRETE",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=MICROSILICA%20IN%20CONCRETE",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=MICROSILICA%20IN%20CONCRETE",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=MICROSILICA%20IN%20CONCRETE&query.author=Hjort"
+  ],
+  "log": [
+   "openlibrary q-search: 3 docs, no match",
+   "krex dspace7 discover: 2 objects, no match",
+   "kuscholarworks dspace7 discover: 3 objects, no match",
+   "crossref bibliographic+author: 1 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "ROCKBOND: A NEW MICROSILICA CONCRETE BRIDGE DECK OVERLAY MATERIAL",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=ROCKBOND%3A%20A%20NEW%20MICROSILICA%20CONCRETE%20BRIDGE%20DECK%20OVERLAY%20MATERIAL",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=ROCKBOND%3A%20A%20NEW%20MICROSILICA%20CONCRETE%20BRIDGE%20DECK%20OVERLAY%20MATERIAL",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=ROCKBOND%3A%20A%20NEW%20MICROSILICA%20CONCRETE%20BRIDGE%20DECK%20OVERLAY%20MATERIAL",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=ROCKBOND%3A%20A%20NEW%20MICROSILICA%20CONCRETE%20BRIDGE%20DECK%20OVERLAY%20MATERIAL&query.author=Christense"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 1 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "SILICA FUME, LATEX-MODIFIED PORTLAND CEMENT MORTARS AND CONCRETES",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=SILICA%20FUME%2C%20LATEX-MODIFIED%20PORTLAND%20CEMENT%20MORTARS%20AND%20CONCRETES",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=SILICA%20FUME%2C%20LATEX-MODIFIED%20PORTLAND%20CEMENT%20MORTARS%20AND%20CONCRETES",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=SILICA%20FUME%2C%20LATEX-MODIFIED%20PORTLAND%20CEMENT%20MORTARS%20AND%20CONCRETES",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=SILICA%20FUME%2C%20LATEX-MODIFIED%20PORTLAND%20CEMENT%20MORTARS%20AND%20CONCRETES&query.author=Walters"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 1 objects, no match",
+   "kuscholarworks dspace7 discover: 1 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Using microsilica to increase concrete's resistance to aggressive chemicals",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Using%20microsilica%20to%20increase%20concrete%27s%20resistance%20to%20aggressive%20chemicals",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Using%20microsilica%20to%20increase%20concrete%27s%20resistance%20to%20aggressive%20chemicals",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Using%20microsilica%20to%20increase%20concrete%27s%20resistance%20to%20aggressive%20chemicals",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Using%20microsilica%20to%20increase%20concrete%27s%20resistance%20to%20aggressive%20chemicals&query.author=Durning"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Optimierter Einsatz von feinzerkleinertem Recyclingbeton in Schlackenzement / Optimizing the use of recycled concrete fines in slag-cement",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Optimierter%20Einsatz%20von%20feinzerkleinertem%20Recyclingbeton%20in%20Schlackenzement%20/%20Optimizing%20the%20use%20of%20recycled%20concrete%20fines%20in%20slag-cement",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Optimierter%20Einsatz%20von%20feinzerkleinertem%20Recyclingbeton%20in%20Schlackenzement%20/%20Optimizing%20the%20use%20of%20recycled%20concrete%20fines%20in%20slag-cement",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Optimierter%20Einsatz%20von%20feinzerkleinertem%20Recyclingbeton%20in%20Schlackenzement%20/%20Optimizing%20the%20use%20of%20recycled%20concrete%20fines%20in%20slag-cement",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Optimierter%20Einsatz%20von%20feinzerkleinertem%20Recyclingbeton%20in%20Schlackenzement%20/%20Optimizing%20the%20use%20of%20recycled%20concrete%20fines%20in%20slag-cement&query.author=Janssen"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "THE GLASS CONTENT OF SLAG AND HYDRAULIC ACTIVITY",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=THE%20GLASS%20CONTENT%20OF%20SLAG%20AND%20HYDRAULIC%20ACTIVITY",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=THE%20GLASS%20CONTENT%20OF%20SLAG%20AND%20HYDRAULIC%20ACTIVITY",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=THE%20GLASS%20CONTENT%20OF%20SLAG%20AND%20HYDRAULIC%20ACTIVITY",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=THE%20GLASS%20CONTENT%20OF%20SLAG%20AND%20HYDRAULIC%20ACTIVITY&query.author=Daugherty"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 10 objects, no match",
+   "kuscholarworks dspace7 discover: 10 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "THE NEW CONCRETE STANDARDS - GETTING STARTED - AN INTRODUCTORY GUIDE TO THE NEW STANDARDS FOR CONCRETE BS EN 206-1 AND BS 8500",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=THE%20NEW%20CONCRETE%20STANDARDS%20-%20GETTING%20STARTED%20-%20AN%20INTRODUCTORY%20GUIDE%20TO%20THE%20NEW%20STANDARDS%20FOR%20CONCRETE%20BS%20EN%20206-1%20AND%20BS%208500",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=THE%20NEW%20CONCRETE%20STANDARDS%20-%20GETTING%20STARTED%20-%20AN%20INTRODUCTORY%20GUIDE%20TO%20THE%20NEW%20STANDARDS%20FOR%20CONCRETE%20BS%20EN%20206-1%20AND%20BS%208500",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=THE%20NEW%20CONCRETE%20STANDARDS%20-%20GETTING%20STARTED%20-%20AN%20INTRODUCTORY%20GUIDE%20TO%20THE%20NEW%20STANDARDS%20FOR%20CONCRETE%20BS%20EN%20206-1%20AND%20BS%208500",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=THE%20NEW%20CONCRETE%20STANDARDS%20-%20GETTING%20STARTED%20-%20AN%20INTRODUCTORY%20GUIDE%20TO%20THE%20NEW%20STANDARDS%20FOR%20CONCRETE%20BS%20EN%20206-1%20AND%20BS%208500&query.author=HARRISON"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 1 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "D-Cracking Field Performance of Kansas Portland Cement Concrete Pavements Containing Limestone",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=D-Cracking%20Field%20Performance%20of%20Kansas%20Portland%20Cement%20Concrete%20Pavements%20Containing%20Limestone",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=D-Cracking%20Field%20Performance%20of%20Kansas%20Portland%20Cement%20Concrete%20Pavements%20Containing%20Limestone",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=D-Cracking%20Field%20Performance%20of%20Kansas%20Portland%20Cement%20Concrete%20Pavements%20Containing%20Limestone",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=D-Cracking%20Field%20Performance%20of%20Kansas%20Portland%20Cement%20Concrete%20Pavements%20Containing%20Limestone&query.author=McLeod"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 10 objects, no match",
+   "kuscholarworks dspace7 discover: 10 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Duracem Evaluation for Kansas Paving Applications",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Duracem%20Evaluation%20for%20Kansas%20Paving%20Applications",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Duracem%20Evaluation%20for%20Kansas%20Paving%20Applications",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Duracem%20Evaluation%20for%20Kansas%20Paving%20Applications",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Duracem%20Evaluation%20for%20Kansas%20Paving%20Applications"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 0 objects, no match",
+   "kuscholarworks dspace7 discover: 0 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ },
+ {
+  "title": "Type IL cement effects on prestressing strand bond (K-TRAN KSU-25-1, active)",
+  "result": null,
+  "urlsTried": [
+   "https://openlibrary.org/search.json?limit=10&q=Type%20IL%20cement%20effects%20on%20prestressing%20strand%20bond",
+   "https://krex.k-state.edu/server/api/discover/search/objects?size=10&query=Type%20IL%20cement%20effects%20on%20prestressing%20strand%20bond",
+   "https://kuscholarworks.ku.edu/server/api/discover/search/objects?size=10&query=Type%20IL%20cement%20effects%20on%20prestressing%20strand%20bond",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title,type&query.bibliographic=Type%20IL%20cement%20effects%20on%20prestressing%20strand%20bond"
+  ],
+  "log": [
+   "openlibrary q-search: 0 docs, no match",
+   "krex dspace7 discover: 7 objects, no match",
+   "kuscholarworks dspace7 discover: 6 objects, no match",
+   "crossref bibliographic+author: 5 items, no match"
+  ],
+  "agg": [],
+  "related": []
+ }
+]

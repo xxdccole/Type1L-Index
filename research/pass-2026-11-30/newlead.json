@@ -1,0 +1,755 @@
+[
+ {
+  "idx": 7,
+  "title": "Lime-pozzolan-cement grouts and their structural effects on composite masonry walls",
+  "result": null,
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://lirias.kuleuven.be/handle/123456789/313779 -> 200 match=0.00",
+   "wayback cdx lirias.kuleuven.be/handle/123456789/313779 (exact): 0 captures",
+   "openalex title search: 8 results, 1 title matches",
+   "dnb sru: 0 records, no match",
+   "bnf sru: 0 records, no match",
+   "internet archive search: 0 docs, no match",
+   "datacite query: 0, no match",
+   "europe pmc: no match"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Lime-pozzolan-cement%20grouts%20and%20their%20structural%20effects%20on%20composite%20masonry%20walls",
+   "https://lirias.kuleuven.be/handle/123456789/313779",
+   "https://web.archive.org/cdx/search/cdx?url=lirias.kuleuven.be%2Fhandle%2F123456789%2F313779&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://api.openalex.org/works?per-page=8&mailto=research@example.org&search=Lime%20pozzolan%20cement%20grouts%20and%20their%20structural%20effects%20on%20composite%20masonry%20walls",
+   "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&maximumRecords=10&query=tit%3DLime%20and%20tit%3Dpozzolan%20and%20tit%3Dcement%20and%20tit%3Dgrouts%20and%20tit%3Dtheir%20and%20tit%3Dstructural",
+   "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=10&query=bib.title%20all%20%22Lime%20pozzolan%20cement%20grouts%20their%20structural%22",
+   "https://archive.org/advancedsearch.php?q=title%3A%28Lime%20pozzolan%20cement%20grouts%20their%20structural%29&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=year&fl[]=publisher&fl[]=mediatype&rows=10&output=json",
+   "https://api.datacite.org/dois?page[size]=5&query=titles.title%3A%22Lime-pozzolan-cement%20grouts%20and%20their%20structural%20effects%20on%20composite%20masonry%20walls%22",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&query=TITLE%3A%22Lime-pozzolan-cement%20grouts%20and%20their%20structural%20effects%20on%20composite%20masonry%20walls%22"
+  ]
+ },
+ {
+  "idx": 23,
+  "title": "Sustainable Construction: Use of recycled concrete aggregate",
+  "result": {
+   "route": "direct",
+   "url": "https://www.gbv.de/dms/bs/toc/252183770.pdf",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "pdf": true,
+    "pdfText": "Sustainable Construction:\nUse of Recycled\nConcrete Aggregate\nProceedings of the International Symposium organised by the\nConcrete Technology Unit, University of Dundee and held at\nthe Department of Trade and Industry Conference Centre,\nLondon, UK on 11 - 12 November 1998\n\nEdited by\n\nRavindra K. Dhir\nDirector, Concrete Technology Unit\nUniversity of Dundee\n\nNeil A. Henderson\nCPD/Consultancy Manager, Concrete Technology Unit\nUniversity of Dundee\n\nMukesh C. Limbachiya\nResearch/Teaching Fellow, Concrete Technology Unit\nUniversity of Dundee\n\n\"I1 ThomasTelford\n\n\fCONTENTS\nPreface\nContents\n\niii\nv\n\nOPENING KEYNOTE PAPER\nConcrete: Durable, But Also Sustainable?\nProfessor Ch. F. Hendriks, and Dr H. S. Pietersen\n\nPART ONE: PRODUCTION PROCESSING AND PROPERTIES\nProperties of Concretes with Recycled Aggregates:\nInfluence of Properties of the Aggregates and Their Interpretation\nBarra, M. and Vazquez, E.\n\n19\n\nRecycled Concrete Aggregates: An Alternative Concept\nJohnston, A. G, Dawson, A. R., and Brown, G. J.\n\n31\n\nalljig® - Technology for Separation of Building Rubble\nJungmann, A. and Quindt, J.\n\n45\n\nApplication of Recycled Aggregate Concrete for Structural Concrete. Part 1Experimental Study on the Quality of Recycled Aggregate and\nRecycled Aggregate Concrete\nKikuchi, M., Dosho, Y., Narikawa, M. and Miura, T.\n\n55\n\nOptimising the Use of RCA\nKohler, G. and Kurkowski, H.\n\n69\n\nClosing the Concrete Loop- From Reuse to Recycling\nLoo, van W.\n\n83\n\nProperties of Large-Scale Processed Building Rubble with Respect\nto the Reuse as Aggregate in Concrete\nMaultzsch, M. and Mellmann, G.\n\n99\n\nCharacteristics of Processed Concrete Rubble\nMueller, A. and Winkier, A.\n\n109\n\nVariation in Particle Size Distribution from Primary Crushing of\nDemolition Waste\nOgwuda, O. I., Fordyce, D. and Underwood, J.\n\n121\n\n\fBonding Surface Between Recycled Aggregate and New Cement Paste\nSciotti, M., Dolara, E., Cairns, R. andDiNiro, G.\n\n135\n\nApplication of Recycled Aggregate Concrete for Structure Concrete. Part 3Production of Recycled Aggregate by Real-Scale Plant and\nQuality of Recycled Concrete Aggregate\nTeranishi, K., Dosho, Y., Narikawa, M. and Kikuchi, M.\n\n143\n\nRecycling of Fine Processed Building Rubble Materials\nWinkler, A. and Mueller, A.\n\n15 7\n\nPART TWO: GENERAL CONSTRUCTION ISSUES\nRecycled Aggregate - Application and Control Issues\nCollins, R. J.\n\n169\n\nProperties of Hardened RAC for Structural Purposes\nDiNiro, G, Cairns, R., and Dolara, E.\n\n177\n\nProperties and Frost Durability of Recycled Aggregate From Oslo, Norway\nJacobsen, S., Rommetvedt, O-E., and Gjengsto, K. T.\n\n189\n\nReactivity in Mortar Phase in Recycled Concrete Aggregate\nKarlsson, M.\n\n197\n\nPART THREE: CONCRETE CONSTRUCTION ISSUES\nRecycling of Demolition Waste to Produce Durable Concrete\n- Experimentation in Order to Diffuse Use\nD'Amico, C. and Gargano, C.\n\n205\n\nShrinkage and Creep of Concrete with Recycled Materials as Coarse Aggregates\nDe Pauw, P., Thomas, P., Vyncke, J. andDesmyter, J.\n\n213\n\nRCA Concrete: A Study of Properties in th"
+   },
+   "snippet": "sustainable construction use of recycled concrete aggregate proceedings of the international symposium organised by the concrete technology unit university of dundee and held at the department of trade and industry conference centre london uk on 11 12 november 1998 edited by ravindra k dhir director concrete technology unit university of dundee neil a henderson cpd consultancy manager concrete technology unit university of dundee mukesh c limbachiya research teaching fellow concrete technology unit university of dundee i1 thomastelford contents preface contents iii v opening keynote paper conc",
+   "evidenceFile": "ev/sustainableconstructionuseofrecycledconc-oal.bin",
+   "viaOpenAlex": "W1542959407"
+  },
+  "log": [
+   "cinii opensearch: 10 items, best None",
+   "openlibrary: no match",
+   "direct https://hdl.handle.net/11250/3614126 -> 200 match=0.00",
+   "wayback cdx hdl.handle.net/11250/3614126 (exact): 0 captures",
+   "openalex title search: 8 results, 1 title matches",
+   "openalex location http://www.gbv.de/dms/bs/toc/252183770.pdf (W1542959407) -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Sustainable%20Construction%3A%20Use%20of%20recycled%20concrete%20aggregate",
+   "https://openlibrary.org/search.json?limit=10&title=Sustainable%20Construction",
+   "https://hdl.handle.net/11250/3614126",
+   "https://web.archive.org/cdx/search/cdx?url=hdl.handle.net%2F11250%2F3614126&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://api.openalex.org/works?per-page=8&mailto=research@example.org&search=Sustainable%20Construction%20%20Use%20of%20recycled%20concrete%20aggregate",
+   "https://www.gbv.de/dms/bs/toc/252183770.pdf"
+  ]
+ },
+ {
+  "idx": 24,
+  "title": "Ancient and new lime mortars: the correlation between their composition, structure and properties",
+  "result": {
+   "route": "wayback",
+   "url": "https://web.archive.org/web/20260613022400/https://publikationen.bibliothek.kit.edu/269093",
+   "original": "https://publikationen.bibliothek.kit.edu/269093",
+   "snapshot": "20260613022400",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "citation_title": [
+     "Ancient and new lime mortars - the correlation between their composition structure and properties"
+    ],
+    "DC.title": [
+     "Ancient and new lime mortars - the correlation between their composition structure and properties"
+    ],
+    "citation_publication_date": [
+     "1993"
+    ],
+    "DC.issued": [
+     "1993"
+    ],
+    "DC.Creator": [
+     "Schaefer, Jutta",
+     "Hilsdorf, Hubert K."
+    ],
+    "citation_author": [
+     "Schaefer, Jutta",
+     "Hilsdorf, Hubert K."
+    ],
+    "html_title": [
+     "Ancient and new lime mortars - the correlation between their c..."
+    ]
+   },
+   "snippet": "ancient and new lime mortars the correlation between their c kit kit bibliothek impressum datenschutz suche im kitopen katalog repository kitopen ancient and new lime mortars the correlation between their composition structure and properties schaefer jutta hilsdorf hubert k export exportieren als bibtex utf 8 bibtex ascii endnote refer enw ris csl json isi statistiken seitenaufrufe 98 seit 25 04 2018 auf zugehorige institution en am kit institut fur massivbau und baustofftechnologie imb publikationstyp buchaufsatz publikationsjahr 1993 sprache englisch identifikator kitopen id 269093 erscheinu",
+   "evidenceFile": "ev/ancientandnewlimemortarsthecorrelationbe-cdx.bin",
+   "cdx": true
+  },
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://publikationen.bibliothek.kit.edu/269093 -> 000 match=0.00",
+   "wayback cdx publikationen.bibliothek.kit.edu/269093 (exact): 5 captures",
+   "wayback raw https://web.archive.org/web/20260613022400id_/https://publikationen.bibliothek.kit.edu/269093 -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Ancient%20and%20new%20lime%20mortars%3A%20the%20correlation%20between%20their%20composition%2C%20structure%20and%20properties",
+   "https://publikationen.bibliothek.kit.edu/269093",
+   "https://web.archive.org/cdx/search/cdx?url=publikationen.bibliothek.kit.edu%2F269093&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/web/20260613022400id_/https://publikationen.bibliothek.kit.edu/269093"
+  ]
+ },
+ {
+  "idx": 27,
+  "title": "THE USE OF HIGH REACTIVITY METAKAOLIN IN HIGH PERFORMANCE CONCRETE",
+  "result": {
+   "route": "wayback",
+   "url": "https://web.archive.org/web/20220925045209/https://cedb.asce.org/CEDBsearch/record.jsp?dockey=0116197",
+   "original": "https://cedb.asce.org/CEDBsearch/record.jsp?dockey=0116197",
+   "snapshot": "20220925045209",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "description": [
+     "The Use of High Reactivity Metakaolin in High Performance Concrete."
+    ],
+    "citation_language": [
+     "eng"
+    ],
+    "citation_publisher": [
+     "ASCE"
+    ],
+    "citation_title": [
+     "The Use of High Reactivity Metakaolin in High Performance Concrete"
+    ],
+    "citation_conference_title": [
+     "High Strength Concrete"
+    ],
+    "citation_author": [
+     "Thomas, M. D. A.",
+     "Gruber, K. A.",
+     "Hooton, R. D.",
+     ","
+    ],
+    "citation_publication_date": [
+     "1999"
+    ],
+    "citation_firstpage": [
+     "517"
+    ],
+    "citation_lastpage": [
+     "530"
+    ],
+    "citation_keyword": [
+     "High-performance concrete, High-strength concrete, Alkalinity and acidity, Chemicals, Laboratory tests, Material tests,"
+    ],
+    "html_title": [
+     "The Use of High Reactivity Metakaolin in High Performance Concrete"
+    ]
+   },
+   "snippet": "high reactivity metakaolin in high performance concrete civil engineering database american society of civil engineers asce library the use of high reactivity metakaolin in high performance concrete by m d a thomas k a gruber r d hooton permissions for reuse see all papers chapter s order from asce bookstore document type proceeding paper part of high strength concrete subject headings high performance concrete high strength concrete alkalinity and acidity chemicals laboratory tests material tests services buy this book buy this article return to search copyright 1996 american society of civil",
+   "evidenceFile": "ev/theuseofhighreactivitymetakaolininhighpe-cdx.bin",
+   "cdx": true
+  },
+  "log": [
+   "cinii opensearch: 2 items, best None",
+   "direct https://cedb.asce.org/CEDBsearch/record.jsp?dockey=0116197 -> 200 match=0.00",
+   "wayback cdx cedb.asce.org/CEDBsearch/record.jsp?dockey=0116197 (exact): 3 captures",
+   "wayback raw https://web.archive.org/web/20220925045209id_/https://cedb.asce.org/CEDBsearch/record.jsp?dockey=0116197 -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=THE%20USE%20OF%20HIGH%20REACTIVITY%20METAKAOLIN%20IN%20HIGH%20PERFORMANCE%20CONCRETE",
+   "https://cedb.asce.org/CEDBsearch/record.jsp?dockey=0116197",
+   "https://web.archive.org/cdx/search/cdx?url=cedb.asce.org%2FCEDBsearch%2Frecord.jsp%3Fdockey%3D0116197&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/web/20220925045209id_/https://cedb.asce.org/CEDBsearch/record.jsp?dockey=0116197"
+  ]
+ },
+ {
+  "idx": 34,
+  "title": "Fly Ash, Slag, Silica Fume, and Rice Husk Ash in Concrete: A Review",
+  "result": {
+   "route": "cinii-opensearch",
+   "url": "https://cir.nii.ac.jp/crid/1572261551585232384",
+   "match": 1.0,
+   "meta": {
+    "title": "Fly Ash, Slag, Silica Fume, and Rice-Husk Ash in Concrete : A Review",
+    "dc:creator": [
+     "MALHOTRA V. M."
+    ],
+    "prism:publicationName": "ACI Concrete International",
+    "prism:publicationDate": "1993",
+    "prism:volume": "15",
+    "prism:number": "4",
+    "prism:startingPage": "23",
+    "prism:endingPage": "28",
+    "dc:identifier": [
+     {
+      "@type": "cir:NAID",
+      "@value": "80006991065"
+     }
+    ]
+   }
+  },
+  "log": [
+   "cinii opensearch: 4 items, best 1.0"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Fly%20Ash%2C%20Slag%2C%20Silica%20Fume%2C%20and%20Rice%20Husk%20Ash%20in%20Concrete%3A%20A%20Review"
+  ]
+ },
+ {
+  "idx": 40,
+  "title": "Recycling of demolished concrete and masonry : report of",
+  "result": {
+   "route": "cinii-opensearch",
+   "url": "https://cir.nii.ac.jp/crid/1971149384778339739",
+   "match": 1.0,
+   "meta": {
+    "title": "Recycling of demolished concrete and masonry : report of",
+    "dc:creator": [
+     "International Union of Testing and Research Laboratories for Materials and Structures. Technical Committee 37 DRC",
+     "Hansen, Torben C."
+    ],
+    "dc:publisher": "E & FN SPON",
+    "prism:publicationDate": "1992",
+    "dc:identifier": [
+     {
+      "@type": "cir:NCID",
+      "@value": "BA18185908"
+     },
+     {
+      "@type": "cir:ISBN",
+      "@value": "0419158200"
+     },
+     {
+      "@type": "cir:ISBN",
+      "@value": "0442312814"
+     },
+     {
+      "@type": "cir:URI",
+      "@value": "https://ci.nii.ac.jp/ncid/BA18185908#entity"
+     }
+    ],
+    "description": "RILEM report, 6"
+   }
+  },
+  "log": [
+   "cinii opensearch: 5 items, best 1.0"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Recycling%20of%20demolished%20concrete%20and%20masonry%20%3A%20report%20of"
+  ]
+ },
+ {
+  "idx": 43,
+  "title": "Using microsilica to increase concrete's resistance to aggressive chemicals",
+  "result": null,
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://trid.trb.org/view/351977 -> 000 match=0.00",
+   "wayback cdx trid.trb.org/view/351977 (exact): 0 captures",
+   "wayback cdx trid.trb.org/view/351977 (exact): 0 captures",
+   "wayback cdx trid.trb.org/View/351977 (exact): 0 captures",
+   "wayback cdx trid.trb.org/view.aspx?id=351977 (exact): 0 captures",
+   "openalex title search: 8 results, 0 title matches",
+   "dnb sru: 0 records, no match",
+   "bnf sru: 0 records, no match",
+   "internet archive search: 0 docs, no match",
+   "datacite query: 0, no match",
+   "europe pmc: no match"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Using%20microsilica%20to%20increase%20concrete%27s%20resistance%20to%20aggressive%20chemicals",
+   "https://trid.trb.org/view/351977",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview%2F351977&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview%2F351977&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2FView%2F351977&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview.aspx%3Fid%3D351977&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://api.openalex.org/works?per-page=8&mailto=research@example.org&search=Using%20microsilica%20to%20increase%20concrete%20s%20resistance%20to%20aggressive%20chemicals",
+   "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&recordSchema=oai_dc&maximumRecords=10&query=tit%3DUsing%20and%20tit%3Dmicrosilica%20and%20tit%3Dincrease%20and%20tit%3Dconcrete%20and%20tit%3Dresistance%20and%20tit%3Daggressive",
+   "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=10&query=bib.title%20all%20%22Using%20microsilica%20increase%20concrete%20resistance%20aggressive%22",
+   "https://archive.org/advancedsearch.php?q=title%3A%28Using%20microsilica%20increase%20concrete%20resistance%20aggressive%29&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=year&fl[]=publisher&fl[]=mediatype&rows=10&output=json",
+   "https://api.datacite.org/dois?page[size]=5&query=titles.title%3A%22Using%20microsilica%20to%20increase%20concrete%27s%20resistance%20to%20aggressive%20chemicals%22",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=5&query=TITLE%3A%22Using%20microsilica%20to%20increase%20concrete%27s%20resistance%20to%20aggressive%20chemicals%22"
+  ]
+ },
+ {
+  "idx": 48,
+  "title": "DURABILITY OF CONCRETE IN ACIDIC SOILS AND WATERS",
+  "result": {
+   "route": "cinii-opensearch",
+   "url": "https://cir.nii.ac.jp/crid/1574231873949166976",
+   "match": 0.9795918367346939,
+   "meta": {
+    "title": "Durability of concreet in acidic soils and waters",
+    "dc:creator": [
+     "HARRISON W. H."
+    ],
+    "prism:publicationName": "Concrete",
+    "prism:publicationDate": "1987",
+    "prism:volume": "0",
+    "prism:startingPage": "8",
+    "prism:endingPage": "24",
+    "dc:identifier": [
+     {
+      "@type": "cir:NAID",
+      "@value": "10004100096"
+     }
+    ]
+   }
+  },
+  "log": [
+   "cinii opensearch: 5 items, best 0.98"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=DURABILITY%20OF%20CONCRETE%20IN%20ACIDIC%20SOILS%20AND%20WATERS"
+  ]
+ },
+ {
+  "idx": 50,
+  "title": "Use of Recycled Aggregate in Plain Fiber-Reinforced Shotcrete",
+  "result": {
+   "route": "direct",
+   "url": "https://www.concrete.org/publications/internationalconcreteabstractsportal/m/details/id/7283",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "description": [
+     "With an increase in our environmental consciousness, the concrete industry is coming under intense scrutiny and criticism. Many practices within the concrete in"
+    ],
+    "citation_journal_title": [
+     "Concrete International"
+    ],
+    "citation_journal_abbrev": [
+     "CI"
+    ],
+    "citation_author": [
+     "Nemkumar Banthia",
+     "Cesar Chan"
+    ],
+    "citation_title": [
+     "Use of Recycled Aggregate in Plain Fiber-Reinforced Shotcrete"
+    ],
+    "citation_publication_date": [
+     "2000/06/01"
+    ],
+    "citation_volume": [
+     "22"
+    ],
+    "citation_issue": [
+     "6"
+    ],
+    "citation_firstpage": [
+     "41"
+    ],
+    "citation_lastpage": [
+     "45"
+    ],
+    "citation_pdf_url": [
+     "https://www.concrete.org/publications/getarticle.aspx?m=icap&pubid=7283"
+    ],
+    "citation_issn": [
+     "0162-4075"
+    ],
+    "citation_language": [
+     "English"
+    ],
+    "citation_keywords": [
+     "cast concrete; concrete; recycled aggregates; shotcrete; shotcrete; dry-mix; shotcrete; wet-mix"
+    ],
+    "html_title": [
+     "Use of Recycled Aggregate in Plain Fiber-Reinforced Shotcrete"
+    ]
+   },
+   "snippet": "recycled aggregate in plain fiber reinforced shotcrete search select regional portal aci global home middle east region portal western europe region portal subscribe to email first name is required invalid characters last name is required invalid characters email address is required invalid email address please select a country afghanistan aland islands albania algeria american samoa andorra angola anguilla antarctica antigua and barbuda argentina armenia aruba australia austria azerbaijan bahamas bahrain bangladesh barbados belarus belgium belize benin bermuda bhutan bolivia bonaire sint eust",
+   "evidenceFile": "ev/useofrecycledaggregateinplainfiberreinfo-d.bin"
+  },
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://www.concrete.org/publications/internationalconcreteabstractsportal/m/details/id/7283 -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Use%20of%20Recycled%20Aggregate%20in%20Plain%20Fiber-Reinforced%20Shotcrete",
+   "https://www.concrete.org/publications/internationalconcreteabstractsportal/m/details/id/7283"
+  ]
+ },
+ {
+  "idx": 51,
+  "title": "Recycled Concrete Construction Rubble as Aggregate for New Concrete",
+  "result": {
+   "route": "wayback",
+   "url": "https://web.archive.org/web/20180314013427/https://www.branz.co.nz/cms_show_download.php?id=c8d8ccd966ba4636fbc8941919f40a63e5552062",
+   "original": "https://www.branz.co.nz/cms_show_download.php?id=c8d8ccd966ba4636fbc8941919f40a63e5552062",
+   "snapshot": "20180314013427",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "pdf": true,
+    "pdfText": "Cl/SfB\nDate: April 1999\n\nSTUDY REPORT\nNo. 86 (1999)\n\nRecycled Concrete Construction\nRubble as Aggregate\nfor New Concrete\nStuart G. Park\n\nThe work reported here was jointly funded by the Building Research\nLevy and the Foundation for Research, Science and Technology from\nthe Public Good Science Fund.\n\n\u0001 BRANZ 1999\nISSN: 0113-3675\n\n\fPREFACE\nBRANZ undertook this research into the use of recycled concrete construction\nrubble as aggregate for new concrete because there will, potentially, be a shortage\nof virgin aggregate supplies in New Zealand in the future.\n\nACKNOWLEDGMENTS\nFunding for this project was through both the Foundation for Research, Science\nand Technology and the Building Research Levy.\nGenerous support was also given by the Auckland Regional Council, Waitakere\nCity Council, Firth Industries Limited, Adams Recycling and Ward Demolition.\n\nREADERSHIP\nThis report is intended for engineers, ready-mixed concrete suppliers and\nconstruction waste recyclers.\n\ni\n\n\fRECYCLED CONCRETE CONSTRUCTION RUBBLE AS\nAGGREGATE FOR NEW CONCRETE\nBRANZ Study Report SR 86\n\nStuart G. Park\n\nREFERENCE\nPark, Stuart G. 1999. Recycled concrete construction rubble as aggregate for new\nconcrete. Building Research Association of New Zealand, Study Report SR 86,\nJudgeford.\n\nKEY WORDS\nAggregates; Coarse Aggregates; Concrete; Recycling; Rubble.\n\nABSTRACT\nGood quality virgin aggregates for concrete are becoming harder to obtain easily\nin some areas of New Zealand, especially Auckland.\nThis report discusses the results of an investigation into the properties of concrete\nmade using recycled concrete construction rubble as concrete aggregate. It also\ndescribes a field trial carried out using recycled construction rubble concrete. The\naim of the work is to see if it would be possible to replace virgin aggregate with\nrecycled rubble to reduce the drain on premium aggregate supplies.\nIt concludes that the use of recycled concrete construction rubble as coarse\naggregate for concrete is a viable proposition.\n\nii\n\n\fCONTENTS\n\nPage\n\n1.\n\nINTRODUCTION......................................................................................1\n\n2.\n\nPHASE 1: LABORATORY STUDY ........................................................2\n\n2.1\n\n3.\n\nExperimental Method.................................................................................2\n2.1.1 Stage 1: Control mix ......................................................................2\n2.1.2 Stage 2: Recycled concrete mixes ..................................................3\n2.1.3 Stage 3: Recycled old concrete mixes............................................4\nResults........................................................................................................4\n2.2.1 Aggregate properties ......................................................................4\n2.2.2 Wet concrete test results.................................................................5\n2.2.3 Hardened concrete test results............................................."
+   },
+   "snippet": "recycled concrete construction rubble as aggregate for new concrete stuart g park the work reported here was jointly funded by the building research levy and the foundation for research science and technology from the public good science fund branz 1999 issn 0113 3675 preface branz undertook this research into the use of recycled concrete construction rubble as aggregate for new concrete because there will potentially be a shortage of virgin aggregate supplies in new zealand in the future acknowledgments funding for this project was through both the foundation for research science and technolo",
+   "evidenceFile": "ev/recycledconcreteconstructionrubbleasaggr-cdx.bin",
+   "cdx": true
+  },
+  "log": [
+   "cinii opensearch: 1 items, best None",
+   "direct https://www.branz.co.nz/cms_show_download.php?id=c8d8ccd966ba4636fbc8941919f40a63e5552062 -> 404 match=0.17",
+   "wayback cdx www.branz.co.nz/cms_show_download.php?id=c8d8ccd966ba4636fbc8941919f40a63e5552062 (exact): 3 captures",
+   "wayback raw https://web.archive.org/web/20180314013427id_/https://www.branz.co.nz/cms_show_download.php?id=c8d8ccd966ba4636fbc8941919f40a63e5552062 -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Recycled%20Concrete%20Construction%20Rubble%20as%20Aggregate%20for%20New%20Concrete",
+   "https://www.branz.co.nz/cms_show_download.php?id=c8d8ccd966ba4636fbc8941919f40a63e5552062",
+   "https://web.archive.org/cdx/search/cdx?url=www.branz.co.nz%2Fcms_show_download.php%3Fid%3Dc8d8ccd966ba4636fbc8941919f40a63e5552062&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/web/20180314013427id_/https://www.branz.co.nz/cms_show_download.php?id=c8d8ccd966ba4636fbc8941919f40a63e5552062"
+  ]
+ },
+ {
+  "idx": 59,
+  "title": "Latex modified Portland cement overlays : an analysis of samples removed from a bridge deck.",
+  "result": {
+   "route": "wayback",
+   "url": "https://web.archive.org/web/20250814215613/https://rosap.ntl.bts.gov/view/dot/19885",
+   "original": "https://rosap.ntl.bts.gov/view/dot/19885",
+   "snapshot": "20250814215613",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "citation_title": [
+     "Latex modified Portland cement overlays : an analysis of samples removed from a bridge deck."
+    ],
+    "citation_author": [
+     "Hilton, Marvin H",
+     "Walker, Hollis N",
+     "McKeel, Wallace T",
+     "Virginia Highway & Transportation Research Council"
+    ],
+    "citation_keywords": [
+     "Latex modified concrete",
+     "Pavements--Overlays",
+     "Portland cement--Cracking",
+     "Portland cement--Additives"
+    ],
+    "citation_fulltext_html_url": [
+     "/view/dot/19885"
+    ],
+    "citation_pdf_url": [
+     "/view/dot/19885/dot_19885_DS1.pdf"
+    ],
+    "citation_publication_date": [
+     "1975/01/01"
+    ],
+    "citation_language": [
+     "English"
+    ],
+    "citation_abstract": [
+     "This report describes an evaluation of the latex modified mortar overlay the Route 85 (NBL) bridge over the Roanoke River. While the performance of the overlay has been generally satisfactory, corings and chloride analyses indicate the possibility of future distress beyond the cracking that has been noted to date The problems associated with the overlay have not resulted from the nature of the latex modified mortar nor from a failure of bond between the material and the original deck. Instead the results suggest that the deterioration is due to the use of a insufficient thickness of overlay in conjunction with the inadequate preparation of an original deck that had been previously subjected to chloride penetration. Based on the evaluation of several cores taken from the deck it cannot be recommended that thin layers of this material be used as a long-term solution for bridge deck deterioration problems where the decks have experienced prior corrosion of the reinforcing steel from chloride attack."
+    ],
+    "citation_technical_report_number": [
+     "VHTRC 76-R25"
+    ],
+    "citation_publisher": [
+     "Virginia Transportation Research Council (VTRC)"
+    ],
+    "html_title": [
+     ""
+    ]
+   },
+   "snippet": "latex modified portland cement overlays an analysis of samples removed from a bridge deck skip to main content note javascript is disabled or is not supported by your browser for this reason some items on this page will be unavailable for more information about this message please visit this page https www bts gov all autonomous vehicles bts data spotlight bts maritime and ports bts products caa and faa reports civil aeronautics manuals civil aeronautics regulations cmts commodity flow survey dot administrators speeches and writings faa advisory circulars faa civil aerospace medical institute ",
+   "evidenceFile": "ev/latexmodifiedportlandcementoverlaysanana-cdx.bin",
+   "cdx": true
+  },
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://rosap.ntl.bts.gov/view/dot/19885 -> 403 match=0.00",
+   "wayback cdx rosap.ntl.bts.gov/view/dot/19885 (exact): 5 captures",
+   "wayback raw https://web.archive.org/web/20250814215613id_/https://rosap.ntl.bts.gov/view/dot/19885 -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Latex%20modified%20Portland%20cement%20overlays%20%3A%20an%20analysis%20of%20samples%20removed%20from%20a%20bridge%20deck.",
+   "https://rosap.ntl.bts.gov/view/dot/19885",
+   "https://web.archive.org/cdx/search/cdx?url=rosap.ntl.bts.gov%2Fview%2Fdot%2F19885&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/web/20250814215613id_/https://rosap.ntl.bts.gov/view/dot/19885"
+  ]
+ },
+ {
+  "idx": 82,
+  "title": "Compressive strength of concrete utilizing waste tire rubber",
+  "result": {
+   "route": "wayback",
+   "url": "https://web.archive.org/web/20171107165953/http://journals.co.za/content/sl_jeteas/1/1/EJC156734",
+   "original": "http://journals.co.za/content/sl_jeteas/1/1/EJC156734",
+   "snapshot": "20171107165953",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "dc.title": [
+     "Compressive strength of concrete utilizing waste tire rubber"
+    ],
+    "dc.publisher": [
+     "Scholarlink Research Institute"
+    ],
+    "dc.type": [
+     "Text"
+    ],
+    "description": [
+     "Waste-Tire rubber is one of the significant environmental problems worldwide. With the increase in the automobile production, huge amounts of waste tire need to be disposed. Due to the rapid depletion of available sites for waste disposal, many countries banned the disposal of waste tire rubber in landfills. Research had been in progress for long time to find alternatives to the waste tire disposal. Among these alternatives is the recycling of waste-tire rubber. Recycled waste tire rubber is a promising material in the construction industry due to its light weight, elasticity, energy absorption, sound and heat insulating properties. In this paper the density and compressive strength of concrete utilizing waster tire rubber has been investigated. Recycled waste tire rubber has been used in this study to replace the fine and coarse aggregate by weight using different percentages. The results of this paper shows that although, there was a significant reduction in the compressive strength of concrete utilizing waste tire rubber than normal concrete, concrete utilizing waste tire rubber demonstrated a ductile, plastic failure rather than brittle failure."
+    ],
+    "dc.creator": [
+     "A. El-Gammal",
+     "A.K. Abdel-Gawad",
+     "Y. El-Sherbini",
+     "A. Shalaby"
+    ],
+    "dc.date": [
+     "2010/10/01"
+    ],
+    "citation_journal_title": [
+     "Journal of Emerging Trends in Engineering and Applied Sciences"
+    ],
+    "citation_issn": [
+     "2141-7016"
+    ],
+    "citation_publication_date": [
+     "2010/10/01"
+    ],
+    "citation_online_date": [
+     "2010/10/01"
+    ],
+    "citation_title": [
+     "Compressive strength of concrete utilizing waste tire rubber"
+    ],
+    "citation_author": [
+     "A. El-Gammal",
+     "A.K. Abdel-Gawad",
+     "Y. El-Sherbini",
+     "A. Shalaby"
+    ],
+    "citation_author_institution": [
+     "National Research Center, Egypt",
+     "National Research Center, Egypt",
+     "National Research Center, Egypt",
+     "National Research Center, Egypt"
+    ],
+    "citation_volume": [
+     "1"
+    ],
+    "citation_issue": [
+     "1"
+    ],
+    "citation_firstpage": [
+     "96"
+    ],
+    "citation_lastpage": [
+     "99"
+    ],
+    "citation_publisher": [
+     "Scholarlink Research Institute"
+    ],
+    "citation_language": [
+     "en"
+    ],
+    "citation_abstract": [
+     "Waste-Tire rubber is one of the significant environmental problems worldwide. With the increase in the automobile production, huge amounts of waste tire need to be disposed. Due to the rapid depletion of available sites for waste disposal, many countries banned the disposal of waste tire rubber in landfills. Research had been in progress for long time to find alternatives to the waste tire disposal. Among these alternatives is the recycling of waste-tire rubber. Recycled waste tire rubber is a promising material in the construction industry due to its light weight, elasticity, energy absorption, sound and heat insulating properties. In this paper the density and compressive strength of concrete utilizing waster tire rubber has been investigated. Recycled waste tire rubber has been used in this study to replace the fine and coarse aggregate by weight using different percentages. The results of this paper shows that although, there was a significant reduction in the compressive strength of concrete utilizing waste tire rubber than normal concrete, concrete utilizing waste tire rubber demonstrated a ductile, plastic failure rather than brittle failure."
+    ],
+    "citation_abstract_html_url": [
+     "http://journals.co.za/content/sl_jeteas/1/1/EJC156734"
+    ],
+    "html_title": [
+     "Sabinet | Compressive strength of concrete utilizing waste tire rubber"
+    ]
+   },
+   "snippet": "compressive strength of concrete utilizing waste tire rubber 1887 login contact support toggle search navigation toggle main navigation taken out at present as interferes with search at present and not scrolling go advanced search home a z publications a z index of journals accredited journals how to submit a paper collections open access african journal archive business finance education labour law medicine health religion science technology agriculture social sciences humanities juta s law journals open access open access policy open access journals delayed open access journals african journ",
+   "evidenceFile": "ev/compressivestrengthofconcreteutilizingwa-cdx.bin",
+   "cdx": true
+  },
+  "log": [
+   "cinii opensearch: 2 items, best None",
+   "direct https://journals.co.za/content/sl_jeteas/1/1/EJC156734 -> 403 match=0.00",
+   "wayback cdx journals.co.za/content/sl_jeteas/1/1/EJC156734 (exact): 1 captures",
+   "wayback raw https://web.archive.org/web/20171107165953id_/http://journals.co.za/content/sl_jeteas/1/1/EJC156734 -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Compressive%20strength%20of%20concrete%20utilizing%20waste%20tire%20rubber",
+   "https://journals.co.za/content/sl_jeteas/1/1/EJC156734",
+   "https://web.archive.org/cdx/search/cdx?url=journals.co.za%2Fcontent%2Fsl_jeteas%2F1%2F1%2FEJC156734&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/web/20171107165953id_/http://journals.co.za/content/sl_jeteas/1/1/EJC156734"
+  ]
+ },
+ {
+  "idx": 159,
+  "title": "USE OF CRUSHED CONCRETE PRODUCTS IN MINNESOTA PAVEMENT FOUNDATIONS",
+  "result": null,
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "direct https://trid.trb.org/view.aspx?id=460887 -> 000 match=0.00",
+   "wayback cdx trid.trb.org/view.aspx?id=460887 (exact): 0 captures",
+   "wayback cdx trid.trb.org/view/460887 (exact): 1 captures",
+   "wayback raw https://web.archive.org/web/20210415135321id_/https://trid.trb.org/view/460887 -> 200 match=1.00",
+   "2026-11-30: Wayback copy of the TRID abstract record opened (https://web.archive.org/web/20210415135321/https://trid.trb.org/view/460887), but the MnDOT Digital Library record and report PDF (read from the box) are the primary source, so the lead is promoted from that record instead (overrides.json promoteLeads)."
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=USE%20OF%20CRUSHED%20CONCRETE%20PRODUCTS%20IN%20MINNESOTA%20PAVEMENT%20FOUNDATIONS",
+   "https://trid.trb.org/view.aspx?id=460887",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview.aspx%3Fid%3D460887&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/cdx/search/cdx?url=trid.trb.org%2Fview%2F460887&matchType=exact&output=json&filter=statuscode:200&limit=-5",
+   "https://web.archive.org/web/20210415135321id_/https://trid.trb.org/view/460887",
+   "https://web.archive.org/web/20210415135321/https://trid.trb.org/view/460887",
+   "https://mdl.mndot.gov/items/199612",
+   "https://mdl.mndot.gov/_flysystem/fedora/2023-05/199612.pdf"
+  ]
+ },
+ {
+  "idx": 199,
+  "title": "Farklı Kalıp Yağlarının Yapay Puzolan Katkılı Yüksek Dayanımlı Betonlardaki Etkileri",
+  "result": {
+   "route": "direct",
+   "url": "https://avesis.gazi.edu.tr/advisingTheses/details/86a012d7-6b52-41a7-96f0-37abbb5114a7/oai",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "DC.title": [
+     "Farklı Kalıp Yağlarının Yapay Puzolan Katkılı \n Yüksek Dayanımlı Betonlardaki Etkileri"
+    ],
+    "dc.contributor.advisor": [
+     "DURMUŞ, GÖKHAN"
+    ],
+    "dc.contributor.author": [
+     "Kadir Dallı"
+    ],
+    "DC.date": [
+     "2017"
+    ],
+    "DCTERMS.abstract": [
+     "Bu çalışmayla, uçucu kül ve yüksek fırın cürufu katkı ile üretilen yüksek dayanımlı betonların mukavemetine, farklı kalıp yağlarının etkileri araştırılmıştır. Bu amaçla; normal çam kalıp, plywood kalıp ve çelik kalıptan oluşan üç tür kalıp, plywood kalıp yağı ve yanmış motor yağı ile 20g ve 40g olarak ayrı ayrı yağlanmıştır. Bu kalıplar içerisine C35 ve C50 sınıfı betonlar dökülmüştür. Bütün beton numunelere ultra ses geçiş hızı, kapiler su emme, aşınma ve basınç dayanım deneyleri gerçekleştirilmiştir. Sonuçta, yağ türü bakımından plywood yağlı numunelerin en yüksek basınç dayanımını verdiği, C50 sınıfı çelik kalıplı üretilen betonların en yüksek dayanıma sahip olduğu ve plywood kalıplı numunelerin en yüksek aşınma değerini verdiği görülmüştür. Ayrıca, taze haldeki betona uygulanan vibrasyon ve sıkıştırma işlemlerinde kalıp türünün betonun yoğunluğunu etkilediği, kalıp yağı miktarının artırılmasının beton yüzeyini etkilediği, yağ türünün ve yağ miktarının beton dayanımlarını etkilediği gözlemlenmiştir.",
+     "In this study, the effects of different mold oils to the resistance of high strength concrete produced by fly ash and blast furnace slag additive were investigated. For this purpose, three types of mold including normal pine mold, plywood mold and steel mold were greased by 20 g and 40 g of plywood mold oil and burned engine oil. C35 and C50 class concrete were poured into these molds. Ultrasonic transit speed, capillary water absorption, abrasion and pressure resistance tests were performed on all concrete samples. As a result, it was observed that plywood oil samples have the highest compressive strength, C50 class steel molded concretes have the highest strength and plywood molded samples have the highest abrasion value. Also it was observed that in vibration and compressing processes applied to the fresh concrete mold type affects the density of the concrete, increasing the amount of the mold oil affects the concrete surface, oil type, and oil amount affect the concrete strengths."
+    ],
+    "dc.description.abstract": [
+     "Bu çalışmayla, uçucu kül ve yüksek fırın cürufu katkı ile üretilen yüksek dayanımlı betonların mukavemetine, farklı kalıp yağlarının etkileri araştırılmıştır. Bu amaçla; normal çam kalıp, plywood kalıp ve çelik kalıptan oluşan üç tür kalıp, plywood kalıp yağı ve yanmış motor yağı ile 20g ve 40g olarak ayrı ayrı yağlanmıştır. Bu kalıplar içerisine C35 ve C50 sınıfı betonlar dökülmüştür. Bütün beton numunelere ultra ses geçiş hızı, kapiler su emme, aşınma ve basınç dayanım deneyleri gerçekleştirilmiştir. Sonuçta, yağ türü bakımından plywood yağlı numunelerin en yüksek basınç dayanımını verdiği, C50 sınıfı çelik kalıplı üretilen betonların en yüksek dayanıma sahip olduğu ve plywood kalıplı numunelerin en yüksek aşınma değerini verdiği görülmüştür. Ayrıca, taze haldeki betona uygulanan vibrasyon ve sıkıştırma işlemlerinde kalıp türünün betonun yoğunluğunu etkilediği, kalıp yağı miktarının artırılmasının beton yüzeyini etkilediği, yağ türünün ve yağ miktarının beton dayanımlarını etkilediği gözlemlenmiştir.",
+     "In this study, the effects of different mold oils to the resistance of high strength concrete produced by fly ash and blast furnace slag additive were investigated. For this purpose, three types of mold including normal pine mold, plywood mold and steel mold were greased by 20 g and 40 g of plywood mold oil and burned engine oil. C35 and C50 class concrete were poured into these molds. Ultrasonic transit speed, capillary water absorption, abrasion and pressure resistance tests were performed on all concrete samples. As a result, it was observed that plywood oil samples have the highest compressive strength, C50 class steel molded concretes have the highest strength and plywood molded samples have the highest abrasion value. Also it was observed that in vibration and compressing processes applied to the fresh concrete mold type affects the density of the concrete, increasing the amount of the mold oil affects the concrete surface, oil type, and oil amount affect the concrete strengths."
+    ],
+    "DCTERMS.bibliographicCitation": [
+     "DURMUŞ G., Farklı Kalıp Yağlarının Yapay Puzolan Katkılı \n Yüksek Dayanımlı Betonlardaki Etkileri, Yüksek Lisans, K.Dallı(Öğrenci), 2017"
+    ],
+    "DC.identifier": [
+     "86a012d7-6b52-41a7-96f0-37abbb5114a7",
+     "https://avesis.gazi.edu.tr/advisingTheses/details/86a012d7-6b52-41a7-96f0-37abbb5114a7/oai",
+     "https://avesis.gazi.edu.tr/dosya?id=45e15258-7a23-4031-8196-8891d048c68d"
+    ],
+    "DC.language": [
+     "tur"
+    ],
+    "DC.publisher": [
+     "Fen Bilimleri Enstitüsü"
+    ],
+    "DC.subject": [
+     "Mühendislik",
+     "Engineering",
+     "Mühendislik Bilişim Ve Teknoloji (Eng)",
+     "Engineering Computing & Technology (Eng)",
+     "İnşaat Ve Yapı Teknolojisi",
+     "Construction & Building Technology",
+     "Yapı Malzemesi",
+     "Building materials",
+     "Yapı Malzemeleri",
+     "Materials in Civil Engineering",
+     "Yapı Bileşenleri ve Malzemeleri",
+     "Building Components and Materials",
+     "Kompozit Malzemeler",
+     "Composite materials",
+     "Yalıtım Malzemeleri ve Uygulamaları",
+     "Applications of Insulation Materials",
+     "Mühendislik ve Teknoloji",
+     "Engineering and Technology",
+     "Yapı ve inşaat",
+     "Building and Construction",
+     "Fizik Bilimleri",
+     "Physical Sciences"
+    ],
+    "citation_title": [
+     "Farklı Kalıp Yağlarının Yapay Puzolan Katkılı \n Yüksek Dayanımlı Betonlardaki Etkileri"
+    ],
+    "citation_publication_date": [
+     "2017"
+    ],
+    "citation_advisor": [
+     "DURMUŞ, GÖKHAN"
+    ],
+    "citation_author": [
+     "Kadir Dallı"
+    ],
+    "citation_language": [
+     "tur"
+    ],
+    "citation_abstract_html_url": [
+     "https://avesis.gazi.edu.tr/advisingTheses/details/86a012d7-6b52-41a7-96f0-37abbb5114a7/oai"
+    ],
+    "citation_pdf_url": [
+     "https://avesis.gazi.edu.tr/dosya?id=45e15258-7a23-4031-8196-8891d048c68d"
+    ],
+    "citation_publisher": [
+     "Fen Bilimleri Enstitüsü"
+    ],
+    "html_title": [
+     "Farklı Kalıp Yağlarının Yapay Puzolan Katkılı Yüksek Dayanımlı Betonlardaki Etkileri | AVESİS"
+    ]
+   },
+   "snippet": "farklı kalıp yaglarının yapay puzolan katkılı yuksek dayanımlı betonlardaki etkileri avesis gazi universitesi akademik veri yonetim sistemi arastırmacı girisi english ara tumu yayınlar projeler oduller fikri mulkiyet bilimsel veri arastırmacılar tezler detaylı arama ana sayfa farklı kalıp yaglarının yapay puzolan ka farklı kalıp yaglarının yapay puzolan katkılı yuksek dayanımlı betonlardaki etkileri tezin turu yuksek lisans tezin yurutuldugu kurum gazi universitesi fen bilimleri enstitusu yapi egitimi anabilim dali turkiye tezin onay tarihi 2017 tezin dili turkce ogrenci kadir dallı danısman g",
+   "evidenceFile": "ev/farklıkalıpyaglarınınyapaypuzolankatkılı-d.bin"
+  },
+  "log": [
+   "cinii opensearch: 0 items, best None",
+   "openlibrary: no match",
+   "direct https://avesis.gazi.edu.tr/advisingTheses/details/86a012d7-6b52-41a7-96f0-37abbb5114a7/oai -> 200 match=1.00"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=Farkl%C4%B1%20Kal%C4%B1p%20Ya%C4%9Flar%C4%B1n%C4%B1n%20Yapay%20Puzolan%20Katk%C4%B1l%C4%B1%20Y%C3%BCksek%20Dayan%C4%B1ml%C4%B1%20Betonlardaki%20Etkileri",
+   "https://openlibrary.org/search.json?limit=10&title=Farkl%C4%B1%20Kal%C4%B1p%20Ya%C4%9Flar%C4%B1n%C4%B1n%20Yapay%20Puzolan%20Katk%C4%B1l%C4%B1%20Y%C3%BCksek%20Dayan%C4%B1ml%C4%B1%20Betonlardaki%20Etkileri",
+   "https://avesis.gazi.edu.tr/advisingTheses/details/86a012d7-6b52-41a7-96f0-37abbb5114a7/oai"
+  ]
+ },
+ {
+  "idx": 208,
+  "title": "COMPUTATION OF STRESSES IN CONCRETE ROADS",
+  "result": {
+   "route": "cinii-opensearch",
+   "url": "https://cir.nii.ac.jp/crid/1571698600957397504",
+   "match": 1.0,
+   "meta": {
+    "title": "Computation of Stresses in Concrete Roads",
+    "dc:creator": [
+     "WESTERGAARD H. M."
+    ],
+    "prism:publicationName": "Proceedings. Highway Research Board",
+    "prism:publicationDate": "1925",
+    "prism:volume": "5",
+    "prism:startingPage": "90",
+    "prism:endingPage": "112",
+    "dc:identifier": [
+     {
+      "@type": "cir:NAID",
+      "@value": "10026194189"
+     }
+    ]
+   }
+  },
+  "log": [
+   "cinii opensearch: 5 items, best 1.0"
+  ],
+  "urlsTried": [
+   "https://cir.nii.ac.jp/opensearch/all?format=json&count=10&q=COMPUTATION%20OF%20STRESSES%20IN%20CONCRETE%20ROADS"
+  ]
+ }
+]
