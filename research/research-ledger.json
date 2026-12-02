@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "Cement & Concrete Index research ledger",
   "created": "2026-11-08T18:35:00-06:00",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "campaignGoal": "Multi-pass historical+current source discovery across all 59 topics; portable metadata for future DB/context ingestion; not exhaustive completeness.",
   "policy": {
     "noPaywallBypass": true,
@@ -27300,6 +27300,1332 @@
         "concrete-scc",
         "concrete-architectural"
       ]
+    },
+    {
+      "id": "pass-2026-12-02",
+      "date": "2026-12-02",
+      "zone": "America/Chicago",
+      "kind": "daily-retry-list+discovery+lead-verification+citation-chase",
+      "focusTopics": [
+        "cross-failure-repair",
+        "cross-supply-region",
+        "news",
+        "gaps",
+        "concrete-structural",
+        "cross-tests-codes",
+        "cross-environment-cost",
+        "cross-chemistry",
+        "cross-mix",
+        "cross-mechanics",
+        "scm-limestone",
+        "cross-durability",
+        "concrete-polymer-refractory",
+        "concrete-scc",
+        "concrete-architectural",
+        "retry list first (115 leads)"
+      ],
+      "currentAwareness": "OpenAlex title.search with publication dates 2026-11-25 to 2026-12-31 (6 queries)",
+      "status": "complete",
+      "note": "Discovery queries used the OpenAlex title.search filter (sorted by citations; current awareness by date), as on 2026-12-01. 23 exact repeats of earlier queries were skipped.",
+      "repositories": [
+        "OpenAlex works API (title.search filter, language and date filters, cites and openalex_id filters for the citation chase)",
+        "Crossref works API (per DOI)",
+        "doi.org handle API and RA lookup",
+        "Techno-Press article page (one KISTI DOI)",
+        "Library of Science bibliotekanauki.pl PDF (one Polish article)",
+        "DataCite API (fallback)",
+        "retry routes: retry_c (direct re-read, Wayback CDX, OpenAlex versions, J-STAGE, NDL, DNB/BnF, Internet Archive, DataCite), retry_d (URL variants, OpenAIRE, Unpaywall, HAL, Zenodo, LoC, OSTI, Crossref year window), retry_e (DOAJ API, Open Library, K-REx/KU ScholarWorks, Crossref bibliographic+author), retry_g (new 2026-12-02: OpenAlex title.search, Crossref container-title search, Semantic Scholar title match)"
+      ],
+      "periods": "All years for topical title searches; historical windows 1900–1955, 1900–1960, 1920–1965, 1930–1975, 1940–1975, 1941–1965, 1950–1985, 1960–1995, 1965–1990, 1995–2003; current 2026-11-25 onward",
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "pl",
+        "pt",
+        "tr",
+        "zh"
+      ],
+      "apiQueries": [
+        {
+          "topic": "cross-failure-repair",
+          "query": "concrete delamination bridge deck repair",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 0,
+          "kept": 0,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-failure-repair",
+          "query": "concrete crack injection epoxy",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 11,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-failure-repair",
+          "query": "cathodic protection reinforced concrete",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-failure-repair",
+          "query": "concrete column jacketing",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-failure-repair",
+          "query": "concrete repair mortar bond",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-failure-repair",
+          "query": "fire damaged concrete assessment",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-failure-repair",
+          "query": "carbon fibre strengthening concrete beams",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-failure-repair",
+          "query": "concrete structure rehabilitation",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-supply-region",
+          "query": "cement industry China",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-supply-region",
+          "query": "cement industry India",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-supply-region",
+          "query": "cement industry Africa",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-supply-region",
+          "query": "cement industry Brazil",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 20,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-supply-region",
+          "query": "cement plant capacity utilization",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 0,
+          "kept": 0,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-supply-region",
+          "query": "cement price",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-supply-region",
+          "query": "limestone quarry cement",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-supply-region",
+          "query": "European cement industry",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "news",
+          "query": "cement industry decarbonization roadmap",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 2,
+          "kept": 1,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "news",
+          "query": "carbon capture cement plant",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "news",
+          "query": "cement sector policy",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 17,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "news",
+          "query": "construction industry concrete demand",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 0,
+          "kept": 0,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "gaps",
+          "query": "research needs concrete",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "gaps",
+          "query": "knowledge gaps cement",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 0,
+          "kept": 0,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "gaps",
+          "query": "challenges in concrete technology",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-structural",
+          "query": "punching shear slab",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-structural",
+          "query": "prestressed concrete girder",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-structural",
+          "query": "bond reinforcing bar concrete",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-structural",
+          "query": "reinforced concrete deflection",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-tests-codes",
+          "query": "compressive strength test cylinder size",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 7,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-tests-codes",
+          "query": "rebound hammer concrete",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-tests-codes",
+          "query": "slump test concrete",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-environment-cost",
+          "query": "cement CO2 emissions reduction",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-environment-cost",
+          "query": "concrete life cycle cost",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-environment-cost",
+          "query": "cement kiln alternative fuels",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-environment-cost",
+          "query": "concrete carbon footprint",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-chemistry",
+          "query": "cement hydration kinetics",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-mix",
+          "query": "superplasticizer cement compatibility",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-mix",
+          "query": "set retarding admixture",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 22,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-mix",
+          "query": "aggregate grading concrete",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-mix",
+          "query": "concrete rheology",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-mechanics",
+          "query": "concrete fracture energy",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-mechanics",
+          "query": "concrete creep model",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-mechanics",
+          "query": "concrete tensile strength",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-mechanics",
+          "query": "concrete elastic modulus",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-mechanics",
+          "query": "concrete under multiaxial stress",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "scm-limestone",
+          "query": "limestone filler cement",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "scm-limestone",
+          "query": "limestone calcined clay cement durability",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-durability",
+          "query": "alkali silica reaction mitigation",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-durability",
+          "query": "concrete freeze thaw resistance",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-durability",
+          "query": "chloride diffusion concrete",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-durability",
+          "query": "sulfate resistance cement",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-durability",
+          "query": "concrete carbonation depth",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-polymer-refractory",
+          "query": "polymer modified mortar",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-polymer-refractory",
+          "query": "epoxy concrete",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-polymer-refractory",
+          "query": "calcium aluminate refractory",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-scc",
+          "query": "self-compacting concrete",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 1,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-scc",
+          "query": "SCC rheology",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 12,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-scc",
+          "query": "self-compacting concrete fly ash",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-scc",
+          "query": "self-compacting concrete formwork pressure",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-architectural",
+          "query": "board-formed concrete",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 5,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-architectural",
+          "query": "concrete aesthetics",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-architectural",
+          "query": "sandblasted concrete surface",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 2,
+          "kept": 2,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-architectural",
+          "query": "concrete surface colour uniformity",
+          "period": null,
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 0,
+          "kept": 0,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-chemistry",
+          "query": "hydration",
+          "period": "1900-01-01:1955-12-31",
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-durability",
+          "query": "frost",
+          "period": "1920-01-01:1965-12-31",
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-structural",
+          "query": "reinforced concrete",
+          "period": "1941-01-01:1965-12-31",
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-tests-codes",
+          "query": "concrete testing",
+          "period": "1900-01-01:1960-12-31",
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-mix",
+          "query": "admixtures",
+          "period": "1940-01-01:1975-12-31",
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-mechanics",
+          "query": "creep of concrete",
+          "period": "1930-01-01:1975-12-31",
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "scm-limestone",
+          "query": "limestone",
+          "period": "1960-01-01:1995-12-31",
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-polymer-refractory",
+          "query": "polymer concrete",
+          "period": "1965-01-01:1990-12-31",
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-failure-repair",
+          "query": "repair of concrete",
+          "period": "1950-01-01:1985-12-31",
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-supply-region",
+          "query": "cement industry",
+          "period": "1900-01-01:1960-12-31",
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-scc",
+          "query": "self-compacting",
+          "period": "1995-01-01:2003-12-31",
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-durability",
+          "query": "Dauerhaftigkeit Beton",
+          "period": null,
+          "lang": "de",
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-chemistry",
+          "query": "hydratation ciment",
+          "period": null,
+          "lang": "fr",
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-scc",
+          "query": "hormigón autocompactante",
+          "period": null,
+          "lang": "es",
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-tests-codes",
+          "query": "ensaios concreto",
+          "period": null,
+          "lang": "pt",
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "scm-limestone",
+          "query": "calcare",
+          "period": null,
+          "lang": "it",
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-structural",
+          "query": "betonarme",
+          "period": null,
+          "lang": "tr",
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "cross-mix",
+          "query": "beton",
+          "period": null,
+          "lang": "pl",
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 4,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "concrete-structural",
+          "query": "beton",
+          "period": null,
+          "lang": "nl",
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 0,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "current-2026",
+          "query": "concrete",
+          "period": "2026-11-25:2026-12-31",
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 3,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "current-2026",
+          "query": "cement",
+          "period": "2026-11-25:2026-12-31",
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 3,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "current-2026",
+          "query": "self-compacting concrete",
+          "period": "2026-11-25:2026-12-31",
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 4,
+          "kept": 0,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "current-2026",
+          "query": "limestone",
+          "period": "2026-11-25:2026-12-31",
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 13,
+          "kept": 3,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "current-2026",
+          "query": "reinforced concrete",
+          "period": "2026-11-25:2026-12-31",
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 25,
+          "kept": 3,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "current-2026",
+          "query": "concrete durability",
+          "period": "2026-11-25:2026-12-31",
+          "lang": null,
+          "api": "openalex title.search",
+          "n": 22,
+          "kept": 3,
+          "status": "ok",
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "citation-forward",
+          "query": "cites R187",
+          "api": "openalex cites",
+          "kept": 2,
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "citation-forward",
+          "query": "cites R289",
+          "api": "openalex cites",
+          "kept": 2,
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "citation-forward",
+          "query": "cites R405",
+          "api": "openalex cites",
+          "kept": 2,
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "citation-forward",
+          "query": "cites R503",
+          "api": "openalex cites",
+          "kept": 0,
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "citation-forward",
+          "query": "cites R592",
+          "api": "openalex cites",
+          "kept": 1,
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "citation-forward",
+          "query": "cites R704",
+          "api": "openalex cites",
+          "kept": 0,
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "citation-forward",
+          "query": "cites R818",
+          "api": "openalex cites",
+          "kept": 2,
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "citation-forward",
+          "query": "cites R927",
+          "api": "openalex cites",
+          "kept": 2,
+          "runDate": "2026-12-02"
+        },
+        {
+          "topic": "citation-backward",
+          "query": "references of 2026-12-02 hits",
+          "api": "openalex openalex_id",
+          "listed": 5733,
+          "fetched": 393,
+          "kept": 12,
+          "runDate": "2026-12-02"
+        }
+      ],
+      "skippedRepeatQueries": [
+        [
+          "gaps",
+          "future research directions concrete",
+          null,
+          null
+        ],
+        [
+          "concrete-structural",
+          "reinforced concrete beam shear strength",
+          null,
+          null
+        ],
+        [
+          "concrete-structural",
+          "reinforced concrete column confinement",
+          null,
+          null
+        ],
+        [
+          "cross-tests-codes",
+          "ultrasonic pulse velocity concrete",
+          null,
+          null
+        ],
+        [
+          "cross-tests-codes",
+          "rapid chloride permeability test",
+          null,
+          null
+        ],
+        [
+          "cross-tests-codes",
+          "concrete core strength",
+          null,
+          null
+        ],
+        [
+          "cross-environment-cost",
+          "embodied carbon concrete",
+          null,
+          null
+        ],
+        [
+          "cross-chemistry",
+          "calcium silicate hydrate structure",
+          null,
+          null
+        ],
+        [
+          "cross-chemistry",
+          "ettringite formation",
+          null,
+          null
+        ],
+        [
+          "cross-chemistry",
+          "portlandite carbonation",
+          null,
+          null
+        ],
+        [
+          "cross-chemistry",
+          "pore solution chemistry cement",
+          null,
+          null
+        ],
+        [
+          "cross-chemistry",
+          "tricalcium silicate hydration",
+          null,
+          null
+        ],
+        [
+          "cross-mix",
+          "air entraining admixture",
+          null,
+          null
+        ],
+        [
+          "cross-mix",
+          "water reducing admixture",
+          null,
+          null
+        ],
+        [
+          "cross-mechanics",
+          "size effect concrete",
+          null,
+          null
+        ],
+        [
+          "scm-limestone",
+          "Portland limestone cement",
+          null,
+          null
+        ],
+        [
+          "scm-limestone",
+          "limestone powder concrete",
+          null,
+          null
+        ],
+        [
+          "scm-limestone",
+          "carboaluminate",
+          null,
+          null
+        ],
+        [
+          "cross-durability",
+          "delayed ettringite formation",
+          null,
+          null
+        ],
+        [
+          "concrete-polymer-refractory",
+          "polymer concrete",
+          null,
+          null
+        ],
+        [
+          "concrete-polymer-refractory",
+          "refractory castable",
+          null,
+          null
+        ],
+        [
+          "concrete-polymer-refractory",
+          "latex modified concrete",
+          null,
+          null
+        ],
+        [
+          "concrete-scc",
+          "self-consolidating concrete",
+          null,
+          null
+        ]
+      ],
+      "citationsFollowed": [
+        {
+          "direction": "forward",
+          "seedRecords": 6,
+          "candidatesKept": 11,
+          "recordsAddedHere": 11
+        },
+        {
+          "direction": "backward",
+          "candidatesKept": 12,
+          "recordsAddedHere": 9
+        }
+      ],
+      "triage": "330 harvest hits after dedupe (index/candidates by DOI and normalised title); hand screening of all titles excluded 48 off-topic homonyms or duplicates (reasons in screen-excl.json: limestone geology/quarrying, plant frost injury, genetic admixture, ion hydration chemistry, dental cement, concrete art/aesthetics, finance/HR, one repository duplicate); 282 leads verified (Crossref or DataCite + doi.org; one KISTI DOI via the publisher page; one unregistered DOI via the Library of Science PDF) and promoted.",
+      "leadsProcessed": 282,
+      "retryList": {
+        "start": 115,
+        "promoted": 4,
+        "promotedIds": [
+          "R6751",
+          "R6752",
+          "R6753",
+          "R6754"
+        ],
+        "rejected": [],
+        "stillUnavailable": 111,
+        "newlyAdded": 0,
+        "total": 111
+      },
+      "openQueue": {
+        "start": 0,
+        "promoted": [],
+        "movedToRetry": 0,
+        "rejected": []
+      },
+      "verifiedAdded": 286,
+      "idRange": "R6751–R7036",
+      "openLeadsAfterPass": 0,
+      "openLeads": [],
+      "verificationStatus": {
+        "doi_metadata": 194,
+        "landing_page_inspected": 4,
+        "abstract_metadata": 88
+      },
+      "topicsTouched": {
+        "strength": 56,
+        "concrete-structural": 52,
+        "cross-durability": 49,
+        "cross-mix": 45,
+        "cross-failure-repair": 44,
+        "cross-tests-codes": 30,
+        "cross-supply-region": 29,
+        "cross-environment-cost": 29,
+        "concrete-fibers": 28,
+        "cross-mechanics": 26,
+        "concrete-polymer-refractory": 23,
+        "concrete-scc": 21,
+        "concrete-hpc": 16,
+        "binder-activated": 14,
+        "concrete-circular": 14,
+        "scm-emerging": 13,
+        "cross-chemistry": 12,
+        "scm-flyash": 12,
+        "microcracking": 11,
+        "scm-limestone": 11,
+        "concrete-architectural": 9,
+        "news": 8,
+        "gaps": 8,
+        "scm-slag": 7,
+        "scm-clay": 7,
+        "field": 6,
+        "concrete-lightweight": 4,
+        "binder-blended": 4,
+        "pavement": 3,
+        "concrete-pavement-pervious": 2,
+        "concrete-precast-insitu-print": 2,
+        "binder-lc3": 2,
+        "binder-specialty": 2,
+        "concrete-cellular": 2,
+        "mix": 1,
+        "binder-portland": 1,
+        "apps": 1,
+        "binder-magnesium-carbonatable": 1
+      },
+      "corrections": [],
+      "gaps": [
+        "Discovery additions DOI-level/abstract-level only",
+        "Non-English titles glossed from the title only",
+        "Citation-sorted title search favours older well-cited work; abstracts mostly absent for Elsevier items",
+        "111 review-list leads still not inspectable"
+      ],
+      "nextSteps": [
+        "Next rotation head (least-recently backfilled): concrete-pavement-pervious, concrete-precast-insitu-print, concrete-circular, concrete-repair-grout-overlay, standards, dot, carbon, fresh, strength, durability, scm, pavement, scm-clay, concrete-heavyweight, binder-white-masonry",
+        "Second-page (less-cited) results for the same focus topics",
+        "Retry the review list again (TRID, CNKI/CQVIP, BazTech, Latin American repositories)",
+        "Forward citation chase from the Dec 2 additions"
+      ],
+      "summary": "Retry list first: 4 promoted (R6751, R6752, R6753, R6754), 0 rejected, 111 still unavailable, 0 new. Open queue: empty. 282 new leads checked the same day: 282 promoted, 0 to the review list, 0 rejected, 0 open. 286 verified additions R6751–R7036.",
+      "nextRotationHead": [
+        "concrete-pavement-pervious",
+        "concrete-precast-insitu-print",
+        "concrete-circular",
+        "concrete-repair-grout-overlay",
+        "standards",
+        "dot",
+        "carbon",
+        "fresh",
+        "strength",
+        "durability",
+        "scm",
+        "pavement",
+        "scm-clay",
+        "concrete-heavyweight",
+        "binder-white-masonry"
+      ]
     }
   ],
   "topics": [
@@ -29082,7 +30408,7 @@
     {
       "id": "strength",
       "name": "Strength, curing, cold weather",
-      "resourceCount": 142,
+      "resourceCount": 198,
       "resourceIds": [
         "R8",
         "R27",
@@ -29225,7 +30551,63 @@
         "R6741",
         "R6742",
         "R6743",
-        "R6744"
+        "R6744",
+        "R6753",
+        "R6763",
+        "R6764",
+        "R6766",
+        "R6767",
+        "R6768",
+        "R6769",
+        "R6770",
+        "R6774",
+        "R6775",
+        "R6776",
+        "R6777",
+        "R6778",
+        "R6812",
+        "R6821",
+        "R6822",
+        "R6823",
+        "R6827",
+        "R6828",
+        "R6836",
+        "R6837",
+        "R6838",
+        "R6839",
+        "R6841",
+        "R6842",
+        "R6843",
+        "R6861",
+        "R6871",
+        "R6883",
+        "R6890",
+        "R6891",
+        "R6892",
+        "R6893",
+        "R6894",
+        "R6896",
+        "R6897",
+        "R6903",
+        "R6905",
+        "R6907",
+        "R6908",
+        "R6914",
+        "R6916",
+        "R6926",
+        "R6929",
+        "R6934",
+        "R6946",
+        "R6954",
+        "R6960",
+        "R6961",
+        "R6963",
+        "R6965",
+        "R6967",
+        "R7013",
+        "R7019",
+        "R7034",
+        "R7035"
       ],
       "coverageStatus": "legacy_rich",
       "passStatus": "daily_pass_2026-11-30_backfill",
@@ -29623,7 +31005,63 @@
         "R6741",
         "R6742",
         "R6743",
-        "R6744"
+        "R6744",
+        "R6753",
+        "R6763",
+        "R6764",
+        "R6766",
+        "R6767",
+        "R6768",
+        "R6769",
+        "R6770",
+        "R6774",
+        "R6775",
+        "R6776",
+        "R6777",
+        "R6778",
+        "R6812",
+        "R6821",
+        "R6822",
+        "R6823",
+        "R6827",
+        "R6828",
+        "R6836",
+        "R6837",
+        "R6838",
+        "R6839",
+        "R6841",
+        "R6842",
+        "R6843",
+        "R6861",
+        "R6871",
+        "R6883",
+        "R6890",
+        "R6891",
+        "R6892",
+        "R6893",
+        "R6894",
+        "R6896",
+        "R6897",
+        "R6903",
+        "R6905",
+        "R6907",
+        "R6908",
+        "R6914",
+        "R6916",
+        "R6926",
+        "R6929",
+        "R6934",
+        "R6946",
+        "R6954",
+        "R6960",
+        "R6961",
+        "R6963",
+        "R6965",
+        "R6967",
+        "R7013",
+        "R7019",
+        "R7034",
+        "R7035"
       ],
       "candidates": [],
       "nextSteps": [
@@ -29631,7 +31069,7 @@
         "Look for open institutional/government reports, older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-11-30 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
       "lastDeepPass": "pass-2026-11-30"
     },
@@ -30550,7 +31988,7 @@
     {
       "id": "pavement",
       "name": "Pavements",
-      "resourceCount": 90,
+      "resourceCount": 93,
       "resourceIds": [
         "R12",
         "R22",
@@ -30641,7 +32079,10 @@
         "R6470",
         "R6475",
         "R6616",
-        "R6623"
+        "R6623",
+        "R6752",
+        "R6863",
+        "R7015"
       ],
       "coverageStatus": "legacy_rich",
       "passStatus": "daily_pass_2026-11-30_backfill",
@@ -31000,7 +32441,10 @@
         "R6470",
         "R6475",
         "R6616",
-        "R6623"
+        "R6623",
+        "R6752",
+        "R6863",
+        "R7015"
       ],
       "candidates": [],
       "nextSteps": [
@@ -31008,14 +32452,14 @@
         "Look for open institutional/government reports, older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-11-30 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
       "lastDeepPass": "pass-2026-11-30"
     },
     {
       "id": "apps",
       "name": "Precast, floors, bridges",
-      "resourceCount": 76,
+      "resourceCount": 77,
       "resourceIds": [
         "R18",
         "R19",
@@ -31092,7 +32536,8 @@
         "R6560",
         "R6711",
         "R6747",
-        "R6750"
+        "R6750",
+        "R7003"
       ],
       "coverageStatus": "legacy_rich",
       "passStatus": "daily_pass_2026-12-01_backfill",
@@ -31384,7 +32829,8 @@
         "R6560",
         "R6711",
         "R6747",
-        "R6750"
+        "R6750",
+        "R7003"
       ],
       "candidates": [],
       "nextSteps": [
@@ -31392,14 +32838,14 @@
         "Older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-12-01 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
       "lastDeepPass": "pass-2026-12-01"
     },
     {
       "id": "mix",
       "name": "Mix design guidance",
-      "resourceCount": 69,
+      "resourceCount": 70,
       "resourceIds": [
         "R6",
         "R50",
@@ -31469,7 +32915,8 @@
         "R6571",
         "R6713",
         "R6744",
-        "R6745"
+        "R6745",
+        "R6753"
       ],
       "coverageStatus": "legacy_rich",
       "passStatus": "daily_pass_2026-12-01_backfill",
@@ -31779,7 +33226,8 @@
         "R6571",
         "R6713",
         "R6744",
-        "R6745"
+        "R6745",
+        "R6753"
       ],
       "candidates": [],
       "nextSteps": [
@@ -31787,14 +33235,14 @@
         "Older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-12-01 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
       "lastDeepPass": "pass-2026-12-01"
     },
     {
       "id": "field",
       "name": "Field issues and finishing",
-      "resourceCount": 100,
+      "resourceCount": 106,
       "resourceIds": [
         "R9",
         "R10",
@@ -31895,7 +33343,13 @@
         "R6724",
         "R6725",
         "R6746",
-        "R6748"
+        "R6748",
+        "R6754",
+        "R6774",
+        "R6851",
+        "R6866",
+        "R6914",
+        "R6932"
       ],
       "coverageStatus": "legacy_rich",
       "passStatus": "daily_pass_2026-12-01_backfill",
@@ -32207,7 +33661,13 @@
         "R6724",
         "R6725",
         "R6746",
-        "R6748"
+        "R6748",
+        "R6754",
+        "R6774",
+        "R6851",
+        "R6866",
+        "R6914",
+        "R6932"
       ],
       "candidates": [],
       "nextSteps": [
@@ -32215,7 +33675,7 @@
         "Older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-12-01 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
       "lastDeepPass": "pass-2026-12-01"
     },
@@ -32872,7 +34332,7 @@
     {
       "id": "news",
       "name": "Recent news",
-      "resourceCount": 16,
+      "resourceCount": 24,
       "resourceIds": [
         "R11",
         "R17",
@@ -32889,10 +34349,18 @@
         "R95",
         "R130",
         "R204",
-        "R356"
+        "R356",
+        "R6804",
+        "R6805",
+        "R6806",
+        "R6807",
+        "R6808",
+        "R6809",
+        "R6810",
+        "R6811"
       ],
       "coverageStatus": "legacy_rich",
-      "passStatus": "daily_pass_2026-11-29_backfill",
+      "passStatus": "daily_pass_2026-12-02_backfill",
       "searches": [
         {
           "tool": "OpenAlex",
@@ -32938,25 +34406,69 @@
           "hits": 0,
           "date": "2026-11-29",
           "pass": "pass-2026-11-29"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:cement industry decarbonization roadmap",
+          "period": null,
+          "language": null,
+          "hits": 2,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:carbon capture cement plant",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:cement sector policy",
+          "period": null,
+          "language": null,
+          "hits": 17,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:construction industry concrete demand",
+          "period": null,
+          "language": null,
+          "hits": 0,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
         }
       ],
       "verifiedAdditions": [
-        "R204"
+        "R204",
+        "R6804",
+        "R6805",
+        "R6806",
+        "R6807",
+        "R6808",
+        "R6809",
+        "R6810",
+        "R6811"
       ],
       "candidates": [],
       "nextSteps": [
-        "Continue the forward citation chase from 2026-11-29 additions",
-        "Look for open institutional/government reports, older proceedings and non-English literature",
-        "Avoid repeating 2026-11-12 to 2026-11-29 title.search queries (see ledger)"
+        "Less-cited / recent results for the same queries",
+        "Older proceedings and non-English literature",
+        "Avoid repeating 2026-11-12 to 2026-12-02 queries (see ledger)"
       ],
-      "lastTouched": "2026-11-10",
+      "lastTouched": "2026-12-02",
       "notes": "",
-      "lastDeepPass": "pass-2026-11-29"
+      "lastDeepPass": "pass-2026-12-02"
     },
     {
       "id": "gaps",
       "name": "Research gaps",
-      "resourceCount": 19,
+      "resourceCount": 27,
       "resourceIds": [
         "R20",
         "R44",
@@ -32976,10 +34488,18 @@
         "R6124",
         "R6125",
         "R6126",
-        "R6157"
+        "R6157",
+        "R6812",
+        "R6813",
+        "R6814",
+        "R6815",
+        "R6816",
+        "R6817",
+        "R6818",
+        "R6819"
       ],
       "coverageStatus": "legacy_rich",
-      "passStatus": "daily_pass_2026-11-29_backfill",
+      "passStatus": "daily_pass_2026-12-02_backfill",
       "searches": [
         {
           "tool": "OpenAlex",
@@ -33025,6 +34545,33 @@
           "hits": 7,
           "date": "2026-11-29",
           "pass": "pass-2026-11-29"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:research needs concrete",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:knowledge gaps cement",
+          "period": null,
+          "language": null,
+          "hits": 0,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:challenges in concrete technology",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
         }
       ],
       "verifiedAdditions": [
@@ -33037,17 +34584,25 @@
         "R6124",
         "R6125",
         "R6126",
-        "R6157"
+        "R6157",
+        "R6812",
+        "R6813",
+        "R6814",
+        "R6815",
+        "R6816",
+        "R6817",
+        "R6818",
+        "R6819"
       ],
       "candidates": [],
       "nextSteps": [
-        "Continue the forward citation chase from 2026-11-29 additions",
-        "Look for open institutional/government reports, older proceedings and non-English literature",
-        "Avoid repeating 2026-11-12 to 2026-11-29 title.search queries (see ledger)"
+        "Less-cited / recent results for the same queries",
+        "Older proceedings and non-English literature",
+        "Avoid repeating 2026-11-12 to 2026-12-02 queries (see ledger)"
       ],
-      "lastTouched": "2026-11-29",
+      "lastTouched": "2026-12-02",
       "notes": "",
-      "lastDeepPass": "pass-2026-11-29"
+      "lastDeepPass": "pass-2026-12-02"
     },
     {
       "id": "guides",
@@ -33287,7 +34842,7 @@
     {
       "id": "microcracking",
       "name": "Microcracking and the interfacial transition zone",
-      "resourceCount": 89,
+      "resourceCount": 100,
       "resourceIds": [
         "R75",
         "R76",
@@ -33377,7 +34932,18 @@
         "R6631",
         "R6632",
         "R6633",
-        "R6698"
+        "R6698",
+        "R6755",
+        "R6756",
+        "R6757",
+        "R6758",
+        "R6820",
+        "R6919",
+        "R6920",
+        "R6936",
+        "R6958",
+        "R6976",
+        "R7021"
       ],
       "coverageStatus": "legacy_rich",
       "passStatus": "daily_pass_2026-12-01_backfill",
@@ -33687,7 +35253,18 @@
         "R6631",
         "R6632",
         "R6633",
-        "R6698"
+        "R6698",
+        "R6755",
+        "R6756",
+        "R6757",
+        "R6758",
+        "R6820",
+        "R6919",
+        "R6920",
+        "R6936",
+        "R6958",
+        "R6976",
+        "R7021"
       ],
       "candidates": [],
       "nextSteps": [
@@ -33695,7 +35272,7 @@
         "Older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-12-01 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
       "lastDeepPass": "pass-2026-12-01"
     },
@@ -34052,7 +35629,7 @@
     {
       "id": "binder-portland",
       "name": "Binder · Portland I–V and air-entraining",
-      "resourceCount": 550,
+      "resourceCount": 551,
       "resourceIds": [
         "R28",
         "R140",
@@ -34603,7 +36180,8 @@
         "R6726",
         "R6727",
         "R6728",
-        "R6729"
+        "R6729",
+        "R6754"
       ],
       "coverageStatus": "seeded_thin",
       "passStatus": "daily_pass_2026-12-01_backfill",
@@ -35497,7 +37075,8 @@
         "R6726",
         "R6727",
         "R6728",
-        "R6729"
+        "R6729",
+        "R6754"
       ],
       "candidates": [],
       "nextSteps": [
@@ -35505,14 +37084,14 @@
         "Older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-12-01 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": " Pass 2: Crossref API rate-limited (HTTP 429) for most bibliographic queries; OpenAlex results used, Crossref per-DOI lookups used for verification.",
       "lastDeepPass": "pass-2026-12-01"
     },
     {
       "id": "binder-blended",
       "name": "Binder · IL / IS / IP / ternary and performance cements",
-      "resourceCount": 311,
+      "resourceCount": 315,
       "resourceIds": [
         "R28",
         "R37",
@@ -35824,7 +37403,11 @@
         "R6731",
         "R6732",
         "R6733",
-        "R6750"
+        "R6750",
+        "R6852",
+        "R6922",
+        "R6923",
+        "R6925"
       ],
       "coverageStatus": "seeded_partial",
       "passStatus": "daily_pass_2026-12-01_backfill",
@@ -36547,7 +38130,11 @@
         "R6731",
         "R6732",
         "R6733",
-        "R6750"
+        "R6750",
+        "R6852",
+        "R6922",
+        "R6923",
+        "R6925"
       ],
       "candidates": [],
       "nextSteps": [
@@ -36555,7 +38142,7 @@
         "Older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-12-01 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
       "lastDeepPass": "pass-2026-12-01"
     },
@@ -37874,7 +39461,7 @@
     {
       "id": "binder-specialty",
       "name": "Binder · Rapid-set / expansive / shrinkage-compensating",
-      "resourceCount": 94,
+      "resourceCount": 96,
       "resourceIds": [
         "R140",
         "R141",
@@ -37969,7 +39556,9 @@
         "R5521",
         "R5603",
         "R5694",
-        "R6223"
+        "R6223",
+        "R7021",
+        "R7022"
       ],
       "coverageStatus": "deepened_partial",
       "passStatus": "daily_pass_2026-11-27_backfill",
@@ -38459,7 +40048,9 @@
         "R5521",
         "R5603",
         "R5694",
-        "R6223"
+        "R6223",
+        "R7021",
+        "R7022"
       ],
       "candidates": [],
       "nextSteps": [
@@ -38467,7 +40058,7 @@
         "Look for open institutional/government reports, older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-11-27 title.search queries (see ledger)"
       ],
-      "lastTouched": "2026-11-30",
+      "lastTouched": "2026-12-02",
       "notes": "Deepened 2026-11-08: ACI PRC-223-21 preview plus ASTM C845 expansive and C1600 rapid-hardening catalogue records. Expansion needs restraint/curing design; rapid-hardening types are performance classes, not a single chemistry.",
       "lastDeepPass": "pass-2026-11-27"
     },
@@ -39767,7 +41358,7 @@
     {
       "id": "binder-activated",
       "name": "Binder · Alkali-activated / geopolymer",
-      "resourceCount": 388,
+      "resourceCount": 402,
       "resourceIds": [
         "R142",
         "R144",
@@ -40156,7 +41747,21 @@
         "R6680",
         "R6682",
         "R6683",
-        "R6685"
+        "R6685",
+        "R6767",
+        "R6768",
+        "R6770",
+        "R6816",
+        "R6852",
+        "R6860",
+        "R6915",
+        "R6917",
+        "R6945",
+        "R7030",
+        "R7031",
+        "R7032",
+        "R7034",
+        "R7036"
       ],
       "coverageStatus": "deepened_partial",
       "passStatus": "daily_pass_2026-11-20_backfill",
@@ -40695,7 +42300,21 @@
         "R6680",
         "R6682",
         "R6683",
-        "R6685"
+        "R6685",
+        "R6767",
+        "R6768",
+        "R6770",
+        "R6816",
+        "R6852",
+        "R6860",
+        "R6915",
+        "R6917",
+        "R6945",
+        "R7030",
+        "R7031",
+        "R7032",
+        "R7034",
+        "R7036"
       ],
       "candidates": [],
       "nextSteps": [
@@ -40703,14 +42322,14 @@
         "Look for open institutional/government reports, older proceedings and non-English literature",
         "Avoid repeating 2026-11-12/2026-11-19/2026-11-20 title.search queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "Deepened 2026-11-08: RILEM TC 224-AAM report DOI, Provis/van Deventer Annual Review DOI, Juenger alternative-binders review DOI, one-part AAM review DOI. Mostly DOI/metadata-level access.",
       "lastDeepPass": "pass-2026-11-20"
     },
     {
       "id": "binder-lc3",
       "name": "Binder · Calcined-clay / limestone / LC3 low-clinker systems",
-      "resourceCount": 154,
+      "resourceCount": 156,
       "resourceIds": [
         "R129",
         "R143",
@@ -40865,7 +42484,9 @@
         "R6103",
         "R6127",
         "R6155",
-        "R6468"
+        "R6468",
+        "R7017",
+        "R7018"
       ],
       "coverageStatus": "deepened_partial",
       "passStatus": "daily_pass_2026-11-27_backfill",
@@ -41229,7 +42850,9 @@
         "R6103",
         "R6127",
         "R6155",
-        "R6468"
+        "R6468",
+        "R7017",
+        "R7018"
       ],
       "candidates": [],
       "nextSteps": [
@@ -41237,14 +42860,14 @@
         "Look for open institutional/government reports, older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-11-27 title.search queries (see ledger)"
       ],
-      "lastTouched": "2026-11-30",
+      "lastTouched": "2026-12-02",
       "notes": "Deepened 2026-11-08: Scrivener et al. CCR overview PDF inspected; Avet/Scrivener hydration and chloride-transport DOIs verified. Project CO2 claims remain conditional.",
       "lastDeepPass": "pass-2026-11-27"
     },
     {
       "id": "binder-magnesium-carbonatable",
       "name": "Binder · Magnesium-based and carbonatable binders",
-      "resourceCount": 162,
+      "resourceCount": 163,
       "resourceIds": [
         "R145",
         "R146",
@@ -41407,7 +43030,8 @@
         "R6184",
         "R6199",
         "R6294",
-        "R6307"
+        "R6307",
+        "R7023"
       ],
       "coverageStatus": "deepened_partial",
       "passStatus": "daily_pass_2026-11-27_backfill",
@@ -41865,7 +43489,8 @@
         "R6184",
         "R6199",
         "R6294",
-        "R6307"
+        "R6307",
+        "R7023"
       ],
       "candidates": [],
       "nextSteps": [
@@ -41873,14 +43498,14 @@
         "Look for open institutional/government reports, older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-11-27 title.search queries (see ledger)"
       ],
-      "lastTouched": "2026-11-30",
+      "lastTouched": "2026-12-02",
       "notes": "Deepened 2026-11-08: Walling/Provis Chemical Reviews DOI (WRRO landing verified) and Juenger et al. alternative-binders review. Low-pH steel limits remain explicit.",
       "lastDeepPass": "pass-2026-11-27"
     },
     {
       "id": "scm-slag",
       "name": "SCM / addition · Slag cement",
-      "resourceCount": 375,
+      "resourceCount": 382,
       "resourceIds": [
         "R167",
         "R24",
@@ -42256,7 +43881,14 @@
         "R6730",
         "R6731",
         "R6732",
-        "R6733"
+        "R6733",
+        "R6754",
+        "R6860",
+        "R6905",
+        "R6917",
+        "R6924",
+        "R6945",
+        "R6947"
       ],
       "coverageStatus": "deepened_partial",
       "passStatus": "daily_pass_2026-11-19_backfill",
@@ -42870,7 +44502,14 @@
         "R6730",
         "R6731",
         "R6732",
-        "R6733"
+        "R6733",
+        "R6754",
+        "R6860",
+        "R6905",
+        "R6917",
+        "R6924",
+        "R6945",
+        "R6947"
       ],
       "candidates": [],
       "nextSteps": [
@@ -42878,14 +44517,14 @@
         "Look for open institutional/government reports, older proceedings and non-English literature",
         "Avoid repeating 2026-11-12/2026-11-19 title.search queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "Deepened 2026-11-08: ACI 233R-17 preview, FDOT/ROSA P low-slag durability report, ASTM C989 catalogue. Limited to iron BF slag cement per ACI 233 scope.",
       "lastDeepPass": "pass-2026-11-19"
     },
     {
       "id": "scm-flyash",
       "name": "SCM / addition · Fly ash / coal ash",
-      "resourceCount": 526,
+      "resourceCount": 538,
       "resourceIds": [
         "R167",
         "R24",
@@ -43412,7 +45051,19 @@
         "R6687",
         "R6688",
         "R6734",
-        "R6735"
+        "R6735",
+        "R6754",
+        "R6852",
+        "R6861",
+        "R6913",
+        "R6915",
+        "R6921",
+        "R6922",
+        "R6945",
+        "R6946",
+        "R6947",
+        "R6948",
+        "R7032"
       ],
       "coverageStatus": "seeded_thin",
       "passStatus": "daily_pass_2026-12-01_backfill",
@@ -44254,7 +45905,19 @@
         "R6687",
         "R6688",
         "R6734",
-        "R6735"
+        "R6735",
+        "R6754",
+        "R6852",
+        "R6861",
+        "R6913",
+        "R6915",
+        "R6921",
+        "R6922",
+        "R6945",
+        "R6946",
+        "R6947",
+        "R6948",
+        "R7032"
       ],
       "candidates": [],
       "nextSteps": [
@@ -44262,7 +45925,7 @@
         "Older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-12-01 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": " Pass 2: Crossref API rate-limited (HTTP 429) for most bibliographic queries; OpenAlex results used, Crossref per-DOI lookups used for verification.",
       "lastDeepPass": "pass-2026-12-01"
     },
@@ -45127,7 +46790,7 @@
     {
       "id": "scm-clay",
       "name": "SCM / addition · Calcined clay / metakaolin",
-      "resourceCount": 322,
+      "resourceCount": 329,
       "resourceIds": [
         "R167",
         "R24",
@@ -45450,7 +47113,14 @@
         "R6368",
         "R6400",
         "R6468",
-        "R6526"
+        "R6526",
+        "R6768",
+        "R6770",
+        "R6904",
+        "R6906",
+        "R6907",
+        "R6908",
+        "R6909"
       ],
       "coverageStatus": "seeded_thin",
       "passStatus": "daily_pass_2026-11-30_backfill",
@@ -46170,7 +47840,14 @@
         "R6368",
         "R6400",
         "R6468",
-        "R6526"
+        "R6526",
+        "R6768",
+        "R6770",
+        "R6904",
+        "R6906",
+        "R6907",
+        "R6908",
+        "R6909"
       ],
       "candidates": [],
       "nextSteps": [
@@ -46178,7 +47855,7 @@
         "Look for open institutional/government reports, older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-11-30 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
       "lastDeepPass": "pass-2026-11-30"
     },
@@ -46766,7 +48443,7 @@
     {
       "id": "scm-limestone",
       "name": "SCM / addition · Limestone fillers and inert fines",
-      "resourceCount": 242,
+      "resourceCount": 253,
       "resourceIds": [
         "R59",
         "R132",
@@ -47009,10 +48686,21 @@
         "R6184",
         "R6355",
         "R6419",
-        "R6750"
+        "R6750",
+        "R6800",
+        "R6902",
+        "R6903",
+        "R6904",
+        "R6905",
+        "R6906",
+        "R6907",
+        "R6908",
+        "R6909",
+        "R6990",
+        "R7028"
       ],
       "coverageStatus": "seeded_thin",
-      "passStatus": "daily_pass_2026-11-29_backfill",
+      "passStatus": "daily_pass_2026-12-02_backfill",
       "searches": [
         {
           "topic": "scm-limestone",
@@ -47416,6 +49104,42 @@
           "hits": 24,
           "date": "2026-11-29",
           "pass": "pass-2026-11-29"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:limestone filler cement",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:limestone calcined clay cement durability",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:limestone",
+          "period": "1960-01-01:1995-12-31",
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:calcare",
+          "period": null,
+          "language": "it",
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
         }
       ],
       "verifiedAdditions": [
@@ -47655,22 +49379,33 @@
         "R6184",
         "R6355",
         "R6419",
-        "R6750"
+        "R6750",
+        "R6800",
+        "R6902",
+        "R6903",
+        "R6904",
+        "R6905",
+        "R6906",
+        "R6907",
+        "R6908",
+        "R6909",
+        "R6990",
+        "R7028"
       ],
       "candidates": [],
       "nextSteps": [
-        "Continue the forward citation chase from 2026-11-29 additions",
-        "Look for open institutional/government reports, older proceedings and non-English literature",
-        "Avoid repeating 2026-11-12 to 2026-11-29 title.search queries (see ledger)"
+        "Less-cited / recent results for the same queries",
+        "Older proceedings and non-English literature",
+        "Avoid repeating 2026-11-12 to 2026-12-02 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": " Pass 2: Crossref API rate-limited (HTTP 429) for most bibliographic queries; OpenAlex results used, Crossref per-DOI lookups used for verification.",
-      "lastDeepPass": "pass-2026-11-29"
+      "lastDeepPass": "pass-2026-12-02"
     },
     {
       "id": "scm-emerging",
       "name": "SCM / addition · Emerging / alternative SCMs",
-      "resourceCount": 276,
+      "resourceCount": 289,
       "resourceIds": [
         "R185",
         "R269",
@@ -47947,7 +49682,20 @@
         "R6583",
         "R6585",
         "R6590",
-        "R6673"
+        "R6673",
+        "R6751",
+        "R6828",
+        "R6851",
+        "R6864",
+        "R6904",
+        "R6910",
+        "R6912",
+        "R6917",
+        "R6935",
+        "R6941",
+        "R6943",
+        "R6991",
+        "R7014"
       ],
       "coverageStatus": "deepened_partial",
       "passStatus": "daily_pass_2026-11-19_backfill",
@@ -48502,7 +50250,20 @@
         "R6583",
         "R6585",
         "R6590",
-        "R6673"
+        "R6673",
+        "R6751",
+        "R6828",
+        "R6851",
+        "R6864",
+        "R6904",
+        "R6910",
+        "R6912",
+        "R6917",
+        "R6935",
+        "R6941",
+        "R6943",
+        "R6991",
+        "R7014"
       ],
       "candidates": [],
       "nextSteps": [
@@ -48510,14 +50271,14 @@
         "Look for open institutional/government reports, older proceedings and non-English literature",
         "Avoid repeating 2026-11-12/2026-11-19 title.search queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "Deepened 2026-11-08: ASTM C1866/C1866M-25 ground-glass pozzolan catalogue. Harvested ash, biomass ash and mine-residue SCMs remain largely candidate-queue only.",
       "lastDeepPass": "pass-2026-11-19"
     },
     {
       "id": "concrete-structural",
       "name": "Concrete · Normal-weight / reinforced / prestressed",
-      "resourceCount": 625,
+      "resourceCount": 677,
       "resourceIds": [
         "R28",
         "R31",
@@ -49143,10 +50904,62 @@
         "R6395",
         "R6396",
         "R6406",
-        "R6588"
+        "R6588",
+        "R6751",
+        "R6757",
+        "R6759",
+        "R6760",
+        "R6761",
+        "R6762",
+        "R6763",
+        "R6764",
+        "R6765",
+        "R6766",
+        "R6773",
+        "R6775",
+        "R6776",
+        "R6777",
+        "R6778",
+        "R6782",
+        "R6812",
+        "R6820",
+        "R6821",
+        "R6822",
+        "R6823",
+        "R6824",
+        "R6825",
+        "R6826",
+        "R6827",
+        "R6828",
+        "R6829",
+        "R6830",
+        "R6831",
+        "R6832",
+        "R6833",
+        "R6834",
+        "R6835",
+        "R6846",
+        "R6862",
+        "R6893",
+        "R6934",
+        "R6958",
+        "R6959",
+        "R6960",
+        "R6961",
+        "R6965",
+        "R6975",
+        "R6999",
+        "R7000",
+        "R7001",
+        "R7002",
+        "R7011",
+        "R7012",
+        "R7013",
+        "R7022",
+        "R7035"
       ],
       "coverageStatus": "seeded_thin",
-      "passStatus": "daily_pass_2026-11-29_backfill",
+      "passStatus": "daily_pass_2026-12-02_backfill",
       "searches": [
         {
           "topic": "concrete-structural",
@@ -49550,6 +51363,69 @@
           "hits": 22,
           "date": "2026-11-29",
           "pass": "pass-2026-11-29"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:punching shear slab",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:prestressed concrete girder",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:bond reinforcing bar concrete",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:reinforced concrete deflection",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:reinforced concrete",
+          "period": "1941-01-01:1965-12-31",
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:betonarme",
+          "period": null,
+          "language": "tr",
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:beton",
+          "period": null,
+          "language": "nl",
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
         }
       ],
       "verifiedAdditions": [
@@ -50174,22 +52050,74 @@
         "R6395",
         "R6396",
         "R6406",
-        "R6588"
+        "R6588",
+        "R6751",
+        "R6757",
+        "R6759",
+        "R6760",
+        "R6761",
+        "R6762",
+        "R6763",
+        "R6764",
+        "R6765",
+        "R6766",
+        "R6773",
+        "R6775",
+        "R6776",
+        "R6777",
+        "R6778",
+        "R6782",
+        "R6812",
+        "R6820",
+        "R6821",
+        "R6822",
+        "R6823",
+        "R6824",
+        "R6825",
+        "R6826",
+        "R6827",
+        "R6828",
+        "R6829",
+        "R6830",
+        "R6831",
+        "R6832",
+        "R6833",
+        "R6834",
+        "R6835",
+        "R6846",
+        "R6862",
+        "R6893",
+        "R6934",
+        "R6958",
+        "R6959",
+        "R6960",
+        "R6961",
+        "R6965",
+        "R6975",
+        "R6999",
+        "R7000",
+        "R7001",
+        "R7002",
+        "R7011",
+        "R7012",
+        "R7013",
+        "R7022",
+        "R7035"
       ],
       "candidates": [],
       "nextSteps": [
-        "Continue the forward citation chase from 2026-11-29 additions",
-        "Look for open institutional/government reports, older proceedings and non-English literature",
-        "Avoid repeating 2026-11-12 to 2026-11-29 title.search queries (see ledger)"
+        "Less-cited / recent results for the same queries",
+        "Older proceedings and non-English literature",
+        "Avoid repeating 2026-11-12 to 2026-12-02 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
-      "lastDeepPass": "pass-2026-11-29"
+      "lastDeepPass": "pass-2026-12-02"
     },
     {
       "id": "concrete-hpc",
       "name": "Concrete · High-strength / HPC / UHPC",
-      "resourceCount": 395,
+      "resourceCount": 411,
       "resourceIds": [
         "R155",
         "R169",
@@ -50585,7 +52513,23 @@
         "R6741",
         "R6742",
         "R6743",
-        "R6749"
+        "R6749",
+        "R6827",
+        "R6828",
+        "R6853",
+        "R6861",
+        "R6879",
+        "R6880",
+        "R6881",
+        "R6892",
+        "R6893",
+        "R6894",
+        "R6896",
+        "R6903",
+        "R6916",
+        "R6960",
+        "R7019",
+        "R7020"
       ],
       "coverageStatus": "seeded_thin",
       "passStatus": "daily_pass_2026-12-01_backfill",
@@ -51288,7 +53232,23 @@
         "R6741",
         "R6742",
         "R6743",
-        "R6749"
+        "R6749",
+        "R6827",
+        "R6828",
+        "R6853",
+        "R6861",
+        "R6879",
+        "R6880",
+        "R6881",
+        "R6892",
+        "R6893",
+        "R6894",
+        "R6896",
+        "R6903",
+        "R6916",
+        "R6960",
+        "R7019",
+        "R7020"
       ],
       "candidates": [],
       "nextSteps": [
@@ -51296,14 +53256,14 @@
         "Older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-12-01 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
       "lastDeepPass": "pass-2026-12-01"
     },
     {
       "id": "concrete-scc",
       "name": "Concrete · Self-consolidating concrete",
-      "resourceCount": 219,
+      "resourceCount": 240,
       "resourceIds": [
         "R173",
         "R72",
@@ -51523,10 +53483,31 @@
         "R6519",
         "R6524",
         "R6686",
-        "R6703"
+        "R6703",
+        "R6815",
+        "R6908",
+        "R6940",
+        "R6941",
+        "R6942",
+        "R6943",
+        "R6944",
+        "R6945",
+        "R6946",
+        "R6947",
+        "R6948",
+        "R6949",
+        "R6950",
+        "R6951",
+        "R6952",
+        "R6981",
+        "R6982",
+        "R6991",
+        "R6992",
+        "R6993",
+        "R6994"
       ],
       "coverageStatus": "seeded_thin",
-      "passStatus": "daily_pass_2026-11-29_backfill",
+      "passStatus": "daily_pass_2026-12-02_backfill",
       "searches": [
         {
           "topic": "concrete-scc",
@@ -51797,6 +53778,60 @@
           "hits": 25,
           "date": "2026-11-29",
           "pass": "pass-2026-11-29"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:self-compacting concrete",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:SCC rheology",
+          "period": null,
+          "language": null,
+          "hits": 12,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:self-compacting concrete fly ash",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:self-compacting concrete formwork pressure",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:self-compacting",
+          "period": "1995-01-01:2003-12-31",
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:hormigón autocompactante",
+          "period": null,
+          "language": "es",
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
         }
       ],
       "verifiedAdditions": [
@@ -52015,22 +54050,43 @@
         "R6519",
         "R6524",
         "R6686",
-        "R6703"
+        "R6703",
+        "R6815",
+        "R6908",
+        "R6940",
+        "R6941",
+        "R6942",
+        "R6943",
+        "R6944",
+        "R6945",
+        "R6946",
+        "R6947",
+        "R6948",
+        "R6949",
+        "R6950",
+        "R6951",
+        "R6952",
+        "R6981",
+        "R6982",
+        "R6991",
+        "R6992",
+        "R6993",
+        "R6994"
       ],
       "candidates": [],
       "nextSteps": [
-        "Continue the forward citation chase from 2026-11-29 additions",
-        "Look for open institutional/government reports, older proceedings and non-English literature",
-        "Avoid repeating 2026-11-12 to 2026-11-29 title.search queries (see ledger)"
+        "Less-cited / recent results for the same queries",
+        "Older proceedings and non-English literature",
+        "Avoid repeating 2026-11-12 to 2026-12-02 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": " Pass 2: Crossref API rate-limited (HTTP 429) for most bibliographic queries; OpenAlex results used, Crossref per-DOI lookups used for verification.",
-      "lastDeepPass": "pass-2026-11-29"
+      "lastDeepPass": "pass-2026-12-02"
     },
     {
       "id": "concrete-fibers",
       "name": "Concrete · Fiber-reinforced concrete and composites",
-      "resourceCount": 420,
+      "resourceCount": 448,
       "resourceIds": [
         "R164",
         "R155",
@@ -52451,7 +54507,35 @@
         "R6700",
         "R6701",
         "R6703",
-        "R6725"
+        "R6725",
+        "R6768",
+        "R6769",
+        "R6775",
+        "R6776",
+        "R6777",
+        "R6778",
+        "R6827",
+        "R6828",
+        "R6830",
+        "R6832",
+        "R6835",
+        "R6846",
+        "R6863",
+        "R6892",
+        "R6939",
+        "R6945",
+        "R6948",
+        "R6953",
+        "R6982",
+        "R6993",
+        "R6998",
+        "R7012",
+        "R7013",
+        "R7015",
+        "R7021",
+        "R7022",
+        "R7026",
+        "R7027"
       ],
       "coverageStatus": "seeded_thin",
       "passStatus": "daily_pass_2026-12-01_backfill",
@@ -53180,7 +55264,35 @@
         "R6700",
         "R6701",
         "R6703",
-        "R6725"
+        "R6725",
+        "R6768",
+        "R6769",
+        "R6775",
+        "R6776",
+        "R6777",
+        "R6778",
+        "R6827",
+        "R6828",
+        "R6830",
+        "R6832",
+        "R6835",
+        "R6846",
+        "R6863",
+        "R6892",
+        "R6939",
+        "R6945",
+        "R6948",
+        "R6953",
+        "R6982",
+        "R6993",
+        "R6998",
+        "R7012",
+        "R7013",
+        "R7015",
+        "R7021",
+        "R7022",
+        "R7026",
+        "R7027"
       ],
       "candidates": [],
       "nextSteps": [
@@ -53188,14 +55300,14 @@
         "Older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-12-01 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": " Pass 2: Crossref API rate-limited (HTTP 429) for most bibliographic queries; OpenAlex results used, Crossref per-DOI lookups used for verification.",
       "lastDeepPass": "pass-2026-12-01"
     },
     {
       "id": "concrete-lightweight",
       "name": "Concrete · Lightweight aggregate concrete",
-      "resourceCount": 205,
+      "resourceCount": 209,
       "resourceIds": [
         "R172",
         "R195",
@@ -53401,7 +55513,11 @@
         "R6701",
         "R6702",
         "R6703",
-        "R6704"
+        "R6704",
+        "R6816",
+        "R6856",
+        "R6954",
+        "R7025"
       ],
       "coverageStatus": "deepened_partial",
       "passStatus": "daily_pass_2026-11-27_backfill",
@@ -53938,7 +56054,11 @@
         "R6701",
         "R6702",
         "R6703",
-        "R6704"
+        "R6704",
+        "R6816",
+        "R6856",
+        "R6954",
+        "R7025"
       ],
       "candidates": [],
       "nextSteps": [
@@ -53946,7 +56066,7 @@
         "Look for open institutional/government reports, older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-11-27 title.search queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "Deepened 2026-11-08: ACI PRC-213-14(23) preview for structural lightweight-aggregate concrete. Not interchangeable with foam/cellular fill.",
       "lastDeepPass": "pass-2026-11-27"
     },
@@ -54666,7 +56786,7 @@
     {
       "id": "concrete-cellular",
       "name": "Concrete · Cellular / foamed / aerated",
-      "resourceCount": 138,
+      "resourceCount": 140,
       "resourceIds": [
         "R152",
         "R196",
@@ -54805,7 +56925,9 @@
         "R5663",
         "R5771",
         "R6373",
-        "R6472"
+        "R6472",
+        "R7024",
+        "R7025"
       ],
       "coverageStatus": "deepened_partial",
       "passStatus": "daily_pass_2026-11-27_backfill",
@@ -55240,7 +57362,9 @@
         "R5663",
         "R5771",
         "R6373",
-        "R6472"
+        "R6472",
+        "R7024",
+        "R7025"
       ],
       "candidates": [],
       "nextSteps": [
@@ -55248,7 +57372,7 @@
         "Look for open institutional/government reports, older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-11-27 title.search queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "Deepened 2026-11-08: ACI 526R-19 AAC panel preview, ASTM C1693 catalogue, and foamed cellular backfill DOI record. AAC ≠ cast foamed fill.",
       "lastDeepPass": "pass-2026-11-27"
     },
@@ -56043,7 +58167,7 @@
     {
       "id": "concrete-pavement-pervious",
       "name": "Concrete · Paving / pervious",
-      "resourceCount": 291,
+      "resourceCount": 293,
       "resourceIds": [
         "R153",
         "R154",
@@ -56335,7 +58459,9 @@
         "R6466",
         "R6514",
         "R6517",
-        "R6531"
+        "R6531",
+        "R6752",
+        "R6753"
       ],
       "coverageStatus": "seeded_partial",
       "passStatus": "daily_pass_2026-11-29_backfill",
@@ -56934,7 +59060,9 @@
         "R6466",
         "R6514",
         "R6517",
-        "R6531"
+        "R6531",
+        "R6752",
+        "R6753"
       ],
       "candidates": [],
       "nextSteps": [
@@ -56942,7 +59070,7 @@
         "Look for open institutional/government reports, older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-11-29 title.search queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
       "lastDeepPass": "pass-2026-11-29"
     },
@@ -57511,7 +59639,7 @@
     {
       "id": "concrete-precast-insitu-print",
       "name": "Concrete · Precast / cast in situ / 3D printing",
-      "resourceCount": 197,
+      "resourceCount": 199,
       "resourceIds": [
         "R31",
         "R56",
@@ -57709,7 +59837,9 @@
         "R6202",
         "R6228",
         "R6255",
-        "R6292"
+        "R6292",
+        "R6818",
+        "R6955"
       ],
       "coverageStatus": "seeded_partial",
       "passStatus": "daily_pass_2026-11-29_backfill",
@@ -58204,7 +60334,9 @@
         "R6202",
         "R6228",
         "R6255",
-        "R6292"
+        "R6292",
+        "R6818",
+        "R6955"
       ],
       "candidates": [],
       "nextSteps": [
@@ -58212,14 +60344,14 @@
         "Look for open institutional/government reports, older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-11-29 title.search queries (see ledger)"
       ],
-      "lastTouched": "2026-11-30",
+      "lastTouched": "2026-12-02",
       "notes": "",
       "lastDeepPass": "pass-2026-11-29"
     },
     {
       "id": "concrete-circular",
       "name": "Concrete · Recycled / low-carbon / carbon-cured concrete",
-      "resourceCount": 396,
+      "resourceCount": 410,
       "resourceIds": [
         "R154",
         "R99",
@@ -58616,7 +60748,21 @@
         "R6666",
         "R6675",
         "R6676",
-        "R6679"
+        "R6679",
+        "R6814",
+        "R6817",
+        "R6834",
+        "R6841",
+        "R6855",
+        "R6863",
+        "R6875",
+        "R6890",
+        "R6895",
+        "R6912",
+        "R6914",
+        "R6939",
+        "R6947",
+        "R7011"
       ],
       "coverageStatus": "seeded_partial",
       "passStatus": "daily_pass_2026-11-30_backfill",
@@ -59346,7 +61492,21 @@
         "R6666",
         "R6675",
         "R6676",
-        "R6679"
+        "R6679",
+        "R6814",
+        "R6817",
+        "R6834",
+        "R6841",
+        "R6855",
+        "R6863",
+        "R6875",
+        "R6890",
+        "R6895",
+        "R6912",
+        "R6914",
+        "R6939",
+        "R6947",
+        "R7011"
       ],
       "candidates": [],
       "nextSteps": [
@@ -59354,14 +61514,14 @@
         "Look for open institutional/government reports, older proceedings and non-English literature",
         "Avoid repeating 2026-11-12 to 2026-11-30 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
       "lastDeepPass": "pass-2026-11-30"
     },
     {
       "id": "concrete-polymer-refractory",
       "name": "Concrete · Polymer / polymer-modified / refractory",
-      "resourceCount": 182,
+      "resourceCount": 205,
       "resourceIds": [
         "R151",
         "R141",
@@ -59544,10 +61704,33 @@
         "R6146",
         "R6281",
         "R6379",
-        "R6406"
+        "R6406",
+        "R6751",
+        "R6755",
+        "R6756",
+        "R6757",
+        "R6758",
+        "R6856",
+        "R6860",
+        "R6915",
+        "R6930",
+        "R6931",
+        "R6932",
+        "R6933",
+        "R6934",
+        "R6935",
+        "R6936",
+        "R6937",
+        "R6938",
+        "R6939",
+        "R6970",
+        "R6971",
+        "R6972",
+        "R6973",
+        "R6977"
       ],
       "coverageStatus": "seeded_thin",
-      "passStatus": "daily_pass_2026-11-29_backfill",
+      "passStatus": "daily_pass_2026-12-02_backfill",
       "searches": [
         {
           "topic": "concrete-polymer-refractory",
@@ -59827,6 +62010,42 @@
           "hits": 25,
           "date": "2026-11-29",
           "pass": "pass-2026-11-29"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:polymer modified mortar",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:epoxy concrete",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:calcium aluminate refractory",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:polymer concrete",
+          "period": "1965-01-01:1990-12-31",
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
         }
       ],
       "verifiedAdditions": [
@@ -60008,22 +62227,45 @@
         "R6146",
         "R6281",
         "R6379",
-        "R6406"
+        "R6406",
+        "R6751",
+        "R6755",
+        "R6756",
+        "R6757",
+        "R6758",
+        "R6856",
+        "R6860",
+        "R6915",
+        "R6930",
+        "R6931",
+        "R6932",
+        "R6933",
+        "R6934",
+        "R6935",
+        "R6936",
+        "R6937",
+        "R6938",
+        "R6939",
+        "R6970",
+        "R6971",
+        "R6972",
+        "R6973",
+        "R6977"
       ],
       "candidates": [],
       "nextSteps": [
-        "Continue the forward citation chase from 2026-11-29 additions",
-        "Look for open institutional/government reports, older proceedings and non-English literature",
-        "Avoid repeating 2026-11-12 to 2026-11-29 title.search queries (see ledger)"
+        "Less-cited / recent results for the same queries",
+        "Older proceedings and non-English literature",
+        "Avoid repeating 2026-11-12 to 2026-12-02 queries (see ledger)"
       ],
-      "lastTouched": "2026-11-30",
+      "lastTouched": "2026-12-02",
       "notes": " Pass 2: Crossref API rate-limited (HTTP 429) for most bibliographic queries; OpenAlex results used, Crossref per-DOI lookups used for verification.",
-      "lastDeepPass": "pass-2026-11-29"
+      "lastDeepPass": "pass-2026-12-02"
     },
     {
       "id": "concrete-architectural",
       "name": "Concrete · Architectural / decorative / exposed aggregate",
-      "resourceCount": 97,
+      "resourceCount": 106,
       "resourceIds": [
         "R147",
         "R163",
@@ -60121,10 +62363,19 @@
         "R5765",
         "R5995",
         "R5996",
-        "R6149"
+        "R6149",
+        "R6769",
+        "R6777",
+        "R6812",
+        "R6921",
+        "R6953",
+        "R6954",
+        "R6955",
+        "R6956",
+        "R7003"
       ],
       "coverageStatus": "seeded_thin",
-      "passStatus": "daily_pass_2026-11-29_backfill",
+      "passStatus": "daily_pass_2026-12-02_backfill",
       "searches": [
         {
           "topic": "concrete-architectural",
@@ -60420,6 +62671,42 @@
           "hits": 23,
           "date": "2026-11-29",
           "pass": "pass-2026-11-29"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:board-formed concrete",
+          "period": null,
+          "language": null,
+          "hits": 5,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete aesthetics",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:sandblasted concrete surface",
+          "period": null,
+          "language": null,
+          "hits": 2,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete surface colour uniformity",
+          "period": null,
+          "language": null,
+          "hits": 0,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
         }
       ],
       "verifiedAdditions": [
@@ -60515,17 +62802,26 @@
         "R5765",
         "R5995",
         "R5996",
-        "R6149"
+        "R6149",
+        "R6769",
+        "R6777",
+        "R6812",
+        "R6921",
+        "R6953",
+        "R6954",
+        "R6955",
+        "R6956",
+        "R7003"
       ],
       "candidates": [],
       "nextSteps": [
-        "Continue the forward citation chase from 2026-11-29 additions",
-        "Look for open institutional/government reports, older proceedings and non-English literature",
-        "Avoid repeating 2026-11-12 to 2026-11-29 title.search queries (see ledger)"
+        "Less-cited / recent results for the same queries",
+        "Older proceedings and non-English literature",
+        "Avoid repeating 2026-11-12 to 2026-12-02 queries (see ledger)"
       ],
-      "lastTouched": "2026-11-29",
+      "lastTouched": "2026-12-02",
       "notes": " Pass 2: Crossref API rate-limited (HTTP 429) for most bibliographic queries; OpenAlex results used, Crossref per-DOI lookups used for verification.",
-      "lastDeepPass": "pass-2026-11-29"
+      "lastDeepPass": "pass-2026-12-02"
     },
     {
       "id": "concrete-repair-grout-overlay",
@@ -61317,7 +63613,7 @@
     {
       "id": "cross-chemistry",
       "name": "Cross-cutting · Chemistry / hydration / raw materials / manufacture",
-      "resourceCount": 1040,
+      "resourceCount": 1052,
       "resourceIds": [
         "R140",
         "R143",
@@ -62358,10 +64654,22 @@
         "R6372",
         "R6378",
         "R6399",
-        "R6471"
+        "R6471",
+        "R6751",
+        "R6864",
+        "R6865",
+        "R6866",
+        "R6868",
+        "R6924",
+        "R6987",
+        "R6988",
+        "R6989",
+        "R6990",
+        "R7018",
+        "R7023"
       ],
       "coverageStatus": "seeded_partial",
-      "passStatus": "daily_pass_2026-11-29_backfill",
+      "passStatus": "daily_pass_2026-12-02_backfill",
       "searches": [
         {
           "topic": "cross-chemistry",
@@ -62677,6 +64985,33 @@
           "hits": 25,
           "date": "2026-11-29",
           "pass": "pass-2026-11-29"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:cement hydration kinetics",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:hydration",
+          "period": "1900-01-01:1955-12-31",
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:hydratation ciment",
+          "period": null,
+          "language": "fr",
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
         }
       ],
       "verifiedAdditions": [
@@ -63712,22 +66047,34 @@
         "R6372",
         "R6378",
         "R6399",
-        "R6471"
+        "R6471",
+        "R6751",
+        "R6864",
+        "R6865",
+        "R6866",
+        "R6868",
+        "R6924",
+        "R6987",
+        "R6988",
+        "R6989",
+        "R6990",
+        "R7018",
+        "R7023"
       ],
       "candidates": [],
       "nextSteps": [
-        "Continue the forward citation chase from 2026-11-29 additions",
-        "Look for open institutional/government reports, older proceedings and non-English literature",
-        "Avoid repeating 2026-11-12 to 2026-11-29 title.search queries (see ledger)"
+        "Less-cited / recent results for the same queries",
+        "Older proceedings and non-English literature",
+        "Avoid repeating 2026-11-12 to 2026-12-02 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
-      "lastDeepPass": "pass-2026-11-29"
+      "lastDeepPass": "pass-2026-12-02"
     },
     {
       "id": "cross-mix",
       "name": "Cross-cutting · Mix design / aggregates / admixtures / compatibility",
-      "resourceCount": 922,
+      "resourceCount": 967,
       "resourceIds": [
         "R159",
         "R167",
@@ -64650,10 +66997,55 @@
         "R6405",
         "R6575",
         "R6576",
-        "R6577"
+        "R6577",
+        "R6752",
+        "R6753",
+        "R6800",
+        "R6814",
+        "R6834",
+        "R6841",
+        "R6847",
+        "R6855",
+        "R6863",
+        "R6867",
+        "R6868",
+        "R6869",
+        "R6870",
+        "R6871",
+        "R6872",
+        "R6873",
+        "R6874",
+        "R6875",
+        "R6876",
+        "R6877",
+        "R6878",
+        "R6879",
+        "R6880",
+        "R6881",
+        "R6890",
+        "R6894",
+        "R6895",
+        "R6914",
+        "R6939",
+        "R6940",
+        "R6941",
+        "R6942",
+        "R6943",
+        "R6944",
+        "R6969",
+        "R6982",
+        "R6993",
+        "R7003",
+        "R7004",
+        "R7005",
+        "R7006",
+        "R7008",
+        "R7009",
+        "R7011",
+        "R7016"
       ],
       "coverageStatus": "seeded_partial",
-      "passStatus": "daily_pass_2026-11-29_backfill",
+      "passStatus": "daily_pass_2026-12-02_backfill",
       "searches": [
         {
           "topic": "cross-mix",
@@ -64949,6 +67341,60 @@
           "hits": 24,
           "date": "2026-11-29",
           "pass": "pass-2026-11-29"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:superplasticizer cement compatibility",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:set retarding admixture",
+          "period": null,
+          "language": null,
+          "hits": 22,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:aggregate grading concrete",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete rheology",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:admixtures",
+          "period": "1940-01-01:1975-12-31",
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:beton",
+          "period": null,
+          "language": "pl",
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
         }
       ],
       "verifiedAdditions": [
@@ -65869,17 +68315,62 @@
         "R6405",
         "R6575",
         "R6576",
-        "R6577"
+        "R6577",
+        "R6752",
+        "R6753",
+        "R6800",
+        "R6814",
+        "R6834",
+        "R6841",
+        "R6847",
+        "R6855",
+        "R6863",
+        "R6867",
+        "R6868",
+        "R6869",
+        "R6870",
+        "R6871",
+        "R6872",
+        "R6873",
+        "R6874",
+        "R6875",
+        "R6876",
+        "R6877",
+        "R6878",
+        "R6879",
+        "R6880",
+        "R6881",
+        "R6890",
+        "R6894",
+        "R6895",
+        "R6914",
+        "R6939",
+        "R6940",
+        "R6941",
+        "R6942",
+        "R6943",
+        "R6944",
+        "R6969",
+        "R6982",
+        "R6993",
+        "R7003",
+        "R7004",
+        "R7005",
+        "R7006",
+        "R7008",
+        "R7009",
+        "R7011",
+        "R7016"
       ],
       "candidates": [],
       "nextSteps": [
-        "Continue the forward citation chase from 2026-11-29 additions",
-        "Look for open institutional/government reports, older proceedings and non-English literature",
-        "Avoid repeating 2026-11-12 to 2026-11-29 title.search queries (see ledger)"
+        "Less-cited / recent results for the same queries",
+        "Older proceedings and non-English literature",
+        "Avoid repeating 2026-11-12 to 2026-12-02 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
-      "lastDeepPass": "pass-2026-11-29"
+      "lastDeepPass": "pass-2026-12-02"
     },
     {
       "id": "cross-construction",
@@ -67155,7 +69646,7 @@
     {
       "id": "cross-mechanics",
       "name": "Cross-cutting · Strength / shrinkage / creep / cracking / thermal behavior",
-      "resourceCount": 1473,
+      "resourceCount": 1499,
       "resourceIds": [
         "R156",
         "R157",
@@ -68629,10 +71120,36 @@
         "R6407",
         "R6408",
         "R6471",
-        "R6472"
+        "R6472",
+        "R6758",
+        "R6836",
+        "R6882",
+        "R6883",
+        "R6884",
+        "R6885",
+        "R6886",
+        "R6887",
+        "R6888",
+        "R6889",
+        "R6890",
+        "R6891",
+        "R6892",
+        "R6893",
+        "R6894",
+        "R6895",
+        "R6896",
+        "R6897",
+        "R6898",
+        "R6899",
+        "R6900",
+        "R6901",
+        "R6966",
+        "R6967",
+        "R6968",
+        "R6969"
       ],
       "coverageStatus": "seeded_partial",
-      "passStatus": "daily_pass_2026-11-29_backfill",
+      "passStatus": "daily_pass_2026-12-02_backfill",
       "searches": [
         {
           "topic": "cross-mechanics",
@@ -68930,6 +71447,60 @@
           "hits": 17,
           "date": "2026-11-29",
           "pass": "pass-2026-11-29"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete fracture energy",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete creep model",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete tensile strength",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete elastic modulus",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete under multiaxial stress",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:creep of concrete",
+          "period": "1930-01-01:1975-12-31",
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
         }
       ],
       "verifiedAdditions": [
@@ -70397,22 +72968,48 @@
         "R6407",
         "R6408",
         "R6471",
-        "R6472"
+        "R6472",
+        "R6758",
+        "R6836",
+        "R6882",
+        "R6883",
+        "R6884",
+        "R6885",
+        "R6886",
+        "R6887",
+        "R6888",
+        "R6889",
+        "R6890",
+        "R6891",
+        "R6892",
+        "R6893",
+        "R6894",
+        "R6895",
+        "R6896",
+        "R6897",
+        "R6898",
+        "R6899",
+        "R6900",
+        "R6901",
+        "R6966",
+        "R6967",
+        "R6968",
+        "R6969"
       ],
       "candidates": [],
       "nextSteps": [
-        "Continue the forward citation chase from 2026-11-29 additions",
-        "Look for open institutional/government reports, older proceedings and non-English literature",
-        "Avoid repeating 2026-11-12 to 2026-11-29 title.search queries (see ledger)"
+        "Less-cited / recent results for the same queries",
+        "Older proceedings and non-English literature",
+        "Avoid repeating 2026-11-12 to 2026-12-02 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
-      "lastDeepPass": "pass-2026-11-29"
+      "lastDeepPass": "pass-2026-12-02"
     },
     {
       "id": "cross-durability",
       "name": "Cross-cutting · Durability / corrosion / exposure / service life",
-      "resourceCount": 1135,
+      "resourceCount": 1184,
       "resourceIds": [
         "R165",
         "R63",
@@ -71548,10 +74145,59 @@
         "R6686",
         "R6687",
         "R6688",
-        "R6704"
+        "R6704",
+        "R6754",
+        "R6762",
+        "R6781",
+        "R6819",
+        "R6829",
+        "R6874",
+        "R6902",
+        "R6906",
+        "R6907",
+        "R6908",
+        "R6909",
+        "R6910",
+        "R6911",
+        "R6912",
+        "R6913",
+        "R6914",
+        "R6915",
+        "R6916",
+        "R6917",
+        "R6918",
+        "R6919",
+        "R6920",
+        "R6921",
+        "R6922",
+        "R6923",
+        "R6924",
+        "R6925",
+        "R6926",
+        "R6927",
+        "R6928",
+        "R6929",
+        "R6935",
+        "R6937",
+        "R6941",
+        "R6947",
+        "R6957",
+        "R6983",
+        "R6984",
+        "R6985",
+        "R6986",
+        "R6988",
+        "R6991",
+        "R7007",
+        "R7014",
+        "R7015",
+        "R7016",
+        "R7024",
+        "R7030",
+        "R7033"
       ],
       "coverageStatus": "seeded_thin",
-      "passStatus": "daily_pass_2026-11-29_backfill",
+      "passStatus": "daily_pass_2026-12-02_backfill",
       "searches": [
         {
           "tool": "OpenAlex",
@@ -71912,6 +74558,69 @@
           "hits": 22,
           "date": "2026-11-29",
           "pass": "pass-2026-11-29"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:alkali silica reaction mitigation",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete freeze thaw resistance",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:chloride diffusion concrete",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:sulfate resistance cement",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete carbonation depth",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:frost",
+          "period": "1920-01-01:1965-12-31",
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:Dauerhaftigkeit Beton",
+          "period": null,
+          "language": "de",
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
         }
       ],
       "verifiedAdditions": [
@@ -73034,22 +75743,71 @@
         "R6686",
         "R6687",
         "R6688",
-        "R6704"
+        "R6704",
+        "R6754",
+        "R6762",
+        "R6781",
+        "R6819",
+        "R6829",
+        "R6874",
+        "R6902",
+        "R6906",
+        "R6907",
+        "R6908",
+        "R6909",
+        "R6910",
+        "R6911",
+        "R6912",
+        "R6913",
+        "R6914",
+        "R6915",
+        "R6916",
+        "R6917",
+        "R6918",
+        "R6919",
+        "R6920",
+        "R6921",
+        "R6922",
+        "R6923",
+        "R6924",
+        "R6925",
+        "R6926",
+        "R6927",
+        "R6928",
+        "R6929",
+        "R6935",
+        "R6937",
+        "R6941",
+        "R6947",
+        "R6957",
+        "R6983",
+        "R6984",
+        "R6985",
+        "R6986",
+        "R6988",
+        "R6991",
+        "R7007",
+        "R7014",
+        "R7015",
+        "R7016",
+        "R7024",
+        "R7030",
+        "R7033"
       ],
       "candidates": [],
       "nextSteps": [
-        "Continue the forward citation chase from 2026-11-29 additions",
-        "Look for open institutional/government reports, older proceedings and non-English literature",
-        "Avoid repeating 2026-11-12 to 2026-11-29 title.search queries (see ledger)"
+        "Less-cited / recent results for the same queries",
+        "Older proceedings and non-English literature",
+        "Avoid repeating 2026-11-12 to 2026-12-02 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
-      "lastDeepPass": "pass-2026-11-29"
+      "lastDeepPass": "pass-2026-12-02"
     },
     {
       "id": "cross-tests-codes",
       "name": "Cross-cutting · Testing / specifications / codes / QA",
-      "resourceCount": 326,
+      "resourceCount": 356,
       "resourceIds": [
         "R149",
         "R150",
@@ -73376,10 +76134,40 @@
         "R6495",
         "R6496",
         "R6497",
-        "R6750"
+        "R6750",
+        "R6752",
+        "R6766",
+        "R6774",
+        "R6836",
+        "R6837",
+        "R6838",
+        "R6839",
+        "R6840",
+        "R6841",
+        "R6842",
+        "R6843",
+        "R6844",
+        "R6845",
+        "R6846",
+        "R6847",
+        "R6883",
+        "R6911",
+        "R6919",
+        "R6961",
+        "R6962",
+        "R6963",
+        "R6964",
+        "R6965",
+        "R6983",
+        "R6986",
+        "R6995",
+        "R6996",
+        "R6997",
+        "R6998",
+        "R7010"
       ],
       "coverageStatus": "seeded_partial",
-      "passStatus": "daily_pass_2026-11-29_backfill",
+      "passStatus": "daily_pass_2026-12-02_backfill",
       "searches": [
         {
           "tool": "OpenAlex",
@@ -73866,6 +76654,51 @@
           "hits": 19,
           "date": "2026-11-29",
           "pass": "pass-2026-11-29"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:compressive strength test cylinder size",
+          "period": null,
+          "language": null,
+          "hits": 7,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:rebound hammer concrete",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:slump test concrete",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete testing",
+          "period": "1900-01-01:1960-12-31",
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:ensaios concreto",
+          "period": null,
+          "language": "pt",
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
         }
       ],
       "verifiedAdditions": [
@@ -74177,22 +77010,52 @@
         "R6495",
         "R6496",
         "R6497",
-        "R6750"
+        "R6750",
+        "R6752",
+        "R6766",
+        "R6774",
+        "R6836",
+        "R6837",
+        "R6838",
+        "R6839",
+        "R6840",
+        "R6841",
+        "R6842",
+        "R6843",
+        "R6844",
+        "R6845",
+        "R6846",
+        "R6847",
+        "R6883",
+        "R6911",
+        "R6919",
+        "R6961",
+        "R6962",
+        "R6963",
+        "R6964",
+        "R6965",
+        "R6983",
+        "R6986",
+        "R6995",
+        "R6996",
+        "R6997",
+        "R6998",
+        "R7010"
       ],
       "candidates": [],
       "nextSteps": [
-        "Continue the forward citation chase from 2026-11-29 additions",
-        "Look for open institutional/government reports, older proceedings and non-English literature",
-        "Avoid repeating 2026-11-12 to 2026-11-29 title.search queries (see ledger)"
+        "Less-cited / recent results for the same queries",
+        "Older proceedings and non-English literature",
+        "Avoid repeating 2026-11-12 to 2026-12-02 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
-      "lastDeepPass": "pass-2026-11-29"
+      "lastDeepPass": "pass-2026-12-02"
     },
     {
       "id": "cross-failure-repair",
       "name": "Cross-cutting · Failures / field investigations / repairs / case studies",
-      "resourceCount": 75,
+      "resourceCount": 119,
       "resourceIds": [
         "R135",
         "R176",
@@ -74268,10 +77131,54 @@
         "R5807",
         "R5808",
         "R5809",
-        "R5810"
+        "R5810",
+        "R6755",
+        "R6756",
+        "R6757",
+        "R6758",
+        "R6759",
+        "R6760",
+        "R6761",
+        "R6762",
+        "R6763",
+        "R6764",
+        "R6765",
+        "R6766",
+        "R6767",
+        "R6768",
+        "R6769",
+        "R6770",
+        "R6771",
+        "R6772",
+        "R6773",
+        "R6774",
+        "R6775",
+        "R6776",
+        "R6777",
+        "R6778",
+        "R6779",
+        "R6780",
+        "R6781",
+        "R6782",
+        "R6812",
+        "R6814",
+        "R6823",
+        "R6934",
+        "R6936",
+        "R6974",
+        "R6975",
+        "R6976",
+        "R6977",
+        "R7029",
+        "R7031",
+        "R7032",
+        "R7033",
+        "R7034",
+        "R7035",
+        "R7036"
       ],
       "coverageStatus": "seeded_thin",
-      "passStatus": "daily_pass_2026-11-28_backfill",
+      "passStatus": "daily_pass_2026-12-02_backfill",
       "searches": [
         {
           "tool": "OpenAlex",
@@ -74560,6 +77467,87 @@
           "hits": 24,
           "date": "2026-11-28",
           "pass": "pass-2026-11-28"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete delamination bridge deck repair",
+          "period": null,
+          "language": null,
+          "hits": 0,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete crack injection epoxy",
+          "period": null,
+          "language": null,
+          "hits": 11,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:cathodic protection reinforced concrete",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete column jacketing",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete repair mortar bond",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:fire damaged concrete assessment",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:carbon fibre strengthening concrete beams",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete structure rehabilitation",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:repair of concrete",
+          "period": "1950-01-01:1985-12-31",
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
         }
       ],
       "verifiedAdditions": [
@@ -74625,22 +77613,66 @@
         "R5807",
         "R5808",
         "R5809",
-        "R5810"
+        "R5810",
+        "R6755",
+        "R6756",
+        "R6757",
+        "R6758",
+        "R6759",
+        "R6760",
+        "R6761",
+        "R6762",
+        "R6763",
+        "R6764",
+        "R6765",
+        "R6766",
+        "R6767",
+        "R6768",
+        "R6769",
+        "R6770",
+        "R6771",
+        "R6772",
+        "R6773",
+        "R6774",
+        "R6775",
+        "R6776",
+        "R6777",
+        "R6778",
+        "R6779",
+        "R6780",
+        "R6781",
+        "R6782",
+        "R6812",
+        "R6814",
+        "R6823",
+        "R6934",
+        "R6936",
+        "R6974",
+        "R6975",
+        "R6976",
+        "R6977",
+        "R7029",
+        "R7031",
+        "R7032",
+        "R7033",
+        "R7034",
+        "R7035",
+        "R7036"
       ],
       "candidates": [],
       "nextSteps": [
-        "Continue the forward citation chase from 2026-11-28 additions",
-        "Look for open institutional/government reports, older proceedings and non-English literature",
-        "Avoid repeating 2026-11-12 to 2026-11-28 title.search queries (see ledger)"
+        "Less-cited / recent results for the same queries",
+        "Older proceedings and non-English literature",
+        "Avoid repeating 2026-11-12 to 2026-12-02 queries (see ledger)"
       ],
-      "lastTouched": "2026-11-28",
+      "lastTouched": "2026-12-02",
       "notes": "",
-      "lastDeepPass": "pass-2026-11-28"
+      "lastDeepPass": "pass-2026-12-02"
     },
     {
       "id": "cross-environment-cost",
       "name": "Cross-cutting · Environment / LCA / cost",
-      "resourceCount": 621,
+      "resourceCount": 650,
       "resourceIds": [
         "R99",
         "R100",
@@ -75262,10 +78294,39 @@
         "R6619",
         "R6638",
         "R6642",
-        "R6662"
+        "R6662",
+        "R6783",
+        "R6784",
+        "R6785",
+        "R6786",
+        "R6795",
+        "R6801",
+        "R6804",
+        "R6805",
+        "R6807",
+        "R6808",
+        "R6809",
+        "R6810",
+        "R6848",
+        "R6849",
+        "R6850",
+        "R6851",
+        "R6852",
+        "R6853",
+        "R6854",
+        "R6855",
+        "R6856",
+        "R6857",
+        "R6858",
+        "R6859",
+        "R6860",
+        "R6861",
+        "R6862",
+        "R6863",
+        "R6902"
       ],
       "coverageStatus": "seeded_partial",
-      "passStatus": "daily_pass_2026-11-29_backfill",
+      "passStatus": "daily_pass_2026-12-02_backfill",
       "searches": [
         {
           "tool": "OpenAlex",
@@ -75671,6 +78732,42 @@
           "hits": 25,
           "date": "2026-11-29",
           "pass": "pass-2026-11-29"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:cement CO2 emissions reduction",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete life cycle cost",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:cement kiln alternative fuels",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:concrete carbon footprint",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
         }
       ],
       "verifiedAdditions": [
@@ -76285,22 +79382,51 @@
         "R6619",
         "R6638",
         "R6642",
-        "R6662"
+        "R6662",
+        "R6783",
+        "R6784",
+        "R6785",
+        "R6786",
+        "R6795",
+        "R6801",
+        "R6804",
+        "R6805",
+        "R6807",
+        "R6808",
+        "R6809",
+        "R6810",
+        "R6848",
+        "R6849",
+        "R6850",
+        "R6851",
+        "R6852",
+        "R6853",
+        "R6854",
+        "R6855",
+        "R6856",
+        "R6857",
+        "R6858",
+        "R6859",
+        "R6860",
+        "R6861",
+        "R6862",
+        "R6863",
+        "R6902"
       ],
       "candidates": [],
       "nextSteps": [
-        "Continue the forward citation chase from 2026-11-29 additions",
-        "Look for open institutional/government reports, older proceedings and non-English literature",
-        "Avoid repeating 2026-11-12 to 2026-11-29 title.search queries (see ledger)"
+        "Less-cited / recent results for the same queries",
+        "Older proceedings and non-English literature",
+        "Avoid repeating 2026-11-12 to 2026-12-02 queries (see ledger)"
       ],
-      "lastTouched": "2026-12-01",
+      "lastTouched": "2026-12-02",
       "notes": "",
-      "lastDeepPass": "pass-2026-11-29"
+      "lastDeepPass": "pass-2026-12-02"
     },
     {
       "id": "cross-supply-region",
       "name": "Cross-cutting · Availability / supply / regional practice",
-      "resourceCount": 47,
+      "resourceCount": 76,
       "resourceIds": [
         "R28",
         "R139",
@@ -76348,10 +79474,39 @@
         "R4477",
         "R4563",
         "R5811",
-        "R5812"
+        "R5812",
+        "R6783",
+        "R6784",
+        "R6785",
+        "R6786",
+        "R6787",
+        "R6788",
+        "R6789",
+        "R6790",
+        "R6791",
+        "R6792",
+        "R6793",
+        "R6794",
+        "R6795",
+        "R6796",
+        "R6797",
+        "R6798",
+        "R6799",
+        "R6800",
+        "R6801",
+        "R6802",
+        "R6803",
+        "R6804",
+        "R6809",
+        "R6811",
+        "R6849",
+        "R6858",
+        "R6978",
+        "R6979",
+        "R6980"
       ],
       "coverageStatus": "seeded_partial",
-      "passStatus": "daily_pass_2026-11-28_backfill",
+      "passStatus": "daily_pass_2026-12-02_backfill",
       "searches": [
         {
           "tool": "OpenAlex",
@@ -76649,6 +79804,87 @@
           "hits": 0,
           "date": "2026-11-28",
           "pass": "pass-2026-11-28"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:cement industry China",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:cement industry India",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:cement industry Africa",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:cement industry Brazil",
+          "period": null,
+          "language": null,
+          "hits": 20,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:cement plant capacity utilization",
+          "period": null,
+          "language": null,
+          "hits": 0,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:cement price",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:limestone quarry cement",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:European cement industry",
+          "period": null,
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
+        },
+        {
+          "tool": "OpenAlex",
+          "query": "title.search:cement industry",
+          "period": "1900-01-01:1960-12-31",
+          "language": null,
+          "hits": 25,
+          "date": "2026-12-02",
+          "pass": "pass-2026-12-02"
         }
       ],
       "verifiedAdditions": [
@@ -76692,95 +79928,49 @@
         "R4477",
         "R4563",
         "R5811",
-        "R5812"
+        "R5812",
+        "R6783",
+        "R6784",
+        "R6785",
+        "R6786",
+        "R6787",
+        "R6788",
+        "R6789",
+        "R6790",
+        "R6791",
+        "R6792",
+        "R6793",
+        "R6794",
+        "R6795",
+        "R6796",
+        "R6797",
+        "R6798",
+        "R6799",
+        "R6800",
+        "R6801",
+        "R6802",
+        "R6803",
+        "R6804",
+        "R6809",
+        "R6811",
+        "R6849",
+        "R6858",
+        "R6978",
+        "R6979",
+        "R6980"
       ],
       "candidates": [],
       "nextSteps": [
-        "Continue the forward citation chase from 2026-11-28 additions",
-        "Look for open institutional/government reports, older proceedings and non-English literature",
-        "Avoid repeating 2026-11-12 to 2026-11-28 title.search queries (see ledger)"
+        "Less-cited / recent results for the same queries",
+        "Older proceedings and non-English literature",
+        "Avoid repeating 2026-11-12 to 2026-12-02 queries (see ledger)"
       ],
-      "lastTouched": "2026-11-28",
+      "lastTouched": "2026-12-02",
       "notes": "",
-      "lastDeepPass": "pass-2026-11-28"
+      "lastDeepPass": "pass-2026-12-02"
     }
   ],
   "globalNextQueue": [
-    {
-      "topicId": "cross-failure-repair",
-      "reason": "Backfilled in pass-2026-11-28; rotate to end",
-      "priority": "medium"
-    },
-    {
-      "topicId": "cross-supply-region",
-      "reason": "Backfilled in pass-2026-11-28; rotate to end",
-      "priority": "medium"
-    },
-    {
-      "topicId": "news",
-      "reason": "Backfilled in pass-2026-11-29; rotate to end",
-      "priority": "medium"
-    },
-    {
-      "topicId": "gaps",
-      "reason": "Backfilled in pass-2026-11-29; rotate to end",
-      "priority": "medium"
-    },
-    {
-      "topicId": "concrete-structural",
-      "reason": "Backfilled in pass-2026-11-29; rotate to end",
-      "priority": "high"
-    },
-    {
-      "topicId": "cross-tests-codes",
-      "reason": "Backfilled in pass-2026-11-29; rotate to end",
-      "priority": "medium"
-    },
-    {
-      "topicId": "cross-environment-cost",
-      "reason": "Backfilled in pass-2026-11-29; rotate to end",
-      "priority": "medium"
-    },
-    {
-      "topicId": "cross-chemistry",
-      "reason": "Backfilled in pass-2026-11-29; rotate to end",
-      "priority": "medium"
-    },
-    {
-      "topicId": "cross-mix",
-      "reason": "Backfilled in pass-2026-11-29; rotate to end",
-      "priority": "medium"
-    },
-    {
-      "topicId": "cross-mechanics",
-      "reason": "Backfilled in pass-2026-11-29; rotate to end",
-      "priority": "medium"
-    },
-    {
-      "topicId": "scm-limestone",
-      "reason": "Backfilled in pass-2026-11-29; rotate to end",
-      "priority": "medium"
-    },
-    {
-      "topicId": "cross-durability",
-      "reason": "Backfilled in pass-2026-11-29; rotate to end",
-      "priority": "medium"
-    },
-    {
-      "topicId": "concrete-polymer-refractory",
-      "reason": "Backfilled in pass-2026-11-29; rotate to end",
-      "priority": "medium"
-    },
-    {
-      "topicId": "concrete-scc",
-      "reason": "Backfilled in pass-2026-11-29; rotate to end",
-      "priority": "medium"
-    },
-    {
-      "topicId": "concrete-architectural",
-      "reason": "Backfilled in pass-2026-11-29; rotate to end",
-      "priority": "medium"
-    },
     {
       "topicId": "concrete-pavement-pervious",
       "reason": "Backfilled in pass-2026-11-29; rotate to end",
@@ -76940,238 +80130,327 @@
       "topicId": "cross-construction",
       "reason": "Backfilled in pass-2026-12-01; rotate to end",
       "priority": "medium"
+    },
+    {
+      "topicId": "cross-failure-repair",
+      "reason": "Backfilled in pass-2026-12-02; rotate to end",
+      "priority": "medium"
+    },
+    {
+      "topicId": "cross-supply-region",
+      "reason": "Backfilled in pass-2026-12-02; rotate to end",
+      "priority": "medium"
+    },
+    {
+      "topicId": "news",
+      "reason": "Backfilled in pass-2026-12-02; rotate to end",
+      "priority": "medium"
+    },
+    {
+      "topicId": "gaps",
+      "reason": "Backfilled in pass-2026-12-02; rotate to end",
+      "priority": "medium"
+    },
+    {
+      "topicId": "concrete-structural",
+      "reason": "Backfilled in pass-2026-12-02; rotate to end",
+      "priority": "high"
+    },
+    {
+      "topicId": "cross-tests-codes",
+      "reason": "Backfilled in pass-2026-12-02; rotate to end",
+      "priority": "medium"
+    },
+    {
+      "topicId": "cross-environment-cost",
+      "reason": "Backfilled in pass-2026-12-02; rotate to end",
+      "priority": "medium"
+    },
+    {
+      "topicId": "cross-chemistry",
+      "reason": "Backfilled in pass-2026-12-02; rotate to end",
+      "priority": "medium"
+    },
+    {
+      "topicId": "cross-mix",
+      "reason": "Backfilled in pass-2026-12-02; rotate to end",
+      "priority": "medium"
+    },
+    {
+      "topicId": "cross-mechanics",
+      "reason": "Backfilled in pass-2026-12-02; rotate to end",
+      "priority": "medium"
+    },
+    {
+      "topicId": "scm-limestone",
+      "reason": "Backfilled in pass-2026-12-02; rotate to end",
+      "priority": "medium"
+    },
+    {
+      "topicId": "cross-durability",
+      "reason": "Backfilled in pass-2026-12-02; rotate to end",
+      "priority": "medium"
+    },
+    {
+      "topicId": "concrete-polymer-refractory",
+      "reason": "Backfilled in pass-2026-12-02; rotate to end",
+      "priority": "medium"
+    },
+    {
+      "topicId": "concrete-scc",
+      "reason": "Backfilled in pass-2026-12-02; rotate to end",
+      "priority": "medium"
+    },
+    {
+      "topicId": "concrete-architectural",
+      "reason": "Backfilled in pass-2026-12-02; rotate to end",
+      "priority": "medium"
     }
   ],
   "stats": {
     "topics": 59,
-    "resourcesAtStart": 6469,
-    "resourcesAfterPass": 6749,
-    "verifiedAdded": 280,
-    "candidatesTotal": 6689,
+    "resourcesAtStart": 6749,
+    "resourcesAfterPass": 7035,
+    "verifiedAdded": 286,
+    "candidatesTotal": 6971,
     "candidatesOpen": 0,
-    "candidatesPromoted": 6391,
+    "candidatesPromoted": 6677,
     "candidatesMatchedVerified": 24,
     "candidatesRejected": 159,
-    "candidatesRetry": 115,
-    "leadsProcessedThisPass": 278,
-    "retryListPromotedThisPass": 2,
+    "candidatesRetry": 111,
+    "leadsProcessedThisPass": 282,
+    "retryListPromotedThisPass": 4,
     "previous": {
       "topics": 59,
-      "resourcesAtStart": 6170,
-      "resourcesAfterPass": 6469,
-      "verifiedAdded": 299,
-      "candidatesTotal": 6411,
+      "resourcesAtStart": 6469,
+      "resourcesAfterPass": 6749,
+      "verifiedAdded": 280,
+      "candidatesTotal": 6689,
       "candidatesOpen": 0,
-      "candidatesPromoted": 6111,
+      "candidatesPromoted": 6391,
       "candidatesMatchedVerified": 24,
       "candidatesRejected": 159,
-      "candidatesRetry": 117,
-      "leadsProcessedThisPass": 289,
-      "retryListPromotedThisPass": 12,
+      "candidatesRetry": 115,
+      "leadsProcessedThisPass": 278,
+      "retryListPromotedThisPass": 2,
       "previous": {
         "topics": 59,
-        "resourcesAtStart": 5929,
-        "resourcesAfterPass": 6170,
-        "verifiedAdded": 241,
-        "candidatesTotal": 6122,
+        "resourcesAtStart": 6170,
+        "resourcesAfterPass": 6469,
+        "verifiedAdded": 299,
+        "candidatesTotal": 6411,
         "candidatesOpen": 0,
-        "candidatesPromoted": 5812,
+        "candidatesPromoted": 6111,
         "candidatesMatchedVerified": 24,
         "candidatesRejected": 159,
-        "candidatesRetry": 127,
-        "leadsProcessedThisPass": 246,
-        "retryListPromotedThisPass": 3,
+        "candidatesRetry": 117,
+        "leadsProcessedThisPass": 289,
+        "retryListPromotedThisPass": 12,
         "previous": {
           "topics": 59,
-          "resourcesAtStart": 5663,
-          "resourcesAfterPass": 5929,
-          "verifiedAdded": 266,
-          "candidatesTotal": 5876,
+          "resourcesAtStart": 5929,
+          "resourcesAfterPass": 6170,
+          "verifiedAdded": 241,
+          "candidatesTotal": 6122,
           "candidatesOpen": 0,
-          "candidatesPromoted": 5571,
+          "candidatesPromoted": 5812,
           "candidatesMatchedVerified": 24,
           "candidatesRejected": 159,
-          "candidatesRetry": 122,
-          "leadsProcessedThisPass": 243,
-          "retryListPromotedThisPass": 34,
+          "candidatesRetry": 127,
+          "leadsProcessedThisPass": 246,
+          "retryListPromotedThisPass": 3,
           "previous": {
             "topics": 59,
-            "resourcesAtStart": 5248,
-            "resourcesAfterPass": 5663,
-            "verifiedAdded": 415,
-            "candidatesTotal": 5633,
+            "resourcesAtStart": 5663,
+            "resourcesAfterPass": 5929,
+            "verifiedAdded": 266,
+            "candidatesTotal": 5876,
             "candidatesOpen": 0,
-            "candidatesPromoted": 5305,
+            "candidatesPromoted": 5571,
             "candidatesMatchedVerified": 24,
-            "candidatesRejected": 158,
-            "candidatesRetry": 146,
-            "leadsProcessedThisPass": 424,
-            "retryListPromotedThisPass": 12,
+            "candidatesRejected": 159,
+            "candidatesRetry": 122,
+            "leadsProcessedThisPass": 243,
+            "retryListPromotedThisPass": 34,
             "previous": {
               "topics": 59,
-              "resourcesAtStart": 4907,
-              "resourcesAfterPass": 5248,
-              "verifiedAdded": 341,
-              "candidatesTotal": 5209,
+              "resourcesAtStart": 5248,
+              "resourcesAfterPass": 5663,
+              "verifiedAdded": 415,
+              "candidatesTotal": 5633,
               "candidatesOpen": 0,
-              "candidatesPromoted": 4890,
+              "candidatesPromoted": 5305,
               "candidatesMatchedVerified": 24,
-              "candidatesRejected": 154,
-              "candidatesRetry": 141,
-              "leadsProcessedThisPass": 360,
-              "retryListPromotedThisPass": 31,
+              "candidatesRejected": 158,
+              "candidatesRetry": 146,
+              "leadsProcessedThisPass": 424,
+              "retryListPromotedThisPass": 12,
               "previous": {
                 "topics": 59,
-                "resourcesAtStart": 4581,
-                "resourcesAfterPass": 4907,
-                "verifiedAdded": 326,
-                "candidatesTotal": 4849,
+                "resourcesAtStart": 4907,
+                "resourcesAfterPass": 5248,
+                "verifiedAdded": 341,
+                "candidatesTotal": 5209,
                 "candidatesOpen": 0,
-                "candidatesPromoted": 4549,
+                "candidatesPromoted": 4890,
                 "candidatesMatchedVerified": 24,
-                "candidatesRejected": 151,
-                "candidatesRetry": 125,
-                "leadsProcessedThisPass": 342,
-                "retryListPromotedThisPass": 3,
+                "candidatesRejected": 154,
+                "candidatesRetry": 141,
+                "leadsProcessedThisPass": 360,
+                "retryListPromotedThisPass": 31,
                 "previous": {
                   "topics": 59,
-                  "resourcesAtStart": 4293,
-                  "resourcesAfterPass": 4581,
-                  "verifiedAdded": 288,
-                  "candidatesTotal": 4507,
+                  "resourcesAtStart": 4581,
+                  "resourcesAfterPass": 4907,
+                  "verifiedAdded": 326,
+                  "candidatesTotal": 4849,
                   "candidatesOpen": 0,
-                  "candidatesPromoted": 4223,
-                  "candidatesMatchedVerified": 23,
-                  "candidatesRejected": 150,
-                  "candidatesRetry": 111,
-                  "leadsProcessedThisPass": 273,
+                  "candidatesPromoted": 4549,
+                  "candidatesMatchedVerified": 24,
+                  "candidatesRejected": 151,
+                  "candidatesRetry": 125,
+                  "leadsProcessedThisPass": 342,
                   "retryListPromotedThisPass": 3,
                   "previous": {
                     "topics": 59,
-                    "resourcesAtStart": 4044,
-                    "resourcesAfterPass": 4293,
-                    "verifiedAdded": 249,
-                    "candidatesTotal": 4185,
+                    "resourcesAtStart": 4293,
+                    "resourcesAfterPass": 4581,
+                    "verifiedAdded": 288,
+                    "candidatesTotal": 4507,
                     "candidatesOpen": 0,
-                    "candidatesPromoted": 3935,
+                    "candidatesPromoted": 4223,
                     "candidatesMatchedVerified": 23,
                     "candidatesRejected": 150,
-                    "candidatesRetry": 77,
-                    "leadsProcessedThisPass": 262,
+                    "candidatesRetry": 111,
+                    "leadsProcessedThisPass": 273,
                     "retryListPromotedThisPass": 3,
                     "previous": {
                       "topics": 59,
-                      "resourcesAtStart": 3559,
-                      "resourcesAfterPass": 4044,
-                      "verifiedAdded": 485,
-                      "candidatesTotal": 3918,
+                      "resourcesAtStart": 4044,
+                      "resourcesAfterPass": 4293,
+                      "verifiedAdded": 249,
+                      "candidatesTotal": 4185,
                       "candidatesOpen": 0,
-                      "candidatesPromoted": 3686,
+                      "candidatesPromoted": 3935,
                       "candidatesMatchedVerified": 23,
-                      "candidatesRejected": 148,
-                      "candidatesRetry": 61,
-                      "leadsProcessedThisPass": 383,
-                      "retryListPromotedThisPass": 116,
+                      "candidatesRejected": 150,
+                      "candidatesRetry": 77,
+                      "leadsProcessedThisPass": 262,
+                      "retryListPromotedThisPass": 3,
                       "previous": {
                         "topics": 59,
-                        "resourcesAtStart": 3046,
-                        "resourcesAfterPass": 3559,
-                        "verifiedAdded": 513,
-                        "candidatesTotal": 3445,
+                        "resourcesAtStart": 3559,
+                        "resourcesAfterPass": 4044,
+                        "verifiedAdded": 485,
+                        "candidatesTotal": 3918,
                         "candidatesOpen": 0,
-                        "candidatesPromoted": 3201,
+                        "candidatesPromoted": 3686,
                         "candidatesMatchedVerified": 23,
-                        "candidatesRejected": 221,
-                        "leadsProcessedThisPass": 580,
+                        "candidatesRejected": 148,
+                        "candidatesRetry": 61,
+                        "leadsProcessedThisPass": 383,
+                        "retryListPromotedThisPass": 116,
                         "previous": {
                           "topics": 59,
-                          "resourcesAtStart": 2560,
-                          "resourcesAfterPass": 3046,
-                          "verifiedAdded": 486,
-                          "candidatesTotal": 2865,
+                          "resourcesAtStart": 3046,
+                          "resourcesAfterPass": 3559,
+                          "verifiedAdded": 513,
+                          "candidatesTotal": 3445,
                           "candidatesOpen": 0,
-                          "candidatesPromoted": 2688,
+                          "candidatesPromoted": 3201,
                           "candidatesMatchedVerified": 23,
-                          "candidatesRejected": 154,
-                          "leadsProcessedThisPass": 493,
+                          "candidatesRejected": 221,
+                          "leadsProcessedThisPass": 580,
                           "previous": {
                             "topics": 59,
-                            "resourcesAtStart": 1890,
-                            "resourcesAfterPass": 2560,
-                            "verifiedAdded": 670,
-                            "candidatesTotal": 2375,
-                            "candidatesOpen": 3,
-                            "candidatesPromoted": 2202,
+                            "resourcesAtStart": 2560,
+                            "resourcesAfterPass": 3046,
+                            "verifiedAdded": 486,
+                            "candidatesTotal": 2865,
+                            "candidatesOpen": 0,
+                            "candidatesPromoted": 2688,
                             "candidatesMatchedVerified": 23,
-                            "candidatesRejected": 147,
-                            "leadsProcessedThisPass": 677,
+                            "candidatesRejected": 154,
+                            "leadsProcessedThisPass": 493,
                             "previous": {
                               "topics": 59,
-                              "resourcesAtStart": 1622,
-                              "resourcesAfterPass": 1890,
-                              "verifiedAdded": 268,
-                              "candidatesTotal": 1699,
-                              "candidatesOpen": 1,
-                              "candidatesPromoted": 1532,
+                              "resourcesAtStart": 1890,
+                              "resourcesAfterPass": 2560,
+                              "verifiedAdded": 670,
+                              "candidatesTotal": 2375,
+                              "candidatesOpen": 3,
+                              "candidatesPromoted": 2202,
                               "candidatesMatchedVerified": 23,
-                              "candidatesRejected": 143,
-                              "leadsProcessedThisPass": 269,
+                              "candidatesRejected": 147,
+                              "leadsProcessedThisPass": 677,
                               "previous": {
                                 "topics": 59,
-                                "resourcesAtStart": 1475,
-                                "resourcesAfterPass": 1622,
-                                "verifiedAdded": 147,
-                                "candidatesTotal": 1430,
-                                "candidatesOpen": 0,
-                                "candidatesPromoted": 1264,
+                                "resourcesAtStart": 1622,
+                                "resourcesAfterPass": 1890,
+                                "verifiedAdded": 268,
+                                "candidatesTotal": 1699,
+                                "candidatesOpen": 1,
+                                "candidatesPromoted": 1532,
                                 "candidatesMatchedVerified": 23,
                                 "candidatesRejected": 143,
-                                "leadsProcessedThisPass": 152,
+                                "leadsProcessedThisPass": 269,
                                 "previous": {
                                   "topics": 59,
-                                  "resourcesAtStart": 366,
-                                  "resourcesAfterPass": 1475,
-                                  "verifiedAdded": 1109,
-                                  "candidatesTotal": 1282,
-                                  "candidatesOpen": 4,
-                                  "candidatesPromoted": 1117,
+                                  "resourcesAtStart": 1475,
+                                  "resourcesAfterPass": 1622,
+                                  "verifiedAdded": 147,
+                                  "candidatesTotal": 1430,
+                                  "candidatesOpen": 0,
+                                  "candidatesPromoted": 1264,
                                   "candidatesMatchedVerified": 23,
-                                  "candidatesRejected": 138,
-                                  "leadsProcessedThisPass": 1255,
+                                  "candidatesRejected": 143,
+                                  "leadsProcessedThisPass": 152,
                                   "previous": {
                                     "topics": 59,
-                                    "resourcesAtStart": 252,
-                                    "resourcesAfterPass": 366,
-                                    "verifiedAdded": 114,
-                                    "uniqueApiHits": 573,
+                                    "resourcesAtStart": 366,
+                                    "resourcesAfterPass": 1475,
+                                    "verifiedAdded": 1109,
                                     "candidatesTotal": 1282,
-                                    "candidatesOpen": 1255,
-                                    "candidatesPromoted": 8,
-                                    "candidatesMatchedVerified": 19,
-                                    "topicsDeepenedPass3": 12,
-                                    "topicsDeepenedTotal": 36,
-                                    "topicsQueuedNotYetDeepened": 23,
-                                    "membershipRepairs": 89,
+                                    "candidatesOpen": 4,
+                                    "candidatesPromoted": 1117,
+                                    "candidatesMatchedVerified": 23,
+                                    "candidatesRejected": 138,
+                                    "leadsProcessedThisPass": 1255,
                                     "previous": {
                                       "topics": 59,
-                                      "resourcesAtStart": 203,
-                                      "resourcesAfterPass": 252,
-                                      "verifiedAdded": 49,
-                                      "uniqueApiHits": 553,
-                                      "candidatesTotal": 958,
-                                      "candidatesOpen": 934,
-                                      "topicsDeepenedPass2": 12,
-                                      "topicsDeepenedTotal": 24,
-                                      "topicsQueuedNotYetDeepened": 35,
+                                      "resourcesAtStart": 252,
+                                      "resourcesAfterPass": 366,
+                                      "verifiedAdded": 114,
+                                      "uniqueApiHits": 573,
+                                      "candidatesTotal": 1282,
+                                      "candidatesOpen": 1255,
+                                      "candidatesPromoted": 8,
+                                      "candidatesMatchedVerified": 19,
+                                      "topicsDeepenedPass3": 12,
+                                      "topicsDeepenedTotal": 36,
+                                      "topicsQueuedNotYetDeepened": 23,
+                                      "membershipRepairs": 89,
                                       "previous": {
                                         "topics": 59,
-                                        "resourcesAtStart": 177,
-                                        "resourcesAfterPass": 203,
-                                        "verifiedAdded": 26,
-                                        "uniqueApiHits": 585,
-                                        "candidatesQueued": 568,
-                                        "topicsDeepened": 12,
-                                        "topicsQueued": 47
+                                        "resourcesAtStart": 203,
+                                        "resourcesAfterPass": 252,
+                                        "verifiedAdded": 49,
+                                        "uniqueApiHits": 553,
+                                        "candidatesTotal": 958,
+                                        "candidatesOpen": 934,
+                                        "topicsDeepenedPass2": 12,
+                                        "topicsDeepenedTotal": 24,
+                                        "topicsQueuedNotYetDeepened": 35,
+                                        "previous": {
+                                          "topics": 59,
+                                          "resourcesAtStart": 177,
+                                          "resourcesAfterPass": 203,
+                                          "verifiedAdded": 26,
+                                          "uniqueApiHits": 585,
+                                          "candidatesQueued": 568,
+                                          "topicsDeepened": 12,
+                                          "topicsQueued": 47
+                                        }
                                       }
                                     }
                                   }
@@ -77191,5 +80470,5 @@
       }
     }
   },
-  "lastDeepPass": "pass-2026-12-01"
+  "lastDeepPass": "pass-2026-12-02"
 }
