@@ -1,0 +1,28 @@
+# English glosses for the non-English Dec 3 hits (keys: index in pass-2026-12-03/hits03.json), written 2026-12-09
+GL3={11:'Portuguese-language paper on drainage floors: a study of porous interlocking permeable-concrete paver units (English title given in the record).',
+94:'German edition of EN 197-1:2011 (DIN EN 197-1:2011-11): cement, part 1 — composition, specifications and conformity criteria for common cements (English gloss of the title).',
+95:'German/English draft edition of EN 197-1 (DIN EN 197-1:2018-11, prEN 197-1:2018): cement, part 1 — composition, requirements and conformity criteria for common cements (English gloss of the title).',
+327:'German-language report in Beton- und Stahlbetonbau on the 48th Ulm Concrete and Precast Days (2003), themed "We build Europe — concrete solutions in concrete" (English gloss of the title).',
+328:'German-language notice in Bautechnik on the 48th Ulm Concrete and Precast Days (Ulmer Beton- und Fertigteil-Tage, 2003) (English gloss of the title).',
+329:'German-language report in Beton- und Stahlbetonbau on the 47th Ulm Concrete and Precast Days ("A new desire to build") (English gloss of the title).',
+330:'French-language doctoral thesis (theses.fr) on using microbially induced calcium carbonate bioprecipitation to improve the quality of recycled concrete aggregates (English gloss of the title).',
+331:'French-language paper (Revue française de génie civil, 1998) on the behaviour of concretes containing recycled aggregates (English gloss of the title).',
+332:'French-language doctoral thesis (theses.fr) on the effect of incorporating recycled aggregates on the behaviour and freeze–thaw durability of concretes (English gloss of the title).',
+333:'French-language doctoral thesis (theses.fr) on a multi-scale study of the carbonation of recycled concrete aggregates: new characterisation methods and modelling (English gloss of the title).',
+334:'Portuguese-language doctoral thesis (Universidade de São Paulo, 1994) evaluating coatings that protect reinforcement against corrosion with electrochemical techniques, as a contribution to the repair of reinforced-concrete structures (English gloss of the title).',
+335:'Portuguese-language master\u2019s dissertation (Universidade de São Paulo, 2002) comparing repair mortars for steel protection in concrete structures with carbonation-induced reinforcement corrosion (English gloss of the title).',
+336:'Portuguese-language master\u2019s dissertation (Universidade de São Paulo, 2004) on shrinkage-related cracking in repair mortars for concrete structures (English gloss of the title).',
+337:'Portuguese-language master\u2019s dissertation (Universidade de São Paulo, 2000) evaluating the efficiency of corrosion inhibitors in the repair of concrete structures (English gloss of the title).',
+338:'Portuguese-language master\u2019s dissertation (Universidade de São Paulo, 1989) on the mineralogy and the activation and reaction mechanisms of calcined-clay pozzolans (English gloss of the title).',
+339:'Portuguese-language doctoral thesis (Universidade de São Paulo, 1993) on Portland cement with calcined-clay pozzolans: manufacture, hydration and mechanical performance (English gloss of the title).',
+341:'Portuguese-language paper (Cerâmica, 2013) on the economic feasibility of producing sintered calcined-clay aggregate (English gloss of the title).',
+342:'French-language paper (ArchéoSciences) on dolomitic lime mortars with added fired kaolin: the Genoese experience (English gloss of the title).',
+343:'French-language archaeology chapter (Aquitania, 2012) on lime-and-sand mortars as products of a craft and witnesses of the building site (English gloss of the title).',
+344:'French-language archaeology paper (Revue archéologique de Picardie, 2003) on the lime mortars of the ancient sanctuary of Ribemont-sur-Ancre (Somme) (English gloss of the title).',
+345:'French-language book chapter on the archaeological study of medieval lime mortars, towards a better understanding of the mason\u2019s practice (English gloss of the title).',
+346:'German-language paper (Beton- und Stahlbetonbau, 2007) on the biaxial compressive strength of ultra-high-strength concrete (English gloss of the title).',
+347:'German-language paper (Materials Testing, 1972) on the effect of loading rate on the compressive strength and modulus of elasticity of concrete (English title given in the record).',
+348:'German-language paper (Beton- und Stahlbetonbau, 2018) on the influence of water saturation on the static and dynamic compressive strength of concrete (English gloss of the title).',
+349:'German edition of EN 13791:2007 (DIN EN 13791:2008-05): assessment of in-situ compressive strength in structures and precast concrete components (English gloss of the title).'}
+EN3={262,285,325}   # OpenAlex language tag "es" but the titles/records are English
+EXTRA_EXCL3={326:'duplicate notice: "48. Ulmen Beton- und Fertigteil-Tage" (typo) is a second Bautechnik notice of the same 2003 event as hit 328'}

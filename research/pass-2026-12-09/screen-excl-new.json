@@ -1,0 +1,38 @@
+{
+"excluded": [
+4,
+10,
+11,
+124,
+131,
+141,
+151,
+153,
+191,
+216,
+254,
+255,
+256,
+257,
+301,
+326
+],
+"reasons": {
+"4": "hydraulic reliability of reservoir dam discharge flow (hydraulics, not concrete materials)",
+"10": "rock-mass foundation geotechnics for a dam site (geology, not concrete)",
+"11": "geophysical survey of foundation rock (geology, not concrete)",
+"124": "orthopaedic bone-cement shortage (medicine)",
+"131": "occupational-health biomarkers of cement-plant workers (medicine)",
+"141": "food science (microwave drying of strawberries)",
+"151": "mass-timber panel connections (\"mass\" homonym; timber engineering)",
+"153": "building thermal mass and insulation energy use (\"mass\" homonym; building energy)",
+"191": "trace-element geochemistry of coal fly ash particles (environmental chemistry, not cement/concrete use)",
+"216": "clay-mineral geochemistry near a trass deposit (geology)",
+"254": "ion hydration thermochemistry (\"heat of hydration\" homonym)",
+"255": "salt-hydrate thermochemistry (\"heat of hydration\" homonym)",
+"256": "ionic radii and ion hydration heats (\"heat of hydration\" homonym)",
+"257": "titanium dioxide immersion heat (\"hydration\" homonym)",
+"301": "glass-ceramic fabrication from coal ashes (not cement or concrete)",
+"326": "dental cement (dentin interface)"
+}
+}

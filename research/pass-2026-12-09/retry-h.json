@@ -1,0 +1,2478 @@
+[
+ {
+  "title": "ALKALI-ACTIVATED SLAG",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dalkali%20and%20mti%3Dactivated%20and%20mti%3Dslag",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20alkali%20activated%20slag",
+   "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels&languages=en&ids=Q140118184|Q140205279|Q140209023|Q38381373|Q140219903"
+  ],
+  "log": [
+   "sudoc sru: 8 records, 0 matches",
+   "wikidata search: 5 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Duurzaamheid van beton met alkali-geactiveerde slak uit de jaren 50 - Het Purdocement",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dduurzaamheid%20and%20mti%3Dvan%20and%20mti%3Dbeton%20and%20mti%3Dmet%20and%20mti%3Dalkali%20and%20mti%3Dgeactiveerde%20and%20mti%3Dslak",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20duurzaamheid%20van%20beton%20met%20alkali%20geactiveerde"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Hydration Characteristics of Sodium Sulfate Slag Cement System",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dhydration%20and%20mti%3Dcharacteristics%20and%20mti%3Dsodium%20and%20mti%3Dsulfate%20and%20mti%3Dslag%20and%20mti%3Dcement%20and%20mti%3Dsystem",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20hydration%20characteristics%20sodium%20sulfate%20slag%20cement"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Research on Hydration of Steel Slag Cement Activatedwith Waterglass",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dresearch%20and%20mti%3Dhydration%20and%20mti%3Dsteel%20and%20mti%3Dslag%20and%20mti%3Dcement%20and%20mti%3Dactivatedwith%20and%20mti%3Dwaterglass",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20research%20hydration%20steel%20slag%20cement%20activatedwith"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Utilization of Concrete Waste Aggregates Using Geopolymer Cement",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dutilization%20and%20mti%3Dconcrete%20and%20mti%3Dwaste%20and%20mti%3Daggregates%20and%20mti%3Dusing%20and%20mti%3Dgeopolymer%20and%20mti%3Dcement",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20utilization%20concrete%20waste%20aggregates%20using%20geopolymer"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "NUMERICAL METHOD AND RANDOM ANALYSIS OF CEMENT CONCRETE EXPANSION",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dnumerical%20and%20mti%3Dmethod%20and%20mti%3Drandom%20and%20mti%3Danalysis%20and%20mti%3Dcement%20and%20mti%3Dconcrete%20and%20mti%3Dexpansion",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20numerical%20method%20random%20analysis%20cement%20concrete"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Lime-pozzolan-cement grouts and their structural effects on composite masonry walls",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dlime%20and%20mti%3Dpozzolan%20and%20mti%3Dcement%20and%20mti%3Dgrouts%20and%20mti%3Dtheir%20and%20mti%3Dstructural%20and%20mti%3Deffects",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20lime%20pozzolan%20cement%20grouts%20their%20structural"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "A review of the current Australian standard test for shrinkage of modern concretes and its relevance in concrete specifications",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dreview%20and%20mti%3Dcurrent%20and%20mti%3Daustralian%20and%20mti%3Dstandard%20and%20mti%3Dtest%20and%20mti%3Dshrinkage%20and%20mti%3Dmodern",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20review%20current%20australian%20standard%20test%20shrinkage"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Shear and torsion design in the new Australian standard for concrete structures",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dshear%20and%20mti%3Dtorsion%20and%20mti%3Ddesign%20and%20mti%3Dnew%20and%20mti%3Daustralian%20and%20mti%3Dstandard%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20shear%20torsion%20design%20new%20australian%20standard"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "钢-混凝土复合的新模式——超高性能混凝土（UHPC／UHPFRC） 之三：收缩与裂缝，耐高温性能，渗透性与耐久性，设计指南",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%20and%20mti%3D%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%20and%20mti%3Duhpc%20and%20mti%3Duhpfrc%20and%20mti%3D%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%20and%20mti%3D%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD%20and%20mti%3D%E6%B8%97%E9%80%8F%E6%80%A7%E4%B8%8E%E8%80%90%E4%B9%85%E6%80%A7",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%20%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%20uhpc%20uhpfrc%20%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%20%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "高性能混凝土（HPC）配合比设计新法——全计算法",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%20and%20mti%3Dhpc%20and%20mti%3D%E9%85%8D%E5%90%88%E6%AF%94%E8%AE%BE%E8%AE%A1%E6%96%B0%E6%B3%95%20and%20mti%3D%E5%85%A8%E8%AE%A1%E7%AE%97%E6%B3%95",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%20hpc%20%E9%85%8D%E5%90%88%E6%AF%94%E8%AE%BE%E8%AE%A1%E6%96%B0%E6%B3%95%20%E5%85%A8%E8%AE%A1%E7%AE%97%E6%B3%95"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Identification of parameters of concrete damage plasticity constitutive model",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Didentification%20and%20mti%3Dparameters%20and%20mti%3Dconcrete%20and%20mti%3Ddamage%20and%20mti%3Dplasticity%20and%20mti%3Dconstitutive%20and%20mti%3Dmodel",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20identification%20parameters%20concrete%20damage%20plasticity%20constitutive"
+  ],
+  "log": [
+   "sudoc sru: 1 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "碾压混凝土（RCC）在不同水力梯度下渗透和溶蚀特性研究",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E7%A2%BE%E5%8E%8B%E6%B7%B7%E5%87%9D%E5%9C%9F%20and%20mti%3Drcc%20and%20mti%3D%E5%9C%A8%E4%B8%8D%E5%90%8C%E6%B0%B4%E5%8A%9B%E6%A2%AF%E5%BA%A6%E4%B8%8B%E6%B8%97%E9%80%8F%E5%92%8C%E6%BA%B6%E8%9A%80%E7%89%B9%E6%80%A7%E7%A0%94%E7%A9%B6",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E7%A2%BE%E5%8E%8B%E6%B7%B7%E5%87%9D%E5%9C%9F%20rcc%20%E5%9C%A8%E4%B8%8D%E5%90%8C%E6%B0%B4%E5%8A%9B%E6%A2%AF%E5%BA%A6%E4%B8%8B%E6%B8%97%E9%80%8F%E5%92%8C%E6%BA%B6%E8%9A%80%E7%89%B9%E6%80%A7%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Balok Dan Pelat Beton Bertulang",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dbalok%20and%20mti%3Ddan%20and%20mti%3Dpelat%20and%20mti%3Dbeton%20and%20mti%3Dbertulang",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20balok%20dan%20pelat%20beton%20bertulang"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "CHLORIDE PERMEABILITIES OF RIGID CONCRETE BRIDGE DECK OVERLAYS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dchloride%20and%20mti%3Dpermeabilities%20and%20mti%3Drigid%20and%20mti%3Dconcrete%20and%20mti%3Dbridge%20and%20mti%3Ddeck%20and%20mti%3Doverlays",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20chloride%20permeabilities%20rigid%20concrete%20bridge%20deck"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Evaluating a 50 year Old Concrete Bridge",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Devaluating%20and%20mti%3Dyear%20and%20mti%3Dold%20and%20mti%3Dconcrete%20and%20mti%3Dbridge",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20evaluating%20year%20old%20concrete%20bridge"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "PERFORMANCE OF BRIDGE DECK CONCRETE OVERLAYS. EXTENDING THE LIFE OF BRIDGES--SYMPOSIUM, LAKE BUENA VISTA, FLORIDA, DECEMBER 5, 1989",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dperformance%20and%20mti%3Dbridge%20and%20mti%3Ddeck%20and%20mti%3Dconcrete%20and%20mti%3Doverlays%20and%20mti%3Dextending%20and%20mti%3Dlife",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20performance%20bridge%20deck%20concrete%20overlays%20extending"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "《高层建筑混凝土结构技术规程（JGJ3—2002）》的学习体会",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E9%AB%98%E5%B1%82%E5%BB%BA%E7%AD%91%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%20and%20mti%3Djgj3%20and%20mti%3D2002%20and%20mti%3D%E7%9A%84%E5%AD%A6%E4%B9%A0%E4%BD%93%E4%BC%9A",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E9%AB%98%E5%B1%82%E5%BB%BA%E7%AD%91%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%20jgj3%202002%20%E7%9A%84%E5%AD%A6%E4%B9%A0%E4%BD%93%E4%BC%9A"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "纤维增强复合材料(FRP)约束混凝土矩形柱应力-应变关系的研究",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E7%BA%A4%E7%BB%B4%E5%A2%9E%E5%BC%BA%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99%20and%20mti%3Dfrp%20and%20mti%3D%E7%BA%A6%E6%9D%9F%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%9F%A9%E5%BD%A2%E6%9F%B1%E5%BA%94%E5%8A%9B%20and%20mti%3D%E5%BA%94%E5%8F%98%E5%85%B3%E7%B3%BB%E7%9A%84%E7%A0%94%E7%A9%B6",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E7%BA%A4%E7%BB%B4%E5%A2%9E%E5%BC%BA%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99%20frp%20%E7%BA%A6%E6%9D%9F%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%9F%A9%E5%BD%A2%E6%9F%B1%E5%BA%94%E5%8A%9B%20%E5%BA%94%E5%8F%98%E5%85%B3%E7%B3%BB%E7%9A%84%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Estudio técnico del diseño y dosificación de hormigón permeable modificado con propiedades de impermeabilización",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Destudio%20and%20mti%3Dtecnico%20and%20mti%3Ddiseno%20and%20mti%3Ddosificacion%20and%20mti%3Dhormigon%20and%20mti%3Dpermeable%20and%20mti%3Dmodificado",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20estudio%20tecnico%20diseno%20dosificacion%20hormigon%20permeable"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Influence on the performance of road cement concrete of coarse aggregate content",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dinfluence%20and%20mti%3Dperformance%20and%20mti%3Droad%20and%20mti%3Dcement%20and%20mti%3Dconcrete%20and%20mti%3Dcoarse%20and%20mti%3Daggregate",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20influence%20performance%20road%20cement%20concrete%20coarse"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "PE01《连锁混凝土路面砖透水路面设计和施工指南》（下）",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dpe01%20and%20mti%3D%E8%BF%9E%E9%94%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E7%A0%96%E9%80%8F%E6%B0%B4%E8%B7%AF%E9%9D%A2%E8%AE%BE%E8%AE%A1%E5%92%8C%E6%96%BD%E5%B7%A5%E6%8C%87%E5%8D%97",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20pe01%20%E8%BF%9E%E9%94%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E7%A0%96%E9%80%8F%E6%B0%B4%E8%B7%AF%E9%9D%A2%E8%AE%BE%E8%AE%A1%E5%92%8C%E6%96%BD%E5%B7%A5%E6%8C%87%E5%8D%97"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "REPAIR OF CONCRETE PAVEMENTS USING SYNTHETIC RESINS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Drepair%20and%20mti%3Dconcrete%20and%20mti%3Dpavements%20and%20mti%3Dusing%20and%20mti%3Dsynthetic%20and%20mti%3Dresins",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20repair%20concrete%20pavements%20using%20synthetic%20resins"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "《透水水泥混凝土路面技术规程》CJJ/T135-2009编制与研究",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E9%80%8F%E6%B0%B4%E6%B0%B4%E6%B3%A5%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%20and%20mti%3Dcjj%20and%20mti%3Dt135%20and%20mti%3D2009%E7%BC%96%E5%88%B6%E4%B8%8E%E7%A0%94%E7%A9%B6",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E9%80%8F%E6%B0%B4%E6%B0%B4%E6%B3%A5%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%20cjj%20t135%202009%E7%BC%96%E5%88%B6%E4%B8%8E%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "聚丙烯仿钢纤维（PPTF）透水混凝土试验研究",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%20and%20mti%3Dpptf%20and%20mti%3D%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%20pptf%20%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "透水混凝土應用在港灣構造物設施與公路路面成效評估之研究(2/2)",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%87%89%E7%94%A8%E5%9C%A8%E6%B8%AF%E7%81%A3%E6%A7%8B%E9%80%A0%E7%89%A9%E8%A8%AD%E6%96%BD%E8%88%87%E5%85%AC%E8%B7%AF%E8%B7%AF%E9%9D%A2%E6%88%90%E6%95%88%E8%A9%95%E4%BC%B0%E4%B9%8B%E7%A0%94%E7%A9%B6",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%87%89%E7%94%A8%E5%9C%A8%E6%B8%AF%E7%81%A3%E6%A7%8B%E9%80%A0%E7%89%A9%E8%A8%AD%E6%96%BD%E8%88%87%E5%85%AC%E8%B7%AF%E8%B7%AF%E9%9D%A2%E6%88%90%E6%95%88%E8%A9%95%E4%BC%B0%E4%B9%8B%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "CRACKS IN LATEX-MODIFIED CONCRETE OVERLAYS--HOW THEY GET THERE, HOW SERIOUS THEY ARE, AND WHAT TO DO ABOUT THEM",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dcracks%20and%20mti%3Dlatex%20and%20mti%3Dmodified%20and%20mti%3Dconcrete%20and%20mti%3Doverlays%20and%20mti%3Dhow%20and%20mti%3Dthey",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20cracks%20latex%20modified%20concrete%20overlays%20how"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "SEISMIC DESIGN AND PERFORMANCE OF PRECAST CONCRETE SEGMENTAL BRIDGE COLUMNS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dseismic%20and%20mti%3Ddesign%20and%20mti%3Dperformance%20and%20mti%3Dprecast%20and%20mti%3Dconcrete%20and%20mti%3Dsegmental%20and%20mti%3Dbridge",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20seismic%20design%20performance%20precast%20concrete%20segmental"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "An investigation on the scope and applications of recycled aggregates in the Hong Kong construction industry",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dinvestigation%20and%20mti%3Dscope%20and%20mti%3Dapplications%20and%20mti%3Drecycled%20and%20mti%3Daggregates%20and%20mti%3Dhong%20and%20mti%3Dkong",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20investigation%20scope%20applications%20recycled%20aggregates%20hong"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Drying shrinkage behavior of recycled aggregate concrete",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Ddrying%20and%20mti%3Dshrinkage%20and%20mti%3Dbehavior%20and%20mti%3Drecycled%20and%20mti%3Daggregate%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20drying%20shrinkage%20behavior%20recycled%20aggregate%20concrete"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Grundlagen fuer die Verwendung von Recyclingbeton aus Betongranulat",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dgrundlagen%20and%20mti%3Dfuer%20and%20mti%3Dverwendung%20and%20mti%3Drecyclingbeton%20and%20mti%3Daus%20and%20mti%3Dbetongranulat",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20grundlagen%20fuer%20verwendung%20recyclingbeton%20aus%20betongranulat"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "The Properties of Recycled Concrete",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dproperties%20and%20mti%3Drecycled%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20properties%20recycled%20concrete",
+   "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels&languages=en&ids=Q140234605|Q140215271|Q57873467|Q61738398|Q90813627"
+  ],
+  "log": [
+   "sudoc sru: 7 records, 0 matches",
+   "wikidata search: 5 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "天然与再生骨料混凝土水灰比统一定则（I）——粗骨料强度的影响",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E5%A4%A9%E7%84%B6%E4%B8%8E%E5%86%8D%E7%94%9F%E9%AA%A8%E6%96%99%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%B0%B4%E7%81%B0%E6%AF%94%E7%BB%9F%E4%B8%80%E5%AE%9A%E5%88%99%20and%20mti%3D%E7%B2%97%E9%AA%A8%E6%96%99%E5%BC%BA%E5%BA%A6%E7%9A%84%E5%BD%B1%E5%93%8D",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E5%A4%A9%E7%84%B6%E4%B8%8E%E5%86%8D%E7%94%9F%E9%AA%A8%E6%96%99%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%B0%B4%E7%81%B0%E6%AF%94%E7%BB%9F%E4%B8%80%E5%AE%9A%E5%88%99%20%E7%B2%97%E9%AA%A8%E6%96%99%E5%BC%BA%E5%BA%A6%E7%9A%84%E5%BD%B1%E5%93%8D"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "FRP材料加固混凝土结构应用的新领域——嵌入式（NSM）加固法",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dfrp%E6%9D%90%E6%96%99%E5%8A%A0%E5%9B%BA%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E5%BA%94%E7%94%A8%E7%9A%84%E6%96%B0%E9%A2%86%E5%9F%9F%20and%20mti%3D%E5%B5%8C%E5%85%A5%E5%BC%8F%20and%20mti%3Dnsm%20and%20mti%3D%E5%8A%A0%E5%9B%BA%E6%B3%95",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20frp%E6%9D%90%E6%96%99%E5%8A%A0%E5%9B%BA%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E5%BA%94%E7%94%A8%E7%9A%84%E6%96%B0%E9%A2%86%E5%9F%9F%20%E5%B5%8C%E5%85%A5%E5%BC%8F%20nsm%20%E5%8A%A0%E5%9B%BA%E6%B3%95"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Propietats en estat fresc i endurit del formigó autocompactant amb substitució parcial de ciment per pols de vidre",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dpropietats%20and%20mti%3Destat%20and%20mti%3Dfresc%20and%20mti%3Dendurit%20and%20mti%3Dformigo%20and%20mti%3Dautocompactant%20and%20mti%3Damb",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20propietats%20estat%20fresc%20endurit%20formigo%20autocompactant"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "28 d和90 d粉煤灰混凝土性能的对比分析",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dd%E5%92%8C90%20and%20mti%3Dd%E7%B2%89%E7%85%A4%E7%81%B0%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%80%A7%E8%83%BD%E7%9A%84%E5%AF%B9%E6%AF%94%E5%88%86%E6%9E%90",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20d%E5%92%8C90%20d%E7%B2%89%E7%85%A4%E7%81%B0%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%80%A7%E8%83%BD%E7%9A%84%E5%AF%B9%E6%AF%94%E5%88%86%E6%9E%90"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "A 10-YEAR REPORT ON PERFORMANCE OF BONDED CONCRETE RESURFACINGS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dyear%20and%20mti%3Dreport%20and%20mti%3Dperformance%20and%20mti%3Dbonded%20and%20mti%3Dconcrete%20and%20mti%3Dresurfacings",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20year%20report%20performance%20bonded%20concrete%20resurfacings"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Accélération de ciment au laitier par du ciment sulfo-alumineux",
+  "result": {
+   "route": "sudoc-record",
+   "url": "https://www.sudoc.fr/24718392X",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "description": [
+     "Sudoc Catalogue ::  - Livre / BookAccélération de ciment au laitier par du ciment sulfo-alumineux  = = Acceleration of slag cement by calcium sulfoaluminate cement :   / par Marie Michel  ; sous la direction de Jean Ambroise et Jean Pera"
+    ],
+    "html_title": [
+     "Accélération de ciment au laitier par du ciment sulfo-alumineux = = Acceleration of slag cement by calcium sulfoaluminate cement : / par Marie Michel ; sous la direction de Jean Ambroise et Jean Pera - Sudoc"
+    ]
+   },
+   "sudoc": {
+    "route": "sudoc",
+    "ppn": "24718392X",
+    "title": "Accélération de ciment au laitier par du ciment sulfo-alumineux",
+    "subtitle": "",
+    "year": "2008",
+    "authors": [
+     "Michel Marie",
+     "Ambroise Jean",
+     "Pera Jean"
+    ],
+    "thesisNote": [
+     "Reproduction de \n Thèse de doctorat \n Génie civil \n Lyon, INSA \n 2008"
+    ],
+    "sim": 1.0
+   },
+   "snippet": "acceleration de ciment au laitier par du ciment sulfo alumineux acceleration of slag cement by calcium sulfoaluminate cement par marie michel sous la direction de jean ambroise et jean pera sudoc acceleration de ciment au laitier par du ciment sulfo alumineux acceleration of slag cement by calcium sulfoaluminate cement par marie michel sous la direction de jean ambroise et jean pera date 2008 type livre book type these thesis langue language francais french genie civil materiaux ciment de laitier ciment michel marie 1981 auteur d une these en genie civil auteur author ambroise jean directeur de these thesis advisor pera jean 19 directeur de these thesis advisor institut national des sciences appliquees lyon 1957 organisme de soutenance degree grantor lgcie laboratoire de genie civil et d ingenierie environnementale ea 4126 villeurbanne rhone 2007 2015 laboratoire associe a la these thesis associated laboratory collection lille theses atelier de reproduction des theses lille atelier national de reproduction des theses 1983 2017 relation acceleration de ciment au laitier par du ciment sulfo alumineux acceleration of slag cement by calcium sulfoaluminate cement par marie michel sous la direction de jean ambroise et jean pera s l s n 2008 resume abstract l emploi d additions minerales comme le laitier de haut fourneau dans les ciments permet de reduire de facon consequente leur impact sur l environnement le developpement industriel des ciments au laitier est freine par des perfor",
+   "evidenceFile": "ev/accelerationdecimentaulaitierparduciment-sudoc-24718392X.html"
+  },
+  "cands": [
+   {
+    "route": "sudoc",
+    "ppn": "24718392X",
+    "title": "Accélération de ciment au laitier par du ciment sulfo-alumineux",
+    "subtitle": "",
+    "year": "2008",
+    "authors": [
+     "Michel Marie",
+     "Ambroise Jean",
+     "Pera Jean"
+    ],
+    "thesisNote": [
+     "Reproduction de \n Thèse de doctorat \n Génie civil \n Lyon, INSA \n 2008"
+    ],
+    "sim": 1.0
+   },
+   {
+    "route": "sudoc",
+    "ppn": "146660196",
+    "title": "Accélération de ciment au laitier par du ciment sulfo-alumineux",
+    "subtitle": "",
+    "year": "2009",
+    "authors": [
+     "Michel Marie",
+     "Ambroise Jean",
+     "Pera Jean"
+    ],
+    "thesisNote": [
+     "Reproduction de \n Thèse doctorat \n Génie civil \n Villeurbanne, INSA \n 2008"
+    ],
+    "sim": 1.0
+   },
+   {
+    "route": "sudoc",
+    "ppn": "146384563",
+    "title": "Accélération de ciment au laitier par du ciment sulfo-alumineux",
+    "subtitle": "",
+    "year": "2008",
+    "authors": [
+     "Michel Marie",
+     "Ambroise Jean",
+     "Pera Jean"
+    ],
+    "thesisNote": [
+     "Thèse doctorat \n Génie civil \n Lyon, INSA \n 2008"
+    ],
+    "sim": 1.0
+   }
+  ],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dacceleration%20and%20mti%3Dciment%20and%20mti%3Dlaitier%20and%20mti%3Dpar%20and%20mti%3Dciment%20and%20mti%3Dsulfo%20and%20mti%3Dalumineux",
+   "https://www.sudoc.fr/24718392X",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20acceleration%20ciment%20laitier%20par%20ciment%20sulfo"
+  ],
+  "log": [
+   "sudoc sru: 3 records, 3 matches",
+   "sudoc record https://www.sudoc.fr/24718392X -> 200 match=1.00",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "ANALISIS MEKANIS BETON BUSA DENGAN KOMBINASI SERAT SABUT KELAPA SERTA BAHAN TAMBAHAN ABU SEKAM PADI DAN SERBUK CANGKANG TELUR",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Danalisis%20and%20mti%3Dmekanis%20and%20mti%3Dbeton%20and%20mti%3Dbusa%20and%20mti%3Ddengan%20and%20mti%3Dkombinasi%20and%20mti%3Dserat",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20analisis%20mekanis%20beton%20busa%20dengan%20kombinasi"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Beton wałowany jako nawierzchnia dróg lokalnych",
+  "result": {
+   "route": "baztech-record",
+   "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0074-0090",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "citation_journal_title": [
+     "Materiały Budowlane"
+    ],
+    "citation_issn": [
+     "0137-2971"
+    ],
+    "citation_title": [
+     "Beton wałowany jako nawierzchnia dróg lokalnych"
+    ],
+    "citation_author": [
+     "Woyciechowski, P.",
+     "Harat, K."
+    ],
+    "citation_volume": [
+     "nr 9"
+    ],
+    "citation_date": [
+     "2011"
+    ],
+    "citation_firstpage": [
+     "67"
+    ],
+    "citation_lastpage": [
+     "69"
+    ],
+    "citation_keywords": [
+     "droga lokalna, nawierzchnia drogowa, nawierzchnia betonowa, beton wałowany, projektowanie składu"
+    ],
+    "citation_language": [
+     "PL"
+    ],
+    "html_title": [
+     "Beton wałowany jako nawierzchnia dróg lokalnych - Materiały Budowlane - Tom nr 9 (2011) - BazTech - Yadda"
+    ]
+   },
+   "snippet": "beton wałowany jako nawierzchnia drog lokalnych materiały budowlane tom nr 9 2011 baztech yadda pl en szukaj przegladaj pomoc o bazie test pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee preferencje polski english jezyk widoczny schowaj abstrakt 10 20 50 100 liczba wynikow artykuł szczegoły narzedzia pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee adres strony kopiuj tytuł artykułu beton wałowany jako nawierzchnia drog lokalnych autorzy woyciechowski p harat k wybrane pełne teksty z tego czasopisma http www materialybudowlane info pl https science materialybudowlane info pl volume openaccess identyfikatory warianty tytułu jezyki publikacji pl abstrakty słowa kluczowe pl droga lokalna nawierzchnia drogowa nawierzchnia betonowa beton wałowany projektowanie składu wydawca wydawnictwo sigma not czasopismo materiały budowlane rocznik 2011 tom nr 9 strony 67 69 opis fizyczny il tworcy autor woyciechowski p autor harat k politechnika warszawska bibliografia typ dokumentu bibliografia identyfikator yadda bwmeta1 element baztech article btb2 0074 0090 wszelkie prawa zastrzezone przez konsorcjum baztech baza utrzymywana i dystrybuowana przez icm uw system oparty na platformie yadda default ver 4 4 21 rev 42691 icm uw 2005 2026 javascript jest wyłaczony w twojej przegladarce internetowej włacz go a nastepnie odswiez strone aby moc w pełni z niej korzystac",
+   "evidenceFile": "ev/betonwałowanyjakonawierzchniadroglokalny-baztech.html"
+  },
+  "cands": [],
+  "urlsTried": [
+   "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0074-0090",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20beton%20wa%C5%82owany%20jako%20nawierzchnia%20drog%20lokalnych"
+  ],
+  "log": [
+   "baztech record path https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0074-0090 -> 200 match=1.00",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Beton zwykły a samozagęszczalny analiza porównawcza nakładów wykonania",
+  "result": {
+   "route": "baztech-record",
+   "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPW6-0009-0048",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "citation_journal_title": [
+     "Prace Naukowe Instytutu Budownictwa Politechniki Wrocławskiej. Studia i Materiały"
+    ],
+    "citation_issn": [
+     "0137-6241"
+    ],
+    "citation_title": [
+     "Beton zwykły a samozagęszczalny analiza porównawcza nakładów wykonania"
+    ],
+    "citation_author": [
+     "Stolarczyk, D."
+    ],
+    "citation_volume": [
+     "Vol. 91"
+    ],
+    "citation_issue": [
+     "nr 20"
+    ],
+    "citation_date": [
+     "2008"
+    ],
+    "citation_firstpage": [
+     "217"
+    ],
+    "citation_lastpage": [
+     "226"
+    ],
+    "citation_keywords": [
+     "beton zwykły samozagęszczalny, nakłady na wykonanie betonu"
+    ],
+    "citation_language": [
+     "PL"
+    ],
+    "citation_reference": [
+     "[1] BIASOLI F., Beton towarowy - nowe oblicze starego maleriaht na miarę XXI wieku, Konferencja Dni Betonu Tradycja i Nowoczesność, Polski Cement. Szczyrk, 2002.",
+     "[2] CZKWIANIANC A., PAWICA J., UŁAŃSKA D., Badanie skurczu betonów samozagęszczalnych, XLIX Konferencja Naukowa Komitetu Inżynierii Lądowej i Wodnej PAN i Komitetu Nauki PZITB Krynica, 2003.",
+     "[3] DASZKIEWICZ M., Beton samozagęszczalny na budowie City Forum II w Gdańsku, Polski Cement, nr 2/2002, 34-36.",
+     "[4] GAJEWSKI R., SCC-beton samozagęszczalny, Polski Cement, nr. I, 2002, 40-42.",
+     "[5] JAWAŃSKI W., Beton samozagęszczalny. Konferencja Dni Betonu Tradycja i Nowoczesność, Polski Cement, Szczyrk, 2002.",
+     "[6] OKAMURA H., OUCHI M., Self-Compacting Concrete, Journal of Advanced Concrete Technology, Vol. 1, April 2003.",
+     "[7] OZAWA K. et. al. Development of high performance concrete based on the durability design of concrete structures. Proceedings of the Second East-Asia and Pacific Conference on Structural Engineering and Construction (EASEC-2), Vol. 1, January, 1989.",
+     "[8] SIWOWSKI T., Przykłady zastosowań betonów niekonwencjonalnych w polskim moslownictwie, Geoinżynieria Drogi Mosty Tunele, 04/2005, Stolarczyk, 40-46.",
+     "[9] STOLARCZYK D., Rozprawa magisterska. Politechnika Śląska, Gliwice, 2007.",
+     "[10] SZWABOWSKI J., Metody zagęszczania betonu na budowie. Technologie, sprzęt wydajności, XVII Ogólnopolska Konferencja, Warsztat Pracy Projektanta Konstrukcji, Ustroń, 20-23 lutego, 2002.",
+     "[11] SZWABOWSKI J., Reologia samozagęszczalnych mieszanek betonowych, materiały IV Sympozjum Naukowo-Technicznego „Reologia w Technologii Betonu\", Górażdże Cement, Politechnika Śląska, Gliwice, 2002, 61-76.",
+     "[12] ŚLIWIŃSKI J., Beton zwykły projektowanie i podstawowe właściwości, Polski Cement, 1999.",
+     "[13] URBAN M., Metody projektowania betonów samozagęszczalnych, Materiały III Sympozjum Naukowo-Technicznego „Reologia w Technologii Betonu\", Górażdże Cement, Politechnika Śląska, Addiment Polska w Krakowie, Gliwice, 2001, 62-67."
+    ],
+    "html_title": [
+     "Beton zwykły a samozagęszczalny analiza porównawcza nakładów wykonania - Prace Naukowe Instytutu Budownictwa Politechniki Wrocławskiej. Studia i Materiały - Tom Vol. 91, nr 20 (2008) - BazTech - Yadda"
+    ]
+   },
+   "snippet": "beton zwykły a samozageszczalny analiza porownawcza nakładow wykonania prace naukowe instytutu budownictwa politechniki wrocławskiej studia i materiały tom vol 91 nr 20 2008 baztech yadda pl en szukaj przegladaj pomoc o bazie test pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee preferencje polski english jezyk widoczny schowaj abstrakt 10 20 50 100 liczba wynikow artykuł szczegoły narzedzia pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee adres strony kopiuj tytuł artykułu beton zwykły a samozageszczalny analiza porownawcza nakładow wykonania autorzy stolarczyk d identyfikatory warianty tytułu en comparative analysis between ordinary and self compacting concrete konferencja jezyki publikacji pl abstrakty pl praca przedstawia analize ekonomiczna wykonania konstrukcji scian oraz elementu mostowego przy zastosowaniu betonu zwykłego i samozageszczalnego tych samych klas do analizy wybrano beton b40 c30 37 natomiast analiza porownawcza nakładow wykonania została przedstawiona tabelarycznie wybrane przykłady obrazuja na ile samozgeszczalnosc podwyzsza cene betonu a na ile obniza nakłady z tytułu zageszczania en although the fundamental materials used in scc have been in the marketplace for some time this type of high performance concrete has been in use only since the late 1980s nowadays the use of self compaction concrete in actual structures has gradually increased by employing self compacting ",
+   "evidenceFile": "ev/betonzwykłyasamozageszczalnyanalizaporow-baztech.html"
+  },
+  "cands": [],
+  "urlsTried": [
+   "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPW6-0009-0048",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20beton%20zwyk%C5%82y%20samozageszczalny%20analiza%20porownawcza%20nak%C5%82adow"
+  ],
+  "log": [
+   "baztech record path https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPW6-0009-0048 -> 200 match=1.00",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Beton zwykły na kruszywie wtórnym - podstawowe właściwości techniczne",
+  "result": {
+   "route": "baztech-record",
+   "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPB1-0033-0005",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "citation_journal_title": [
+     "Zeszyty Naukowe Politechniki Białostockiej. Budownictwo"
+    ],
+    "citation_issn": [
+     "0239-569X"
+    ],
+    "citation_title": [
+     "Beton zwykły na kruszywie wtórnym - podstawowe właściwości techniczne"
+    ],
+    "citation_author": [
+     "Bołtryk, M.",
+     "Małaszkiewicz, D.",
+     "Pawluczuk, E."
+    ],
+    "citation_volume": [
+     "Z. 31"
+    ],
+    "citation_date": [
+     "2007"
+    ],
+    "citation_firstpage": [
+     "65"
+    ],
+    "citation_lastpage": [
+     "73"
+    ],
+    "citation_keywords": [
+     "odpady, beton, kruszywo wtórne, wytrzymałość na ściskanie, odporność na zamrażanie, odporność na rozmrażanie, concrete, recycled aggregate"
+    ],
+    "citation_language": [
+     "PL"
+    ],
+    "citation_reference": [
+     "[1] Chen K.J., Yen T., Chen K.H. Use of building rubbles as recycled aggregates. Cement and Concrete Research, 2003, No 33, p. 125-132.",
+     "[2] Katz A. Properties of concrete made with recycled aggregate from partially hydrated old concrete. Cement and Concrete Research, 2003, No 33, p. 703-711",
+     "[3] Poon C.S., Shui Z.H., Lam L. Effect of microstructure of ITZ on compressive strength of concrete prepared with recycled aggregates. Construction and Building Materials, 2004, No 18, p. 461-468.",
+     "[4] Sagoe-Crentsil, Brown T., Taylor A.H. Performance of concrete made with commercially produced coarse recycled concrete aggregate. Cement and Concrete Research, 2001, No 31, p. 707-712.",
+     "[5] Salem R.M., Burdette E.G., Jackson N.M. Resistance to freezing and thawing of recycled aggregate concrete. ACI Materials Journal, 2003, No 3, p. 216-221.",
+     "[6] Tam Vivian W.Y., Tam C.M. Properties a review on the viable technology for construction waste recycling. Resources, Conservation and Recycling, 2006, No 47, p. 209-221.",
+     "[7] Zaharieva R., Buyle-Bodin F., Skoczylas F., Wirquin E. Assessment of the surface permeation properties of recycled aggregate concrete. Cement & Concrete Composities, 2003, No 25, p. 223-232.",
+     "[8] Topçu I.B., Sengel S. Properties of concretes produced with waste concrete aggregate. Cement and Concrete Research, 2004, No 34, p. 1307-1312.",
+     "[9] Ustawa z 27 kwietnia 2001r. O odpadach (Dz.U.01.62.628 z późniejszymi zmianami)",
+     "[10] Hansen T.C. Recycling of demolished concrete and Masonry, Great Britain 1992.",
+     "[11] Gołda A., Król A. Drugie życie betonu. Budownictwo, Technologie, Architektura. 2006, No 4, p. 44-47.",
+     "[12] Małaszkiewicz D., Pawluczuk E. Wpływ kruszywa z recyklingu na wybrane cechy techniczne betonu. Materiały Konferencji Naukowo-Technicznej: Technologia i zarządzanie w budownictwie, Karłów, 2006.",
+     "[13] Małaszkiewicz D. Freeze resistance of recycled aggregate concrete. Proceedings IV International Scientific Conference: Quality and reliability in building industry, Levoča, October 17-19, 2006, p. .265-270.",
+     "[14] Pawluczuk E., Małaszkiewicz D. Gospodarka odpadami budowlanymi na przykładzie województwa podlaskiego. Zeszyty Naukowe Politechniki Białostockiej, Budownictwo 27/2006, s. 249-259.",
+     "[15] Ajdukiewicz A., Kliszczewicz A. Influence of recycled aggregates on mechanical properties of HS/HPC. Cement & Concrete Composities, 2002, No 24, p. 269-279.",
+     "[16] Khatib J.M. Properties of concrete incorporating fine recycled aggregate. Cement and Concrete Research, 2005, No 35, p. 763-769."
+    ],
+    "html_title": [
+     "Beton zwykły na kruszywie wtórnym - podstawowe właściwości techniczne - Zeszyty Naukowe Politechniki Białostockiej. Budownictwo - Tom Z. 31 (2007) - BazTech - Yadda"
+    ]
+   },
+   "snippet": "beton zwykły na kruszywie wtornym podstawowe własciwosci techniczne zeszyty naukowe politechniki białostockiej budownictwo tom z 31 2007 baztech yadda pl en szukaj przegladaj pomoc o bazie test pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee preferencje polski english jezyk widoczny schowaj abstrakt 10 20 50 100 liczba wynikow artykuł szczegoły narzedzia pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee adres strony kopiuj tytuł artykułu beton zwykły na kruszywie wtornym podstawowe własciwosci techniczne autorzy bołtryk m małaszkiewicz d pawluczuk e wybrane pełne teksty z tego czasopisma http pbc biaman pl dlibra identyfikatory warianty tytułu en concrete with recycled aggregate basic technical properties jezyki publikacji pl abstrakty pl ochrona srodowiska poprzez ograniczenie ilosci generowanych odpadow i zmniejszenie wydobycia zasobow naturalnych redukcja kosztow transportu i opłat za składowanie odpadow to głowne powody stosowania recyklingu odpady budowlane zwłaszcza te składowane stanowia powazny problem ekologiczny i ekonomiczny kruszywo uzyskane z rozdrobnienia odpadow betonowych moze byc ponownie uzyte w przemysle budowlanym w artykule przedstawiono wybrane wyniki badan nad betonami na bazie kruszywa wtornego kruszywo wtorne o frakcjach 2 4 4 8 i 8 16 mm uzyskano z rozkruszonych probek aboratoryjnych nastepnie przygotowano cztery mieszanki betonowe o zawartosci kruszywa z recyklingu",
+   "evidenceFile": "ev/betonzwykłynakruszywiewtornympodstawowew-baztech.html"
+  },
+  "cands": [],
+  "urlsTried": [
+   "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPB1-0033-0005",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20beton%20zwyk%C5%82y%20kruszywie%20wtornym%20podstawowe%20w%C5%82asciwosci"
+  ],
+  "log": [
+   "baztech record path https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPB1-0033-0005 -> 200 match=1.00",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Cement portlandzki popiołowy CEM II/B-V 32,5 R",
+  "result": {
+   "route": "baztech-record",
+   "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPB1-0017-0093",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "citation_journal_title": [
+     "Materiały Budowlane"
+    ],
+    "citation_issn": [
+     "0137-2971"
+    ],
+    "citation_title": [
+     "Cement portlandzki popiołowy CEM II/B-V 32,5 R"
+    ],
+    "citation_author": [
+     "Giergiczny, Z.",
+     "Sokołowski, M."
+    ],
+    "citation_volume": [
+     "nr 4"
+    ],
+    "citation_date": [
+     "2002"
+    ],
+    "citation_firstpage": [
+     "45"
+    ],
+    "citation_lastpage": [
+     "48"
+    ],
+    "citation_keywords": [
+     "cement portlandzki, materiały budowlane, Portland cement, building materials"
+    ],
+    "citation_language": [
+     "PL"
+    ],
+    "html_title": [
+     "Cement portlandzki popiołowy CEM II/B-V 32,5 R - Materiały Budowlane - Tom nr 4 (2002) - BazTech - Yadda"
+    ]
+   },
+   "snippet": "cement portlandzki popiołowy cem ii b v 32 5 r materiały budowlane tom nr 4 2002 baztech yadda pl en szukaj przegladaj pomoc o bazie test pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee preferencje polski english jezyk widoczny schowaj abstrakt 10 20 50 100 liczba wynikow artykuł szczegoły narzedzia pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee adres strony kopiuj tytuł artykułu cement portlandzki popiołowy cem ii b v 32 5 r autorzy giergiczny z sokołowski m wybrane pełne teksty z tego czasopisma http www materialybudowlane info pl https science materialybudowlane info pl volume openaccess identyfikatory warianty tytułu jezyki publikacji pl abstrakty słowa kluczowe pl cement portlandzki materiały budowlane en portland cement building materials wydawca wydawnictwo sigma not czasopismo materiały budowlane rocznik 2002 tom nr 4 strony 45 48 opis fizyczny rys tab wykr tworcy autor giergiczny z autor sokołowski m gorazdze cement s a bibliografia typ dokumentu bibliografia identyfikator yadda bwmeta1 element baztech article bpb1 0017 0093 wszelkie prawa zastrzezone przez konsorcjum baztech baza utrzymywana i dystrybuowana przez icm uw system oparty na platformie yadda default ver 4 4 21 rev 42691 icm uw 2005 2026 javascript jest wyłaczony w twojej przegladarce internetowej włacz go a nastepnie odswiez strone aby moc w pełni z niej korzystac",
+   "evidenceFile": "ev/cementportlandzkipopiołowycemiibv325r-baztech.html"
+  },
+  "cands": [],
+  "urlsTried": [
+   "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPB1-0017-0093",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20cement%20portlandzki%20popio%C5%82owy%20cem"
+  ],
+  "log": [
+   "baztech record path https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPB1-0017-0093 -> 200 match=1.00",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Cement portlandzki wieloskładnikowy CEM II/B-M (V-W) 32,5R - skład, właściwości i możliwości zastosowania w budownictwie",
+  "result": {
+   "route": "baztech-record",
+   "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB6-0003-0087",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "citation_journal_title": [
+     "Materiały Budowlane"
+    ],
+    "citation_issn": [
+     "0137-2971"
+    ],
+    "citation_title": [
+     "Cement portlandzki wieloskładnikowy CEM II/B-M (V-W) 32,5R - skład, właściwości i możliwości zastosowania w budownictwie"
+    ],
+    "citation_author": [
+     "Dziuk, D.",
+     "Giergiczny, Z.",
+     "Adamski, G.",
+     "Garbacik, A."
+    ],
+    "citation_volume": [
+     "nr 5"
+    ],
+    "citation_date": [
+     "2012"
+    ],
+    "citation_firstpage": [
+     "37"
+    ],
+    "citation_lastpage": [
+     "39"
+    ],
+    "citation_keywords": [
+     "cement wieloskładnikowy, CEM II/B-M (V-W) 32,5R, skład, właściwości reologiczne"
+    ],
+    "citation_language": [
+     "PL"
+    ],
+    "citation_reference": [
+     "[1] PN-EN 197-1:2002 Cement - Część 1: Skład, wymagania i kryteria zgodności dotyczące cementów powszechnego użytku.",
+     "[2] Giergiczny Z.: Rola popiołów lotnych wapniowych i krzemionkowych w kształtowaniu właściwości współczesnych spoiw budowlanych i tworzyw cementowych. Wydawnictwo Politechniki Krakowskiej, Kraków 2006.",
+     "[3] Antiohos S., Maganari K., Tsimas S.: Evaluation of blends of high and low calcium fly ashes for use as supplementary cementing materials, Cement and Concrete Composites, 27 (2005), p. 349-356.",
+     "[4] Dziuk D.: „Aktywność dodatków mineralnych stosowanych w produkcji cementu i betonu” - Wybrane zagadnienia z dziedziny budownictwa - badania naukowe doktorantów - Materiały konferencyjne X Konferencji Naukowej Doktorantów Wydziałów Budownictwa - Szczyrk 2009, str. 283- 290.",
+     "[5] Dziuk D., Giergiczny Z., Garbacik A.: „Aktywność popiołu lotnego wapiennego w porównaniu z innymi dodatkami mineralnymi stosowanymi w produkcji cementu” – Materiały konferencyjne „Popioły z energetyki” - Warszawa 2010, str. 43-56.",
+     "[6] Papadakis V. G.: „Effect of fly ash on Portland cement systems Part II. Highcalcium fly ash”, Cement and Concrete Research, 30 (2000) 1647-1654.",
+     "[7] Felekoglu B., Türkel S., Kalyoncu H.: „Optimization of fineness to maximize the strength activity of highcalcium ground fly ash - Portland cement composites”, Construction and Building Materials, 23 (2009) 2053-2061.",
+     "[8] Tsimas S., Moutsatsou Tsima A.: „Highcalcium fly ash as the fourth constituent in concrete: problems, solutions and perspectives”, Cement & Concrete Composites, 27 (2005) 231-237.",
+     "[9] Wei S., Handonga Y., Binggen Z.: „Analysis of mechanism on waterreducing effect of fine ground slag, highcalcium fly ash, and lowcalcium fly ash”, Cement and Concrete Research, 33 (2003) 1119-1125.",
+     "[10] Praca zbiorowa „Cement-Kruszywa-Beton w Ofercie Grupy Górażdże”. Chorula, 2011."
+    ],
+    "html_title": [
+     "Cement portlandzki wieloskładnikowy CEM II/B-M (V-W) 32,5R - skład, właściwości i możliwości zastosowania w budownictwie - Materiały Budowlane - Tom nr 5 (2012) - BazTech - Yadda"
+    ]
+   },
+   "snippet": "cement portlandzki wieloskładnikowy cem ii b m v w 32 5r skład własciwosci i mozliwosci zastosowania w budownictwie materiały budowlane tom nr 5 2012 baztech yadda pl en szukaj przegladaj pomoc o bazie test pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee preferencje polski english jezyk widoczny schowaj abstrakt 10 20 50 100 liczba wynikow artykuł szczegoły narzedzia pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee adres strony kopiuj tytuł artykułu cement portlandzki wieloskładnikowy cem ii b m v w 32 5r skład własciwosci i mozliwosci zastosowania w budownictwie autorzy dziuk d giergiczny z adamski g garbacik a wybrane pełne teksty z tego czasopisma http www materialybudowlane info pl https science materialybudowlane info pl volume openaccess identyfikatory warianty tytułu en portland composite cement cem ii b m v w 32 5r composition properties and possibilities of application jezyki publikacji pl abstrakty pl w pracy przedstawiono wyniki badan cementu portlandzkiego wieloskładnikowego cemii b m v w 32 5r zawierajacego w swoim składzie mieszanine popiołow lotnych krzemionkowego v i wapiennego w własciwosci fizyczne i mechaniczne tego rodzaju cementu sa zblizone do własciwosci cementow portlandzkich wieloskładnikowych cemii cemii b v cemii b m s v i cementu wieloskładnikowego cem v a s v obecnych na rynku od wielu lat en the paper presents the test results of composite portland cement cem i",
+   "evidenceFile": "ev/cementportlandzkiwieloskładnikowycemiibm-baztech.html"
+  },
+  "cands": [],
+  "urlsTried": [
+   "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB6-0003-0087",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20cement%20portlandzki%20wielosk%C5%82adnikowy%20cem%20sk%C5%82ad%20w%C5%82asciwosci"
+  ],
+  "log": [
+   "baztech record path https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB6-0003-0087 -> 200 match=1.00",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Cement portlandzki wieloskładnikowy CEM V/A (S-V) 32,5R-LH",
+  "result": {
+   "route": "baztech-record",
+   "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0069-0105",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "citation_journal_title": [
+     "Materiały Budowlane"
+    ],
+    "citation_issn": [
+     "0137-2971"
+    ],
+    "citation_title": [
+     "Cement portlandzki wieloskładnikowy CEM V/A (S-V) 32,5R-LH"
+    ],
+    "citation_author": [
+     "Pużak, T."
+    ],
+    "citation_volume": [
+     "nr 4"
+    ],
+    "citation_date": [
+     "2011"
+    ],
+    "citation_firstpage": [
+     "66"
+    ],
+    "citation_lastpage": [
+     "67"
+    ],
+    "citation_keywords": [
+     "cement portlandzki wieloskładnikowy, CEM V/A (S-V) 32,5R-LH, skład, właściwości, zastosowanie"
+    ],
+    "citation_language": [
+     "PL"
+    ],
+    "html_title": [
+     "Cement portlandzki wieloskładnikowy CEM V/A (S-V) 32,5R-LH - Materiały Budowlane - Tom nr 4 (2011) - BazTech - Yadda"
+    ]
+   },
+   "snippet": "cement portlandzki wieloskładnikowy cem v a s v 32 5r lh materiały budowlane tom nr 4 2011 baztech yadda pl en szukaj przegladaj pomoc o bazie test pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee preferencje polski english jezyk widoczny schowaj abstrakt 10 20 50 100 liczba wynikow artykuł szczegoły narzedzia pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee adres strony kopiuj tytuł artykułu cement portlandzki wieloskładnikowy cem v a s v 32 5r lh autorzy puzak t wybrane pełne teksty z tego czasopisma http www materialybudowlane info pl https science materialybudowlane info pl volume openaccess identyfikatory warianty tytułu jezyki publikacji pl abstrakty słowa kluczowe pl cement portlandzki wieloskładnikowy cem v a s v 32 5r lh skład własciwosci zastosowanie wydawca wydawnictwo sigma not czasopismo materiały budowlane rocznik 2011 tom nr 4 strony 66 67 opis fizyczny il tworcy autor puzak t centrum technologiczne betotech sp z o o bibliografia typ dokumentu bibliografia identyfikator yadda bwmeta1 element baztech article btb2 0069 0105 wszelkie prawa zastrzezone przez konsorcjum baztech baza utrzymywana i dystrybuowana przez icm uw system oparty na platformie yadda default ver 4 4 21 rev 42691 icm uw 2005 2026 javascript jest wyłaczony w twojej przegladarce internetowej włacz go a nastepnie odswiez strone aby moc w pełni z niej korzystac",
+   "evidenceFile": "ev/cementportlandzkiwieloskładnikowycemvasv-baztech.html"
+  },
+  "cands": [],
+  "urlsTried": [
+   "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0069-0105",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20cement%20portlandzki%20wielosk%C5%82adnikowy%20cem"
+  ],
+  "log": [
+   "baztech record path https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0069-0105 -> 200 match=1.00",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Cement portlandzki żużlowy CEM II/B-S 42,5",
+  "result": {
+   "route": "baztech-record",
+   "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPB3-0026-0021",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "citation_journal_title": [
+     "Materiały Budowlane"
+    ],
+    "citation_issn": [
+     "0137-2971"
+    ],
+    "citation_title": [
+     "Cement portlandzki żużlowy CEM II/B-S 42,5"
+    ],
+    "citation_author": [
+     "Giergiczny, Z.",
+     "Pużak, T."
+    ],
+    "citation_volume": [
+     "nr 5"
+    ],
+    "citation_date": [
+     "2002"
+    ],
+    "citation_firstpage": [
+     "75"
+    ],
+    "citation_lastpage": [
+     "79"
+    ],
+    "citation_keywords": [
+     "cement portlandzki, Portland cement"
+    ],
+    "citation_language": [
+     "PL"
+    ],
+    "html_title": [
+     "Cement portlandzki żużlowy CEM II/B-S 42,5 - Materiały Budowlane - Tom nr 5 (2002) - BazTech - Yadda"
+    ]
+   },
+   "snippet": "cement portlandzki zuzlowy cem ii b s 42 5 materiały budowlane tom nr 5 2002 baztech yadda pl en szukaj przegladaj pomoc o bazie test pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee preferencje polski english jezyk widoczny schowaj abstrakt 10 20 50 100 liczba wynikow artykuł szczegoły narzedzia pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee adres strony kopiuj tytuł artykułu cement portlandzki zuzlowy cem ii b s 42 5 autorzy giergiczny z puzak t wybrane pełne teksty z tego czasopisma http www materialybudowlane info pl https science materialybudowlane info pl volume openaccess identyfikatory warianty tytułu jezyki publikacji pl abstrakty pl w artykule przedstawiono wpływ granulowanego zuzla wielkopiecowego na kształtowanie sie cech uzytkowych cementu i kompozytow cementowych oraz zaprezentowano nowy produkt na polskim rynku cement portlandzki zuzlowy cem ii b s klasy wytrzymalosciowej 42 5 słowa kluczowe pl cement portlandzki en portland cement wydawca wydawnictwo sigma not czasopismo materiały budowlane rocznik 2002 tom nr 5 strony 75 79 opis fizyczny il tworcy autor giergiczny z autor puzak t gorazdze cement s a bibliografia typ dokumentu bibliografia identyfikator yadda bwmeta1 element baztech article bpb3 0026 0021 wszelkie prawa zastrzezone przez konsorcjum baztech baza utrzymywana i dystrybuowana przez icm uw system oparty na platformie yadda default ver 4 4 21 rev 42691 icm uw 200",
+   "evidenceFile": "ev/cementportlandzkizuzlowycemiibs425-baztech.html"
+  },
+  "cands": [],
+  "urlsTried": [
+   "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPB3-0026-0021",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20cement%20portlandzki%20zuzlowy%20cem"
+  ],
+  "log": [
+   "baztech record path https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BPB3-0026-0021 -> 200 match=1.00",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Cement portlandzki żużlowy składnikiem betonu w budowie drogi Zimna Wódka - Ujazd",
+  "result": {
+   "route": "baztech-record",
+   "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0059-0140",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "citation_journal_title": [
+     "Budownictwo, Technologie, Architektura"
+    ],
+    "citation_issn": [
+     "1644-745X"
+    ],
+    "citation_title": [
+     "Cement portlandzki żużlowy składnikiem betonu w budowie drogi Zimna Wódka - Ujazd"
+    ],
+    "citation_author": [
+     "Giergiczny, Z.",
+     "Pużak, T.",
+     "Sokołowski, M."
+    ],
+    "citation_volume": [
+     "nr 2"
+    ],
+    "citation_date": [
+     "2006"
+    ],
+    "citation_firstpage": [
+     "42"
+    ],
+    "citation_lastpage": [
+     "44"
+    ],
+    "citation_keywords": [
+     "nawierzchnia drogowa, nawierzchnia betonowa, właściwości betonu, mieszanka betonowa, receptura mieszanki, technologia wykonania"
+    ],
+    "citation_language": [
+     "PL"
+    ],
+    "citation_reference": [
+     "1 Katalog Typowych Konstrukcji Nawierzchni Sztywnych, Instytut Badawczy Dróg i Mostów, Warszawa 2001",
+     "2 A. Szydło, Nawierzchnie drogowe z betonu cementowego, Polski Cement, Kraków 2004",
+     "3 „Ogólne specyfikacje techniczne. D-05.03.04. Nawierzchnia betonowa”, Generalna Dyrekcja Dróg Krajowych i Autostrad, Warszawa 2003",
+     "4 PN-EN 197-1:2002 „Cement Część 1: Skład, wymagania i kryteria zgodności dotyczące cementów powszechnego użytku”.",
+     "5 Z. Giergiczny, J. Małolepszy, J. Szwabowski, J. Śliwiński, Cementy z dodatkami mineralnymi w technologii betonów nowej generacji",
+     "6 PN-EN 206-1:2003 „Beton. Część 1: Wymagania, właściwości, produkcja i zgodność”",
+     "7 PN-EN 12620:2004 „Kruszywa do betonu”",
+     "8 PN-B-06250:1988 „Beton zwykły”"
+    ],
+    "citation_pdf_url": [
+     "http://127.0.0.1:8923/baztech/element/bwmeta1.element.baztech-article-BTB2-0059-0140/c/Giergiczny_Cement_2_2006.pdf"
+    ],
+    "html_title": [
+     "Cement portlandzki żużlowy składnikiem betonu w budowie drogi Zimna Wódka - Ujazd - Budownictwo, Technologie, Architektura - Tom nr 2 (2006) - BazTech - Yadda"
+    ]
+   },
+   "snippet": "cement portlandzki zuzlowy składnikiem betonu w budowie drogi zimna wodka ujazd budownictwo technologie architektura tom nr 2 2006 baztech yadda pl en szukaj przegladaj pomoc o bazie test pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee preferencje polski english jezyk widoczny schowaj abstrakt 10 20 50 100 liczba wynikow artykuł szczegoły narzedzia pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee adres strony kopiuj tytuł artykułu cement portlandzki zuzlowy składnikiem betonu w budowie drogi zimna wodka ujazd autorzy giergiczny z puzak t sokołowski m tresc zawartosc pełne teksty pobierz identyfikatory warianty tytułu jezyki publikacji pl abstrakty słowa kluczowe pl nawierzchnia drogowa nawierzchnia betonowa własciwosci betonu mieszanka betonowa receptura mieszanki technologia wykonania wydawca stowarzyszenie producentow cementu czasopismo budownictwo technologie architektura rocznik 2006 tom nr 2 strony 42 44 opis fizyczny bibliogr 8 poz il tworcy autor giergiczny z autor puzak t autor sokołowski m gorazdze cement sa bibliografia 1 katalog typowych konstrukcji nawierzchni sztywnych instytut badawczy drog i mostow warszawa 2001 2 a szydło nawierzchnie drogowe z betonu cementowego polski cement krakow 2004 3 ogolne specyfikacje techniczne d 05 03 04 nawierzchnia betonowa generalna dyrekcja drog krajowych i autostrad warszawa 2003 4 pn en 197 1 2002 cement czesc 1 skład wymagania i kryteria zg",
+   "evidenceFile": "ev/cementportlandzkizuzlowyskładnikiembeton-baztech.html"
+  },
+  "cands": [],
+  "urlsTried": [
+   "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0059-0140",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20cement%20portlandzki%20zuzlowy%20sk%C5%82adnikiem%20betonu%20budowie"
+  ],
+  "log": [
+   "baztech record path https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0059-0140 -> 200 match=1.00",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Comportamento del calcestruzzo riciclato sotto carichi ciclici",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dcomportamento%20and%20mti%3Dcalcestruzzo%20and%20mti%3Driciclato%20and%20mti%3Dsotto%20and%20mti%3Dcarichi%20and%20mti%3Dciclici",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20comportamento%20calcestruzzo%20riciclato%20sotto%20carichi%20ciclici"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Contribution à l'étude de la Stabilisation de Déchets par du Ciment Sulfo-alumineux",
+  "result": {
+   "route": "sudoc-record",
+   "url": "https://www.sudoc.fr/087717999",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "description": [
+     "Sudoc Catalogue ::  - Livre / BookContribution à l'étude de la Stabilisation de Déchets par du Ciment Sulfo-alumineux  = = Contribution to the study of wastes stabilisation by calcium sulfoaluminate cement :   / par Sandrine Peysson  ; sous la dir. de Jean Pera et Jean Ambroise"
+    ],
+    "html_title": [
+     "Contribution à l'étude de la Stabilisation de Déchets par du Ciment Sulfo-alumineux = = Contribution to the study of wastes stabilisation by calcium sulfoaluminate cement : / par Sandrine Peysson ; sous la dir. de Jean Pera et Jean Ambroise - Sudoc"
+    ]
+   },
+   "sudoc": {
+    "route": "sudoc",
+    "ppn": "087717999",
+    "title": "Contribution à l'étude de la Stabilisation de Déchets par du Ciment Sulfo-alumineux",
+    "subtitle": "",
+    "year": "2005",
+    "authors": [
+     "Peysson Sandrine",
+     "Pera Jean",
+     "Ambroise Jean"
+    ],
+    "thesisNote": [
+     "Reproduction de \n Thèse de doctorat \n Génie Civil \n Villeurbanne, INSA \n 2005"
+    ],
+    "sim": 1.0
+   },
+   "snippet": "contribution a l etude de la stabilisation de dechets par du ciment sulfo alumineux contribution to the study of wastes stabilisation by calcium sulfoaluminate cement par sandrine peysson sous la dir de jean pera et jean ambroise sudoc contribution a l etude de la stabilisation de dechets par du ciment sulfo alumineux contribution to the study of wastes stabilisation by calcium sulfoaluminate cement par sandrine peysson sous la dir de jean pera et jean ambroise date 2005 editeur publisher villeurbanne doc insa 2005 type livre book type these thesis langue language francais french clinkers ciments phosphogypse ettringite metaux lourds lixiviation peysson sandrine 1978 auteur author pera jean 19 directeur de these thesis advisor ambroise jean directeur de these thesis advisor institut national des sciences appliquees lyon 1957 organisme de soutenance degree grantor urgc unite de recherche en genie civil lyon insa organisme de soutenance degree grantor relation contribution a l etude de la stabilisation de dechets par du ciment sulfo alumineux contribution to the study of wastes stabilisation by calcium sulfoaluminate cement par sandrine peysson sous la dir de jean pera et jean ambroise s l s n 2005 acces en ligne online access resume abstract le ciment sulfoalumineux est constitue d une phase principale appelee yeelimite qui est connue pour etre un des principaux precurseurs de la formation d ettringite l ettringite est capable d incorporer de nombreux metaux lourds par des sub",
+   "evidenceFile": "ev/contributionaletudedelastabilisationdede-sudoc-087717999.html"
+  },
+  "cands": [
+   {
+    "route": "sudoc",
+    "ppn": "087717999",
+    "title": "Contribution à l'étude de la Stabilisation de Déchets par du Ciment Sulfo-alumineux",
+    "subtitle": "",
+    "year": "2005",
+    "authors": [
+     "Peysson Sandrine",
+     "Pera Jean",
+     "Ambroise Jean"
+    ],
+    "thesisNote": [
+     "Reproduction de \n Thèse de doctorat \n Génie Civil \n Villeurbanne, INSA \n 2005"
+    ],
+    "sim": 1.0
+   },
+   {
+    "route": "sudoc",
+    "ppn": "246808365",
+    "title": "Contribution à l'étude de la Stabilisation de Déchets par du Ciment Sulfo-alumineux",
+    "subtitle": "",
+    "year": "2005",
+    "authors": [
+     "Peysson Sandrine",
+     "Pera Jean",
+     "Ambroise Jean"
+    ],
+    "thesisNote": [
+     "Reproduction de \n Thèse de doctorat \n Génie civil \n Lyon, INSA \n 2005"
+    ],
+    "sim": 1.0
+   },
+   {
+    "route": "sudoc",
+    "ppn": "087610833",
+    "title": "Contribution à l'étude de la Stabilisation de Déchets par du Ciment Sulfo-alumineux",
+    "subtitle": "",
+    "year": "2005",
+    "authors": [
+     "Peysson Sandrine",
+     "Pera Jean",
+     "Ambroise Jean"
+    ],
+    "thesisNote": [
+     "Thèse de doctorat \n Génie civil \n Lyon, INSA \n 2005"
+    ],
+    "sim": 1.0
+   }
+  ],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dcontribution%20and%20mti%3Detude%20and%20mti%3Dstabilisation%20and%20mti%3Ddechets%20and%20mti%3Dpar%20and%20mti%3Dciment%20and%20mti%3Dsulfo",
+   "https://www.sudoc.fr/087717999",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20contribution%20etude%20stabilisation%20dechets%20par%20ciment"
+  ],
+  "log": [
+   "sudoc sru: 3 records, 3 matches",
+   "sudoc record https://www.sudoc.fr/087717999 -> 200 match=1.00",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "ETTRINGITE ET THAUMASITE DANS LE MORTIER DE LA DIGUE DU LARGE DU PORT DE CHERBOURG",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dettringite%20and%20mti%3Dthaumasite%20and%20mti%3Ddans%20and%20mti%3Dmortier%20and%20mti%3Ddigue%20and%20mti%3Dlarge%20and%20mti%3Dport",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20ettringite%20thaumasite%20dans%20mortier%20digue%20large"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Etude des phases silicatées du ciment hydraté sous haute pression et haute température",
+  "result": {
+   "route": "sudoc-record",
+   "url": "https://www.sudoc.fr/246827386",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "description": [
+     "Sudoc Catalogue ::  - Livre / BookEtude des phases silicatées du ciment hydraté sous haute pression et haute température  / Fabienne Meducin  ; sous la direction d'Hélène Zanni"
+    ],
+    "html_title": [
+     "Etude des phases silicatées du ciment hydraté sous haute pression et haute température / Fabienne Meducin ; sous la direction d'Hélène Zanni - Sudoc"
+    ]
+   },
+   "sudoc": {
+    "route": "sudoc",
+    "ppn": "246827386",
+    "title": "Etude des phases silicatées du ciment hydraté sous haute pression et haute température",
+    "subtitle": "",
+    "year": "2001",
+    "authors": [
+     "Meducin Fabienne",
+     "Zanni Hélène"
+    ],
+    "thesisNote": [
+     "Reproduction de \n Thèse de doctorat \n Sciences des matériaux \n Paris 6 \n 2001"
+    ],
+    "sim": 1.0
+   },
+   "snippet": "etude des phases silicatees du ciment hydrate sous haute pression et haute temperature fabienne meducin sous la direction d helene zanni sudoc etude des phases silicatees du ciment hydrate sous haute pression et haute temperature fabienne meducin sous la direction d helene zanni date 2001 type livre book type these thesis langue language francais french meducin fabienne 19 auteur author zanni helene directeur de these thesis advisor universite pierre et marie curie paris 1971 2017 organisme de soutenance degree grantor collection lille theses atelier de reproduction des theses lille atelier national de reproduction des theses 1983 2017 relation etude des phases silicatees du ciment hydrate sous haute pression et haute temperature fabienne meducin sous la direction d helene zanni s l s n 2001",
+   "evidenceFile": "ev/etudedesphasessilicateesducimenthydrates-sudoc-246827386.html"
+  },
+  "cands": [
+   {
+    "route": "sudoc",
+    "ppn": "246827386",
+    "title": "Etude des phases silicatées du ciment hydraté sous haute pression et haute température",
+    "subtitle": "",
+    "year": "2001",
+    "authors": [
+     "Meducin Fabienne",
+     "Zanni Hélène"
+    ],
+    "thesisNote": [
+     "Reproduction de \n Thèse de doctorat \n Sciences des matériaux \n Paris 6 \n 2001"
+    ],
+    "sim": 1.0
+   },
+   {
+    "route": "sudoc",
+    "ppn": "08942459X",
+    "title": "Etude des phases silicatées du ciment hydraté sous haute pression et haute température",
+    "subtitle": "",
+    "year": "2001",
+    "authors": [
+     "Meducin Fabienne",
+     "Zanni Hélène"
+    ],
+    "thesisNote": [
+     "Thèse de doctorat \n Sciences des matériaux \n Paris 6 \n 2001"
+    ],
+    "sim": 1.0
+   }
+  ],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Detude%20and%20mti%3Dphases%20and%20mti%3Dsilicatees%20and%20mti%3Dciment%20and%20mti%3Dhydrate%20and%20mti%3Dsous%20and%20mti%3Dhaute",
+   "https://www.sudoc.fr/246827386",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20etude%20phases%20silicatees%20ciment%20hydrate%20sous"
+  ],
+  "log": [
+   "sudoc sru: 2 records, 2 matches",
+   "sudoc record https://www.sudoc.fr/246827386 -> 200 match=1.00",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Etude du comportement des chapes autonivelantes en ciment sulfo-alumineux : outils expérimentaux et de modélisation",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Detude%20and%20mti%3Dcomportement%20and%20mti%3Dchapes%20and%20mti%3Dautonivelantes%20and%20mti%3Dciment%20and%20mti%3Dsulfo%20and%20mti%3Dalumineux",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20etude%20comportement%20chapes%20autonivelantes%20ciment%20sulfo"
+  ],
+  "log": [
+   "sudoc sru: 2 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Interaction des silicates de calcium hydratés (C-S-H), principaux constituants du ciment, avec les chlorures d'alcalins. Analogie avec les argiles",
+  "result": {
+   "route": "sudoc-record",
+   "url": "https://www.sudoc.fr/246604646",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "description": [
+     "Sudoc Catalogue ::  - Livre / BookInteraction des silicates de calcium hydratés (C-S-H), principaux constituants du ciment, avec les chlorures d'alcalins. Analogie avec les argiles  / Hélène Viallis -Terrisse  ; sous la direction de André Nonat"
+    ],
+    "html_title": [
+     "Interaction des silicates de calcium hydratés (C-S-H), principaux constituants du ciment, avec les chlorures d'alcalins. Analogie avec les argiles / Hélène Viallis -Terrisse ; sous la direction de André Nonat - Sudoc"
+    ]
+   },
+   "sudoc": {
+    "route": "sudoc",
+    "ppn": "246604646",
+    "title": "Interaction des silicates de calcium hydratés (C-S-H), principaux constituants du ciment, avec les chlorures d'alcalins. Analogie avec les argiles",
+    "subtitle": "",
+    "year": "2000",
+    "authors": [
+     "Viallis-Terrisse Hélène",
+     "Nonat André"
+    ],
+    "thesisNote": [
+     "Reproduction de \n Thèse de doctorat \n Sciences et techniques \n Dijon \n 2000"
+    ],
+    "sim": 1.0
+   },
+   "snippet": "interaction des silicates de calcium hydrates c s h principaux constituants du ciment avec les chlorures d alcalins analogie avec les argiles helene viallis terrisse sous la direction de andre nonat sudoc interaction des silicates de calcium hydrates c s h principaux constituants du ciment avec les chlorures d alcalins analogie avec les argiles helene viallis terrisse sous la direction de andre nonat date 2000 type livre book type these thesis langue language francais french metaux alcalins smectites adsorption ciment viallis terrisse helene auteur author nonat andre directeur de these thesis advisor universite de bourgogne 1970 2024 organisme de soutenance degree grantor collection lille theses atelier de reproduction des theses lille atelier national de reproduction des theses 1983 2017 relation interaction des silicates de calcium hydrates c s h principaux constituants du ciment avec les chlorures d alcalins analogie avec les argiles helene viallis terrisse sous la dir de andre nonat 2000 resume abstract ace travail s inscrivant dans le cadre d une etude plus generale sur la structure et la reactivite du ciment est consacre a l analyse experimentale et theorique de l interaction des chlorures d alcalins avec les silicates de calcium hydrates c s h principaux constituants de la pate de ciment l interaction des alcalins avec les c s h est de type interfacial mettant en jeu des mecanismes electrostatiques et de complexation de surface la surface des c s h est constituee des s",
+   "evidenceFile": "ev/interactiondessilicatesdecalciumhydrates-sudoc-246604646.html"
+  },
+  "cands": [
+   {
+    "route": "sudoc",
+    "ppn": "246604646",
+    "title": "Interaction des silicates de calcium hydratés (C-S-H), principaux constituants du ciment, avec les chlorures d'alcalins. Analogie avec les argiles",
+    "subtitle": "",
+    "year": "2000",
+    "authors": [
+     "Viallis-Terrisse Hélène",
+     "Nonat André"
+    ],
+    "thesisNote": [
+     "Reproduction de \n Thèse de doctorat \n Sciences et techniques \n Dijon \n 2000"
+    ],
+    "sim": 1.0
+   },
+   {
+    "route": "sudoc",
+    "ppn": "066781019",
+    "title": "Interaction des silicates de calcium hydratés (C-S-H), principaux constituants du ciment, avec les chlorures d'alcalins. Analogie avec les argiles",
+    "subtitle": "",
+    "year": "2000",
+    "authors": [
+     "Viallis-Terrisse Hélène",
+     "Nonat André"
+    ],
+    "thesisNote": [
+     "Thèse de doctorat \n Sciences et techniques \n Dijon \n 2000"
+    ],
+    "sim": 1.0
+   }
+  ],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dinteraction%20and%20mti%3Dsilicates%20and%20mti%3Dcalcium%20and%20mti%3Dhydrates%20and%20mti%3Dprincipaux%20and%20mti%3Dconstituants%20and%20mti%3Dciment",
+   "https://www.sudoc.fr/246604646",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20interaction%20silicates%20calcium%20hydrates%20principaux%20constituants"
+  ],
+  "log": [
+   "sudoc sru: 2 records, 2 matches",
+   "sudoc record https://www.sudoc.fr/246604646 -> 200 match=1.00",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "INTERACTION ENTRE LES REDUCTEURS D'EAU-PLASTIFIANTS ET LES CIMENTS. EXPERIENCE TIREE DES CHAUSSEES EN BETON",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dinteraction%20and%20mti%3Dentre%20and%20mti%3Dreducteurs%20and%20mti%3Deau%20and%20mti%3Dplastifiants%20and%20mti%3Dciments%20and%20mti%3Dexperience",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20interaction%20entre%20reducteurs%20eau%20plastifiants%20ciments"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "JC714快硬硫铝酸盐水泥、JC435快硬铁铝酸盐水泥和JC／T 659低碱度硫铝酸盐水泥产品标准修订内容介绍",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Djc714%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%20and%20mti%3Djc435%E5%BF%AB%E7%A1%AC%E9%93%81%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E5%92%8Cjc%20and%20mti%3D659%E4%BD%8E%E7%A2%B1%E5%BA%A6%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E4%BA%A7%E5%93%81%E6%A0%87%E5%87%86%E4%BF%AE%E8%AE%A2%E5%86%85%E5%AE%B9%E4%BB%8B%E7%BB%8D",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20jc714%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%20jc435%E5%BF%AB%E7%A1%AC%E9%93%81%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E5%92%8Cjc%20659%E4%BD%8E%E7%A2%B1%E5%BA%A6%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E4%BA%A7%E5%93%81%E6%A0%87%E5%87%86%E4%BF%AE%E8%AE%A2%E5%86%85%E5%AE%B9%E4%BB%8B%E7%BB%8D"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "JC／T《硫铝酸钙改性硅酸盐水泥》行业标准介绍",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E7%A1%AB%E9%93%9D%E9%85%B8%E9%92%99%E6%94%B9%E6%80%A7%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%20and%20mti%3D%E8%A1%8C%E4%B8%9A%E6%A0%87%E5%87%86%E4%BB%8B%E7%BB%8D",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E7%A1%AB%E9%93%9D%E9%85%B8%E9%92%99%E6%94%B9%E6%80%A7%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%20%E8%A1%8C%E4%B8%9A%E6%A0%87%E5%87%86%E4%BB%8B%E7%BB%8D"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "KARAKTERISTIK BETON BUSA YANG MENGALAMI BEBAN TEKAN",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dkarakteristik%20and%20mti%3Dbeton%20and%20mti%3Dbusa%20and%20mti%3Dyang%20and%20mti%3Dmengalami%20and%20mti%3Dbeban%20and%20mti%3Dtekan",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20karakteristik%20beton%20busa%20yang%20mengalami%20beban"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "L'ERODABILITE DES MATERIAUX DE LA COUCHE DE FONDATION ET DE LA COUCHE DE FORME DES CHAUSSEES EN BETON",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Derodabilite%20and%20mti%3Dmateriaux%20and%20mti%3Dcouche%20and%20mti%3Dfondation%20and%20mti%3Dcouche%20and%20mti%3Dforme%20and%20mti%3Dchaussees",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20erodabilite%20materiaux%20couche%20fondation%20couche%20forme"
+  ],
+  "log": [
+   "sudoc sru: 1 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "ODOT EXPERIENCE WITH SILICA-FUME CONCRETE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dodot%20and%20mti%3Dexperience%20and%20mti%3Dsilica%20and%20mti%3Dfume%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20odot%20experience%20silica%20fume%20concrete"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "REVETEMENTS EN BETON. PARTENARIAT CIMBETON, SPECBEA, SNBPE POUR LE DEVELOPPEMENT DU BETON DE CIMENT DANS LES CHAUSSEES",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Drevetements%20and%20mti%3Dbeton%20and%20mti%3Dpartenariat%20and%20mti%3Dcimbeton%20and%20mti%3Dspecbea%20and%20mti%3Dsnbpe%20and%20mti%3Dpour",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20revetements%20beton%20partenariat%20cimbeton%20specbea%20snbpe"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "SO3对阿利特—硫铝酸盐水泥熟料中C3S,C4A3S^—矿物形成影响？…",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dso3%E5%AF%B9%E9%98%BF%E5%88%A9%E7%89%B9%20and%20mti%3D%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%B8%ADc3s%20and%20mti%3Dc4a3s%20and%20mti%3D%E7%9F%BF%E7%89%A9%E5%BD%A2%E6%88%90%E5%BD%B1%E5%93%8D",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20so3%E5%AF%B9%E9%98%BF%E5%88%A9%E7%89%B9%20%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%B8%ADc3s%20c4a3s%20%E7%9F%BF%E7%89%A9%E5%BD%A2%E6%88%90%E5%BD%B1%E5%93%8D"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Studio di conglomeranti cementizi contenenti differenti percentuali di calcestruzzo riciclato",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dstudio%20and%20mti%3Dconglomeranti%20and%20mti%3Dcementizi%20and%20mti%3Dcontenenti%20and%20mti%3Ddifferenti%20and%20mti%3Dpercentuali%20and%20mti%3Dcalcestruzzo",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20studio%20conglomeranti%20cementizi%20contenenti%20differenti%20percentuali"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "UNTERSUCHUNGEN VON MASSENBETON IN DER TEMPERATURSPANNUNGS-PRUEFMASCHINE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Duntersuchungen%20and%20mti%3Dmassenbeton%20and%20mti%3Dtemperaturspannungs%20and%20mti%3Dpruefmaschine",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20untersuchungen%20massenbeton%20temperaturspannungs%20pruefmaschine"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Utilización de hormigón celular como base y subbase en la construcción de carreteras",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dutilizacion%20and%20mti%3Dhormigon%20and%20mti%3Dcelular%20and%20mti%3Dcomo%20and%20mti%3Dbase%20and%20mti%3Dsubbase%20and%20mti%3Dconstruccion",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20utilizacion%20hormigon%20celular%20como%20base%20subbase"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Étude expérimentale du comportement de pâtes de ciment au très jeune âge : hydratation, retraits, propriétés thermophysiques",
+  "result": {
+   "route": "sudoc-record",
+   "url": "https://www.sudoc.fr/246740787",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "description": [
+     "Sudoc Catalogue ::  - Livre / BookÉtude expérimentale du comportement de pâtes de ciment au très jeune âge  : hydratation, retraits, propriétés thermophysiques  / Pierre Mounanga  ; sous la direction de Abdelhafid Khelidj et Guy Bastian"
+    ],
+    "html_title": [
+     "Étude expérimentale du comportement de pâtes de ciment au très jeune âge : hydratation, retraits, propriétés thermophysiques / Pierre Mounanga ; sous la direction de Abdelhafid Khelidj et Guy Bastian - Sudoc"
+    ]
+   },
+   "sudoc": {
+    "route": "sudoc",
+    "ppn": "246740787",
+    "title": "Étude expérimentale du comportement de pâtes de ciment au très jeune âge",
+    "subtitle": "hydratation, retraits, propriétés thermophysiques",
+    "year": "2003",
+    "authors": [
+     "Mounanga Pierre",
+     "Khelidj Abdelhafid",
+     "Bastian Guy"
+    ],
+    "thesisNote": [
+     "Reproduction de \n Thèse de doctorat \n Génie civil \n Nantes \n 2003"
+    ],
+    "sim": 1.0
+   },
+   "snippet": "etude experimentale du comportement de pates de ciment au tres jeune age hydratation retraits proprietes thermophysiques pierre mounanga sous la direction de abdelhafid khelidj et guy bastian sudoc etude experimentale du comportement de pates de ciment au tres jeune age hydratation retraits proprietes thermophysiques pierre mounanga sous la direction de abdelhafid khelidj et guy bastian date 2003 type livre book type these thesis langue language francais french beton fissuration ciment proprietes thermiques mounanga pierre 1977 auteur author khelidj abdelhafid 1959 directeur de these thesis advisor bastian guy directeur de these thesis advisor universite de nantes 1962 2021 organisme de soutenance degree grantor universite de nantes faculte des sciences et des techniques autre partenaire associe a la these thesis associated third party ecole doctorale mecanique thermique et genie civil nantes ecole doctorale associee a la these doctoral school collection lille theses atelier de reproduction des theses lille atelier national de reproduction des theses 1983 2017 relation etude experimentale du comportement de pates de ciment au tres jeune age hydratation retraits proprietes thermophysiques pierre mounanga sous la dir de abdelhafid khelidj et guy bastian saint nazaire laboratoire de genie civil 2004 resume abstract en conditions endogenes et au tres jeune age les deformations du beton sont liees au comportement thermique et au retrait endogene de la matrice cimentaire en effet l",
+   "evidenceFile": "ev/etudeexperimentaleducomportementdepatesd-sudoc-246740787.html"
+  },
+  "cands": [
+   {
+    "route": "sudoc",
+    "ppn": "246740787",
+    "title": "Étude expérimentale du comportement de pâtes de ciment au très jeune âge",
+    "subtitle": "hydratation, retraits, propriétés thermophysiques",
+    "year": "2003",
+    "authors": [
+     "Mounanga Pierre",
+     "Khelidj Abdelhafid",
+     "Bastian Guy"
+    ],
+    "thesisNote": [
+     "Reproduction de \n Thèse de doctorat \n Génie civil \n Nantes \n 2003"
+    ],
+    "sim": 1.0
+   },
+   {
+    "route": "sudoc",
+    "ppn": "078668042",
+    "title": "Étude expérimentale du comportement de pâtes de ciment au très jeune âge",
+    "subtitle": "hydratation, retraits, propriétés thermophysiques",
+    "year": "2004",
+    "authors": [
+     "Mounanga Pierre",
+     "Khelidj Abdelhafid",
+     "Bastian Guy"
+    ],
+    "thesisNote": [
+     "Thèse doctorat \n Génie civil \n Nantes \n 2003"
+    ],
+    "sim": 1.0
+   }
+  ],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Detude%20and%20mti%3Dexperimentale%20and%20mti%3Dcomportement%20and%20mti%3Dpates%20and%20mti%3Dciment%20and%20mti%3Dtres%20and%20mti%3Djeune",
+   "https://www.sudoc.fr/246740787",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20etude%20experimentale%20comportement%20pates%20ciment%20tres"
+  ],
+  "log": [
+   "sudoc sru: 2 records, 2 matches",
+   "sudoc record https://www.sudoc.fr/246740787 -> 200 match=1.00",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "三掺（S95矿粉＋II级粉煤灰＋石屑）配制C30抗渗P6泵送混凝土在污水处理厂生化池（CASS池）的应用实例",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Ds95%E7%9F%BF%E7%B2%89%20and%20mti%3Dii%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%20and%20mti%3D%E9%85%8D%E5%88%B6c30%E6%8A%97%E6%B8%97p6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%20and%20mti%3Dcass%E6%B1%A0%20and%20mti%3D%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20s95%E7%9F%BF%E7%B2%89%20ii%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%20%E9%85%8D%E5%88%B6c30%E6%8A%97%E6%B8%97p6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%20cass%E6%B1%A0%20%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "低温变温（5℃→-3℃）养护下不同水灰比混凝土抗氯离子渗透性试验研究",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E4%BD%8E%E6%B8%A9%E5%8F%98%E6%B8%A9%20and%20mti%3D%E5%85%BB%E6%8A%A4%E4%B8%8B%E4%B8%8D%E5%90%8C%E6%B0%B4%E7%81%B0%E6%AF%94%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%8A%97%E6%B0%AF%E7%A6%BB%E5%AD%90%E6%B8%97%E9%80%8F%E6%80%A7%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E4%BD%8E%E6%B8%A9%E5%8F%98%E6%B8%A9%20%E5%85%BB%E6%8A%A4%E4%B8%8B%E4%B8%8D%E5%90%8C%E6%B0%B4%E7%81%B0%E6%AF%94%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%8A%97%E6%B0%AF%E7%A6%BB%E5%AD%90%E6%B8%97%E9%80%8F%E6%80%A7%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "含C 4 A 3 S矿物硅酸盐水泥熟料体系研究进展",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Ds%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20s%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "快硬硫铝酸盐水泥（R．SAC）在路面工程中的应用",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%20and%20mti%3Dsac%20and%20mti%3D%E5%9C%A8%E8%B7%AF%E9%9D%A2%E5%B7%A5%E7%A8%8B%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%20sac%20%E5%9C%A8%E8%B7%AF%E9%9D%A2%E5%B7%A5%E7%A8%8B%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "用Φ3.3m×52m预分解窑煅烧抗硫酸盐硅酸盐水泥熟料",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E7%94%A8%CF%863%20and%20mti%3D52m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E7%94%A8%CF%863%2052m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "硫（铁）铝酸盐水泥生料在Φ10m×20m储库中的沉降离析分析",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%94%9F%E6%96%99%E5%9C%A8%CF%8610m%20and%20mti%3D20m%E5%82%A8%E5%BA%93%E4%B8%AD%E7%9A%84%E6%B2%89%E9%99%8D%E7%A6%BB%E6%9E%90%E5%88%86%E6%9E%90",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%94%9F%E6%96%99%E5%9C%A8%CF%8610m%2020m%E5%82%A8%E5%BA%93%E4%B8%AD%E7%9A%84%E6%B2%89%E9%99%8D%E7%A6%BB%E6%9E%90%E5%88%86%E6%9E%90"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "纳米SiO2与水泥硬化浆体中Ca（OH）2的反应",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E7%BA%B3%E7%B1%B3sio2%E4%B8%8E%E6%B0%B4%E6%B3%A5%E7%A1%AC%E5%8C%96%E6%B5%86%E4%BD%93%E4%B8%ADca%20and%20mti%3D2%E7%9A%84%E5%8F%8D%E5%BA%94",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E7%BA%B3%E7%B1%B3sio2%E4%B8%8E%E6%B0%B4%E6%B3%A5%E7%A1%AC%E5%8C%96%E6%B5%86%E4%BD%93%E4%B8%ADca%202%E7%9A%84%E5%8F%8D%E5%BA%94"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "超大掺量粉煤灰在大体积底板混凝土中的研究应用——深圳平安金融中心4.5m厚大体积底板",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E8%B6%85%E5%A4%A7%E6%8E%BA%E9%87%8F%E7%B2%89%E7%85%A4%E7%81%B0%E5%9C%A8%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF%E6%B7%B7%E5%87%9D%E5%9C%9F%E4%B8%AD%E7%9A%84%E7%A0%94%E7%A9%B6%E5%BA%94%E7%94%A8%20and%20mti%3D%E6%B7%B1%E5%9C%B3%E5%B9%B3%E5%AE%89%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%834%20and%20mti%3D5m%E5%8E%9A%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E8%B6%85%E5%A4%A7%E6%8E%BA%E9%87%8F%E7%B2%89%E7%85%A4%E7%81%B0%E5%9C%A8%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF%E6%B7%B7%E5%87%9D%E5%9C%9F%E4%B8%AD%E7%9A%84%E7%A0%94%E7%A9%B6%E5%BA%94%E7%94%A8%20%E6%B7%B1%E5%9C%B3%E5%B9%B3%E5%AE%89%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%834%205m%E5%8E%9A%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "针对JC/T 853-1999《硅酸盐水泥熟料》的看法及几点建议",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E9%92%88%E5%AF%B9jc%20and%20mti%3D853%20and%20mti%3D1999%20and%20mti%3D%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%20and%20mti%3D%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E9%92%88%E5%AF%B9jc%20853%201999%20%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%20%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "CARBONATION IN REINFORCED CONCRETE: A BIBLIOGRAPHY",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dcarbonation%20and%20mti%3Dreinforced%20and%20mti%3Dconcrete%20and%20mti%3Dbibliography",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20carbonation%20reinforced%20concrete%20bibliography"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "DURABILITE DES BETONS : CAS DES GRANULATS REACTIFS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Ddurabilite%20and%20mti%3Dbetons%20and%20mti%3Dcas%20and%20mti%3Dgranulats%20and%20mti%3Dreactifs",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20durabilite%20betons%20cas%20granulats%20reactifs"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Estudio de la durabilidad del hormigón de árido reciclado en su aplicación como hormigón armado",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Destudio%20and%20mti%3Ddurabilidad%20and%20mti%3Dhormigon%20and%20mti%3Darido%20and%20mti%3Dreciclado%20and%20mti%3Daplicacion%20and%20mti%3Dcomo",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20estudio%20durabilidad%20hormigon%20arido%20reciclado%20aplicacion"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "HOW CHLORIDES AFFECT CONCRETE USED WITH REINFORCING STEEL",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dhow%20and%20mti%3Dchlorides%20and%20mti%3Daffect%20and%20mti%3Dconcrete%20and%20mti%3Dused%20and%20mti%3Dreinforcing%20and%20mti%3Dsteel",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20how%20chlorides%20affect%20concrete%20used%20reinforcing"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Influenţa coroziunii elementelor din beton asupra stabilităţii construcţiilor",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dinfluenta%20and%20mti%3Dcoroziunii%20and%20mti%3Delementelor%20and%20mti%3Ddin%20and%20mti%3Dbeton%20and%20mti%3Dasupra%20and%20mti%3Dstabilitatii",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20influenta%20coroziunii%20elementelor%20din%20beton%20asupra"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Ocena zagrożenia korozją zbrojenia konstrukcji żelbetowych. Cz. 1 - badania właściwości ochronnych betonu",
+  "result": {
+   "route": "baztech-record",
+   "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB6-0006-0061",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "citation_journal_title": [
+     "Przegląd Budowlany"
+    ],
+    "citation_issn": [
+     "0033-2038"
+    ],
+    "citation_title": [
+     "Ocena zagrożenia korozją zbrojenia konstrukcji żelbetowych. Cz. 1 - badania właściwości ochronnych betonu"
+    ],
+    "citation_author": [
+     "Zybura, A.",
+     "Jaśniok, M.",
+     "Jaśniok, T."
+    ],
+    "citation_volume": [
+     "R. 83, nr 11"
+    ],
+    "citation_date": [
+     "2012"
+    ],
+    "citation_firstpage": [
+     "29"
+    ],
+    "citation_lastpage": [
+     "35"
+    ],
+    "citation_keywords": [
+     "konstrukcja żelbetowa, korozja zbrojenia, zagrożenie korozją, ocena zagrożenia, diagnostyka korozyjna, badanie elektrochemiczne, właściwości ochronne betonu, reinforced concrete structure, reinforcement corrosion, corrosion risk, risk evaluation, corrosion diagnostics, electrochemical testing, protective properties of concrete"
+    ],
+    "citation_language": [
+     "PL"
+    ],
+    "citation_reference": [
+     "[1] PN-EN 1992-1-1 Eurokod 2. Projektowanie konstrukcji z betonu. Część 1-1: Reguły ogólne i reguły dla budynków",
+     "[2] Ściślewski Z., Ochrona konstrukcji żelbetowych, Arkady, Warszawa 1999",
+     "[3] De Sitter, CEB-RILEM Workshop Report. Durability of Concrete Structures. Copenhagen 1983, CEB-Bulletin No. 152",
+     "[4] Materiały informacyjne firmy Germann Instruments (www.germann.org/top.htm)",
+     "[5] Wieczorek G., Korozja zbrojenia inicjowana przez chlorki i karbonatyzację otuliny, Dolnośląskie Wydawnictwo Edukacyjne, Wrocław 2002, s. 377",
+     "[6] Materiały informacyjne firmy Mettler Toledo (http://pl.mt.com/pl/pl/home.html)",
+     "[7] PN-EN 206-1:2003/Ap1:2004 Beton. Część 1. Wymagania, właściwości, produkcja i zgodność",
+     "[8] Zybura A., Jaśniok M., Jaśniok T., Diagnostyka konstrukcji żelbetowych. Badania korozji zbrojenia i właściwości ochronnych betonu, t. 2, PWN, Warszawa 2011, s. 274",
+     "[9] PN-EN 14630:2007 Wyroby i systemy do ochrony i napraw konstrukcji betonowych. Metody badań. Oznaczanie głębokości karbonatyzacji w stwardniałym betonie metodą fenoloftaleinową"
+    ],
+    "citation_pdf_url": [
+     "http://127.0.0.1:8923/baztech/element/bwmeta1.element.baztech-article-BTB6-0006-0061/c/Zybura_Ocena_11_2012.pdf"
+    ],
+    "html_title": [
+     "Ocena zagrożenia korozją zbrojenia konstrukcji żelbetowych. Cz. 1 - badania właściwości ochronnych betonu - Przegląd Budowlany - Tom R. 83, nr 11 (2012) - BazTech - Yadda"
+    ]
+   },
+   "snippet": "ocena zagrozenia korozja zbrojenia konstrukcji zelbetowych cz 1 badania własciwosci ochronnych betonu przeglad budowlany tom r 83 nr 11 2012 baztech yadda pl en szukaj przegladaj pomoc o bazie test pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee preferencje polski english jezyk widoczny schowaj abstrakt 10 20 50 100 liczba wynikow artykuł szczegoły narzedzia pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee adres strony kopiuj tytuł artykułu ocena zagrozenia korozja zbrojenia konstrukcji zelbetowych cz 1 badania własciwosci ochronnych betonu autorzy zybura a jasniok m jasniok t tresc zawartosc pełne teksty pobierz identyfikatory warianty tytułu en evaluation of the danger of corrosion of the reinforcement of reinforced concrete structures part 1 testing of the protective properties of concrete jezyki publikacji pl abstrakty pl uwzgledniajac najnowsze przepisy projektowania zawarte w eurokodzie 2 w pierwszej czesci opisano oddziaływanie srodowiska na zelbet w tym przyczyny degradacji konstrukcji oraz podstawy oceny jej trwałosci omowiono badania oceniajace własciwosci ochronne betonu w szczegolnosci sposoby pobierania materiału okreslenie zasiegu karbonatyzacji i stezenia chlorkow badania te maja na celu okreslenie warunkow ktore wpływaja na inicjacje lub brak procesow korozyjnych stali zbrojeniowej w drugiej czesci zostanie przedstawiony przebieg oraz metody pomiaru intensywnosci korozji wkł",
+   "evidenceFile": "ev/ocenazagrozeniakorozjazbrojeniakonstrukc-baztech.html"
+  },
+  "cands": [],
+  "urlsTried": [
+   "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB6-0006-0061",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20ocena%20zagrozenia%20korozja%20zbrojenia%20konstrukcji%20zelbetowych"
+  ],
+  "log": [
+   "baztech record path https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB6-0006-0061 -> 200 match=1.00",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "PENETRATION OF CHLORIDE INTO CONCRETE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dpenetration%20and%20mti%3Dchloride%20and%20mti%3Dinto%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20penetration%20chloride%20into%20concrete",
+   "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels&languages=en&ids=Q59104114|Q109713953|Q59403694|Q98916842|Q140238453"
+  ],
+  "log": [
+   "sudoc sru: 4 records, 0 matches",
+   "wikidata search: 5 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "《普通混凝土长期性能和耐久性能试验方法标准》GB/T50082-2009简介",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E6%99%AE%E9%80%9A%E6%B7%B7%E5%87%9D%E5%9C%9F%E9%95%BF%E6%9C%9F%E6%80%A7%E8%83%BD%E5%92%8C%E8%80%90%E4%B9%85%E6%80%A7%E8%83%BD%E8%AF%95%E9%AA%8C%E6%96%B9%E6%B3%95%E6%A0%87%E5%87%86%20and%20mti%3Dt50082%20and%20mti%3D2009%E7%AE%80%E4%BB%8B",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E6%99%AE%E9%80%9A%E6%B7%B7%E5%87%9D%E5%9C%9F%E9%95%BF%E6%9C%9F%E6%80%A7%E8%83%BD%E5%92%8C%E8%80%90%E4%B9%85%E6%80%A7%E8%83%BD%E8%AF%95%E9%AA%8C%E6%96%B9%E6%B3%95%E6%A0%87%E5%87%86%20t50082%202009%E7%AE%80%E4%BB%8B"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "混凝土耐久性在线监测（II）：含水量变化",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%80%90%E4%B9%85%E6%80%A7%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%B5%8B%20and%20mti%3D%E5%90%AB%E6%B0%B4%E9%87%8F%E5%8F%98%E5%8C%96",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%80%90%E4%B9%85%E6%80%A7%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%B5%8B%20%E5%90%AB%E6%B0%B4%E9%87%8F%E5%8F%98%E5%8C%96"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "ENVIRONMENTAL IMPACT ASSESSMENT OF CEMENT-CONCRETE SYSTEM",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Denvironmental%20and%20mti%3Dimpact%20and%20mti%3Dassessment%20and%20mti%3Dcement%20and%20mti%3Dconcrete%20and%20mti%3Dsystem",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20environmental%20impact%20assessment%20cement%20concrete%20system"
+  ],
+  "log": [
+   "sudoc sru: 1 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Bergkrossmaterial som ballast i Betong",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dbergkrossmaterial%20and%20mti%3Dsom%20and%20mti%3Dballast%20and%20mti%3Dbetong",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20bergkrossmaterial%20som%20ballast%20betong"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "CONTRIBUTION TO THE STUDY OF FRESH CONCRETE RHEOLOGY",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dcontribution%20and%20mti%3Dstudy%20and%20mti%3Dfresh%20and%20mti%3Dconcrete%20and%20mti%3Drheology",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20contribution%20study%20fresh%20concrete%20rheology"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Influence of Al 2 O 3 nanoparticles on the compressive strength and workability of blended concrete",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dinfluence%20and%20mti%3Dnanoparticles%20and%20mti%3Dcompressive%20and%20mti%3Dstrength%20and%20mti%3Dworkability%20and%20mti%3Dblended%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20influence%20nanoparticles%20compressive%20strength%20workability%20blended"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Tradycyjne i współczesne domieszki do betonu zmniejszające ilość wody zarobowej",
+  "result": {
+   "route": "baztech-record",
+   "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0007-0023",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "citation_journal_title": [
+     "Cement Wapno Beton"
+    ],
+    "citation_issn": [
+     "1425-8129"
+    ],
+    "citation_title": [
+     "Tradycyjne i współczesne domieszki do betonu zmniejszające ilość wody zarobowej"
+    ],
+    "citation_author": [
+     "Kucharska, L."
+    ],
+    "citation_volume": [
+     "R. 5/67, nr 2"
+    ],
+    "citation_date": [
+     "2000"
+    ],
+    "citation_firstpage": [
+     "46"
+    ],
+    "citation_lastpage": [
+     "61"
+    ],
+    "citation_keywords": [
+     "domieszka do betonu, domieszka uplastyczniająca, superplastyfikator, reakcja chemiczna"
+    ],
+    "citation_language": [
+     "PL"
+    ],
+    "citation_reference": [
+     "1. J.S. Damtoft, D. Herfort, E. Yde, Concrete binders, mineral additions and chemical admixtures: State of the art and challenges for the 21st century. W: Proc. Int. Seminar, Extending Performance of Concrete Structures. Dundee, UK on September 1999, s. 153, Ed. R.K. Dhir and P.A.J. Tittle.",
+     "2. C. Jolicoeur, M.A. Simard, Cement Interactions: Phenomenology and Physico-chemical Concepts, Cement and Concrete Composites 20, s. 67 (1998).",
+     "3. P.C. Aitcin, The use of superplastticizers in high performance concrete. W: High performance concrete: From materials to structure. 1992, s. 14, red. Yves Malier, E. FN Spon.",
+     "4. M. Collepardi, Admixtures used to enhance placing characteristics of concrete. Cement and Composites, 20, s. 103 (1988).",
+     "5. M.R. Rixom, The Economic Aspets of Admixture Use. Ibid, 2, s. 141.",
+     "6. Y.O. Tanaka, S. Matsuo, M. Ueda, A new admixture for high performance concrete. W: Proc. Int. Conf. Concrete in the Service of Mankind, 1995, s. 291, red. Ravindra K. Dhir, Peter C. Hewlet, FN Spon.",
+     "7. H.F.W. Taylor, Cement Chemistry. Academic Press 1988, s. 330.",
+     "8. M.R. Rixom, Chemical Admixtures for concrete. FN Spon, London 1978.",
+     "9. M. Fukuda, T. Mizunuma, T. Izumi, M. Iizuka, Slump control and properties of concrete with new superplasticizer, I. Laboratory study and tests method. W: Proc. Intern. RILEM Symposium on Admixtures for Concrete. s. 10, red. E. Vasquez. Chapman and Hall, London 1990.",
+     "10. N. Sakata, K. Maruyama, M. Minami, Basic properties and effcts of welan gum on selfconsolidating concrete. W: Proc. Int. RILEM Conf. Paisley, June 3-5 1996, Production Methods and Workability of Concrete, s. 236, Ed. P.J.M. Bartos, D.L. Marrs and D.J. Cleland, FN Spon.",
+     "11. T. Yonezawa, The contribution of fluidity improving technology to the widespread use of high-strength concrete. W: Radical Concrete Technology, s. 525, Ed. R.K., Dhir and P.C. Hewlett., FN Spon 1991.",
+     "12. Y. Tanaka, S. Okazawa, A new polycarboxylate based polimer: Chemistry and dispersing performance. W: Concrete 2000, s. 352, Ed. Ravindra K. Dhir and M. Roderic Jones, FN Spon 1993.",
+     "13. E. Fridrisberg, Kurs kolloidnoj chimii, s. 222 i 242 \"Chimja\" 1974.",
+     "14. M. Piotte Nkinamubanzi, M.A. Simard, M. Dupuis, C. Jolicouer, Physico-chemical studies to elucidate the function of superplasticizers in concrete and the problem in superplasticizer-cement compatibility. W: Proc. the Second Canadian Symposium on Cement and Concrete, Vancouver 1991, s. 310.",
+     "15. A. Mollach, P. Palta, T. Hess, Chemical and physical effects of sodium lignosulfonate superplasticizer on the hydration of Portland cement and solidification/stabilization consequences. Cem.Concr.Res. 25, 3, s. 671 (1995).",
+     "16. H. Uchikawa, S. Hanehara, O. Sawaki, The role of steric repulsive force in the dispersion of cement particles in fresh paste prepared with organic admixtures. Cem.Concr.Res. 27, 1, s. 37 (1997).",
+     "17. H. Uchikawa, Hydration of cement and structures formation and properties of cement paste in the presence of organic admixtures. Ibid 6, s. 3.",
+     "18. K. Luke, P.C. Aitcin, Effect of superplasticizer on ettringite formation. W: Ceramic Transactions, v. 16, Advances in Cementitious Materials 1992, s. 147. Red. S. Mindess.",
+     "19. H. Uchikawa, D. Sawaki, S. Hanehara, Influence of kind and added timing of organic admixture on the composition, structure and property of fresh cement paste. Cem.Concr.Res. 25, 2, s. 353 (1995).",
+     "20. U. Costa, F. Massazza, Cemento 81, s. 127 (1984).",
+     "21. E.V. Penttala, Effect of delayed dosage of superplasticizer on high performance concrete, s. 874.",
+     "22. G. Chiocchio, A.E. Paolini, Optimum time for adding superplasticizers to Portland cement pastes, Cem.Concr.Res. 15, s. 901 (1985).",
+     "23. K. Matsukawa, S. Diamond, Quantitative study of naphthalene sulfonate effects on cement paste pore solution. Ibid. 18, s. 41.",
+     "24. O. Bonem, S. Sarkar, The superplasticizer adsorption capacity of cement pastes, pore composites, and parameters affecting flow loss. Cem.Concr.Res. 25, 7, s. 1423 (1995).",
+     "25. R. Mannonem, V. Penttala, The efficiency of NSF-type superplastycizer in Portland cement pastes. Ibid. 10, s. 327.",
+     "26. V.T. Yilmaz, F.P. Glasser, Influence of sulphonated melamine formaldehyde superplasticizer on cement hydratation and microstructure. Adv. Cem. Res. 2, 7, s. 111 (1989).",
+     "27. L. Kucharska, M. Moczko, Influence of cement chemical composition on its response to superplasticizers addition in light of rheological tests. Proc. lnteruniversity Research Seminar, Eindhoven University of Technology, 1992, s. 135.",
+     "28. S. Jiang, B.K. Kim, P. Aitcin, Importance of adequate soluble alkali content to ensure cement/superplasticizer compatibility. Cem.Concr.Res. 29, s. 71 (1999).",
+     "29. L. Kucharska, Przyczyny zróżnicowanej podatności cementów portlandzkich na działanie superplastyfikatorów. Mat. XXXVII Konferencji KIUW PAN i KNP, tom 5, Krynica 1991, s. 31.",
+     "30. T. Nawa, H. Eguchi, Y. Fukaya, Effekt of alkali sulfate on the rheological behaviour of cement paste containing a superplasticizer. W: Proc. the 3rd CANAMET/ACI Int. Conf. On Superplasticizers and other Chemical Admixtures in Concrete, 1989, s. 405, ed. V.M. Malhotra, AGI SP-119.",
+     "31. R. Duval, E.H. Kadri, Influence of silica fume on the workability and the compressive strength of high-performance concretes. Cem.Concr.Res. 28, 4, s. 533 (1998).",
+     "32. W. Kurdowski, Chemia cementu. s. 171 i 196, PWN 1991.",
+     "33. G. Lim, S. Hong, D. Kim, B. Lee, J. Rho, Slump loss control of cement paste by adding polycarboxylic type slump-releasing dispersant. Cem.Concr.Res. 29, s. 223-229 (1999).",
+     "34. D. Rawina, I. Soroka, Slump loss and compressive strength of concrete made with WRR and HRWR. Cem.Concr.Res. 24, 8, s. 1455 (1994).",
+     "35. I. Soroka, D. Ravina, Weather concreting with admixtures. Cement Concrete Composites 20, s. 129 (1998).",
+     "36. L. Kucharska, W/C - wskaźnik wpływu warstwy przejściowej na właściwości mechaniczne betonów zwykłych i WWB i ich podziału. Cement-Wapno-Beton 2, s. 39 (1999).",
+     "37. M. Page, C. Jolicoeur, J. Beaudoin, Superplasticizer: Mode of action and influence on the microstructure. Produits Chimiques, Handy Ltee, CANADA J5R 1J2."
+    ],
+    "html_title": [
+     "Tradycyjne i współczesne domieszki do betonu zmniejszające ilość wody zarobowej - Cement Wapno Beton - Tom R. 5/67, nr 2 (2000) - BazTech - Yadda"
+    ]
+   },
+   "snippet": "tradycyjne i wspołczesne domieszki do betonu zmniejszajace ilosc wody zarobowej cement wapno beton tom r 5 67 nr 2 2000 baztech yadda pl en szukaj przegladaj pomoc o bazie test pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee preferencje polski english jezyk widoczny schowaj abstrakt 10 20 50 100 liczba wynikow artykuł szczegoły narzedzia pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee adres strony kopiuj tytuł artykułu tradycyjne i wspołczesne domieszki do betonu zmniejszajace ilosc wody zarobowej autorzy kucharska l wybrane pełne teksty z tego czasopisma http www cementwapnobeton pl identyfikatory warianty tytułu en traditional and modern mixing water reducing admixtures in concrete jezyki publikacji pl abstrakty pl podano przykłady budowy chemicznej tradycyjnych i nowych domieszek do betonu zmniejszajacych ilosc wody zarobowej przedstawiono poglady na temat ich oddziaływania z cementem mechanizmu upłynniania reologicznej kompatybilnosci cement superplastyfikator przyczyn krotkotrwałego efektu upłynnienia i sposobow zwiekszania skutecznosci działania superplastyfikatorow ze zwroceniem uwagi na problemy zwiazane z ich stosowaniem w praktyce budowlanej en examples of the chemical structure of traditional and new mixing water reducing admixfures are given and the views on the point of their interaction with cement plasticizing mechanism rheological compatibility cemen tsuperplasticizer plast",
+   "evidenceFile": "ev/tradycyjneiwspołczesnedomieszkidobetonuz-baztech.html"
+  },
+  "cands": [],
+  "urlsTried": [
+   "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0007-0023",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20tradycyjne%20wspo%C5%82czesne%20domieszki%20betonu%20zmniejszajace%20ilosc"
+  ],
+  "log": [
+   "baztech record path https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0007-0023 -> 200 match=1.00",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "THERMAL TREATMENT OF CONCRETE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dthermal%20and%20mti%3Dtreatment%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20thermal%20treatment%20concrete",
+   "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels&languages=en&ids=Q92817182|Q129412310|Q42225177|Q129388133|Q127857844"
+  ],
+  "log": [
+   "sudoc sru: 1 records, 0 matches",
+   "wikidata search: 5 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "ANALISIS PENGGUNAAN PASIR PANTAI SAMPUR SEBAGAI AGREGAT HALUS TERHADAP KUAT TEKAN BETON",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Danalisis%20and%20mti%3Dpenggunaan%20and%20mti%3Dpasir%20and%20mti%3Dpantai%20and%20mti%3Dsampur%20and%20mti%3Dsebagai%20and%20mti%3Dagregat",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20analisis%20penggunaan%20pasir%20pantai%20sampur%20sebagai"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "The Long Term Creep of the Wylfa P.V. Concrete for Loading Ages up to 12 1/2 Years",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dlong%20and%20mti%3Dterm%20and%20mti%3Dcreep%20and%20mti%3Dwylfa%20and%20mti%3Dconcrete%20and%20mti%3Dloading%20and%20mti%3Dages",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20long%20term%20creep%20wylfa%20concrete%20loading"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "用ANSYS Solid 65单元分析混凝土组合构件复杂应力",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E7%94%A8ansys%20and%20mti%3Dsolid%20and%20mti%3D65%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E7%94%A8ansys%20solid%2065%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Deneysel Sonuçların Analizinde Yapay Sinir Ağları Kullanımı Ve Beton Dayanım Testi İçin Bir Uygulama",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Ddeneysel%20and%20mti%3Dsonuclar%C4%B1n%20and%20mti%3Danalizinde%20and%20mti%3Dyapay%20and%20mti%3Dsinir%20and%20mti%3Daglar%C4%B1%20and%20mti%3Dkullan%C4%B1m%C4%B1",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20deneysel%20sonuclar%C4%B1n%20analizinde%20yapay%20sinir%20aglar%C4%B1"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Der heutige Stand der Festigkeitsprüfung von Zement nach Normen und deren Wert für die Praxis der Beton- und Eisenbeton-Bauweise",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dheutige%20and%20mti%3Dstand%20and%20mti%3Dfestigkeitsprufung%20and%20mti%3Dzement%20and%20mti%3Dnach%20and%20mti%3Dnormen%20and%20mti%3Dderen",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20heutige%20stand%20festigkeitsprufung%20zement%20nach%20normen"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Ocena wytrzymałości betonu na ściskanie w konstrukcjach na podstawie badania odwiertów rdzeniowych w świetle nowej normy europejskiej EN 13791:2007",
+  "result": {
+   "route": "baztech-record",
+   "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0059-0096",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "citation_journal_title": [
+     "Budownictwo, Technologie, Architektura"
+    ],
+    "citation_issn": [
+     "1644-745X"
+    ],
+    "citation_title": [
+     "Ocena wytrzymałości betonu na ściskanie w konstrukcjach na podstawie badania odwiertów rdzeniowych w świetle nowej normy europejskiej EN 13791:2007"
+    ],
+    "citation_author": [
+     "Moczko, A."
+    ],
+    "citation_volume": [
+     "nr 1"
+    ],
+    "citation_date": [
+     "2008"
+    ],
+    "citation_firstpage": [
+     "50"
+    ],
+    "citation_lastpage": [
+     "55"
+    ],
+    "citation_keywords": [
+     "konstrukcja betonowa, wytrzymałość mechaniczna, wytrzymałość na ściskanie, badanie normowe, EN 13791:2007, próbka badawcza, odwiert rdzeniowy"
+    ],
+    "citation_language": [
+     "PL"
+    ],
+    "citation_reference": [
+     "1 PN-88/B-06250 Beton zwykły",
+     "2 PN-EN 206-1:2003 Beton. Część 1: Wymagania, właściwości, produkcja i zgodność",
+     "3 PN-EN 12390 - Część 3:2001 Badania betonu - Wytrzymałość na ściskanie",
+     "4 PN-EN 12504 - Część 1:2001 Badania betonu w konstrukcjach - Odwierty rdzeniowe. Wycinanie, ocena i badanie wytrzymałości na ściskanie",
+     "5 EN 13791:2007 Assessment of concrete compressive strength in structures or in structural elements",
+     "6 A. Moczko, Badania odwiertów rdzeniowych w świetle aktualnych unormowań prawnych. Część 1 - pobieranie odwiertów z konstrukcji oraz badania makroskopowe, „Budownictwo, Technologie, Architektura\", vol. 25, nr 1 (styczeń-marzec)/2004, str. 24-27",
+     "7 A. Moczko, Badania odwiertów rdzeniowych w świetle aktualnych unormowań prawnych. Część 2 - badania wytrzymałościowe i interpretacja uzyskiwanych wyników, „Budownictwo, Technologie, Architektura\", vol. 26, nr 2 (kwiecień-czerwiec)/2004, str.32-35",
+     "8 Beton według normy PN-EN 206-1 - komentarz, praca zbiorowa pod redakcją profesora Lecha Czarneckiego, wydawnictwo wspólne: Polski Cement i Polski Komitet Normalizacyjny, Kraków 2004, stron 297",
+     "9 prEN 13791:2003 Assessment of in-situ compressive strength in structures and precast concrete components.",
+     "10 F. Indelicato, Estimate of concrete cube strength by means of different diameter cores: A statistical approach, Materials and Structures, vol. 30, nr 4/1997, str. 131-138",
+     "11 L. Brunarski, Ocena wytrzymałości betonu w konstrukcji, IV Konferencja Naukowo-Techniczna - „Warsztaty Pracy Rzeczoznawcy Budowlanego\", Kielce 27-29.04.1998, str. 39-54",
+     "12 Budownictwo betonowe, tom l, część 1 - Technologia Betonu, Arkady, 1972",
+     "13 V. M. Malhorta, Concrete strength requirements - cores versus in-situ evaluation, Journal of American Concrete Institute, vol. 74, nr 4, 1977, str. 163-172",
+     "14 R.L.Yuan, Evaluation of core strength i n high-strength concrete. Concrete International, vol. 13, nr 5, 1991, str. 30-34",
+     "15 A. M. Neville, Właściwości betonu, wyd. 4, Polski Cement Sp. z o. o., Kraków 2000",
+     "16 ACI 318-95, Building code requirements for structural concrete, ACI Manual of Concrete Practice, Part 3: Use of Concrete in Buildings - Design, Specifications and Related Topics, Detroit, Michigan 1994",
+     "17 PN-S-10040:1999 Obiekty mostowe - Konstrukcje betonowe, żelbetowe i sprężone - Wymagania i badania"
+    ],
+    "citation_pdf_url": [
+     "http://127.0.0.1:8923/baztech/element/bwmeta1.element.baztech-article-BTB2-0059-0096/c/Moczko_Ocena_1_2008.pdf"
+    ],
+    "html_title": [
+     "Ocena wytrzymałości betonu na ściskanie w konstrukcjach na podstawie badania odwiertów rdzeniowych w świetle nowej normy europejskiej EN 13791:2007 - Budownictwo, Technologie, Architektura - Tom nr 1 (2008) - BazTech - Yadda"
+    ]
+   },
+   "snippet": "ocena wytrzymałosci betonu na sciskanie w konstrukcjach na podstawie badania odwiertow rdzeniowych w swietle nowej normy europejskiej en 13791 2007 budownictwo technologie architektura tom nr 1 2008 baztech yadda pl en szukaj przegladaj pomoc o bazie test pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee preferencje polski english jezyk widoczny schowaj abstrakt 10 20 50 100 liczba wynikow artykuł szczegoły narzedzia pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee adres strony kopiuj tytuł artykułu ocena wytrzymałosci betonu na sciskanie w konstrukcjach na podstawie badania odwiertow rdzeniowych w swietle nowej normy europejskiej en 13791 2007 autorzy moczko a tresc zawartosc pełne teksty pobierz identyfikatory warianty tytułu jezyki publikacji pl abstrakty słowa kluczowe pl konstrukcja betonowa wytrzymałosc mechaniczna wytrzymałosc na sciskanie badanie normowe en 13791 2007 probka badawcza odwiert rdzeniowy wydawca stowarzyszenie producentow cementu czasopismo budownictwo technologie architektura rocznik 2008 tom nr 1 strony 50 55 opis fizyczny bibliogr 17 poz il tworcy autor moczko a politechnika wrocławska instytut budownictwo bibliografia 1 pn 88 b 06250 beton zwykły 2 pn en 206 1 2003 beton czesc 1 wymagania własciwosci produkcja i zgodnosc 3 pn en 12390 czesc 3 2001 badania betonu wytrzymałosc na sciskanie 4 pn en 12504 czesc 1 2001 badania betonu w konstrukcjach odwierty rdzeniowe wyc",
+   "evidenceFile": "ev/ocenawytrzymałoscibetonunasciskaniewkons-baztech.html"
+  },
+  "cands": [],
+  "urlsTried": [
+   "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0059-0096",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20ocena%20wytrzyma%C5%82osci%20betonu%20sciskanie%20konstrukcjach%20podstawie"
+  ],
+  "log": [
+   "baztech record path https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0059-0096 -> 200 match=1.00",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "LIME-CLAY MINERAL REACTION PRODUCTS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dlime%20and%20mti%3Dclay%20and%20mti%3Dmineral%20and%20mti%3Dreaction%20and%20mti%3Dproducts",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20lime%20clay%20mineral%20reaction%20products"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "X-ray diffraction studies on the transformation of kaolinite into metakaolin: I. Variability of interlayer spacings",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dray%20and%20mti%3Ddiffraction%20and%20mti%3Dstudies%20and%20mti%3Dtransformation%20and%20mti%3Dkaolinite%20and%20mti%3Dinto%20and%20mti%3Dmetakaolin",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20ray%20diffraction%20studies%20transformation%20kaolinite%20into",
+   "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels&languages=en&ids=Q128379199"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 1 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Odpady ceramiki sanitarnej jako kruszywo do betonu",
+  "result": {
+   "route": "baztech-record",
+   "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0074-0010",
+   "http": "200",
+   "match": 1.0,
+   "meta": {
+    "citation_journal_title": [
+     "Przegląd Budowlany"
+    ],
+    "citation_issn": [
+     "0033-2038"
+    ],
+    "citation_title": [
+     "Odpady ceramiki sanitarnej jako kruszywo do betonu"
+    ],
+    "citation_author": [
+     "Halicka, A.",
+     "Zegardło, B."
+    ],
+    "citation_volume": [
+     "R. 82, nr 7-8"
+    ],
+    "citation_date": [
+     "2011"
+    ],
+    "citation_firstpage": [
+     "50"
+    ],
+    "citation_lastpage": [
+     "55"
+    ],
+    "citation_keywords": [
+     "wykorzystanie odpadów, ceramika sanitarna, stłuczka ceramiczna, kruszywo do betonu, waste utilization, sanitary ceramics, ceramic breakage, concrete aggregate"
+    ],
+    "citation_language": [
+     "PL"
+    ],
+    "citation_reference": [
+     "[1] Awgustinik A. J., „Ceramika” Arkady Warszawa 1980",
+     "[2] Bieda W., „Nowoczesne metody ceramiki przemysłowej” Polska Akademia Nauk Oddział w Krakowie Kraków 1972",
+     "[3] Bieriensztejn P. I., Intensifikacija obszyga izdielij stroitielnoj kierarniki (Tiechn. Informacija CNII TESTROM MPSM) 1968",
+     "[4] Guerra I., Vivar I., Liamas B., Juan A., Moran J., „Eco-efficient concretes: The efffect of using recycled ceramic material from sanitary installations on the mechanical properties of concrete” Waste Management 29(2009) 643-646",
+     "[5] Haase I., „Keramik” 2 Aufl. VEB Deutsch. Verlag fur Grundstoffindustire, Leipzig, 1961",
+     "[6] Jamroży Z., „Beton i jego technologie” Wydawnictwo naukowe PWN Warszawa 2006",
+     "[7] Kielski A., „Ogólna technologia ceramiki” Skrypty uczelniane Kraków 1970",
+     "[8] Martrinez M., Romero G., Morán del Pozo J. M, Valdés A. J., „Use of ceramics wastes in structual concretes” materiały 1 st Spanish National Conference on Advances in Material Recycling and Eco - Energy Madrid, 12-13 November 2009.",
+     "[9] Podolec P., „Fine fireclay - sposób na największą umywalkę” Łazienka 12/2008",
+     "[10] Węgrowski W., Przezdziecka K., „Szkło i ceramika” Państwowe Zakłady Wydawnictw Szkolnych Warszawa 1979",
+     "[11] PN-EN 1097-7 - Badania mechanicznych i fizycznych właściwości kruszyw - Część 7: Oznaczenie gęstości wypełniacza -Metoda piknometryczna",
+     "[12] PN-EN 1097-6 - Badania mechanicznych i fizycznych właściwości kruszyw - Część 6: Oznaczenie gęstości ziarn i nasiąkliwości"
+    ],
+    "citation_pdf_url": [
+     "http://127.0.0.1:8923/baztech/element/bwmeta1.element.baztech-article-BTB2-0074-0010/c/Halicka_Odpady_7-8_2011.pdf"
+    ],
+    "html_title": [
+     "Odpady ceramiki sanitarnej jako kruszywo do betonu - Przegląd Budowlany - Tom R. 82, nr 7-8 (2011) - BazTech - Yadda"
+    ]
+   },
+   "snippet": "odpady ceramiki sanitarnej jako kruszywo do betonu przeglad budowlany tom r 82 nr 7 8 2011 baztech yadda pl en szukaj przegladaj pomoc o bazie test pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee preferencje polski english jezyk widoczny schowaj abstrakt 10 20 50 100 liczba wynikow artykuł szczegoły narzedzia pl en bibtex pn iso 690 2012 chicago chicago autor data harvard acs acs bez tytułu art ieee adres strony kopiuj tytuł artykułu odpady ceramiki sanitarnej jako kruszywo do betonu autorzy halicka a zegardło b tresc zawartosc pełne teksty pobierz identyfikatory warianty tytułu en sanitary ceramic waste as a potential concrete aggregate jezyki publikacji pl abstrakty pl rozwijajacy sie przemysł przynosi wiele nowych wymagajacych rozwiazania zagadnien jednym z jest pojawienie sie na rynku materiałow ktore nie podlegaja biodegradacji m in odpady ceramiki sanitarnej tzw stłuczka sanitarna odpady odpowiednio przygotowane i rozfrakcjonowane moga stanowic dodatek do betonu w artykule opisano badania polegajace na ustaleniu cech tego kruszywa oraz cech betonow wykonanych z jego udziałem en the development of industry gives rise to many new problems requiring solutions one such is the appearance on the market of materials which do not biodegrade including sanitary ceramic waste such waste properly prepared and fractioned can be used as an additive in concrete this paper describes research carried out to determine the properties of this agg",
+   "evidenceFile": "ev/odpadyceramikisanitarnejjakokruszywodobe-baztech.html"
+  },
+  "cands": [],
+  "urlsTried": [
+   "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0074-0010",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20odpady%20ceramiki%20sanitarnej%20jako%20kruszywo%20betonu"
+  ],
+  "log": [
+   "baztech record path https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BTB2-0074-0010 -> 200 match=1.00",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "KUAT TEKAN BETON GEOPOLYMER BERBAHAN DASAR ABU TERBANG (FLY ASH)",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dkuat%20and%20mti%3Dtekan%20and%20mti%3Dbeton%20and%20mti%3Dgeopolymer%20and%20mti%3Dberbahan%20and%20mti%3Ddasar%20and%20mti%3Dabu",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20kuat%20tekan%20beton%20geopolymer%20berbahan%20dasar"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "STRENGTH EFFECT OF F MINERAL ADMIXTURE ON CEMENT CONCRETE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dstrength%20and%20mti%3Deffect%20and%20mti%3Dmineral%20and%20mti%3Dadmixture%20and%20mti%3Dcement%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20strength%20effect%20mineral%20admixture%20cement%20concrete",
+   "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels&languages=en&ids=Q59299147"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 1 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "EXPERIMENTAL INSTALLATION OF A CONCRETE BRIDGE-DECK OVERLAY CONTAINING SILICA FUME",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dexperimental%20and%20mti%3Dinstallation%20and%20mti%3Dconcrete%20and%20mti%3Dbridge%20and%20mti%3Ddeck%20and%20mti%3Doverlay%20and%20mti%3Dcontaining",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20experimental%20installation%20concrete%20bridge%20deck%20overlay"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "MICROSILICA IN CONCRETE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dmicrosilica%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20microsilica%20concrete",
+   "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels&languages=en&ids=Q93190385|Q91115832|Q114192076|Q129658248|Q129197168"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 5 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "ROCKBOND: A NEW MICROSILICA CONCRETE BRIDGE DECK OVERLAY MATERIAL",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Drockbond%20and%20mti%3Dnew%20and%20mti%3Dmicrosilica%20and%20mti%3Dconcrete%20and%20mti%3Dbridge%20and%20mti%3Ddeck%20and%20mti%3Doverlay",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20rockbond%20new%20microsilica%20concrete%20bridge%20deck"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "SILICA FUME, LATEX-MODIFIED PORTLAND CEMENT MORTARS AND CONCRETES",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dsilica%20and%20mti%3Dfume%20and%20mti%3Dlatex%20and%20mti%3Dmodified%20and%20mti%3Dportland%20and%20mti%3Dcement%20and%20mti%3Dmortars",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20silica%20fume%20latex%20modified%20portland%20cement"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Using microsilica to increase concrete's resistance to aggressive chemicals",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dusing%20and%20mti%3Dmicrosilica%20and%20mti%3Dincrease%20and%20mti%3Dconcrete%20and%20mti%3Dresistance%20and%20mti%3Daggressive%20and%20mti%3Dchemicals",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20using%20microsilica%20increase%20concrete%20resistance%20aggressive"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Optimierter Einsatz von feinzerkleinertem Recyclingbeton in Schlackenzement / Optimizing the use of recycled concrete fines in slag-cement",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Doptimierter%20and%20mti%3Deinsatz%20and%20mti%3Dfeinzerkleinertem%20and%20mti%3Drecyclingbeton%20and%20mti%3Dschlackenzement%20and%20mti%3Doptimizing%20and%20mti%3Duse",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20optimierter%20einsatz%20feinzerkleinertem%20recyclingbeton%20schlackenzement%20optimizing"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "THE GLASS CONTENT OF SLAG AND HYDRAULIC ACTIVITY",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dglass%20and%20mti%3Dcontent%20and%20mti%3Dslag%20and%20mti%3Dhydraulic%20and%20mti%3Dactivity",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20glass%20content%20slag%20hydraulic%20activity"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "THE NEW CONCRETE STANDARDS - GETTING STARTED - AN INTRODUCTORY GUIDE TO THE NEW STANDARDS FOR CONCRETE BS EN 206-1 AND BS 8500",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dnew%20and%20mti%3Dconcrete%20and%20mti%3Dstandards%20and%20mti%3Dgetting%20and%20mti%3Dstarted%20and%20mti%3Dintroductory%20and%20mti%3Dguide",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20new%20concrete%20standards%20getting%20started%20introductory"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "D-Cracking Field Performance of Kansas Portland Cement Concrete Pavements Containing Limestone",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dcracking%20and%20mti%3Dfield%20and%20mti%3Dperformance%20and%20mti%3Dkansas%20and%20mti%3Dportland%20and%20mti%3Dcement%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20cracking%20field%20performance%20kansas%20portland%20cement"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Duracem Evaluation for Kansas Paving Applications",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dduracem%20and%20mti%3Devaluation%20and%20mti%3Dkansas%20and%20mti%3Dpaving%20and%20mti%3Dapplications",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20duracem%20evaluation%20kansas%20paving%20applications"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Type IL cement effects on prestressing strand bond (K-TRAN KSU-25-1, active)",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dtype%20and%20mti%3Dcement%20and%20mti%3Deffects%20and%20mti%3Dprestressing%20and%20mti%3Dstrand%20and%20mti%3Dbond",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20type%20cement%20effects%20prestressing%20strand%20bond"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ }
+]

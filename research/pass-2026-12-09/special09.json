@@ -1,0 +1,39 @@
+{
+ "3:223": {
+  "action": "promote",
+  "authors": [
+   "Kasthurirangan Gopalakrishnan",
+   "Halil Ceylan",
+   "Sunghwan Kim",
+   "Shuo Yang",
+   "Hesham Abdualla"
+  ],
+  "publisher": "International Journal of Pavement Research and Technology (Airiti Library record)",
+  "type": "Paper",
+  "date": "2015-09",
+  "desc": "The overall objective of this paper is to investigate the types and proportions of nano-carbon based conductive materials (carbon powders and fiber), the mixing procedures, and the characteristics of conductive mortar, including the heating performance, with a focus on optimizing self-heating ECON mix design with…",
+  "access": "abstract_metadata",
+  "ids": {
+   "journal": "International Journal of Pavement Research and Technology 8(5):315–324",
+   "registrationAgency": "Airiti (no Crossref/DataCite record)"
+  },
+  "evidence": "the DOI is registered at doi.org with the Airiti registration agency (no Crossref or DataCite record), so the Airiti Library article page it resolves to was read from the box (title, five authors, International Journal of Pavement Research and Technology 8(5):315–324, September 2015, English abstract). Full text not reviewed."
+ },
+ "3:289": {
+  "action": "promote",
+  "doi": "10.31274/rtd-180814-901",
+  "url": "https://doi.org/10.31274/rtd-180814-901",
+  "type": "Thesis",
+  "authors": [
+   "James Grant Arendts"
+  ],
+  "publisher": "Iowa State University (Digital Repository; retrospective theses and dissertations)",
+  "date": "1969",
+  "desc": "Iowa State University retrospective thesis on load distribution in simply supported concrete box-girder highway bridges; content beyond bibliographic metadata not reviewed.",
+  "access": "doi_metadata",
+  "ids": {
+   "aliasDoi": "10.31274/rtd-180813-901 (the DOI listed by OpenAlex; Crossref redirects it to 10.31274/rtd-180814-901)"
+  },
+  "evidence": "the DOI listed by OpenAlex (10.31274/rtd-180813-901) is redirected by Crossref to 10.31274/rtd-180814-901, whose Crossref record was inspected on 2026-12-09 (title, author Arendts, Iowa State University Digital Repository, type dissertation; no date in Crossref, year 1969 from OpenAlex). Full text not reviewed."
+ }
+}
