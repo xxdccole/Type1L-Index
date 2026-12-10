@@ -1,0 +1,10 @@
+{
+ "9:34": {
+  "publisher": "CRC Press",
+  "evidence": "Crossref metadata (CRC Press book chapter, DOI 10.1201/b11570-23; authors C. Christodoulou, J. Webb, G. Glass, S. Austin, C. Goodier) inspected 2026-12-10; DOI registered (doi.org handle API). Crossref lists the container as \"Computational Vision and Medical Image Processing\", which does not match this concrete-repair chapter (evidently a deposit error); the true host volume is not confirmed. Full text not reviewed."
+ },
+ "9:150": {
+  "action": "reject",
+  "why": "duplicate of R16 (same DOI 10.1016/j.wear.2023.205223; the index record carries a shortened title)"
+ }
+}

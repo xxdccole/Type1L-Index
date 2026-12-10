@@ -1,0 +1,1326 @@
+[
+ {
+  "title": "ALKALI-ACTIVATED SLAG",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:ALKALI-ACTIVATED%20SLAG",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=ALKALI-ACTIVATED%20SLAG"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Duurzaamheid van beton met alkali-geactiveerde slak uit de jaren 50 - Het Purdocement",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Duurzaamheid%20van%20beton%20met%20alkali-geactiveerde%20slak%20uit%20de%20jaren%2050%20-%20Het%20Purdocement",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Duurzaamheid%20van%20beton%20met%20alkali-geactiveerde%20slak%20uit%20de%20jaren%2050%20-%20Het%20Purdocement&query.container-title=Submitted%20in%20%3Cb%3E2011%3C/b%3E",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Duurzaamheid%20van%20beton%20met%20alkali-geactiveerde%20slak%20uit%20de%20jaren%2050%20-%20Het%20Purdocement"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Hydration Characteristics of Sodium Sulfate Slag Cement System",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Hydration%20Characteristics%20of%20Sodium%20Sulfate%20Slag%20Cement%20System",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Hydration%20Characteristics%20of%20Sodium%20Sulfate%20Slag%20Cement%20System&query.container-title=Journal%20of%20Wuhan%20University%20of%20Technology-Mater%20Sci%20Ed",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Hydration%20Characteristics%20of%20Sodium%20Sulfate%20Slag%20Cement%20System"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "Research on Hydration of Steel Slag Cement Activatedwith Waterglass",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Research%20on%20Hydration%20of%20Steel%20Slag%20Cement%20Activatedwith%20Waterglass",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Research%20on%20Hydration%20of%20Steel%20Slag%20Cement%20Activatedwith%20Waterglass&query.container-title=Journal%20of%20Wuhan%20University%20of%20Technology-Mater%20Sci%20Ed",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Research%20on%20Hydration%20of%20Steel%20Slag%20Cement%20Activatedwith%20Waterglass"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Utilization of Concrete Waste Aggregates Using Geopolymer Cement",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Utilization%20of%20Concrete%20Waste%20Aggregates%20Using%20Geopolymer%20Cement",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Utilization%20of%20Concrete%20Waste%20Aggregates%20Using%20Geopolymer%20Cement&query.container-title=Journal%20of%20Civil%20Engineering%20and%20Architecture",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Utilization%20of%20Concrete%20Waste%20Aggregates%20Using%20Geopolymer%20Cement"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "NUMERICAL METHOD AND RANDOM ANALYSIS OF CEMENT CONCRETE EXPANSION",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:NUMERICAL%20METHOD%20AND%20RANDOM%20ANALYSIS%20OF%20CEMENT%20CONCRETE%20EXPANSION",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=NUMERICAL%20METHOD%20AND%20RANDOM%20ANALYSIS%20OF%20CEMENT%20CONCRETE%20EXPANSION&query.container-title=Journal%20of%20Wuhan%20University%20of%20Technology-Mater%20Sci%20Ed",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=NUMERICAL%20METHOD%20AND%20RANDOM%20ANALYSIS%20OF%20CEMENT%20CONCRETE%20EXPANSION"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "Lime-pozzolan-cement grouts and their structural effects on composite masonry walls",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Lime-pozzolan-cement%20grouts%20and%20their%20structural%20effects%20on%20composite%20masonry%20walls",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Lime-pozzolan-cement%20grouts%20and%20their%20structural%20effects%20on%20composite%20masonry%20walls"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "A review of the current Australian standard test for shrinkage of modern concretes and its relevance in concrete specifications",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:A%20review%20of%20the%20current%20Australian%20standard%20test%20for%20shrinkage%20of%20modern%20concretes%20and%20its%20relevance%20in%20concrete%20specifications",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=A%20review%20of%20the%20current%20Australian%20standard%20test%20for%20shrinkage%20of%20modern%20concretes%20and%20its%20relevance%20in%20concrete%20specifications"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Shear and torsion design in the new Australian standard for concrete structures",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures&query.container-title=Transactions%20of%20the%20Institution%20of%20Engineers%2C%20Australia.%20Civil%20engineering",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "钢-混凝土复合的新模式——超高性能混凝土（UHPC／UHPFRC） 之三：收缩与裂缝，耐高温性能，渗透性与耐久性，设计指南",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E9%92%A2-%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%E2%80%94%E2%80%94%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88UHPC%EF%BC%8FUHPFRC%EF%BC%89%20%E4%B9%8B%E4%B8%89%EF%BC%9A%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%EF%BC%8C%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD%EF%BC%8C%E6%B8%97%E9%80%8F%E6%80%A7%E4%B8%8E%E8%80%90%E4%B9%85%E6%80%A7%EF%BC%8C%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=%E9%92%A2-%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%E2%80%94%E2%80%94%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88UHPC%EF%BC%8FUHPFRC%EF%BC%89%20%E4%B9%8B%E4%B8%89%EF%BC%9A%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%EF%BC%8C%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD%EF%BC%8C%E6%B8%97%E9%80%8F%E6%80%A7%E4%B8%8E%E8%80%90%E4%B9%85%E6%80%A7%EF%BC%8C%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97&query.container-title=%E6%B7%B7%E5%87%9D%E5%9C%9F%E4%B8%96%E7%95%8C",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E9%92%A2-%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%E2%80%94%E2%80%94%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88UHPC%EF%BC%8FUHPFRC%EF%BC%89%20%E4%B9%8B%E4%B8%89%EF%BC%9A%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%EF%BC%8C%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD%EF%BC%8C%E6%B8%97%E9%80%8F%E6%80%A7%E4%B8%8E%E8%80%90%E4%B9%85%E6%80%A7%EF%BC%8C%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 4 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "高性能混凝土（HPC）配合比设计新法——全计算法",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88HPC%EF%BC%89%E9%85%8D%E5%90%88%E6%AF%94%E8%AE%BE%E8%AE%A1%E6%96%B0%E6%B3%95%E2%80%94%E2%80%94%E5%85%A8%E8%AE%A1%E7%AE%97%E6%B3%95",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88HPC%EF%BC%89%E9%85%8D%E5%90%88%E6%AF%94%E8%AE%BE%E8%AE%A1%E6%96%B0%E6%B3%95%E2%80%94%E2%80%94%E5%85%A8%E8%AE%A1%E7%AE%97%E6%B3%95"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Identification of parameters of concrete damage plasticity constitutive model",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Identification%20of%20parameters%20of%20concrete%20damage%20plasticity%20constitutive%20model",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Identification%20of%20parameters%20of%20concrete%20damage%20plasticity%20constitutive%20model&query.container-title=Foundations%20of%20Civil%20and%20Environmental%20Engineering",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Identification%20of%20parameters%20of%20concrete%20damage%20plasticity%20constitutive%20model"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "碾压混凝土（RCC）在不同水力梯度下渗透和溶蚀特性研究",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E7%A2%BE%E5%8E%8B%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88RCC%EF%BC%89%E5%9C%A8%E4%B8%8D%E5%90%8C%E6%B0%B4%E5%8A%9B%E6%A2%AF%E5%BA%A6%E4%B8%8B%E6%B8%97%E9%80%8F%E5%92%8C%E6%BA%B6%E8%9A%80%E7%89%B9%E6%80%A7%E7%A0%94%E7%A9%B6",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E7%A2%BE%E5%8E%8B%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88RCC%EF%BC%89%E5%9C%A8%E4%B8%8D%E5%90%8C%E6%B0%B4%E5%8A%9B%E6%A2%AF%E5%BA%A6%E4%B8%8B%E6%B8%97%E9%80%8F%E5%92%8C%E6%BA%B6%E8%9A%80%E7%89%B9%E6%80%A7%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Balok Dan Pelat Beton Bertulang",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Balok%20Dan%20Pelat%20Beton%20Bertulang",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Balok%20Dan%20Pelat%20Beton%20Bertulang&query.container-title=Andalas%20University%20Repository%20%28Andalas%20University%29",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Balok%20Dan%20Pelat%20Beton%20Bertulang"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "CHLORIDE PERMEABILITIES OF RIGID CONCRETE BRIDGE DECK OVERLAYS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:CHLORIDE%20PERMEABILITIES%20OF%20RIGID%20CONCRETE%20BRIDGE%20DECK%20OVERLAYS",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=CHLORIDE%20PERMEABILITIES%20OF%20RIGID%20CONCRETE%20BRIDGE%20DECK%20OVERLAYS&query.container-title=Transportation%20Research%20Record%20Journal%20of%20the%20Transportation%20Research%20Board",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=CHLORIDE%20PERMEABILITIES%20OF%20RIGID%20CONCRETE%20BRIDGE%20DECK%20OVERLAYS"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Evaluating a 50 year Old Concrete Bridge",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Evaluating%20a%2050%20year%20Old%20Concrete%20Bridge",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Evaluating%20a%2050%20year%20Old%20Concrete%20Bridge&query.container-title=ACI%20Concrete%20International",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Evaluating%20a%2050%20year%20Old%20Concrete%20Bridge"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "PERFORMANCE OF BRIDGE DECK CONCRETE OVERLAYS. EXTENDING THE LIFE OF BRIDGES--SYMPOSIUM, LAKE BUENA VISTA, FLORIDA, DECEMBER 5, 1989",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:PERFORMANCE%20OF%20BRIDGE%20DECK%20CONCRETE%20OVERLAYS.%20EXTENDING%20THE%20LIFE%20OF%20BRIDGES--SYMPOSIUM%20%20LAKE%20BUENA%20VISTA%20%20FLORIDA%20%20DECEMBER%205%20%201989",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=PERFORMANCE%20OF%20BRIDGE%20DECK%20CONCRETE%20OVERLAYS.%20EXTENDING%20THE%20LIFE%20OF%20BRIDGES--SYMPOSIUM%2C%20LAKE%20BUENA%20VISTA%2C%20FLORIDA%2C%20DECEMBER%205%2C%201989"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "《高层建筑混凝土结构技术规程（JGJ3—2002）》的学习体会",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E3%80%8A%E9%AB%98%E5%B1%82%E5%BB%BA%E7%AD%91%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%EF%BC%88JGJ3%E2%80%942002%EF%BC%89%E3%80%8B%E7%9A%84%E5%AD%A6%E4%B9%A0%E4%BD%93%E4%BC%9A",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E3%80%8A%E9%AB%98%E5%B1%82%E5%BB%BA%E7%AD%91%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%EF%BC%88JGJ3%E2%80%942002%EF%BC%89%E3%80%8B%E7%9A%84%E5%AD%A6%E4%B9%A0%E4%BD%93%E4%BC%9A"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "纤维增强复合材料(FRP)约束混凝土矩形柱应力-应变关系的研究",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E7%BA%A4%E7%BB%B4%E5%A2%9E%E5%BC%BA%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99%20FRP%20%E7%BA%A6%E6%9D%9F%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%9F%A9%E5%BD%A2%E6%9F%B1%E5%BA%94%E5%8A%9B-%E5%BA%94%E5%8F%98%E5%85%B3%E7%B3%BB%E7%9A%84%E7%A0%94%E7%A9%B6",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E7%BA%A4%E7%BB%B4%E5%A2%9E%E5%BC%BA%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99%28FRP%29%E7%BA%A6%E6%9D%9F%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%9F%A9%E5%BD%A2%E6%9F%B1%E5%BA%94%E5%8A%9B-%E5%BA%94%E5%8F%98%E5%85%B3%E7%B3%BB%E7%9A%84%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: no match"
+  ]
+ },
+ {
+  "title": "Estudio técnico del diseño y dosificación de hormigón permeable modificado con propiedades de impermeabilización",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Estudio%20t%C3%A9cnico%20del%20dise%C3%B1o%20y%20dosificaci%C3%B3n%20de%20hormig%C3%B3n%20permeable%20modificado%20con%20propiedades%20de%20impermeabilizaci%C3%B3n",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Estudio%20t%C3%A9cnico%20del%20dise%C3%B1o%20y%20dosificaci%C3%B3n%20de%20hormig%C3%B3n%20permeable%20modificado%20con%20propiedades%20de%20impermeabilizaci%C3%B3n&query.container-title=Repositorio%20Institucional%20%28Universidad%20de%20Cuenca%29",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Estudio%20t%C3%A9cnico%20del%20dise%C3%B1o%20y%20dosificaci%C3%B3n%20de%20hormig%C3%B3n%20permeable%20modificado%20con%20propiedades%20de%20impermeabilizaci%C3%B3n"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Influence on the performance of road cement concrete of coarse aggregate content",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Influence%20on%20the%20performance%20of%20road%20cement%20concrete%20of%20coarse%20aggregate%20content",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Influence%20on%20the%20performance%20of%20road%20cement%20concrete%20of%20coarse%20aggregate%20content&query.container-title=%E5%B1%B1%E4%B8%9C%E4%BA%A4%E9%80%9A%E7%A7%91%E6%8A%80",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Influence%20on%20the%20performance%20of%20road%20cement%20concrete%20of%20coarse%20aggregate%20content"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "PE01《连锁混凝土路面砖透水路面设计和施工指南》（下）",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:PE01%E3%80%8A%E8%BF%9E%E9%94%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E7%A0%96%E9%80%8F%E6%B0%B4%E8%B7%AF%E9%9D%A2%E8%AE%BE%E8%AE%A1%E5%92%8C%E6%96%BD%E5%B7%A5%E6%8C%87%E5%8D%97%E3%80%8B%EF%BC%88%E4%B8%8B%EF%BC%89",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=PE01%E3%80%8A%E8%BF%9E%E9%94%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E7%A0%96%E9%80%8F%E6%B0%B4%E8%B7%AF%E9%9D%A2%E8%AE%BE%E8%AE%A1%E5%92%8C%E6%96%BD%E5%B7%A5%E6%8C%87%E5%8D%97%E3%80%8B%EF%BC%88%E4%B8%8B%EF%BC%89"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "REPAIR OF CONCRETE PAVEMENTS USING SYNTHETIC RESINS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:REPAIR%20OF%20CONCRETE%20PAVEMENTS%20USING%20SYNTHETIC%20RESINS",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=REPAIR%20OF%20CONCRETE%20PAVEMENTS%20USING%20SYNTHETIC%20RESINS&query.container-title=Journal%20of%20the%20Indian%20Roads%20Congress",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=REPAIR%20OF%20CONCRETE%20PAVEMENTS%20USING%20SYNTHETIC%20RESINS"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "《透水水泥混凝土路面技术规程》CJJ/T135-2009编制与研究",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E3%80%8A%E9%80%8F%E6%B0%B4%E6%B0%B4%E6%B3%A5%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%E3%80%8BCJJ%2FT135-2009%E7%BC%96%E5%88%B6%E4%B8%8E%E7%A0%94%E7%A9%B6",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E3%80%8A%E9%80%8F%E6%B0%B4%E6%B0%B4%E6%B3%A5%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%E3%80%8BCJJ/T135-2009%E7%BC%96%E5%88%B6%E4%B8%8E%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "聚丙烯仿钢纤维（PPTF）透水混凝土试验研究",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%EF%BC%88PPTF%EF%BC%89%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%EF%BC%88PPTF%EF%BC%89%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6&query.container-title=New%20Building%20Materials",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%EF%BC%88PPTF%EF%BC%89%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "透水混凝土應用在港灣構造物設施與公路路面成效評估之研究(2/2)",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%87%89%E7%94%A8%E5%9C%A8%E6%B8%AF%E7%81%A3%E6%A7%8B%E9%80%A0%E7%89%A9%E8%A8%AD%E6%96%BD%E8%88%87%E5%85%AC%E8%B7%AF%E8%B7%AF%E9%9D%A2%E6%88%90%E6%95%88%E8%A9%95%E4%BC%B0%E4%B9%8B%E7%A0%94%E7%A9%B6%202%2F2%20",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%87%89%E7%94%A8%E5%9C%A8%E6%B8%AF%E7%81%A3%E6%A7%8B%E9%80%A0%E7%89%A9%E8%A8%AD%E6%96%BD%E8%88%87%E5%85%AC%E8%B7%AF%E8%B7%AF%E9%9D%A2%E6%88%90%E6%95%88%E8%A9%95%E4%BC%B0%E4%B9%8B%E7%A0%94%E7%A9%B6%282/2%29"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "CRACKS IN LATEX-MODIFIED CONCRETE OVERLAYS--HOW THEY GET THERE, HOW SERIOUS THEY ARE, AND WHAT TO DO ABOUT THEM",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:CRACKS%20IN%20LATEX-MODIFIED%20CONCRETE%20OVERLAYS--HOW%20THEY%20GET%20THERE%20%20HOW%20SERIOUS%20THEY%20ARE%20%20AND%20WHAT%20TO%20DO%20ABOUT%20THEM",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=CRACKS%20IN%20LATEX-MODIFIED%20CONCRETE%20OVERLAYS--HOW%20THEY%20GET%20THERE%2C%20HOW%20SERIOUS%20THEY%20ARE%2C%20AND%20WHAT%20TO%20DO%20ABOUT%20THEM&query.container-title=Transportation%20Research%20Record%20Journal%20of%20the%20Transportation%20Research%20Board",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=CRACKS%20IN%20LATEX-MODIFIED%20CONCRETE%20OVERLAYS--HOW%20THEY%20GET%20THERE%2C%20HOW%20SERIOUS%20THEY%20ARE%2C%20AND%20WHAT%20TO%20DO%20ABOUT%20THEM"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "SEISMIC DESIGN AND PERFORMANCE OF PRECAST CONCRETE SEGMENTAL BRIDGE COLUMNS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:SEISMIC%20DESIGN%20AND%20PERFORMANCE%20OF%20PRECAST%20CONCRETE%20SEGMENTAL%20BRIDGE%20COLUMNS",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=SEISMIC%20DESIGN%20AND%20PERFORMANCE%20OF%20PRECAST%20CONCRETE%20SEGMENTAL%20BRIDGE%20COLUMNS"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "An investigation on the scope and applications of recycled aggregates in the Hong Kong construction industry",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:An%20investigation%20on%20the%20scope%20and%20applications%20of%20recycled%20aggregates%20in%20the%20Hong%20Kong%20construction%20industry",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=An%20investigation%20on%20the%20scope%20and%20applications%20of%20recycled%20aggregates%20in%20the%20Hong%20Kong%20construction%20industry&query.container-title=PolyU%20Institutional%20Research%20Archive%20%28Hong%20Kong%20Polytechnic%20University%29",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=An%20investigation%20on%20the%20scope%20and%20applications%20of%20recycled%20aggregates%20in%20the%20Hong%20Kong%20construction%20industry"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Drying shrinkage behavior of recycled aggregate concrete",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Drying%20shrinkage%20behavior%20of%20recycled%20aggregate%20concrete",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Drying%20shrinkage%20behavior%20of%20recycled%20aggregate%20concrete&query.container-title=ACI%20Concrete%20International",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Drying%20shrinkage%20behavior%20of%20recycled%20aggregate%20concrete"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "Grundlagen fuer die Verwendung von Recyclingbeton aus Betongranulat",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Grundlagen%20fuer%20die%20Verwendung%20von%20Recyclingbeton%20aus%20Betongranulat",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Grundlagen%20fuer%20die%20Verwendung%20von%20Recyclingbeton%20aus%20Betongranulat"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "The Properties of Recycled Concrete",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:The%20Properties%20of%20Recycled%20Concrete",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=The%20Properties%20of%20Recycled%20Concrete&query.container-title=ACI%20Concrete%20International",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=The%20Properties%20of%20Recycled%20Concrete"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "天然与再生骨料混凝土水灰比统一定则（I）——粗骨料强度的影响",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E5%A4%A9%E7%84%B6%E4%B8%8E%E5%86%8D%E7%94%9F%E9%AA%A8%E6%96%99%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%B0%B4%E7%81%B0%E6%AF%94%E7%BB%9F%E4%B8%80%E5%AE%9A%E5%88%99%EF%BC%88I%EF%BC%89%E2%80%94%E2%80%94%E7%B2%97%E9%AA%A8%E6%96%99%E5%BC%BA%E5%BA%A6%E7%9A%84%E5%BD%B1%E5%93%8D",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E5%A4%A9%E7%84%B6%E4%B8%8E%E5%86%8D%E7%94%9F%E9%AA%A8%E6%96%99%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%B0%B4%E7%81%B0%E6%AF%94%E7%BB%9F%E4%B8%80%E5%AE%9A%E5%88%99%EF%BC%88I%EF%BC%89%E2%80%94%E2%80%94%E7%B2%97%E9%AA%A8%E6%96%99%E5%BC%BA%E5%BA%A6%E7%9A%84%E5%BD%B1%E5%93%8D"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "FRP材料加固混凝土结构应用的新领域——嵌入式（NSM）加固法",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:FRP%E6%9D%90%E6%96%99%E5%8A%A0%E5%9B%BA%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E5%BA%94%E7%94%A8%E7%9A%84%E6%96%B0%E9%A2%86%E5%9F%9F%E2%80%94%E2%80%94%E5%B5%8C%E5%85%A5%E5%BC%8F%EF%BC%88NSM%EF%BC%89%E5%8A%A0%E5%9B%BA%E6%B3%95",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=FRP%E6%9D%90%E6%96%99%E5%8A%A0%E5%9B%BA%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E5%BA%94%E7%94%A8%E7%9A%84%E6%96%B0%E9%A2%86%E5%9F%9F%E2%80%94%E2%80%94%E5%B5%8C%E5%85%A5%E5%BC%8F%EF%BC%88NSM%EF%BC%89%E5%8A%A0%E5%9B%BA%E6%B3%95"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Propietats en estat fresc i endurit del formigó autocompactant amb substitució parcial de ciment per pols de vidre",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Propietats%20en%20estat%20fresc%20i%20endurit%20del%20formig%C3%B3%20autocompactant%20amb%20substituci%C3%B3%20parcial%20de%20ciment%20per%20pols%20de%20vidre",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Propietats%20en%20estat%20fresc%20i%20endurit%20del%20formig%C3%B3%20autocompactant%20amb%20substituci%C3%B3%20parcial%20de%20ciment%20per%20pols%20de%20vidre&query.container-title=RiuNet%20%28Universitat%20Polit%C3%A8cnica%20de%20Val%C3%A8ncia%29",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Propietats%20en%20estat%20fresc%20i%20endurit%20del%20formig%C3%B3%20autocompactant%20amb%20substituci%C3%B3%20parcial%20de%20ciment%20per%20pols%20de%20vidre"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "28 d和90 d粉煤灰混凝土性能的对比分析",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:28%20d%E5%92%8C90%20d%E7%B2%89%E7%85%A4%E7%81%B0%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%80%A7%E8%83%BD%E7%9A%84%E5%AF%B9%E6%AF%94%E5%88%86%E6%9E%90",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=28%20d%E5%92%8C90%20d%E7%B2%89%E7%85%A4%E7%81%B0%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%80%A7%E8%83%BD%E7%9A%84%E5%AF%B9%E6%AF%94%E5%88%86%E6%9E%90"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "A 10-YEAR REPORT ON PERFORMANCE OF BONDED CONCRETE RESURFACINGS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:A%2010-YEAR%20REPORT%20ON%20PERFORMANCE%20OF%20BONDED%20CONCRETE%20RESURFACINGS",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=A%2010-YEAR%20REPORT%20ON%20PERFORMANCE%20OF%20BONDED%20CONCRETE%20RESURFACINGS&query.container-title=Highway%20Research%20Record",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=A%2010-YEAR%20REPORT%20ON%20PERFORMANCE%20OF%20BONDED%20CONCRETE%20RESURFACINGS"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "ANALISIS MEKANIS BETON BUSA DENGAN KOMBINASI SERAT SABUT KELAPA SERTA BAHAN TAMBAHAN ABU SEKAM PADI DAN SERBUK CANGKANG TELUR",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:ANALISIS%20MEKANIS%20BETON%20BUSA%20DENGAN%20KOMBINASI%20SERAT%20SABUT%20KELAPA%20SERTA%20BAHAN%20TAMBAHAN%20ABU%20SEKAM%20PADI%20DAN%20SERBUK%20CANGKANG%20TELUR",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=ANALISIS%20MEKANIS%20BETON%20BUSA%20DENGAN%20KOMBINASI%20SERAT%20SABUT%20KELAPA%20SERTA%20BAHAN%20TAMBAHAN%20ABU%20SEKAM%20PADI%20DAN%20SERBUK%20CANGKANG%20TELUR"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Comportamento del calcestruzzo riciclato sotto carichi ciclici",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Comportamento%20del%20calcestruzzo%20riciclato%20sotto%20carichi%20ciclici",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Comportamento%20del%20calcestruzzo%20riciclato%20sotto%20carichi%20ciclici"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "ETTRINGITE ET THAUMASITE DANS LE MORTIER DE LA DIGUE DU LARGE DU PORT DE CHERBOURG",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:ETTRINGITE%20ET%20THAUMASITE%20DANS%20LE%20MORTIER%20DE%20LA%20DIGUE%20DU%20LARGE%20DU%20PORT%20DE%20CHERBOURG",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=ETTRINGITE%20ET%20THAUMASITE%20DANS%20LE%20MORTIER%20DE%20LA%20DIGUE%20DU%20LARGE%20DU%20PORT%20DE%20CHERBOURG&query.container-title=ANN%20ITBTP",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=ETTRINGITE%20ET%20THAUMASITE%20DANS%20LE%20MORTIER%20DE%20LA%20DIGUE%20DU%20LARGE%20DU%20PORT%20DE%20CHERBOURG"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "Etude du comportement des chapes autonivelantes en ciment sulfo-alumineux : outils expérimentaux et de modélisation",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Etude%20du%20comportement%20des%20chapes%20autonivelantes%20en%20ciment%20sulfo-alumineux%20%20%20outils%20exp%C3%A9rimentaux%20et%20de%20mod%C3%A9lisation",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Etude%20du%20comportement%20des%20chapes%20autonivelantes%20en%20ciment%20sulfo-alumineux%20%3A%20outils%20exp%C3%A9rimentaux%20et%20de%20mod%C3%A9lisation&query.container-title=OpenGrey%20%28Institut%20de%20l%27Information%20Scientifique%20et%20Technique%29",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Etude%20du%20comportement%20des%20chapes%20autonivelantes%20en%20ciment%20sulfo-alumineux%20%3A%20outils%20exp%C3%A9rimentaux%20et%20de%20mod%C3%A9lisation"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "INTERACTION ENTRE LES REDUCTEURS D'EAU-PLASTIFIANTS ET LES CIMENTS. EXPERIENCE TIREE DES CHAUSSEES EN BETON",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:INTERACTION%20ENTRE%20LES%20REDUCTEURS%20D%27EAU-PLASTIFIANTS%20ET%20LES%20CIMENTS.%20EXPERIENCE%20TIREE%20DES%20CHAUSSEES%20EN%20BETON",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=INTERACTION%20ENTRE%20LES%20REDUCTEURS%20D%27EAU-PLASTIFIANTS%20ET%20LES%20CIMENTS.%20EXPERIENCE%20TIREE%20DES%20CHAUSSEES%20EN%20BETON&query.container-title=BULL%20LIAISON%20LAB%20PONTS%20CHAUSS",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=INTERACTION%20ENTRE%20LES%20REDUCTEURS%20D%27EAU-PLASTIFIANTS%20ET%20LES%20CIMENTS.%20EXPERIENCE%20TIREE%20DES%20CHAUSSEES%20EN%20BETON"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "JC714快硬硫铝酸盐水泥、JC435快硬铁铝酸盐水泥和JC／T 659低碱度硫铝酸盐水泥产品标准修订内容介绍",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:JC714%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%81JC435%E5%BF%AB%E7%A1%AC%E9%93%81%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E5%92%8CJC%EF%BC%8FT%20659%E4%BD%8E%E7%A2%B1%E5%BA%A6%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E4%BA%A7%E5%93%81%E6%A0%87%E5%87%86%E4%BF%AE%E8%AE%A2%E5%86%85%E5%AE%B9%E4%BB%8B%E7%BB%8D",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=JC714%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%81JC435%E5%BF%AB%E7%A1%AC%E9%93%81%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E5%92%8CJC%EF%BC%8FT%20659%E4%BD%8E%E7%A2%B1%E5%BA%A6%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E4%BA%A7%E5%93%81%E6%A0%87%E5%87%86%E4%BF%AE%E8%AE%A2%E5%86%85%E5%AE%B9%E4%BB%8B%E7%BB%8D"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "JC／T《硫铝酸钙改性硅酸盐水泥》行业标准介绍",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:JC%EF%BC%8FT%E3%80%8A%E7%A1%AB%E9%93%9D%E9%85%B8%E9%92%99%E6%94%B9%E6%80%A7%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%8B%E8%A1%8C%E4%B8%9A%E6%A0%87%E5%87%86%E4%BB%8B%E7%BB%8D",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=JC%EF%BC%8FT%E3%80%8A%E7%A1%AB%E9%93%9D%E9%85%B8%E9%92%99%E6%94%B9%E6%80%A7%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%8B%E8%A1%8C%E4%B8%9A%E6%A0%87%E5%87%86%E4%BB%8B%E7%BB%8D"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "KARAKTERISTIK BETON BUSA YANG MENGALAMI BEBAN TEKAN",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:KARAKTERISTIK%20BETON%20BUSA%20YANG%20MENGALAMI%20BEBAN%20TEKAN",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=KARAKTERISTIK%20BETON%20BUSA%20YANG%20MENGALAMI%20BEBAN%20TEKAN&query.container-title=Prosiding%20Seminar%20Nasional%20Teknik%20Sipil",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=KARAKTERISTIK%20BETON%20BUSA%20YANG%20MENGALAMI%20BEBAN%20TEKAN"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: no match"
+  ]
+ },
+ {
+  "title": "L'ERODABILITE DES MATERIAUX DE LA COUCHE DE FONDATION ET DE LA COUCHE DE FORME DES CHAUSSEES EN BETON",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:L%27ERODABILITE%20DES%20MATERIAUX%20DE%20LA%20COUCHE%20DE%20FONDATION%20ET%20DE%20LA%20COUCHE%20DE%20FORME%20DES%20CHAUSSEES%20EN%20BETON",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=L%27ERODABILITE%20DES%20MATERIAUX%20DE%20LA%20COUCHE%20DE%20FONDATION%20ET%20DE%20LA%20COUCHE%20DE%20FORME%20DES%20CHAUSSEES%20EN%20BETON&query.container-title=BULL%20LIAISON%20LAB%20PONTS%20CHAUSS",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=L%27ERODABILITE%20DES%20MATERIAUX%20DE%20LA%20COUCHE%20DE%20FONDATION%20ET%20DE%20LA%20COUCHE%20DE%20FORME%20DES%20CHAUSSEES%20EN%20BETON"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "ODOT EXPERIENCE WITH SILICA-FUME CONCRETE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:ODOT%20EXPERIENCE%20WITH%20SILICA-FUME%20CONCRETE",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=ODOT%20EXPERIENCE%20WITH%20SILICA-FUME%20CONCRETE&query.container-title=Transportation%20Research%20Record%20Journal%20of%20the%20Transportation%20Research%20Board",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=ODOT%20EXPERIENCE%20WITH%20SILICA-FUME%20CONCRETE"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "REVETEMENTS EN BETON. PARTENARIAT CIMBETON, SPECBEA, SNBPE POUR LE DEVELOPPEMENT DU BETON DE CIMENT DANS LES CHAUSSEES",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:REVETEMENTS%20EN%20BETON.%20PARTENARIAT%20CIMBETON%20%20SPECBEA%20%20SNBPE%20POUR%20LE%20DEVELOPPEMENT%20DU%20BETON%20DE%20CIMENT%20DANS%20LES%20CHAUSSEES",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=REVETEMENTS%20EN%20BETON.%20PARTENARIAT%20CIMBETON%2C%20SPECBEA%2C%20SNBPE%20POUR%20LE%20DEVELOPPEMENT%20DU%20BETON%20DE%20CIMENT%20DANS%20LES%20CHAUSSEES&query.container-title=REVUE%20GENERALE%20DES%20ROUTES%20ET%20DES%20AERODROMES",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=REVETEMENTS%20EN%20BETON.%20PARTENARIAT%20CIMBETON%2C%20SPECBEA%2C%20SNBPE%20POUR%20LE%20DEVELOPPEMENT%20DU%20BETON%20DE%20CIMENT%20DANS%20LES%20CHAUSSEES"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "SO3对阿利特—硫铝酸盐水泥熟料中C3S,C4A3S^—矿物形成影响？…",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:SO3%E5%AF%B9%E9%98%BF%E5%88%A9%E7%89%B9%E2%80%94%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%B8%ADC3S%20C4A3S%5E%E2%80%94%E7%9F%BF%E7%89%A9%E5%BD%A2%E6%88%90%E5%BD%B1%E5%93%8D%EF%BC%9F%E2%80%A6",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=SO3%E5%AF%B9%E9%98%BF%E5%88%A9%E7%89%B9%E2%80%94%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%B8%ADC3S%2CC4A3S%5E%E2%80%94%E7%9F%BF%E7%89%A9%E5%BD%A2%E6%88%90%E5%BD%B1%E5%93%8D%EF%BC%9F%E2%80%A6"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Studio di conglomeranti cementizi contenenti differenti percentuali di calcestruzzo riciclato",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Studio%20di%20conglomeranti%20cementizi%20contenenti%20differenti%20percentuali%20di%20calcestruzzo%20riciclato",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Studio%20di%20conglomeranti%20cementizi%20contenenti%20differenti%20percentuali%20di%20calcestruzzo%20riciclato"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "UNTERSUCHUNGEN VON MASSENBETON IN DER TEMPERATURSPANNUNGS-PRUEFMASCHINE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:UNTERSUCHUNGEN%20VON%20MASSENBETON%20IN%20DER%20TEMPERATURSPANNUNGS-PRUEFMASCHINE",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=UNTERSUCHUNGEN%20VON%20MASSENBETON%20IN%20DER%20TEMPERATURSPANNUNGS-PRUEFMASCHINE&query.container-title=BETONWERK%20UND%20FERTIGTEIL-TECHNIK%20%28BFT%29",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=UNTERSUCHUNGEN%20VON%20MASSENBETON%20IN%20DER%20TEMPERATURSPANNUNGS-PRUEFMASCHINE"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Utilización de hormigón celular como base y subbase en la construcción de carreteras",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Utilizaci%C3%B3n%20de%20hormig%C3%B3n%20celular%20como%20base%20y%20subbase%20en%20la%20construcci%C3%B3n%20de%20carreteras",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Utilizaci%C3%B3n%20de%20hormig%C3%B3n%20celular%20como%20base%20y%20subbase%20en%20la%20construcci%C3%B3n%20de%20carreteras&query.container-title=Pontificia%20Universidad%20Cat%C3%B3lica%20del%20Ecuador",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Utilizaci%C3%B3n%20de%20hormig%C3%B3n%20celular%20como%20base%20y%20subbase%20en%20la%20construcci%C3%B3n%20de%20carreteras"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "三掺（S95矿粉＋II级粉煤灰＋石屑）配制C30抗渗P6泵送混凝土在污水处理厂生化池（CASS池）的应用实例",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E4%B8%89%E6%8E%BA%EF%BC%88S95%E7%9F%BF%E7%B2%89%EF%BC%8BII%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%EF%BC%8B%E7%9F%B3%E5%B1%91%EF%BC%89%E9%85%8D%E5%88%B6C30%E6%8A%97%E6%B8%97P6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%EF%BC%88CASS%E6%B1%A0%EF%BC%89%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=%E4%B8%89%E6%8E%BA%EF%BC%88S95%E7%9F%BF%E7%B2%89%EF%BC%8BII%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%EF%BC%8B%E7%9F%B3%E5%B1%91%EF%BC%89%E9%85%8D%E5%88%B6C30%E6%8A%97%E6%B8%97P6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%EF%BC%88CASS%E6%B1%A0%EF%BC%89%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B&query.container-title=%E5%B9%BF%E4%B8%9C%E5%BB%BA%E6%9D%90",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E4%B8%89%E6%8E%BA%EF%BC%88S95%E7%9F%BF%E7%B2%89%EF%BC%8BII%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%EF%BC%8B%E7%9F%B3%E5%B1%91%EF%BC%89%E9%85%8D%E5%88%B6C30%E6%8A%97%E6%B8%97P6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%EF%BC%88CASS%E6%B1%A0%EF%BC%89%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: no match"
+  ]
+ },
+ {
+  "title": "低温变温（5℃→-3℃）养护下不同水灰比混凝土抗氯离子渗透性试验研究",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E4%BD%8E%E6%B8%A9%E5%8F%98%E6%B8%A9%EF%BC%885%E2%84%83%E2%86%92-3%E2%84%83%EF%BC%89%E5%85%BB%E6%8A%A4%E4%B8%8B%E4%B8%8D%E5%90%8C%E6%B0%B4%E7%81%B0%E6%AF%94%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%8A%97%E6%B0%AF%E7%A6%BB%E5%AD%90%E6%B8%97%E9%80%8F%E6%80%A7%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E4%BD%8E%E6%B8%A9%E5%8F%98%E6%B8%A9%EF%BC%885%E2%84%83%E2%86%92-3%E2%84%83%EF%BC%89%E5%85%BB%E6%8A%A4%E4%B8%8B%E4%B8%8D%E5%90%8C%E6%B0%B4%E7%81%B0%E6%AF%94%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%8A%97%E6%B0%AF%E7%A6%BB%E5%AD%90%E6%B8%97%E9%80%8F%E6%80%A7%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "含C 4 A 3 S矿物硅酸盐水泥熟料体系研究进展",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E5%90%ABC%204%20A%203%20S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E5%90%ABC%204%20A%203%20S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "快硬硫铝酸盐水泥（R．SAC）在路面工程中的应用",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%EF%BC%88R%EF%BC%8ESAC%EF%BC%89%E5%9C%A8%E8%B7%AF%E9%9D%A2%E5%B7%A5%E7%A8%8B%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%EF%BC%88R%EF%BC%8ESAC%EF%BC%89%E5%9C%A8%E8%B7%AF%E9%9D%A2%E5%B7%A5%E7%A8%8B%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "用Φ3.3m×52m预分解窑煅烧抗硫酸盐硅酸盐水泥熟料",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E7%94%A8%CE%A63.3m%C3%9752m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E7%94%A8%CE%A63.3m%C3%9752m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "硫（铁）铝酸盐水泥生料在Φ10m×20m储库中的沉降离析分析",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E7%A1%AB%EF%BC%88%E9%93%81%EF%BC%89%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%94%9F%E6%96%99%E5%9C%A8%CE%A610m%C3%9720m%E5%82%A8%E5%BA%93%E4%B8%AD%E7%9A%84%E6%B2%89%E9%99%8D%E7%A6%BB%E6%9E%90%E5%88%86%E6%9E%90",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E7%A1%AB%EF%BC%88%E9%93%81%EF%BC%89%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%94%9F%E6%96%99%E5%9C%A8%CE%A610m%C3%9720m%E5%82%A8%E5%BA%93%E4%B8%AD%E7%9A%84%E6%B2%89%E9%99%8D%E7%A6%BB%E6%9E%90%E5%88%86%E6%9E%90"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "纳米SiO2与水泥硬化浆体中Ca（OH）2的反应",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E7%BA%B3%E7%B1%B3SiO2%E4%B8%8E%E6%B0%B4%E6%B3%A5%E7%A1%AC%E5%8C%96%E6%B5%86%E4%BD%93%E4%B8%ADCa%EF%BC%88OH%EF%BC%892%E7%9A%84%E5%8F%8D%E5%BA%94",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E7%BA%B3%E7%B1%B3SiO2%E4%B8%8E%E6%B0%B4%E6%B3%A5%E7%A1%AC%E5%8C%96%E6%B5%86%E4%BD%93%E4%B8%ADCa%EF%BC%88OH%EF%BC%892%E7%9A%84%E5%8F%8D%E5%BA%94"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "超大掺量粉煤灰在大体积底板混凝土中的研究应用——深圳平安金融中心4.5m厚大体积底板",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E8%B6%85%E5%A4%A7%E6%8E%BA%E9%87%8F%E7%B2%89%E7%85%A4%E7%81%B0%E5%9C%A8%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF%E6%B7%B7%E5%87%9D%E5%9C%9F%E4%B8%AD%E7%9A%84%E7%A0%94%E7%A9%B6%E5%BA%94%E7%94%A8%E2%80%94%E2%80%94%E6%B7%B1%E5%9C%B3%E5%B9%B3%E5%AE%89%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%834.5m%E5%8E%9A%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E8%B6%85%E5%A4%A7%E6%8E%BA%E9%87%8F%E7%B2%89%E7%85%A4%E7%81%B0%E5%9C%A8%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF%E6%B7%B7%E5%87%9D%E5%9C%9F%E4%B8%AD%E7%9A%84%E7%A0%94%E7%A9%B6%E5%BA%94%E7%94%A8%E2%80%94%E2%80%94%E6%B7%B1%E5%9C%B3%E5%B9%B3%E5%AE%89%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%834.5m%E5%8E%9A%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "针对JC/T 853-1999《硅酸盐水泥熟料》的看法及几点建议",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E9%92%88%E5%AF%B9JC%2FT%20853-1999%E3%80%8A%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E3%80%8B%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E9%92%88%E5%AF%B9JC/T%20853-1999%E3%80%8A%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E3%80%8B%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "CARBONATION IN REINFORCED CONCRETE: A BIBLIOGRAPHY",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:CARBONATION%20IN%20REINFORCED%20CONCRETE%20%20A%20BIBLIOGRAPHY",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=CARBONATION%20IN%20REINFORCED%20CONCRETE%3A%20A%20BIBLIOGRAPHY&query.container-title=OpenGrey%20%28Institut%20de%20l%27Information%20Scientifique%20et%20Technique%29",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=CARBONATION%20IN%20REINFORCED%20CONCRETE%3A%20A%20BIBLIOGRAPHY"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "DURABILITE DES BETONS : CAS DES GRANULATS REACTIFS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:DURABILITE%20DES%20BETONS%20%20%20CAS%20DES%20GRANULATS%20REACTIFS",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=DURABILITE%20DES%20BETONS%20%3A%20CAS%20DES%20GRANULATS%20REACTIFS&query.container-title=ANN%20ITBTP",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=DURABILITE%20DES%20BETONS%20%3A%20CAS%20DES%20GRANULATS%20REACTIFS"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "Estudio de la durabilidad del hormigón de árido reciclado en su aplicación como hormigón armado",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Estudio%20de%20la%20durabilidad%20del%20hormig%C3%B3n%20de%20%C3%A1rido%20reciclado%20en%20su%20aplicaci%C3%B3n%20como%20hormig%C3%B3n%20armado",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Estudio%20de%20la%20durabilidad%20del%20hormig%C3%B3n%20de%20%C3%A1rido%20reciclado%20en%20su%20aplicaci%C3%B3n%20como%20hormig%C3%B3n%20armado&query.container-title=Informes%20de%20la%20Construcci%C3%B3n",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Estudio%20de%20la%20durabilidad%20del%20hormig%C3%B3n%20de%20%C3%A1rido%20reciclado%20en%20su%20aplicaci%C3%B3n%20como%20hormig%C3%B3n%20armado"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "HOW CHLORIDES AFFECT CONCRETE USED WITH REINFORCING STEEL",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:HOW%20CHLORIDES%20AFFECT%20CONCRETE%20USED%20WITH%20REINFORCING%20STEEL",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=HOW%20CHLORIDES%20AFFECT%20CONCRETE%20USED%20WITH%20REINFORCING%20STEEL&query.container-title=Cailiao%20baohu",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=HOW%20CHLORIDES%20AFFECT%20CONCRETE%20USED%20WITH%20REINFORCING%20STEEL"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 0 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Influenţa coroziunii elementelor din beton asupra stabilităţii construcţiilor",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Influen%C5%A3a%20coroziunii%20elementelor%20din%20beton%20asupra%20stabilit%C4%83%C5%A3ii%20construc%C5%A3iilor",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Influen%C5%A3a%20coroziunii%20elementelor%20din%20beton%20asupra%20stabilit%C4%83%C5%A3ii%20construc%C5%A3iilor"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "PENETRATION OF CHLORIDE INTO CONCRETE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:PENETRATION%20OF%20CHLORIDE%20INTO%20CONCRETE",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=PENETRATION%20OF%20CHLORIDE%20INTO%20CONCRETE"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "《普通混凝土长期性能和耐久性能试验方法标准》GB/T50082-2009简介",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E3%80%8A%E6%99%AE%E9%80%9A%E6%B7%B7%E5%87%9D%E5%9C%9F%E9%95%BF%E6%9C%9F%E6%80%A7%E8%83%BD%E5%92%8C%E8%80%90%E4%B9%85%E6%80%A7%E8%83%BD%E8%AF%95%E9%AA%8C%E6%96%B9%E6%B3%95%E6%A0%87%E5%87%86%E3%80%8BGB%2FT50082-2009%E7%AE%80%E4%BB%8B",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E3%80%8A%E6%99%AE%E9%80%9A%E6%B7%B7%E5%87%9D%E5%9C%9F%E9%95%BF%E6%9C%9F%E6%80%A7%E8%83%BD%E5%92%8C%E8%80%90%E4%B9%85%E6%80%A7%E8%83%BD%E8%AF%95%E9%AA%8C%E6%96%B9%E6%B3%95%E6%A0%87%E5%87%86%E3%80%8BGB/T50082-2009%E7%AE%80%E4%BB%8B"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "混凝土耐久性在线监测（II）：含水量变化",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%80%90%E4%B9%85%E6%80%A7%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%B5%8B%EF%BC%88II%EF%BC%89%EF%BC%9A%E5%90%AB%E6%B0%B4%E9%87%8F%E5%8F%98%E5%8C%96",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%80%90%E4%B9%85%E6%80%A7%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%B5%8B%EF%BC%88II%EF%BC%89%EF%BC%9A%E5%90%AB%E6%B0%B4%E9%87%8F%E5%8F%98%E5%8C%96"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "ENVIRONMENTAL IMPACT ASSESSMENT OF CEMENT-CONCRETE SYSTEM",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:ENVIRONMENTAL%20IMPACT%20ASSESSMENT%20OF%20CEMENT-CONCRETE%20SYSTEM",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=ENVIRONMENTAL%20IMPACT%20ASSESSMENT%20OF%20CEMENT-CONCRETE%20SYSTEM&query.container-title=Journal%20of%20Wuhan%20University%20of%20Technology-Mater%20Sci%20Ed",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=ENVIRONMENTAL%20IMPACT%20ASSESSMENT%20OF%20CEMENT-CONCRETE%20SYSTEM"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Bergkrossmaterial som ballast i Betong",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Bergkrossmaterial%20som%20ballast%20i%20Betong",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Bergkrossmaterial%20som%20ballast%20i%20Betong"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "CONTRIBUTION TO THE STUDY OF FRESH CONCRETE RHEOLOGY",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:CONTRIBUTION%20TO%20THE%20STUDY%20OF%20FRESH%20CONCRETE%20RHEOLOGY",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=CONTRIBUTION%20TO%20THE%20STUDY%20OF%20FRESH%20CONCRETE%20RHEOLOGY"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Influence of Al 2 O 3 nanoparticles on the compressive strength and workability of blended concrete",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Influence%20of%20Al%202%20O%203%20nanoparticles%20on%20the%20compressive%20strength%20and%20workability%20of%20blended%20concrete",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Influence%20of%20Al%202%20O%203%20nanoparticles%20on%20the%20compressive%20strength%20and%20workability%20of%20blended%20concrete"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "THERMAL TREATMENT OF CONCRETE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:THERMAL%20TREATMENT%20OF%20CONCRETE",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=THERMAL%20TREATMENT%20OF%20CONCRETE"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "ANALISIS PENGGUNAAN PASIR PANTAI SAMPUR SEBAGAI AGREGAT HALUS TERHADAP KUAT TEKAN BETON",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:ANALISIS%20PENGGUNAAN%20PASIR%20PANTAI%20SAMPUR%20SEBAGAI%20AGREGAT%20HALUS%20TERHADAP%20KUAT%20TEKAN%20BETON",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=ANALISIS%20PENGGUNAAN%20PASIR%20PANTAI%20SAMPUR%20SEBAGAI%20AGREGAT%20HALUS%20TERHADAP%20KUAT%20TEKAN%20BETON"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "The Long Term Creep of the Wylfa P.V. Concrete for Loading Ages up to 12 1/2 Years",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:The%20Long%20Term%20Creep%20of%20the%20Wylfa%20P.V.%20Concrete%20for%20Loading%20Ages%20up%20to%2012%201%2F2%20Years",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=The%20Long%20Term%20Creep%20of%20the%20Wylfa%20P.V.%20Concrete%20for%20Loading%20Ages%20up%20to%2012%201/2%20Years&query.container-title=NCSU%20Libraries%20Repository%20%28North%20Carolina%20State%20University%20Libraries%29",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=The%20Long%20Term%20Creep%20of%20the%20Wylfa%20P.V.%20Concrete%20for%20Loading%20Ages%20up%20to%2012%201/2%20Years"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "用ANSYS Solid 65单元分析混凝土组合构件复杂应力",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:%E7%94%A8ANSYS%20Solid%2065%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=%E7%94%A8ANSYS%20Solid%2065%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B&query.container-title=Jianzhu%20Jiegou",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=%E7%94%A8ANSYS%20Solid%2065%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 0 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Deneysel Sonuçların Analizinde Yapay Sinir Ağları Kullanımı Ve Beton Dayanım Testi İçin Bir Uygulama",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Deneysel%20Sonu%C3%A7lar%C4%B1n%20Analizinde%20Yapay%20Sinir%20A%C4%9Flar%C4%B1%20Kullan%C4%B1m%C4%B1%20Ve%20Beton%20Dayan%C4%B1m%20Testi%20%C4%B0%C3%A7in%20Bir%20Uygulama",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Deneysel%20Sonu%C3%A7lar%C4%B1n%20Analizinde%20Yapay%20Sinir%20A%C4%9Flar%C4%B1%20Kullan%C4%B1m%C4%B1%20Ve%20Beton%20Dayan%C4%B1m%20Testi%20%C4%B0%C3%A7in%20Bir%20Uygulama"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Der heutige Stand der Festigkeitsprüfung von Zement nach Normen und deren Wert für die Praxis der Beton- und Eisenbeton-Bauweise",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Der%20heutige%20Stand%20der%20Festigkeitspr%C3%BCfung%20von%20Zement%20nach%20Normen%20und%20deren%20Wert%20f%C3%BCr%20die%20Praxis%20der%20Beton-%20und%20Eisenbeton-Bauweise",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Der%20heutige%20Stand%20der%20Festigkeitspr%C3%BCfung%20von%20Zement%20nach%20Normen%20und%20deren%20Wert%20f%C3%BCr%20die%20Praxis%20der%20Beton-%20und%20Eisenbeton-Bauweise&query.container-title=DORA%20Empa%20%28Swiss%20Federal%20Laboratories%20for%20Materials%20Science%20and%20Technology%20%28Empa%29%29",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Der%20heutige%20Stand%20der%20Festigkeitspr%C3%BCfung%20von%20Zement%20nach%20Normen%20und%20deren%20Wert%20f%C3%BCr%20die%20Praxis%20der%20Beton-%20und%20Eisenbeton-Bauweise"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: no match"
+  ]
+ },
+ {
+  "title": "LIME-CLAY MINERAL REACTION PRODUCTS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:LIME-CLAY%20MINERAL%20REACTION%20PRODUCTS",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=LIME-CLAY%20MINERAL%20REACTION%20PRODUCTS&query.container-title=Highway%20Research%20Record",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=LIME-CLAY%20MINERAL%20REACTION%20PRODUCTS"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "X-ray diffraction studies on the transformation of kaolinite into metakaolin: I. Variability of interlayer spacings",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:X-ray%20diffraction%20studies%20on%20the%20transformation%20of%20kaolinite%20into%20metakaolin%20%20I.%20Variability%20of%20interlayer%20spacings",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=X-ray%20diffraction%20studies%20on%20the%20transformation%20of%20kaolinite%20into%20metakaolin%3A%20I.%20Variability%20of%20interlayer%20spacings&query.container-title=American%20Mineralogist",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=X-ray%20diffraction%20studies%20on%20the%20transformation%20of%20kaolinite%20into%20metakaolin%3A%20I.%20Variability%20of%20interlayer%20spacings"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "KUAT TEKAN BETON GEOPOLYMER BERBAHAN DASAR ABU TERBANG (FLY ASH)",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:KUAT%20TEKAN%20BETON%20GEOPOLYMER%20BERBAHAN%20DASAR%20ABU%20TERBANG%20%20FLY%20ASH%20",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=KUAT%20TEKAN%20BETON%20GEOPOLYMER%20BERBAHAN%20DASAR%20ABU%20TERBANG%20%28FLY%20ASH%29&query.container-title=JURNAL%20SIPIL%20STATIK",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=KUAT%20TEKAN%20BETON%20GEOPOLYMER%20BERBAHAN%20DASAR%20ABU%20TERBANG%20%28FLY%20ASH%29"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "STRENGTH EFFECT OF F MINERAL ADMIXTURE ON CEMENT CONCRETE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:STRENGTH%20EFFECT%20OF%20F%20MINERAL%20ADMIXTURE%20ON%20CEMENT%20CONCRETE",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=STRENGTH%20EFFECT%20OF%20F%20MINERAL%20ADMIXTURE%20ON%20CEMENT%20CONCRETE&query.container-title=Journal%20of%20Wuhan%20University%20of%20Technology-Mater%20Sci%20Ed",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=STRENGTH%20EFFECT%20OF%20F%20MINERAL%20ADMIXTURE%20ON%20CEMENT%20CONCRETE"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "EXPERIMENTAL INSTALLATION OF A CONCRETE BRIDGE-DECK OVERLAY CONTAINING SILICA FUME",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:EXPERIMENTAL%20INSTALLATION%20OF%20A%20CONCRETE%20BRIDGE-DECK%20OVERLAY%20CONTAINING%20SILICA%20FUME",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=EXPERIMENTAL%20INSTALLATION%20OF%20A%20CONCRETE%20BRIDGE-DECK%20OVERLAY%20CONTAINING%20SILICA%20FUME&query.container-title=Transportation%20Research%20Record%20Journal%20of%20the%20Transportation%20Research%20Board",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=EXPERIMENTAL%20INSTALLATION%20OF%20A%20CONCRETE%20BRIDGE-DECK%20OVERLAY%20CONTAINING%20SILICA%20FUME"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "MICROSILICA IN CONCRETE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:MICROSILICA%20IN%20CONCRETE",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=MICROSILICA%20IN%20CONCRETE&query.container-title=Nordic%20Concrete%20Research/Nordic%20concrete%20research",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=MICROSILICA%20IN%20CONCRETE"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: match"
+  ]
+ },
+ {
+  "title": "ROCKBOND: A NEW MICROSILICA CONCRETE BRIDGE DECK OVERLAY MATERIAL",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:ROCKBOND%20%20A%20NEW%20MICROSILICA%20CONCRETE%20BRIDGE%20DECK%20OVERLAY%20MATERIAL",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=ROCKBOND%3A%20A%20NEW%20MICROSILICA%20CONCRETE%20BRIDGE%20DECK%20OVERLAY%20MATERIAL"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "SILICA FUME, LATEX-MODIFIED PORTLAND CEMENT MORTARS AND CONCRETES",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:SILICA%20FUME%20%20LATEX-MODIFIED%20PORTLAND%20CEMENT%20MORTARS%20AND%20CONCRETES",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=SILICA%20FUME%2C%20LATEX-MODIFIED%20PORTLAND%20CEMENT%20MORTARS%20AND%20CONCRETES&query.container-title=Transportation%20Research%20Record%20Journal%20of%20the%20Transportation%20Research%20Board",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=SILICA%20FUME%2C%20LATEX-MODIFIED%20PORTLAND%20CEMENT%20MORTARS%20AND%20CONCRETES"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Using microsilica to increase concrete's resistance to aggressive chemicals",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Using%20microsilica%20to%20increase%20concrete%27s%20resistance%20to%20aggressive%20chemicals",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Using%20microsilica%20to%20increase%20concrete%27s%20resistance%20to%20aggressive%20chemicals&query.container-title=ACI%20Concrete%20International",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Using%20microsilica%20to%20increase%20concrete%27s%20resistance%20to%20aggressive%20chemicals"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Optimierter Einsatz von feinzerkleinertem Recyclingbeton in Schlackenzement / Optimizing the use of recycled concrete fines in slag-cement",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Optimierter%20Einsatz%20von%20feinzerkleinertem%20Recyclingbeton%20in%20Schlackenzement%20%2F%20Optimizing%20the%20use%20of%20recycled%20concrete%20fines%20in%20slag-cement",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Optimierter%20Einsatz%20von%20feinzerkleinertem%20Recyclingbeton%20in%20Schlackenzement%20/%20Optimizing%20the%20use%20of%20recycled%20concrete%20fines%20in%20slag-cement"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "THE GLASS CONTENT OF SLAG AND HYDRAULIC ACTIVITY",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:THE%20GLASS%20CONTENT%20OF%20SLAG%20AND%20HYDRAULIC%20ACTIVITY",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=THE%20GLASS%20CONTENT%20OF%20SLAG%20AND%20HYDRAULIC%20ACTIVITY"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "THE NEW CONCRETE STANDARDS - GETTING STARTED - AN INTRODUCTORY GUIDE TO THE NEW STANDARDS FOR CONCRETE BS EN 206-1 AND BS 8500",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:THE%20NEW%20CONCRETE%20STANDARDS%20-%20GETTING%20STARTED%20-%20AN%20INTRODUCTORY%20GUIDE%20TO%20THE%20NEW%20STANDARDS%20FOR%20CONCRETE%20BS%20EN%20206-1%20AND%20BS%208500",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=THE%20NEW%20CONCRETE%20STANDARDS%20-%20GETTING%20STARTED%20-%20AN%20INTRODUCTORY%20GUIDE%20TO%20THE%20NEW%20STANDARDS%20FOR%20CONCRETE%20BS%20EN%20206-1%20AND%20BS%208500&query.container-title=OpenGrey%20%28Institut%20de%20l%27Information%20Scientifique%20et%20Technique%29",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=THE%20NEW%20CONCRETE%20STANDARDS%20-%20GETTING%20STARTED%20-%20AN%20INTRODUCTORY%20GUIDE%20TO%20THE%20NEW%20STANDARDS%20FOR%20CONCRETE%20BS%20EN%20206-1%20AND%20BS%208500"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "D-Cracking Field Performance of Kansas Portland Cement Concrete Pavements Containing Limestone",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:D-Cracking%20Field%20Performance%20of%20Kansas%20Portland%20Cement%20Concrete%20Pavements%20Containing%20Limestone",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=D-Cracking%20Field%20Performance%20of%20Kansas%20Portland%20Cement%20Concrete%20Pavements%20Containing%20Limestone&query.container-title=Transportation%20Research%20Board%2091st%20Annual%20MeetingTransportation%20Research%20Board",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=D-Cracking%20Field%20Performance%20of%20Kansas%20Portland%20Cement%20Concrete%20Pavements%20Containing%20Limestone"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Duracem Evaluation for Kansas Paving Applications",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Duracem%20Evaluation%20for%20Kansas%20Paving%20Applications",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Duracem%20Evaluation%20for%20Kansas%20Paving%20Applications&query.container-title=KSU-23-6",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Duracem%20Evaluation%20for%20Kansas%20Paving%20Applications"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: rate-limited (HTTP 429), not waited out"
+  ]
+ },
+ {
+  "title": "Type IL cement effects on prestressing strand bond (K-TRAN KSU-25-1, active)",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://api.openalex.org/works?per-page=10&select=id,doi,title,publication_year,primary_location,locations,authorships&filter=title.search:Type%20IL%20cement%20effects%20on%20prestressing%20strand%20bond",
+   "https://api.crossref.org/works?rows=5&select=DOI,title,author,issued,container-title&query.bibliographic=Type%20IL%20cement%20effects%20on%20prestressing%20strand%20bond&query.container-title=KSU-25-1",
+   "https://api.semanticscholar.org/graph/v1/paper/search/match?fields=title,year,externalIds,openAccessPdf,venue&query=Type%20IL%20cement%20effects%20on%20prestressing%20strand%20bond"
+  ],
+  "log": [
+   "openalex title.search: 0 results, 0 alternative records",
+   "crossref bibliographic+container-title: 5 items, 0 matches",
+   "semantic scholar match: no match"
+  ]
+ }
+]
