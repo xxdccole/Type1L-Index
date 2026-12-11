@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?><?xml-stylesheet href='static/style.xsl' type='text/xsl'?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-12-11T12:26:50Z</responseDate><request verb="GetRecord" identifier="oai:riunet.upv.es:10251/34389" metadataPrefix="oai_dc">https://riunet.upv.es/server/oai/request</request><GetRecord><record><header><identifier>oai:riunet.upv.es:10251/34389</identifier><datestamp>2026-05-04T11:07:09Z</datestamp><setSpec>com_10251_11261</setSpec><setSpec>com_10251_11257</setSpec><setSpec>col_10251_8484</setSpec><setSpec>europeana</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:doc="http://www.lyncode.com/xoai" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+   <dc:title>Studio di conglomeranti cementizi contenenti differenti percentuali di calcestruzzo riciclato</dc:title>
+   <dc:creator>Gabaldón Pérez, Herminio José</dc:creator>
+   <dc:contributor>Perelló Roso, Ricardo</dc:contributor>
+   <dc:contributor>Escuela Técnica Superior de Arquitectura</dc:contributor>
+   <dc:contributor>Departamento de Mecánica de los Medios Continuos y Teoría de Estructuras</dc:contributor>
+   <dc:contributor>Centro de Investigación en Arquitectura, Patrimonio y Gestion para el desarrollo Sostenible</dc:contributor>
+   <dc:subject>Residuos de construcción y demolición-Gestión</dc:subject>
+   <dc:subject>Áridos (Materiales de construcción)</dc:subject>
+   <dc:subject>Reciclado</dc:subject>
+   <dc:subject>Resistencia de materiales</dc:subject>
+   <dc:subject>Hormigón</dc:subject>
+   <dc:subject>Ensayos de materiales de construcción</dc:subject>
+   <dc:subject>MECANICA DE LOS MEDIOS CONTINUOS Y TEORIA DE ESTRUCTURAS</dc:subject>
+   <dc:subject>Grado en Ingeniería de Edificación-Grau en Enginyeria d&amp;apos;Edificació</dc:subject>
+   <dc:description>TFG en intercambio académico. Università Politecnica delle Marche, Ancona (Italia)</dc:description>
+   <dc:description>La fabricación de hormigones con áridos reciclados procedentes de residuos de hormigón estructural no es frecuente aún en España, ni tampoco en Italia. La norma EHE del 2008 contiene un anejo en el que se presentan las recomendaciones orientadas a introducir la sustitución de parte del árido grueso por árido reciclado, bien garantizado para sustituciones de hasta el 20%. En Italia estos aspectos son regidos por la Norma Técnica para la Construcción (Norme Tecniche per le Costruzioni). Los objetivos  de este proyecto pretenden determinar el comportamiento a tracción, compresión, retracción y modulo elástico de los hormigones reciclados para todo el rango de sustitución (0, 20, 50 y 100%) de la fracción gruesa del árido a 28 días.</dc:description>
+   <dc:description>Gabaldón Pérez, HJ. (2013). Studio di conglomeranti cementizi contenenti differenti percentuali di calcestruzzo riciclato. https://riunet.upv.es/handle/10251/34389.</dc:description>
+   <dc:description>Archivo delegado</dc:description>
+   <dc:date>2013-12-10</dc:date>
+   <dc:type>info:eu-repo/semantics/bachelorThesis</dc:type>
+   <dc:identifier>https://riunet.upv.es/handle/10251/34389</dc:identifier>
+   <dc:language>spa</dc:language>
+   <dc:rights>http://rightsstatements.org/vocab/InC/1.0/</dc:rights>
+   <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+   <dc:format>application/pdf</dc:format>
+   <dc:publisher>Universitat Politècnica de València</dc:publisher>
+</oai_dc:dc></metadata></record></GetRecord></OAI-PMH>

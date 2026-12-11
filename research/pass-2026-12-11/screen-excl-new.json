@@ -1,0 +1,12 @@
+{
+"excluded": [
+218,
+220,
+221
+],
+"reasons": {
+"218": "\"concrete-historical data\" = specific historical data records in information systems (computer science homonym, not concrete the material)",
+"220": "pack cementation of borided layers on C35 steel (metallurgy homonym, not cement or concrete)",
+"221": "microbially induced calcite precipitation \"cementation\" of overburden soil (geotechnical biocementation, not cement or concrete)"
+}
+}

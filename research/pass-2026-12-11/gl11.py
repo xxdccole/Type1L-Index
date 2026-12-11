@@ -1,0 +1,28 @@
+"""pass-2026-12-11: English descriptions (glosses of the title; where a Crossref abstract was read, its gist) for non-English discovery hits (keyed by index in hits11new.json)."""
+GL11={
+188:'Italian-language paper (Bulletin Volcanologique, 1930) with petrographic observations on a Vesuvius pozzolana ("pozzolana di fuoco") (English gloss of the title).',
+193:'German-language paper (Bautechnik, 2003) on self-compacting concrete (SCC) (English gloss of the title).',
+194:'German-language paper (Beton- und Stahlbetonbau, 2002) on self-compacting concrete for bridge construction; the abstract notes SCC can improve construction quality and thus durability (English gloss of the title and abstract).',
+195:'German-language paper (Beton- und Stahlbetonbau, 2003) on self-compacting concrete (English gloss of the title).',
+196:'Portuguese-language book chapter (Open Science Research XII, 2023) evaluating the performance of a porous (pervious) concrete pavement made with coarse aggregates from construction and demolition waste (English gloss of the title and abstract).',
+197:'Spanish-language paper (Ingeniería y Ciencia, 2014) analysing two methods proposed to reduce the mechanical-strength gap between structural concrete made with recycled aggregates and conventional concrete (English gloss of the title and abstract).',
+198:'Spanish-language conference paper (2018) on structural lightweight concrete made with recycled aggregates (English gloss of the title).',
+199:'Spanish-language paper (Anales de Edificación, 2017) on the physical-mechanical characterization of structural concrete made with recycled aggregates, comparing fine- and coarse-aggregate substitution (English title given by the journal).',
+200:'German-language paper (Beton- und Stahlbetonbau, 2024) on the influence of recycled aggregate on the bond behaviour of reinforcing steel in concrete (English gloss of the title).',
+201:'German-language paper (Beton- und Stahlbetonbau, 2010) giving an overview of regulations for concrete with recycled aggregate (English gloss of the title).',
+202:'German-language paper (Beton- und Stahlbetonbau, 2024) reporting experience from eight practical projects using concrete with 100% recycled aggregate (English gloss of the title).',
+203:'Spanish-language paper (Materiales de Construcción, 1977) on the influence of Portland cement on the consistency of fresh concrete and the optimum grinding fineness, studied on fresh micro-concretes (English gloss of the title and abstract).',
+204:'Portuguese-language paper (Revista IBRACON de Estruturas e Materiais, 2010) on the effect of high temperatures on the compressive strength, tensile strength and modulus of deformation of concrete (English gloss of the title).',
+205:'Portuguese-language master\'s dissertation (Universidade de São Paulo) on how the mortar-bedding type and the use of dimensional adjustment units affect the compressive strength of concrete-block masonry (English gloss of the title).',
+206:'Portuguese-language paper (Matéria, Rio de Janeiro, 2021) on estimating the compressive strength and modulus of elasticity of concrete with non-destructive tests (English gloss of the title).',
+207:'Polish-language paper (Materiały Budowlane, 2015) on the durability of concrete in nuclear power facilities (English gloss of the title).',
+208:'Polish-language paper (Materiały Budowlane, 2018) on the effect of moisture on the durability of cellular (aerated) concrete (English gloss of the title).',
+209:'Polish-language paper (Materiały Budowlane, 2019) on the durability of autoclaved aerated concrete in the light of Polish experience (English gloss of the title).',
+210:'Portuguese-language paper (Ambiente Construído, 2017) on the influence of silica fume and metakaolin on the carbonation rate of concrete and its relation to strength, absorption and w/c ratio (English gloss of the title).',
+211:'Portuguese-language paper (Cerâmica, 2008) comparing the mechanical performance of silica fume and metakaolin as mineral additions in concrete structures (English gloss of the title).',
+212:'Portuguese-language paper (Ambiente Construído, 2012) on the use of metakaolin in dry (zero-slump) concrete, analysed with a response-surface approach (English gloss of the title).',
+213:'Polish-language paper (Materiały Budowlane, 2015) on environmentally active concrete paving-block surfaces (English gloss of the title).',
+214:'Polish-language paper (Materiały Budowlane, 2017) on roller-compacted concrete pavements for local roads and yards (English gloss of the title).',
+215:'Polish-language paper (Materiały Budowlane, 2017) on cast-in-place concrete pavements for local roads (English gloss of the title).',
+216:'Turkish-language paper (Adıyaman Üniversitesi Mühendislik Bilimleri Dergisi, 2022) on the flexural behaviour of reinforced autoclaved aerated concrete panels exposed to acid and sulfate (English gloss of the title and abstract).'}
+LANG11={188:'it'}

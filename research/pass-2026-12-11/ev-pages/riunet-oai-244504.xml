@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?><?xml-stylesheet href='static/style.xsl' type='text/xsl'?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-12-11T12:26:49Z</responseDate><request verb="GetRecord" identifier="oai:riunet.upv.es:10251/244504" metadataPrefix="oai_dc">https://riunet.upv.es/server/oai/request</request><GetRecord><record><header><identifier>oai:riunet.upv.es:10251/244504</identifier><datestamp>2026-11-17T21:09:53Z</datestamp><setSpec>com_10251_11261</setSpec><setSpec>com_10251_11257</setSpec><setSpec>col_10251_10971</setSpec><setSpec>europeana</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:doc="http://www.lyncode.com/xoai" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+   <dc:title>Propiedades en estado fresco y endurecido del hormigón autocompactante con sustitución parcial de cemento por polvo de vidrio</dc:title>
+   <dc:title>Fresh and Hardened Properties of Self-Compacting Concrete with Partial Cement Replacement by Glass Powder</dc:title>
+   <dc:title>Propietats en estat fresc i endurit del formigó autocompactant amb substitució parcial de ciment per pols de vidre</dc:title>
+   <dc:creator>Auñón Bachiller, Marta</dc:creator>
+   <dc:contributor>Lliso Ferrando, Josep Ramon</dc:contributor>
+   <dc:contributor>Valcuende Payá, Manuel Octavio</dc:contributor>
+   <dc:contributor>Departamento de Construcciones Arquitectónicas</dc:contributor>
+   <dc:contributor>Escuela Técnica Superior de Arquitectura</dc:contributor>
+   <dc:contributor>Instituto Interuniversitario de Investigación de Reconocimiento Molecular y Desarrollo Tecnológico</dc:contributor>
+   <dc:contributor>Centro de Investigación de Tecnología de la Edificación</dc:contributor>
+   <dc:subject>Hormigón autocompactante</dc:subject>
+   <dc:subject>Polvo de vidrio</dc:subject>
+   <dc:subject>Estado fresco</dc:subject>
+   <dc:subject>Propiedades mecánicas</dc:subject>
+   <dc:subject>Durabilidad</dc:subject>
+   <dc:subject>Sostenibilidad</dc:subject>
+   <dc:subject>Reciclado.</dc:subject>
+   <dc:subject>Self-compacting concrete</dc:subject>
+   <dc:subject>Glass powder</dc:subject>
+   <dc:subject>Fresh state</dc:subject>
+   <dc:subject>Mechanical properties</dc:subject>
+   <dc:subject>Durability</dc:subject>
+   <dc:subject>Sustainability</dc:subject>
+   <dc:subject>Waste valorisation.</dc:subject>
+   <dc:subject>Grado en Fundamentos de la Arquitectura-Grau en Fonaments de l&amp;apos;Arquitectura</dc:subject>
+   <dc:description>[ES] El hormigón autocompactante (HAC) se caracteriza por su elevada fluidez y su capacidad para compactarse bajo su propio peso sin necesidad de vibración, lo que permite mejorar la calidad del material y facilitar su puesta en obra. No obstante, su formulación suele requerir mayores contenidos de cemento que los hormigones convencionales, lo que conlleva un incremento del impacto ambiental asociado a la fabricación de este componente. En este contexto, la sustitución parcial del cemento por materiales de origen residual se presenta como una estrategia relevante para avanzar hacia una construcción más sostenible.
+El presente Trabajo Fin de Grado tiene como objetivo analizar la viabilidad del empleo de polvo de vidrio procedente de residuos como material sustitutivo parcial del cemento en hormigón autocompactante. Para ello, se estudiará la influencia de distintos porcentajes de sustitución sobre diversas propiedades del material.
+El programa experimental se centrará, en primer lugar, en la evaluación del comportamiento del hormigón en estado fresco mediante ensayos característicos del HAC, analizando parámetros como la fluidez, la capacidad de paso y la estabilidad de la mezcla. Asimismo, se estudiará el efecto de la incorporación del polvo de vidrio sobre las propiedades del hormigón en estado endurecido, mediante ensayos de resistencia mecánica y el análisis de la porosidad y la resistividad eléctrica del material.
+De forma complementaria, el trabajo abordará el estudio de la influencia del tamaño de partícula del vidrio molido en el comportamiento del material, evaluando su posible actividad puzolánica mediante ensayos específicos. Este análisis permitirá determinar cómo la finura del residuo puede afectar tanto a la reactividad del material como al desempeño global del hormigón.
+Los resultados obtenidos permitirán valorar el potencial del polvo de vidrio como material cementante suplementario en hormigones autocompactantes, contribuyendo al aprovechamiento de residuos y a la reducción del consumo de cemento en la producción de hormigón.</dc:description>
+   <dc:description>[EN] Self-compacting concrete (SCC) is characterised by its high fluidity and its ability to compact under its own weight without the need for vibration, which improves material quality and facilitates its placement. However, its formulation typically requires higher cement contents than conventional concrete, resulting in a greater environmental impact associated with cement production. In this context, the partial replacement of cement with waste-derived materials represents a relevant strategy for advancing towards more sustainable construction practices.
+The aim of this Final Degree Project is to analyse the feasibility of using glass powder obtained from waste as a partial cement replacement material in self-compacting concrete. To this end, the influence of different replacement percentages on various properties of the material will be studied.
+The experimental programme will focus firstly on evaluating the behaviour of the concrete in the fresh state through characteristic SCC tests, analysing parameters such as flowability, passing ability and mixture stability. In addition, the effect of incorporating glass powder on the properties of hardened concrete will be assessed through mechanical strength tests and the analysis of porosity and electrical resistivity.
+Furthermore, the study will address the influence of the particle size of the ground glass on the behaviour of the material, evaluating its potential pozzolanic activity through specific tests. This analysis will allow the assessment of how the fineness of the residue may affect both the reactivity of the material and the overall performance of the concrete.
+The results obtained will make it possible to evaluate the potential of glass powder as a supplementary cementitious material in self-compacting concrete, contributing to waste valorisation and to the reduction of cement consumption in concrete production.</dc:description>
+   <dc:description>Auñón Bachiller, M. (2026). Propiedades en estado fresco y endurecido del hormigón autocompactante con sustitución parcial de cemento por polvo de vidrio. https://riunet.upv.es/handle/10251/244504</dc:description>
+   <dc:description>TFGM</dc:description>
+   <dc:description>Archivo delegado</dc:description>
+   <dc:date>2026-11-17</dc:date>
+   <dc:type>info:eu-repo/semantics/bachelorThesis</dc:type>
+   <dc:identifier>https://riunet.upv.es/handle/10251/244504</dc:identifier>
+   <dc:language>spa</dc:language>
+   <dc:rights>http://rightsstatements.org/vocab/InC/1.0/</dc:rights>
+   <dc:rights>info:eu-repo/semantics/openAccess</dc:rights>
+   <dc:format>application/pdf</dc:format>
+</oai_dc:dc></metadata></record></GetRecord></OAI-PMH>

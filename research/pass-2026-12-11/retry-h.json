@@ -1,0 +1,1127 @@
+[
+ {
+  "title": "ALKALI-ACTIVATED SLAG",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dalkali%20and%20mti%3Dactivated%20and%20mti%3Dslag",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20alkali%20activated%20slag",
+   "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels&languages=en&ids=Q140118184|Q140205279|Q140209023|Q38381373|Q140219903"
+  ],
+  "log": [
+   "sudoc sru: 8 records, 0 matches",
+   "wikidata search: 5 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Hydration Characteristics of Sodium Sulfate Slag Cement System",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dhydration%20and%20mti%3Dcharacteristics%20and%20mti%3Dsodium%20and%20mti%3Dsulfate%20and%20mti%3Dslag%20and%20mti%3Dcement%20and%20mti%3Dsystem",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20hydration%20characteristics%20sodium%20sulfate%20slag%20cement"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Research on Hydration of Steel Slag Cement Activatedwith Waterglass",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dresearch%20and%20mti%3Dhydration%20and%20mti%3Dsteel%20and%20mti%3Dslag%20and%20mti%3Dcement%20and%20mti%3Dactivatedwith%20and%20mti%3Dwaterglass",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20research%20hydration%20steel%20slag%20cement%20activatedwith"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Utilization of Concrete Waste Aggregates Using Geopolymer Cement",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dutilization%20and%20mti%3Dconcrete%20and%20mti%3Dwaste%20and%20mti%3Daggregates%20and%20mti%3Dusing%20and%20mti%3Dgeopolymer%20and%20mti%3Dcement",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20utilization%20concrete%20waste%20aggregates%20using%20geopolymer"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "NUMERICAL METHOD AND RANDOM ANALYSIS OF CEMENT CONCRETE EXPANSION",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dnumerical%20and%20mti%3Dmethod%20and%20mti%3Drandom%20and%20mti%3Danalysis%20and%20mti%3Dcement%20and%20mti%3Dconcrete%20and%20mti%3Dexpansion",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20numerical%20method%20random%20analysis%20cement%20concrete"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Lime-pozzolan-cement grouts and their structural effects on composite masonry walls",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dlime%20and%20mti%3Dpozzolan%20and%20mti%3Dcement%20and%20mti%3Dgrouts%20and%20mti%3Dtheir%20and%20mti%3Dstructural%20and%20mti%3Deffects",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20lime%20pozzolan%20cement%20grouts%20their%20structural"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "A review of the current Australian standard test for shrinkage of modern concretes and its relevance in concrete specifications",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dreview%20and%20mti%3Dcurrent%20and%20mti%3Daustralian%20and%20mti%3Dstandard%20and%20mti%3Dtest%20and%20mti%3Dshrinkage%20and%20mti%3Dmodern",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20review%20current%20australian%20standard%20test%20shrinkage"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Shear and torsion design in the new Australian standard for concrete structures",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dshear%20and%20mti%3Dtorsion%20and%20mti%3Ddesign%20and%20mti%3Dnew%20and%20mti%3Daustralian%20and%20mti%3Dstandard%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20shear%20torsion%20design%20new%20australian%20standard"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "钢-混凝土复合的新模式——超高性能混凝土（UHPC／UHPFRC） 之三：收缩与裂缝，耐高温性能，渗透性与耐久性，设计指南",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%20and%20mti%3D%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%20and%20mti%3Duhpc%20and%20mti%3Duhpfrc%20and%20mti%3D%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%20and%20mti%3D%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD%20and%20mti%3D%E6%B8%97%E9%80%8F%E6%80%A7%E4%B8%8E%E8%80%90%E4%B9%85%E6%80%A7",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%20%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%20uhpc%20uhpfrc%20%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%20%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "碾压混凝土（RCC）在不同水力梯度下渗透和溶蚀特性研究",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E7%A2%BE%E5%8E%8B%E6%B7%B7%E5%87%9D%E5%9C%9F%20and%20mti%3Drcc%20and%20mti%3D%E5%9C%A8%E4%B8%8D%E5%90%8C%E6%B0%B4%E5%8A%9B%E6%A2%AF%E5%BA%A6%E4%B8%8B%E6%B8%97%E9%80%8F%E5%92%8C%E6%BA%B6%E8%9A%80%E7%89%B9%E6%80%A7%E7%A0%94%E7%A9%B6",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E7%A2%BE%E5%8E%8B%E6%B7%B7%E5%87%9D%E5%9C%9F%20rcc%20%E5%9C%A8%E4%B8%8D%E5%90%8C%E6%B0%B4%E5%8A%9B%E6%A2%AF%E5%BA%A6%E4%B8%8B%E6%B8%97%E9%80%8F%E5%92%8C%E6%BA%B6%E8%9A%80%E7%89%B9%E6%80%A7%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Balok Dan Pelat Beton Bertulang",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dbalok%20and%20mti%3Ddan%20and%20mti%3Dpelat%20and%20mti%3Dbeton%20and%20mti%3Dbertulang",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20balok%20dan%20pelat%20beton%20bertulang"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "CHLORIDE PERMEABILITIES OF RIGID CONCRETE BRIDGE DECK OVERLAYS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dchloride%20and%20mti%3Dpermeabilities%20and%20mti%3Drigid%20and%20mti%3Dconcrete%20and%20mti%3Dbridge%20and%20mti%3Ddeck%20and%20mti%3Doverlays",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20chloride%20permeabilities%20rigid%20concrete%20bridge%20deck"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Evaluating a 50 year Old Concrete Bridge",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Devaluating%20and%20mti%3Dyear%20and%20mti%3Dold%20and%20mti%3Dconcrete%20and%20mti%3Dbridge",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20evaluating%20year%20old%20concrete%20bridge"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "PERFORMANCE OF BRIDGE DECK CONCRETE OVERLAYS. EXTENDING THE LIFE OF BRIDGES--SYMPOSIUM, LAKE BUENA VISTA, FLORIDA, DECEMBER 5, 1989",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dperformance%20and%20mti%3Dbridge%20and%20mti%3Ddeck%20and%20mti%3Dconcrete%20and%20mti%3Doverlays%20and%20mti%3Dextending%20and%20mti%3Dlife",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20performance%20bridge%20deck%20concrete%20overlays%20extending"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "《高层建筑混凝土结构技术规程（JGJ3—2002）》的学习体会",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E9%AB%98%E5%B1%82%E5%BB%BA%E7%AD%91%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%20and%20mti%3Djgj3%20and%20mti%3D2002%20and%20mti%3D%E7%9A%84%E5%AD%A6%E4%B9%A0%E4%BD%93%E4%BC%9A",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E9%AB%98%E5%B1%82%E5%BB%BA%E7%AD%91%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%20jgj3%202002%20%E7%9A%84%E5%AD%A6%E4%B9%A0%E4%BD%93%E4%BC%9A"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "纤维增强复合材料(FRP)约束混凝土矩形柱应力-应变关系的研究",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E7%BA%A4%E7%BB%B4%E5%A2%9E%E5%BC%BA%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99%20and%20mti%3Dfrp%20and%20mti%3D%E7%BA%A6%E6%9D%9F%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%9F%A9%E5%BD%A2%E6%9F%B1%E5%BA%94%E5%8A%9B%20and%20mti%3D%E5%BA%94%E5%8F%98%E5%85%B3%E7%B3%BB%E7%9A%84%E7%A0%94%E7%A9%B6",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E7%BA%A4%E7%BB%B4%E5%A2%9E%E5%BC%BA%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99%20frp%20%E7%BA%A6%E6%9D%9F%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%9F%A9%E5%BD%A2%E6%9F%B1%E5%BA%94%E5%8A%9B%20%E5%BA%94%E5%8F%98%E5%85%B3%E7%B3%BB%E7%9A%84%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Estudio técnico del diseño y dosificación de hormigón permeable modificado con propiedades de impermeabilización",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Destudio%20and%20mti%3Dtecnico%20and%20mti%3Ddiseno%20and%20mti%3Ddosificacion%20and%20mti%3Dhormigon%20and%20mti%3Dpermeable%20and%20mti%3Dmodificado",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20estudio%20tecnico%20diseno%20dosificacion%20hormigon%20permeable"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Influence on the performance of road cement concrete of coarse aggregate content",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dinfluence%20and%20mti%3Dperformance%20and%20mti%3Droad%20and%20mti%3Dcement%20and%20mti%3Dconcrete%20and%20mti%3Dcoarse%20and%20mti%3Daggregate",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20influence%20performance%20road%20cement%20concrete%20coarse"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "PE01《连锁混凝土路面砖透水路面设计和施工指南》（下）",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dpe01%20and%20mti%3D%E8%BF%9E%E9%94%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E7%A0%96%E9%80%8F%E6%B0%B4%E8%B7%AF%E9%9D%A2%E8%AE%BE%E8%AE%A1%E5%92%8C%E6%96%BD%E5%B7%A5%E6%8C%87%E5%8D%97",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20pe01%20%E8%BF%9E%E9%94%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E7%A0%96%E9%80%8F%E6%B0%B4%E8%B7%AF%E9%9D%A2%E8%AE%BE%E8%AE%A1%E5%92%8C%E6%96%BD%E5%B7%A5%E6%8C%87%E5%8D%97"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "REPAIR OF CONCRETE PAVEMENTS USING SYNTHETIC RESINS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Drepair%20and%20mti%3Dconcrete%20and%20mti%3Dpavements%20and%20mti%3Dusing%20and%20mti%3Dsynthetic%20and%20mti%3Dresins",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20repair%20concrete%20pavements%20using%20synthetic%20resins"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "《透水水泥混凝土路面技术规程》CJJ/T135-2009编制与研究",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E9%80%8F%E6%B0%B4%E6%B0%B4%E6%B3%A5%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%20and%20mti%3Dcjj%20and%20mti%3Dt135%20and%20mti%3D2009%E7%BC%96%E5%88%B6%E4%B8%8E%E7%A0%94%E7%A9%B6",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E9%80%8F%E6%B0%B4%E6%B0%B4%E6%B3%A5%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%20cjj%20t135%202009%E7%BC%96%E5%88%B6%E4%B8%8E%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "聚丙烯仿钢纤维（PPTF）透水混凝土试验研究",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%20and%20mti%3Dpptf%20and%20mti%3D%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%20pptf%20%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "透水混凝土應用在港灣構造物設施與公路路面成效評估之研究(2/2)",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%87%89%E7%94%A8%E5%9C%A8%E6%B8%AF%E7%81%A3%E6%A7%8B%E9%80%A0%E7%89%A9%E8%A8%AD%E6%96%BD%E8%88%87%E5%85%AC%E8%B7%AF%E8%B7%AF%E9%9D%A2%E6%88%90%E6%95%88%E8%A9%95%E4%BC%B0%E4%B9%8B%E7%A0%94%E7%A9%B6",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%87%89%E7%94%A8%E5%9C%A8%E6%B8%AF%E7%81%A3%E6%A7%8B%E9%80%A0%E7%89%A9%E8%A8%AD%E6%96%BD%E8%88%87%E5%85%AC%E8%B7%AF%E8%B7%AF%E9%9D%A2%E6%88%90%E6%95%88%E8%A9%95%E4%BC%B0%E4%B9%8B%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "CRACKS IN LATEX-MODIFIED CONCRETE OVERLAYS--HOW THEY GET THERE, HOW SERIOUS THEY ARE, AND WHAT TO DO ABOUT THEM",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dcracks%20and%20mti%3Dlatex%20and%20mti%3Dmodified%20and%20mti%3Dconcrete%20and%20mti%3Doverlays%20and%20mti%3Dhow%20and%20mti%3Dthey",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20cracks%20latex%20modified%20concrete%20overlays%20how"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "SEISMIC DESIGN AND PERFORMANCE OF PRECAST CONCRETE SEGMENTAL BRIDGE COLUMNS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dseismic%20and%20mti%3Ddesign%20and%20mti%3Dperformance%20and%20mti%3Dprecast%20and%20mti%3Dconcrete%20and%20mti%3Dsegmental%20and%20mti%3Dbridge",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20seismic%20design%20performance%20precast%20concrete%20segmental"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "An investigation on the scope and applications of recycled aggregates in the Hong Kong construction industry",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dinvestigation%20and%20mti%3Dscope%20and%20mti%3Dapplications%20and%20mti%3Drecycled%20and%20mti%3Daggregates%20and%20mti%3Dhong%20and%20mti%3Dkong",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20investigation%20scope%20applications%20recycled%20aggregates%20hong"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Drying shrinkage behavior of recycled aggregate concrete",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Ddrying%20and%20mti%3Dshrinkage%20and%20mti%3Dbehavior%20and%20mti%3Drecycled%20and%20mti%3Daggregate%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20drying%20shrinkage%20behavior%20recycled%20aggregate%20concrete"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Grundlagen fuer die Verwendung von Recyclingbeton aus Betongranulat",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dgrundlagen%20and%20mti%3Dfuer%20and%20mti%3Dverwendung%20and%20mti%3Drecyclingbeton%20and%20mti%3Daus%20and%20mti%3Dbetongranulat",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20grundlagen%20fuer%20verwendung%20recyclingbeton%20aus%20betongranulat"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "The Properties of Recycled Concrete",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dproperties%20and%20mti%3Drecycled%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20properties%20recycled%20concrete",
+   "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels&languages=en&ids=Q140215271|Q140234605|Q57873467|Q90813627|Q61738398"
+  ],
+  "log": [
+   "sudoc sru: 7 records, 0 matches",
+   "wikidata search: 5 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "天然与再生骨料混凝土水灰比统一定则（I）——粗骨料强度的影响",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E5%A4%A9%E7%84%B6%E4%B8%8E%E5%86%8D%E7%94%9F%E9%AA%A8%E6%96%99%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%B0%B4%E7%81%B0%E6%AF%94%E7%BB%9F%E4%B8%80%E5%AE%9A%E5%88%99%20and%20mti%3D%E7%B2%97%E9%AA%A8%E6%96%99%E5%BC%BA%E5%BA%A6%E7%9A%84%E5%BD%B1%E5%93%8D",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E5%A4%A9%E7%84%B6%E4%B8%8E%E5%86%8D%E7%94%9F%E9%AA%A8%E6%96%99%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%B0%B4%E7%81%B0%E6%AF%94%E7%BB%9F%E4%B8%80%E5%AE%9A%E5%88%99%20%E7%B2%97%E9%AA%A8%E6%96%99%E5%BC%BA%E5%BA%A6%E7%9A%84%E5%BD%B1%E5%93%8D"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "FRP材料加固混凝土结构应用的新领域——嵌入式（NSM）加固法",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dfrp%E6%9D%90%E6%96%99%E5%8A%A0%E5%9B%BA%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E5%BA%94%E7%94%A8%E7%9A%84%E6%96%B0%E9%A2%86%E5%9F%9F%20and%20mti%3D%E5%B5%8C%E5%85%A5%E5%BC%8F%20and%20mti%3Dnsm%20and%20mti%3D%E5%8A%A0%E5%9B%BA%E6%B3%95",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20frp%E6%9D%90%E6%96%99%E5%8A%A0%E5%9B%BA%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E5%BA%94%E7%94%A8%E7%9A%84%E6%96%B0%E9%A2%86%E5%9F%9F%20%E5%B5%8C%E5%85%A5%E5%BC%8F%20nsm%20%E5%8A%A0%E5%9B%BA%E6%B3%95"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Propietats en estat fresc i endurit del formigó autocompactant amb substitució parcial de ciment per pols de vidre",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dpropietats%20and%20mti%3Destat%20and%20mti%3Dfresc%20and%20mti%3Dendurit%20and%20mti%3Dformigo%20and%20mti%3Dautocompactant%20and%20mti%3Damb",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20propietats%20estat%20fresc%20endurit%20formigo%20autocompactant"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "28 d和90 d粉煤灰混凝土性能的对比分析",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dd%E5%92%8C90%20and%20mti%3Dd%E7%B2%89%E7%85%A4%E7%81%B0%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%80%A7%E8%83%BD%E7%9A%84%E5%AF%B9%E6%AF%94%E5%88%86%E6%9E%90",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20d%E5%92%8C90%20d%E7%B2%89%E7%85%A4%E7%81%B0%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%80%A7%E8%83%BD%E7%9A%84%E5%AF%B9%E6%AF%94%E5%88%86%E6%9E%90"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "A 10-YEAR REPORT ON PERFORMANCE OF BONDED CONCRETE RESURFACINGS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dyear%20and%20mti%3Dreport%20and%20mti%3Dperformance%20and%20mti%3Dbonded%20and%20mti%3Dconcrete%20and%20mti%3Dresurfacings",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20year%20report%20performance%20bonded%20concrete%20resurfacings"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "ANALISIS MEKANIS BETON BUSA DENGAN KOMBINASI SERAT SABUT KELAPA SERTA BAHAN TAMBAHAN ABU SEKAM PADI DAN SERBUK CANGKANG TELUR",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Danalisis%20and%20mti%3Dmekanis%20and%20mti%3Dbeton%20and%20mti%3Dbusa%20and%20mti%3Ddengan%20and%20mti%3Dkombinasi%20and%20mti%3Dserat",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20analisis%20mekanis%20beton%20busa%20dengan%20kombinasi"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Comportamento del calcestruzzo riciclato sotto carichi ciclici",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dcomportamento%20and%20mti%3Dcalcestruzzo%20and%20mti%3Driciclato%20and%20mti%3Dsotto%20and%20mti%3Dcarichi%20and%20mti%3Dciclici",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20comportamento%20calcestruzzo%20riciclato%20sotto%20carichi%20ciclici"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "ETTRINGITE ET THAUMASITE DANS LE MORTIER DE LA DIGUE DU LARGE DU PORT DE CHERBOURG",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dettringite%20and%20mti%3Dthaumasite%20and%20mti%3Ddans%20and%20mti%3Dmortier%20and%20mti%3Ddigue%20and%20mti%3Dlarge%20and%20mti%3Dport",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20ettringite%20thaumasite%20dans%20mortier%20digue%20large"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "INTERACTION ENTRE LES REDUCTEURS D'EAU-PLASTIFIANTS ET LES CIMENTS. EXPERIENCE TIREE DES CHAUSSEES EN BETON",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dinteraction%20and%20mti%3Dentre%20and%20mti%3Dreducteurs%20and%20mti%3Deau%20and%20mti%3Dplastifiants%20and%20mti%3Dciments%20and%20mti%3Dexperience",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20interaction%20entre%20reducteurs%20eau%20plastifiants%20ciments"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "JC714快硬硫铝酸盐水泥、JC435快硬铁铝酸盐水泥和JC／T 659低碱度硫铝酸盐水泥产品标准修订内容介绍",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Djc714%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%20and%20mti%3Djc435%E5%BF%AB%E7%A1%AC%E9%93%81%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E5%92%8Cjc%20and%20mti%3D659%E4%BD%8E%E7%A2%B1%E5%BA%A6%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E4%BA%A7%E5%93%81%E6%A0%87%E5%87%86%E4%BF%AE%E8%AE%A2%E5%86%85%E5%AE%B9%E4%BB%8B%E7%BB%8D",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20jc714%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%20jc435%E5%BF%AB%E7%A1%AC%E9%93%81%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E5%92%8Cjc%20659%E4%BD%8E%E7%A2%B1%E5%BA%A6%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E4%BA%A7%E5%93%81%E6%A0%87%E5%87%86%E4%BF%AE%E8%AE%A2%E5%86%85%E5%AE%B9%E4%BB%8B%E7%BB%8D"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "JC／T《硫铝酸钙改性硅酸盐水泥》行业标准介绍",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E7%A1%AB%E9%93%9D%E9%85%B8%E9%92%99%E6%94%B9%E6%80%A7%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%20and%20mti%3D%E8%A1%8C%E4%B8%9A%E6%A0%87%E5%87%86%E4%BB%8B%E7%BB%8D",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E7%A1%AB%E9%93%9D%E9%85%B8%E9%92%99%E6%94%B9%E6%80%A7%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%20%E8%A1%8C%E4%B8%9A%E6%A0%87%E5%87%86%E4%BB%8B%E7%BB%8D"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "KARAKTERISTIK BETON BUSA YANG MENGALAMI BEBAN TEKAN",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dkarakteristik%20and%20mti%3Dbeton%20and%20mti%3Dbusa%20and%20mti%3Dyang%20and%20mti%3Dmengalami%20and%20mti%3Dbeban%20and%20mti%3Dtekan",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20karakteristik%20beton%20busa%20yang%20mengalami%20beban"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "L'ERODABILITE DES MATERIAUX DE LA COUCHE DE FONDATION ET DE LA COUCHE DE FORME DES CHAUSSEES EN BETON",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Derodabilite%20and%20mti%3Dmateriaux%20and%20mti%3Dcouche%20and%20mti%3Dfondation%20and%20mti%3Dcouche%20and%20mti%3Dforme%20and%20mti%3Dchaussees",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20erodabilite%20materiaux%20couche%20fondation%20couche%20forme"
+  ],
+  "log": [
+   "sudoc sru: 1 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "ODOT EXPERIENCE WITH SILICA-FUME CONCRETE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dodot%20and%20mti%3Dexperience%20and%20mti%3Dsilica%20and%20mti%3Dfume%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20odot%20experience%20silica%20fume%20concrete"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "REVETEMENTS EN BETON. PARTENARIAT CIMBETON, SPECBEA, SNBPE POUR LE DEVELOPPEMENT DU BETON DE CIMENT DANS LES CHAUSSEES",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Drevetements%20and%20mti%3Dbeton%20and%20mti%3Dpartenariat%20and%20mti%3Dcimbeton%20and%20mti%3Dspecbea%20and%20mti%3Dsnbpe%20and%20mti%3Dpour",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20revetements%20beton%20partenariat%20cimbeton%20specbea%20snbpe"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "SO3对阿利特—硫铝酸盐水泥熟料中C3S,C4A3S^—矿物形成影响？…",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dso3%E5%AF%B9%E9%98%BF%E5%88%A9%E7%89%B9%20and%20mti%3D%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%B8%ADc3s%20and%20mti%3Dc4a3s%20and%20mti%3D%E7%9F%BF%E7%89%A9%E5%BD%A2%E6%88%90%E5%BD%B1%E5%93%8D",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20so3%E5%AF%B9%E9%98%BF%E5%88%A9%E7%89%B9%20%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%B8%ADc3s%20c4a3s%20%E7%9F%BF%E7%89%A9%E5%BD%A2%E6%88%90%E5%BD%B1%E5%93%8D"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Studio di conglomeranti cementizi contenenti differenti percentuali di calcestruzzo riciclato",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dstudio%20and%20mti%3Dconglomeranti%20and%20mti%3Dcementizi%20and%20mti%3Dcontenenti%20and%20mti%3Ddifferenti%20and%20mti%3Dpercentuali%20and%20mti%3Dcalcestruzzo",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20studio%20conglomeranti%20cementizi%20contenenti%20differenti%20percentuali"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "UNTERSUCHUNGEN VON MASSENBETON IN DER TEMPERATURSPANNUNGS-PRUEFMASCHINE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Duntersuchungen%20and%20mti%3Dmassenbeton%20and%20mti%3Dtemperaturspannungs%20and%20mti%3Dpruefmaschine",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20untersuchungen%20massenbeton%20temperaturspannungs%20pruefmaschine"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Utilización de hormigón celular como base y subbase en la construcción de carreteras",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dutilizacion%20and%20mti%3Dhormigon%20and%20mti%3Dcelular%20and%20mti%3Dcomo%20and%20mti%3Dbase%20and%20mti%3Dsubbase%20and%20mti%3Dconstruccion",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20utilizacion%20hormigon%20celular%20como%20base%20subbase"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "三掺（S95矿粉＋II级粉煤灰＋石屑）配制C30抗渗P6泵送混凝土在污水处理厂生化池（CASS池）的应用实例",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Ds95%E7%9F%BF%E7%B2%89%20and%20mti%3Dii%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%20and%20mti%3D%E9%85%8D%E5%88%B6c30%E6%8A%97%E6%B8%97p6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%20and%20mti%3Dcass%E6%B1%A0%20and%20mti%3D%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20s95%E7%9F%BF%E7%B2%89%20ii%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%20%E9%85%8D%E5%88%B6c30%E6%8A%97%E6%B8%97p6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%20cass%E6%B1%A0%20%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "低温变温（5℃→-3℃）养护下不同水灰比混凝土抗氯离子渗透性试验研究",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E4%BD%8E%E6%B8%A9%E5%8F%98%E6%B8%A9%20and%20mti%3D%E5%85%BB%E6%8A%A4%E4%B8%8B%E4%B8%8D%E5%90%8C%E6%B0%B4%E7%81%B0%E6%AF%94%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%8A%97%E6%B0%AF%E7%A6%BB%E5%AD%90%E6%B8%97%E9%80%8F%E6%80%A7%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E4%BD%8E%E6%B8%A9%E5%8F%98%E6%B8%A9%20%E5%85%BB%E6%8A%A4%E4%B8%8B%E4%B8%8D%E5%90%8C%E6%B0%B4%E7%81%B0%E6%AF%94%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%8A%97%E6%B0%AF%E7%A6%BB%E5%AD%90%E6%B8%97%E9%80%8F%E6%80%A7%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "含C 4 A 3 S矿物硅酸盐水泥熟料体系研究进展",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Ds%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20s%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "快硬硫铝酸盐水泥（R．SAC）在路面工程中的应用",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%20and%20mti%3Dsac%20and%20mti%3D%E5%9C%A8%E8%B7%AF%E9%9D%A2%E5%B7%A5%E7%A8%8B%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%20sac%20%E5%9C%A8%E8%B7%AF%E9%9D%A2%E5%B7%A5%E7%A8%8B%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "用Φ3.3m×52m预分解窑煅烧抗硫酸盐硅酸盐水泥熟料",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E7%94%A8%CF%863%20and%20mti%3D52m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E7%94%A8%CF%863%2052m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "硫（铁）铝酸盐水泥生料在Φ10m×20m储库中的沉降离析分析",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%94%9F%E6%96%99%E5%9C%A8%CF%8610m%20and%20mti%3D20m%E5%82%A8%E5%BA%93%E4%B8%AD%E7%9A%84%E6%B2%89%E9%99%8D%E7%A6%BB%E6%9E%90%E5%88%86%E6%9E%90",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%94%9F%E6%96%99%E5%9C%A8%CF%8610m%2020m%E5%82%A8%E5%BA%93%E4%B8%AD%E7%9A%84%E6%B2%89%E9%99%8D%E7%A6%BB%E6%9E%90%E5%88%86%E6%9E%90"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "超大掺量粉煤灰在大体积底板混凝土中的研究应用——深圳平安金融中心4.5m厚大体积底板",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E8%B6%85%E5%A4%A7%E6%8E%BA%E9%87%8F%E7%B2%89%E7%85%A4%E7%81%B0%E5%9C%A8%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF%E6%B7%B7%E5%87%9D%E5%9C%9F%E4%B8%AD%E7%9A%84%E7%A0%94%E7%A9%B6%E5%BA%94%E7%94%A8%20and%20mti%3D%E6%B7%B1%E5%9C%B3%E5%B9%B3%E5%AE%89%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%834%20and%20mti%3D5m%E5%8E%9A%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E8%B6%85%E5%A4%A7%E6%8E%BA%E9%87%8F%E7%B2%89%E7%85%A4%E7%81%B0%E5%9C%A8%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF%E6%B7%B7%E5%87%9D%E5%9C%9F%E4%B8%AD%E7%9A%84%E7%A0%94%E7%A9%B6%E5%BA%94%E7%94%A8%20%E6%B7%B1%E5%9C%B3%E5%B9%B3%E5%AE%89%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%834%205m%E5%8E%9A%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "针对JC/T 853-1999《硅酸盐水泥熟料》的看法及几点建议",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E9%92%88%E5%AF%B9jc%20and%20mti%3D853%20and%20mti%3D1999%20and%20mti%3D%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%20and%20mti%3D%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E9%92%88%E5%AF%B9jc%20853%201999%20%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%20%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "CARBONATION IN REINFORCED CONCRETE: A BIBLIOGRAPHY",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dcarbonation%20and%20mti%3Dreinforced%20and%20mti%3Dconcrete%20and%20mti%3Dbibliography",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20carbonation%20reinforced%20concrete%20bibliography"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "DURABILITE DES BETONS : CAS DES GRANULATS REACTIFS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Ddurabilite%20and%20mti%3Dbetons%20and%20mti%3Dcas%20and%20mti%3Dgranulats%20and%20mti%3Dreactifs",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20durabilite%20betons%20cas%20granulats%20reactifs"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "HOW CHLORIDES AFFECT CONCRETE USED WITH REINFORCING STEEL",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dhow%20and%20mti%3Dchlorides%20and%20mti%3Daffect%20and%20mti%3Dconcrete%20and%20mti%3Dused%20and%20mti%3Dreinforcing%20and%20mti%3Dsteel",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20how%20chlorides%20affect%20concrete%20used%20reinforcing"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Influenţa coroziunii elementelor din beton asupra stabilităţii construcţiilor",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dinfluenta%20and%20mti%3Dcoroziunii%20and%20mti%3Delementelor%20and%20mti%3Ddin%20and%20mti%3Dbeton%20and%20mti%3Dasupra%20and%20mti%3Dstabilitatii",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20influenta%20coroziunii%20elementelor%20din%20beton%20asupra"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "PENETRATION OF CHLORIDE INTO CONCRETE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dpenetration%20and%20mti%3Dchloride%20and%20mti%3Dinto%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20penetration%20chloride%20into%20concrete",
+   "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels&languages=en&ids=Q59104114|Q109713953|Q59403694|Q98916842|Q140238453"
+  ],
+  "log": [
+   "sudoc sru: 4 records, 0 matches",
+   "wikidata search: 5 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "《普通混凝土长期性能和耐久性能试验方法标准》GB/T50082-2009简介",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E6%99%AE%E9%80%9A%E6%B7%B7%E5%87%9D%E5%9C%9F%E9%95%BF%E6%9C%9F%E6%80%A7%E8%83%BD%E5%92%8C%E8%80%90%E4%B9%85%E6%80%A7%E8%83%BD%E8%AF%95%E9%AA%8C%E6%96%B9%E6%B3%95%E6%A0%87%E5%87%86%20and%20mti%3Dt50082%20and%20mti%3D2009%E7%AE%80%E4%BB%8B",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E6%99%AE%E9%80%9A%E6%B7%B7%E5%87%9D%E5%9C%9F%E9%95%BF%E6%9C%9F%E6%80%A7%E8%83%BD%E5%92%8C%E8%80%90%E4%B9%85%E6%80%A7%E8%83%BD%E8%AF%95%E9%AA%8C%E6%96%B9%E6%B3%95%E6%A0%87%E5%87%86%20t50082%202009%E7%AE%80%E4%BB%8B"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "混凝土耐久性在线监测（II）：含水量变化",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%80%90%E4%B9%85%E6%80%A7%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%B5%8B%20and%20mti%3D%E5%90%AB%E6%B0%B4%E9%87%8F%E5%8F%98%E5%8C%96",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%80%90%E4%B9%85%E6%80%A7%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%B5%8B%20%E5%90%AB%E6%B0%B4%E9%87%8F%E5%8F%98%E5%8C%96"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "ENVIRONMENTAL IMPACT ASSESSMENT OF CEMENT-CONCRETE SYSTEM",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Denvironmental%20and%20mti%3Dimpact%20and%20mti%3Dassessment%20and%20mti%3Dcement%20and%20mti%3Dconcrete%20and%20mti%3Dsystem",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20environmental%20impact%20assessment%20cement%20concrete%20system"
+  ],
+  "log": [
+   "sudoc sru: 1 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "CONTRIBUTION TO THE STUDY OF FRESH CONCRETE RHEOLOGY",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dcontribution%20and%20mti%3Dstudy%20and%20mti%3Dfresh%20and%20mti%3Dconcrete%20and%20mti%3Drheology",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20contribution%20study%20fresh%20concrete%20rheology"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Influence of Al 2 O 3 nanoparticles on the compressive strength and workability of blended concrete",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dinfluence%20and%20mti%3Dnanoparticles%20and%20mti%3Dcompressive%20and%20mti%3Dstrength%20and%20mti%3Dworkability%20and%20mti%3Dblended%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20influence%20nanoparticles%20compressive%20strength%20workability%20blended"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "THERMAL TREATMENT OF CONCRETE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dthermal%20and%20mti%3Dtreatment%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20thermal%20treatment%20concrete",
+   "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels&languages=en&ids=Q92817182|Q129412310|Q42225177|Q129388133|Q127857844"
+  ],
+  "log": [
+   "sudoc sru: 1 records, 0 matches",
+   "wikidata search: 5 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "ANALISIS PENGGUNAAN PASIR PANTAI SAMPUR SEBAGAI AGREGAT HALUS TERHADAP KUAT TEKAN BETON",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Danalisis%20and%20mti%3Dpenggunaan%20and%20mti%3Dpasir%20and%20mti%3Dpantai%20and%20mti%3Dsampur%20and%20mti%3Dsebagai%20and%20mti%3Dagregat",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20analisis%20penggunaan%20pasir%20pantai%20sampur%20sebagai"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "The Long Term Creep of the Wylfa P.V. Concrete for Loading Ages up to 12 1/2 Years",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dlong%20and%20mti%3Dterm%20and%20mti%3Dcreep%20and%20mti%3Dwylfa%20and%20mti%3Dconcrete%20and%20mti%3Dloading%20and%20mti%3Dages",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20long%20term%20creep%20wylfa%20concrete%20loading"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "用ANSYS Solid 65单元分析混凝土组合构件复杂应力",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3D%E7%94%A8ansys%20and%20mti%3Dsolid%20and%20mti%3D65%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20%E7%94%A8ansys%20solid%2065%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Deneysel Sonuçların Analizinde Yapay Sinir Ağları Kullanımı Ve Beton Dayanım Testi İçin Bir Uygulama",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Ddeneysel%20and%20mti%3Dsonuclar%C4%B1n%20and%20mti%3Danalizinde%20and%20mti%3Dyapay%20and%20mti%3Dsinir%20and%20mti%3Daglar%C4%B1%20and%20mti%3Dkullan%C4%B1m%C4%B1",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20deneysel%20sonuclar%C4%B1n%20analizinde%20yapay%20sinir%20aglar%C4%B1"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "LIME-CLAY MINERAL REACTION PRODUCTS",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dlime%20and%20mti%3Dclay%20and%20mti%3Dmineral%20and%20mti%3Dreaction%20and%20mti%3Dproducts",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20lime%20clay%20mineral%20reaction%20products"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "X-ray diffraction studies on the transformation of kaolinite into metakaolin: I. Variability of interlayer spacings",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dray%20and%20mti%3Ddiffraction%20and%20mti%3Dstudies%20and%20mti%3Dtransformation%20and%20mti%3Dkaolinite%20and%20mti%3Dinto%20and%20mti%3Dmetakaolin",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20ray%20diffraction%20studies%20transformation%20kaolinite%20into",
+   "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels&languages=en&ids=Q128379199"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 1 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "KUAT TEKAN BETON GEOPOLYMER BERBAHAN DASAR ABU TERBANG (FLY ASH)",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dkuat%20and%20mti%3Dtekan%20and%20mti%3Dbeton%20and%20mti%3Dgeopolymer%20and%20mti%3Dberbahan%20and%20mti%3Ddasar%20and%20mti%3Dabu",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20kuat%20tekan%20beton%20geopolymer%20berbahan%20dasar"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "STRENGTH EFFECT OF F MINERAL ADMIXTURE ON CEMENT CONCRETE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dstrength%20and%20mti%3Deffect%20and%20mti%3Dmineral%20and%20mti%3Dadmixture%20and%20mti%3Dcement%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20strength%20effect%20mineral%20admixture%20cement%20concrete",
+   "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels&languages=en&ids=Q59299147"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 1 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "EXPERIMENTAL INSTALLATION OF A CONCRETE BRIDGE-DECK OVERLAY CONTAINING SILICA FUME",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dexperimental%20and%20mti%3Dinstallation%20and%20mti%3Dconcrete%20and%20mti%3Dbridge%20and%20mti%3Ddeck%20and%20mti%3Doverlay%20and%20mti%3Dcontaining",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20experimental%20installation%20concrete%20bridge%20deck%20overlay"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "MICROSILICA IN CONCRETE",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dmicrosilica%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20microsilica%20concrete",
+   "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels&languages=en&ids=Q93190385|Q91115832|Q114192076|Q129658248|Q129197168"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 5 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "ROCKBOND: A NEW MICROSILICA CONCRETE BRIDGE DECK OVERLAY MATERIAL",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Drockbond%20and%20mti%3Dnew%20and%20mti%3Dmicrosilica%20and%20mti%3Dconcrete%20and%20mti%3Dbridge%20and%20mti%3Ddeck%20and%20mti%3Doverlay",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20rockbond%20new%20microsilica%20concrete%20bridge%20deck"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "SILICA FUME, LATEX-MODIFIED PORTLAND CEMENT MORTARS AND CONCRETES",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dsilica%20and%20mti%3Dfume%20and%20mti%3Dlatex%20and%20mti%3Dmodified%20and%20mti%3Dportland%20and%20mti%3Dcement%20and%20mti%3Dmortars",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20silica%20fume%20latex%20modified%20portland%20cement"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Using microsilica to increase concrete's resistance to aggressive chemicals",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dusing%20and%20mti%3Dmicrosilica%20and%20mti%3Dincrease%20and%20mti%3Dconcrete%20and%20mti%3Dresistance%20and%20mti%3Daggressive%20and%20mti%3Dchemicals",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20using%20microsilica%20increase%20concrete%20resistance%20aggressive"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Optimierter Einsatz von feinzerkleinertem Recyclingbeton in Schlackenzement / Optimizing the use of recycled concrete fines in slag-cement",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Doptimierter%20and%20mti%3Deinsatz%20and%20mti%3Dfeinzerkleinertem%20and%20mti%3Drecyclingbeton%20and%20mti%3Dschlackenzement%20and%20mti%3Doptimizing%20and%20mti%3Duse",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20optimierter%20einsatz%20feinzerkleinertem%20recyclingbeton%20schlackenzement%20optimizing"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "THE GLASS CONTENT OF SLAG AND HYDRAULIC ACTIVITY",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dglass%20and%20mti%3Dcontent%20and%20mti%3Dslag%20and%20mti%3Dhydraulic%20and%20mti%3Dactivity",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20glass%20content%20slag%20hydraulic%20activity"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "THE NEW CONCRETE STANDARDS - GETTING STARTED - AN INTRODUCTORY GUIDE TO THE NEW STANDARDS FOR CONCRETE BS EN 206-1 AND BS 8500",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dnew%20and%20mti%3Dconcrete%20and%20mti%3Dstandards%20and%20mti%3Dgetting%20and%20mti%3Dstarted%20and%20mti%3Dintroductory%20and%20mti%3Dguide",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20new%20concrete%20standards%20getting%20started%20introductory"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "D-Cracking Field Performance of Kansas Portland Cement Concrete Pavements Containing Limestone",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dcracking%20and%20mti%3Dfield%20and%20mti%3Dperformance%20and%20mti%3Dkansas%20and%20mti%3Dportland%20and%20mti%3Dcement%20and%20mti%3Dconcrete",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20cracking%20field%20performance%20kansas%20portland%20cement"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Duracem Evaluation for Kansas Paving Applications",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dduracem%20and%20mti%3Devaluation%20and%20mti%3Dkansas%20and%20mti%3Dpaving%20and%20mti%3Dapplications",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20duracem%20evaluation%20kansas%20paving%20applications"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ },
+ {
+  "title": "Type IL cement effects on prestressing strand bond (K-TRAN KSU-25-1, active)",
+  "result": null,
+  "cands": [],
+  "urlsTried": [
+   "https://www.sudoc.abes.fr/cbs/sru/?version=1.1&operation=searchRetrieve&recordSchema=unimarc&maximumRecords=8&query=mti%3Dtype%20and%20mti%3Dcement%20and%20mti%3Deffects%20and%20mti%3Dprestressing%20and%20mti%3Dstrand%20and%20mti%3Dbond",
+   "https://www.wikidata.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=haswbstatement%3AP31%3DQ13442814%20type%20cement%20effects%20prestressing%20strand%20bond"
+  ],
+  "log": [
+   "sudoc sru: 0 records, 0 matches",
+   "wikidata search: 0 hits, 0 title matches"
+  ]
+ }
+]

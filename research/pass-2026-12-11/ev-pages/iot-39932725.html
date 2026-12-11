@@ -1,0 +1,1437 @@
+<!DOCTYPE html>
+<html lang="zh_tw" class="orbit">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="stylesheet" media="all" href="/assets/frontend_extend-891da8226a09d2702aa42ad71a936a450509ee3d4b551b67f456a1543f291f90.css" nonce="bed11b2c62865f9d27765a6d28220940">
+<link rel="stylesheet" media="all" href="/assets/front_end-356e454b2d19e86291266709954b9e46858a4194e92c4ce48e9d379bffb5c9c4.css" nonce="bed11b2c62865f9d27765a6d28220940">
+<meta property="og:image" content="https://www.iot.gov.tw/uploads/site/site_logo/658286a13673766169dd5812/IOTlogo.png">
+<meta property="og:image:width" content="269">
+<meta property="og:image:height" content="66">
+<meta property="og:title" content="透水混凝土應用在港灣構造物設施與公路路面成效評估之研究(1/2)">
+<meta property="og:site_name" content="交通部運輸研究所 Institute of Transportation, MOTC">
+<meta property="og:url" content="/zh_tw/archive/pub/reports/-39932725">
+  <script type="text/javascript" nonce="bed11b2c62865f9d27765a6d28220940">
+    if (self != top){
+        try{
+            if(self.location.origin != top.location.origin){
+                top.location=self.location;
+            }
+        }catch(e){
+            console.log("Cannot fetch location!")
+        }
+    }
+</script>
+<script src="/assets/jquery-2a83d06853bd343c7bfc2e5d4539814cfa934676e2948ed348311435eca862f5.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+<script src="/assets/jquery_prefix-5c5a0bbb9dfff7d410703a0565bc948dca28ec736d1a0e725050111c330805d3.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+<script src="/assets/jquery_ujs_custom-a76b6cd8d652c18d24ed38d1f7a4d18f51d1f594a88a0f2ade82afec33966e2b.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+<script src="/assets/jquery.cycle2.min-ec60b272289a05b845d7613d074237d008c08a069dc283c2e4c62dfc513242db.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+<script src="/assets/jquery.cycle2.carousel.min-3d226d0713bcf58909be7c7e753fa1eef4409eee278299adfe70ff4ea646d65f.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+<script src="/assets/jquery.cycle2.scrollVert.min-ce8da4c3f5e336753d998c9f02e64cc8b7e3977f5f6988133faf24a44c90b427.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+<script src="/assets/jquery.cycle2.tile.min-83b4b0c4c2604b9c9acb20199a740f4b9e83c227ae46c1a430aa67bf97ff5457.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+<link rel="stylesheet" media="all" href="/assets/datatables.min-7446416dca719e42fb55ff5fbf69879ccebe1ab56c6bb6833e2db781eccfddf9.css" nonce="bed11b2c62865f9d27765a6d28220940">
+<script src="/assets/datatables.min-598993c579b423583458a17773ed1e86103dc54e60eae7ab6c27b426af16df6f.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+<meta name="csrf-param" content="authenticity_token">
+<meta name="csrf-token" content="JkYG47QXRUTyPb1aXvUcAeCaPG+tC1rwxybg+4hIiQd6id68s7wPf9gH/2PdsIC+e6WveSE8zXltZzI7JafCCQ==">
+<script nonce="bed11b2c62865f9d27765a6d28220940">
+    $.fn.dataTable.defaults.initComplete = function(settings) {
+        $(this).find('td:first-child').trigger('click');
+    };
+
+function fixLoginFormA11y() {
+// 當頁面沒有 .sign-in 則不執行
+  if ($('.sign-in').length === 0) return;
+  // === Step 1: 修正 label for="user_email" 內只有圖示沒有文字 ===
+  var $emailLabel = $('label[for="user_email"]');
+  if ($emailLabel.length) {
+    $emailLabel.find('i').attr('aria-hidden', 'true');
+    if ($emailLabel.find('.visually-hidden').length === 0) {
+      $emailLabel.append('<span class="visually-hidden">使用者帳號</span>');
+    }
+  }
+
+  // === Step 2: 修正 label for="user_password" 內只有圖示沒有文字 ===
+  var $pwLabel = $('label[for="user_password"]');
+  if ($pwLabel.length) {
+    $pwLabel.find('i').attr('aria-hidden', 'true');
+    if ($pwLabel.find('.visually-hidden').length === 0) {
+      $pwLabel.append('<span class="visually-hidden">密碼</span>');
+    }
+  }
+
+  // === Step 3: 密碼欄補上 title（placeholder 是圓點無意義）===
+  var $pwInput = $('#user_password');
+  if ($pwInput.length) {
+    if (!$pwInput.attr('title')) {
+      $pwInput.attr('title', '密碼');
+    }
+    if (!$pwInput.attr('aria-label')) {
+      $pwInput.attr('aria-label', '密碼');
+    }
+    // placeholder 換成有意義的文字
+    $pwInput.attr('placeholder', '請輸入密碼');
+  }
+
+  // === Step 4: 修正 remember_me 外層 label 包住 checkbox 又有子 label（巢狀 label 問題）===
+  // 外層 label 改為 div，避免巢狀 label
+  var $outerLabel = $('label.checkbox');
+  if ($outerLabel.length) {
+    var outerHtml = $outerLabel.html();
+    $outerLabel.replaceWith('<div class="checkbox">' + outerHtml + '</div>');
+  }
+
+  // === Step 5: 忘記密碼連結補上有意義的 title ===
+  $('a[href="#forgot_password"]').each(function () {
+    if (!$(this).attr('title')) {
+      $(this).attr('title', '忘記密碼');
+    }
+    // 確保連結文字清楚（移除 <small> 包覆不影響語意，但補 aria-label 保險）
+    if (!$(this).attr('aria-label')) {
+      $(this).attr('aria-label', '忘記密碼');
+    }
+  });
+}
+
+$(document).ready(function () {
+  setTimeout(fixLoginFormA11y, 300);
+});
+function fixLoginFormLabelA11y() {
+
+  // === 1. 確保 user_email input 的 label 關聯正確 ===
+  var $emailInput = $('#user_email');
+  var $emailLabel = $('label[for="user_email"]');
+  if ($emailInput.length && $emailLabel.length) {
+    // label 已有 visually-hidden 文字，確保 input 也有 aria-label 備援
+    if (!$emailInput.attr('aria-label')) {
+      $emailInput.attr('aria-label', '使用者帳號');
+    }
+  }
+
+  // === 2. 確保 user_password input 的 label 關聯正確 ===
+  var $pwInput = $('#user_password');
+  var $pwLabel = $('label[for="user_password"]');
+  if ($pwInput.length && $pwLabel.length) {
+    if (!$pwInput.attr('aria-label')) {
+      $pwInput.attr('aria-label', '密碼');
+    }
+  }
+
+  // === 3. 修正 remember_me：label 被包在 small 裡，移出來 ===
+  var $rememberCheckbox = $('#remember_me');
+  if ($rememberCheckbox.length) {
+    var $small = $rememberCheckbox.closest('.checkbox').find('small');
+    var $labelInSmall = $small.find('label[for="remember_me"]');
+
+    if ($labelInSmall.length && $small.length) {
+      // 把 label 從 small 裡移出來，直接放在 checkbox 旁邊
+      var labelHtml = $labelInSmall.prop('outerHTML');
+      $small.replaceWith(labelHtml);
+    }
+  }
+
+  // === 4. 確保 submit button 有可識別名稱 ===
+  $('button[type="submit"]').each(function () {
+    var $btn = $(this);
+    var btnText = $btn.text().trim();
+    if (btnText && !$btn.attr('aria-label')) {
+      $btn.attr('aria-label', btnText);
+    }
+  });
+
+  // === 5. 全站：找出所有沒有對應 label 的 input，補上 aria-label ===
+  $('input:not([type="hidden"]):not([type="submit"]):not([type="button"]):not([type="reset"])').each(function () {
+    var $input = $(this);
+    var inputId = $input.attr('id');
+
+    // 已有 aria-label 或 aria-labelledby 就跳過
+    if ($input.attr('aria-label') || $input.attr('aria-labelledby')) return;
+
+    // 有對應 label[for] 就跳過
+    if (inputId && $('label[for="' + inputId + '"]').length) return;
+
+    // 從 placeholder 或 title 補上 aria-label
+    var label = $input.attr('placeholder') || $input.attr('title') || '';
+    if (label) {
+      $input.attr('aria-label', label);
+    }
+  });
+}
+
+$(document).ready(function () {
+  setTimeout(fixLoginFormLabelA11y, 300);
+});
+</script>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="shortcut icon" type="image/x-icon" href="/uploads/site/favicon/658286a13673766169dd5812/logo2.png" nonce="bed11b2c62865f9d27765a6d28220940">
+  <title> | 交通部運輸研究所 Institute of Transportation, MOTC</title>
+  <link rel="stylesheet" media="all" href="//stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" nonce="bed11b2c62865f9d27765a6d28220940">
+  <link rel="stylesheet" media="all" href="/assets/bootstrap/bootstrap.min-c36b0860fa3ccf6a898fa1a436dc802cf6333c72dd02932473d4dd9cb6739974.css" nonce="bed11b2c62865f9d27765a6d28220940">
+  <link rel="stylesheet" media="all" href="/assets/template/template-75280c564e66108a73bc69cdb410f2a2fd28f910f93dff616fe05ac20cf65146.css" nonce="bed11b2c62865f9d27765a6d28220940">
+  <link rel="stylesheet" media="all" href="/assets/template/jquery.scrolling-tabs.min-0aaa5bfc7b51e5bacb1b208e1bc8d8cf1b8daba5c234626bc7fda4be4effb5df.css" nonce="bed11b2c62865f9d27765a6d28220940">
+  <link rel="stylesheet" media="print" type="text/css" href="/assets/template/print.css" nonce="bed11b2c62865f9d27765a6d28220940">
+  <script src="/assets/plugin/modernizr-d5770395993b83f1cd01c625a62f0cc2a8f2536f7288ef3a45f2863f2e20a9c1.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+  <script src="/assets/plugin/picturefill.min-1e1f7d4e867ad1ec3d5886ad5e69512b6692509c939a89634ffcf63ba17b6b7d.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+  <script src="/assets/bootstrap.min-18024db0d6a0bc75ca740863a3b491b7f9b9cbd080ba3ee25e22265801d0b0c9.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+  
+  <script src="/assets/plugin/jquery.cycle2.video.min-384b34504c43f5962ffa3295b0b28947fd8a4498968853be0477a5dc664bd9b9.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+  <script src="/assets/plugin/jquery-bullseye-min-8149d6adb748bd9561e9f1fd822e59337a75d065e017c7891699d50d69414bc2.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+  <script src="/assets/plugin/jquery.scrolling-tabs.min-2ca04680a371ceee7710b234d1e8795bf3d4247da7327300094cf74ed64829fa.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+
+  <script src="/assets/plugin/owl.carousel.min-ec9585fb4e14679aaa65e0d62fac99d496ce23ea8052fc718d5b3fbc84525e61.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+  <link rel="stylesheet" type="text/css" href="/assets/template/owl.carousel.min.css" nonce="bed11b2c62865f9d27765a6d28220940">
+  <link rel="stylesheet" type="text/css" href="/assets/template/owl.theme.default.min.css" nonce="bed11b2c62865f9d27765a6d28220940">
+  
+  <script src="/assets/app-526df828bd3e7e01e84b0eac4ce357fe0474c9f030e5a4105a4161a84f06c0e2.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+  <script src="/assets/frontend-121b87925d20c2b21764d1c5053c911976bcf14ba23128fed1904f6b7a19033d.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+  <script src="https://apis.google.com/js/platform.js" async defer nonce="bed11b2c62865f9d27765a6d28220940"></script>
+  <meta name="google-site-verification" content="M7c6X2dnXD16W8IdV5N4pvmqfKSjwa68xI6vsgci3GM">
+  <!--[if lt IE 9]>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/respond.js/1.4.2/respond.min.js"></script>
+  <![endif]-->
+
+
+<link rel="stylesheet" media="all" href="/assets/basic/icon-25f6a89d6786b31e5805ec90e7ba18610228db5085ba6610e43f9e488a81ce60.css" nonce="bed11b2c62865f9d27765a6d28220940">
+<link rel="stylesheet" media="all" href="/assets/lib/orbit_bar/orbit-bar-f866e856ce2eeae4af8ef65e11a4902b41e62426531422b4059f24eec4576845.css" nonce="bed11b2c62865f9d27765a6d28220940">
+<script src="/assets/frontend_extend-999decf38e68d49ef81c07f7c8ed615fffdbf532aa93c37e6a6ff279894d38d2.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+<style id="nonce-fixed-style" nonce="bed11b2c62865f9d27765a6d28220940">.ele-nonce-0 { color: #333333;}.ele-nonce-1 { text-align: center;}.ele-nonce-2 { display: none;}.ele-nonce-3 { background-color:transparent;}.ele-nonce-4 { border: 0 !important;}.ele-nonce-5 { color: inherit !important;display: none;z-index: 1;}.ele-nonce-6 { background-color:transparent;}.ele-nonce-7 { background-color: #00819B !important;}.ele-nonce-8 { color: inherit !important;display: inline-block;z-index: 1;}.ele-nonce-9 { color: inherit !important;position: relative;margin: 0;z-index: 1;}.ele-nonce-10 { display: none;}.ele-nonce-11 { left: 0;color: #333333 !important;display: inline-block;z-index: 1;}.ele-nonce-12 { color: inherit !important;position: relative;margin: 0;z-index: 1;}.ele-nonce-13 { position: relative;}.ele-nonce-14 { position: relative;}.ele-nonce-15 { position: relative;}.ele-nonce-16 { position: relative;}.ele-nonce-17 { position: relative;}.ele-nonce-18 { position: relative;}.ele-nonce-19 { position: relative;}.ele-nonce-20 { text-align: justify;}.ele-nonce-21 { text-align: justify;}.ele-nonce-22 { background-color: #f8f8f8;
+    position: relative;
+    width: 100%;
+    color: #676767;
+    padding-top: 1.5em;}.ele-nonce-23 { color: inherit !important;display: inline-block;z-index: 1;}.ele-nonce-24 { margin-bottom:2em;}.ele-nonce-25 { display: none;}.ele-nonce-26 { display: none;}.ele-nonce-27 { display: none;}.ele-nonce-28 { display: none;}.ele-nonce-29 { display: none;}.ele-nonce-30 { width: 100%;}.ele-nonce-31 { width: 100%;}.ele-nonce-32 { width: 60%;}.ele-nonce-33 { width: 80%;}</style>
+<script id="nonce-fixed-script" nonce="bed11b2c62865f9d27765a6d28220940">function callback(records) {
+            records.forEach(function (record) {
+              $(record.target).find('[style]').addBack('[style]').each(function(){
+                $(this)[0].style=$(this).attr('style');
+              })
+            });}var observer = new MutationObserver(callback);var targetNode = document;observer.observe(targetNode, { childList: true, subtree: true });
+$(document).ready(function(){$('.ele-nonce-0').css('color','#333333');$('.ele-nonce-1').css('text-align','center');$('.ele-nonce-2').css('display','none');$('.ele-nonce-3').css('background-color','transparent');$('.ele-nonce-4').css('border','0 !important');$('.ele-nonce-5').css('color','inherit !important');$('.ele-nonce-5').css('display','none');$('.ele-nonce-5').css('z-index','1');$('.ele-nonce-6').css('background-color','transparent');$('.ele-nonce-7').css('background-color','#00819B !important');$('.ele-nonce-8').css('color','inherit !important');$('.ele-nonce-8').css('display','inline-block');$('.ele-nonce-8').css('z-index','1');$('.ele-nonce-9').css('color','inherit !important');$('.ele-nonce-9').css('position','relative');$('.ele-nonce-9').css('margin','0');$('.ele-nonce-9').css('z-index','1');$('.ele-nonce-10').css('display','none');$('.ele-nonce-11').css('left','0');$('.ele-nonce-11').css('color','#333333 !important');$('.ele-nonce-11').css('display','inline-block');$('.ele-nonce-11').css('z-index','1');$('.ele-nonce-12').css('color','inherit !important');$('.ele-nonce-12').css('position','relative');$('.ele-nonce-12').css('margin','0');$('.ele-nonce-12').css('z-index','1');$('.ele-nonce-13').css('position','relative');$('.ele-nonce-14').css('position','relative');$('.ele-nonce-15').css('position','relative');$('.ele-nonce-16').css('position','relative');$('.ele-nonce-17').css('position','relative');$('.ele-nonce-18').css('position','relative');$('.ele-nonce-19').css('position','relative');$('.ele-nonce-20').css('text-align','justify');$('.ele-nonce-21').css('text-align','justify');$('.ele-nonce-22').css('background-color','#f8f8f8');$('.ele-nonce-22').css('position','relative');$('.ele-nonce-22').css('width','100%');$('.ele-nonce-22').css('color','#676767');$('.ele-nonce-22').css('padding-top','1.5em');$('.ele-nonce-23').css('color','inherit !important');$('.ele-nonce-23').css('display','inline-block');$('.ele-nonce-23').css('z-index','1');$('.ele-nonce-24').css('margin-bottom','2em');$('.ele-nonce-25').css('display','none');$('.ele-nonce-26').css('display','none');$('.ele-nonce-27').css('display','none');$('.ele-nonce-28').css('display','none');$('.ele-nonce-29').css('display','none');$('.ele-nonce-30').css('width','100%');$('.ele-nonce-31').css('width','100%');$('.ele-nonce-32').css('width','60%');$('.ele-nonce-33').css('width','80%');});</script>
+</head>
+<body class="internal-page accessibility_mode prohibit_proxy_feature banner_height_setting_0" data-module="universal_table">
+  <noscript class="ele-nonce-0"><p class="ele-nonce-1">此網頁需要支援 JavaScript 才能正確運行，請先至你的瀏覽器設定中開啟 JavaScript。</p></noscript>
+<link rel="stylesheet" media="all" href="/assets/fontawesome-6.2.1.min-8aec0118643d34254cb9f5c27b931239c9de8008c849c9800d8651a5da1abcb2.css" nonce="bed11b2c62865f9d27765a6d28220940">
+<link rel="stylesheet" media="all" href="/assets/fontawesome-6.7.2-fix.min-3fb9119cdcb8e12393eaf44554308981843df0135e5ff33f7a0716ef44de2983.css" nonce="bed11b2c62865f9d27765a6d28220940">
+<link rel="stylesheet" media="all" href="/assets/lib/jquery-ui-1.13.2/jquery-ui.min-bc39b4e583177d1bfb4d31e880558d84fd307a5b3c87a91f2fadaf0bc4f1cc96.css" nonce="bed11b2c62865f9d27765a6d28220940">
+<link rel="stylesheet" media="all" href="/assets/jquery-ui-timepicker-addon-ee91708eac547223792975e0d9a9aae62127da4b28a58d40c0634927f19665f0.css" nonce="bed11b2c62865f9d27765a6d28220940">
+  <script src="/assets/lib/jquery-ui-1.13.2/jquery-ui.min-b88d0b98b7b90a20cae0fc32eaf0845ac1ffdc0e4b3176c501e353d45c975064.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+  <script src="/assets/jquery.ui.datepicker.monthyearpicker-6126b863aa1c4b399bf657869bbc51389d83ff5101b069ff7e1d0b02793c67e1.js" nonce="bed11b2c62865f9d27765a6d28220940"></script>
+<style type="text/css" nonce="bed11b2c62865f9d27765a6d28220940">
+  .ui-dialog {
+    z-index: 2000000000000 !important;
+  }
+  .ui-datepicker {z-index:1000000 !important}
+    @media screen and (min-width:768px){
+      html body #orbit-bar .orbit-bar-inner,html body #orbit-bar .orbit-bar-inner form,html body #orbit-bar .orbit-bar-search-sign-language{
+        background-color: #00819B !important;
+      }
+    }
+    html body #orbit-bar .orbit-bar-inner,html body #orbit-bar .orbit-bar-inner form,html body #orbit-bar .orbit-bar-search-sign-language{
+      background-color: #00819B !important;
+    }
+    html body #orbit-bar .orbit-bar-inner>ul>li:hover>span, html body #orbit-bar .orbit-bar-inner>ul>li:hover>a, html body #orbit-bar .orbit-bar-inner>ul>li:hover #language, html body #orbit-bar .orbit-bar-inner>ul>li>ul li:hover, html body #orbit-bar .orbit-bar-inner>ul>li>ul li.active,.orbit-bar-search-sign-language li:hover form,.orbit-bar-search-sign-language li:hover label
+    {
+        background-color: #0095CF !important;
+        color: #FCF683 !important;
+    }
+    html body #orbit-bar .orbit-bar-inner>ul>li span:hover,html body #orbit-bar .orbit-bar-inner>ul>li:hover>span#user, html body #orbit-bar .orbit-bar-inner>ul>li>ul li a:hover,html body #orbit-bar .orbit-bar-inner>ul>li:hover #language,html body #orbit-bar .orbit-bar-menu .showlist:hover .orbit-bar-home, html body #orbit-bar .orbit-bar-inner>ul>li:hover label
+    {
+        color: #FCF683 !important;
+    }
+    html body #orbit-bar .orbit-bar-inner > ul > li > ul
+    {
+      background-color: #0095CF !important;
+    }
+    @media screen and (max-width:767px){
+      html body #orbit-bar .orbit-bar-inner > ul
+      {
+        background-color: #0095CF !important;
+      }
+      html body #orbit-bar .orbit-bar-inner form{
+        background-color: #0095CF !important;
+      }
+    }
+    @media screen and (min-width:768px){
+      html body #orbit-bar .orbit-bar-search-sign-language #language, html body #orbit-bar .orbit-bar-menu .orbit-bar-home,html body #orbit-bar .orbit-bar-search-sign-language #user,html body #orbit-bar .orbit-bar-inner>ul>li>a,html body #orbit-bar .orbit-bar-inner>ul>li label {
+        color: #ffffff !important;
+      }
+    }
+    @media screen and (max-width:767px){
+      #orbit-bar .orbit-bar-title a{
+        color: #ffffff !important;
+      }
+      label[for="open-orbit-nav"]{
+        border-color: #ffffff !important;
+        color: #ffffff !important;
+      }
+    }
+    html body #orbit-bar .orbit-bar-inner > ul > li > ul a,html body #orbit-bar .orbit-bar-inner > ul > li > ul .active{
+      color: #ffffff !important;
+    }
+    html body #orbit-bar .orbit-bar-inner > ul > li > ul:before{
+      border-color: transparent transparent #ffffff transparent !important;
+    }
+    @media screen and (max-width:767px){
+      html body #orbit-bar .orbit-bar-search-sign-language #language, html body #orbit-bar .orbit-bar-menu .orbit-bar-home,html body #orbit-bar .orbit-bar-search-sign-language #user,html body #orbit-bar .orbit-bar-inner>ul>li>a,html body #orbit-bar .orbit-bar-inner>ul>li label {
+        color: #ffffff !important;
+      }
+    }
+</style>
+  <div id="orbit-bar">
+    <input type="checkbox" id="open-orbit-nav" title="orbitbar">
+    <div class="orbit-bar-inner">
+      <label for="open-orbit-nav">
+        <i class="icons-list-2"></i>
+      </label>
+      <ul class="orbit-bar-menu">
+        <li>
+          <a href="javascript:;" class="orbit-bar-logo" title="請登入以管理網站,按下開啟登入視窗">
+            <img src="/uploads/site/default_image/658286a13673766169dd5812/logo2.png" alt="奧博科技商標">
+            <p class="ele-nonce-2">請登入以管理網站,按下開啟登入視窗</p>
+          </a>
+        </li>
+        <li>
+          <a href="/" class="orbit-bar-home" title="首頁" tabindex="0"><i class="icons-house"></i><p>home</p></a>
+        </li>
+      </ul>
+      <h1 class="orbit-bar-title">
+        <a href="/" title="交通部運輸研究所">交通部運輸研究所</a>
+      </h1>
+      <ul class="orbit-bar-search-sign-language">
+        <li class="ele-nonce-3">
+          <form id="search" method="get" action="https://www.google.com/custom" target="_blank" class="ele-nonce-4">
+            <input type="hidden" name="client" value="pub-&amp;amp">
+            <input type="hidden" name="ie" id="ie" value="utf-8">
+            <input type="hidden" name="oe" id="oe" value="utf-8">
+            <input type="hidden" name="cof" id="cof" value="AH:center;AWFID:03de271f1940eea3;">
+            <input type="hidden" name="domains" value="www.iot.gov.tw">
+            <input type="hidden" name="sitesearch" value="www.iot.gov.tw">
+            <label for="q" accesskey="S" title="全站搜尋(S)" class="ele-nonce-5">Google Search</label>
+            <input type="search" name="q" id="q" value="" placeholder="全站搜尋" x-webkit-speech="" title="search">
+          </form>
+        </li>
+        <li id="language-li" class="ele-nonce-6">
+        </li>
+        <style nonce="bed11b2c62865f9d27765a6d28220940">
+          @media screen and (min-width:768px){
+            .orbit-bar-search-sign-language{
+              max-height:100%;
+            }
+          }
+        </style>
+      </ul>
+      <ul id="language-li-ul" class="orbit-bar-mobile-sign-language ele-nonce-7">
+        <li>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <style nonce="bed11b2c62865f9d27765a6d28220940">
+  @media (max-width: 767px) {#orbit-bar ul.orbit-bar-search-sign-language > li + li{width:33.3333%;}}
+  </style>
+  <script type="text/javascript" nonce="bed11b2c62865f9d27765a6d28220940">
+    var lang_opentitle = '按下開啟語言選單';
+    var lang_closetitle = '按下關閉語言選單';
+    $('#languagebutton').off('click').on('click',function(){
+      if ($(this).parent().find('>ul').hasClass('show')) {
+        $(this).attr('title', lang_opentitle);
+      } else {
+        $(this).attr('title', lang_closetitle);
+      }
+    });
+    $('#languagebutton').focus(function(){
+      if ($(this).parent().find('>ul').hasClass('show')) {
+        $(this).attr('title', lang_closetitle);
+      } else {
+        $(this).attr('title', lang_opentitle);
+      }
+    });
+    /* when tab key choose close,press enter to close login window start */
+    function closelabel(e){
+      var keynum;
+      if(window.event) // IE
+      {
+        keynum = e.keyCode
+      }
+      else if(e.which) // Netscape/Firefox/Opera/chrome
+      {
+        keynum = e.which
+      }
+      if( keynum == 13 ){
+        $(".orbit-bar-logo").one("focusin",function(){
+          window.orbit_login_button.focus();
+        })
+        $("#open-orbit-login").click();
+      };
+    }
+    $('label.close').attr('onkeydown','closelabel(event)');
+    /* when tab key choose  close,press enter to close login window end   */
+    $('#loginbutton >label').off('click').on('click',function(){window.orbit_login_button = $('#loginbutton');$("#open-orbit-login").click()});
+    $('#loginbutton').off('click').on('click',function(){window.orbit_login_button = $('#loginbutton');$("#open-orbit-login").click()});
+    /* press esc to close login window start */
+    function esc_close_login_window(event){
+      var e = event;
+      var keynum;
+      if(window.event) // IE
+      {
+        keynum = e.keyCode;
+      }
+      else if(e.which) // Netscape/Firefox/Opera/chrome
+      {
+        keynum = e.which;
+      }
+      if( keynum == 27 ){
+        $(".orbit-bar-logo").one("focusin",function(){
+          window.orbit_login_button.focus();
+        })
+        $("#open-orbit-login").click();
+      };
+    }
+    /* press esc to close login window end   */
+    $("#open-orbit-login").on("change",function(){
+      if($(this).is(":checked")){
+        $(window).off('keydown', esc_close_login_window).on('keydown', esc_close_login_window);
+        $("#user_user_id").focus(); //when open login window,focus on the username
+      }else{
+        $(window).off('keydown', esc_close_login_window);
+      }
+    })
+    $(".login-body form").on("submit",function(){
+      $(this).append("<input type='hidden' name='referer_url' value='/zh_tw/archive/pub/reports/-39932725'/>");
+    })
+    var I18n = {};
+    Object.defineProperty(I18n,"locale",{
+      value: "zh_tw"
+    });
+    Object.defineProperty(I18n,"validLocales",{
+      value: ["zh_tw"]
+    });
+  </script>
+  <style nonce="bed11b2c62865f9d27765a6d28220940">
+    #language-li ul li a{
+      margin-left: 0;
+      position: relative;
+    }
+    @media screen and (min-width:768px){
+        .sub_orbit_bar{
+          background-color:#0095CF!important;
+        }
+        .orbit-bar-menu{
+          background-color:transparent!important;
+        }
+        .sub_orbit_bar_text{
+          color:#ffffff!important;
+        }
+    }
+    @media screen and (max-width:767px){
+        .sub_orbit_bar{
+          background-color:#00819B!important;
+        }
+        .orbit-bar-menu{
+          background-color:#00819B!important;
+        }
+        .sub_orbit_bar_text{
+          color:#ffffff!important;
+        }
+      .mobile_login_bar{
+        width: 50%!important;
+      }
+    }
+      @media screen and (max-width: 767px){
+        #orbit-bar .orbit-bar-inner .orbit-bar-mobile-sign-language {
+            background: #333;
+            display: block;
+            margin: 0;
+            position: absolute;
+            right: 0;
+            top: 0;
+        }
+      }
+    .orbit-bar-mobile-sign-language {
+        display: none;
+    }
+    @media screen and (max-width: 767px){
+      #orbit-bar .orbit-bar-inner .orbit-bar-mobile-sign-language > li ul.show {
+        display: block;
+      }
+      #orbit-bar .orbit-bar-inner .orbit-bar-mobile-sign-language > li > span > span {
+        display: none;
+      }
+      #orbit-bar .orbit-bar-inner .orbit-bar-mobile-sign-language > li {
+        color: #fff;
+        float: left;
+        position: relative;
+      }
+      #orbit-bar .orbit-bar-inner .orbit-bar-mobile-sign-language > li > span , #orbit-bar .orbit-bar-inner .orbit-bar-mobile-sign-language > li > label{
+        cursor: pointer;
+        display: block;
+        height: 40px;
+        line-height: 43px;
+        width: 40px;
+        text-align: center;
+        margin-bottom: 0;
+      }
+      #orbit-bar .orbit-bar-inner .orbit-bar-mobile-sign-language > li ul {
+          background: #333 none repeat scroll 0 0;
+          border-radius: 0;
+          display: none;
+          position: fixed;
+          right: 0;
+          top: 40px;
+          width: 100%;
+      }
+    }
+  </style>
+  <script nonce="bed11b2c62865f9d27765a6d28220940">
+    function calc_orbit_bar_title_width(){
+      if($(window).outerWidth(true) <= 767){
+        $('.orbit-bar-inner > .orbit-bar-title').css({'width': '','margin': ''});
+        return;
+      }
+      var w1 = $('.orbit-bar-inner').width();
+      var w2 = $('.orbit-bar-inner>*:not(.orbit-bar-title)').map(function(i,v){
+        if ($(v).hasClass('custom_widget') && $(v).text().replace(/\s+/,'')==''){
+          $(v).css('flex','none');
+          return 0;
+        }else{
+          return $(v).css('display') == 'none' ? 0 : $(v).outerWidth(true);
+        }
+      }).toArray().reduce(function(v1,v2){return v1+v2});
+      var w3 = $('.orbit-bar-title').css('margin-left').match(/([\d\.]+)px$/);
+      w3 = w3 ? parseFloat(w3[0]) : 0;
+      var w4 = $('.orbit-bar-title').css('margin-right').match(/([\d\.]+)px$/);
+      w4 = w4 ? parseFloat(w4[0]) : 0;
+      var title_width = w1-w2-w3-w4-2;
+      $('.orbit-bar-title').width(title_width);
+      return title_width;
+    }
+    $(document).ready(function(){
+      calc_orbit_bar_title_width();
+      $(".orbit-bar-inner").css("overflow","visible");
+      if($(window).outerWidth(true) <= 767){
+        $('.orbit-bar-menu').before($('.orbit-bar-title'));
+      }else{
+        $(".orbit-bar-search-sign-language").before($('.orbit-bar-title'));
+      }
+    })
+    $(window).on("load",function(){
+      calc_orbit_bar_title_width();
+    })
+    $(window).resize(function(){
+      calc_orbit_bar_title_width();
+      if($(window).outerWidth(true) <= 767){
+        $('.orbit-bar-menu').before($('.orbit-bar-title'));
+      }else{
+        $(".orbit-bar-search-sign-language").before($('.orbit-bar-title'));
+      }
+    })
+  </script>
+
+  <div class="background rwdimgl" data-pp="100"></div>
+  <div class="background rwdimgs" data-pp="10000"></div>
+  
+
+<div id="fb-root"></div>
+
+<script nonce="bed11b2c62865f9d27765a6d28220940">!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="https://platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+<div class="mobile-menu">
+  <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#layout-navigation">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar icon-bar-top"></span>
+        <span class="icon-bar icon-bar-middle"></span>
+        <span class="icon-bar icon-bar-bottom"></span>
+  </button>
+  <div class="cover"></div>
+</div>
+    <a href="#content" id="gotocenter" title="跳到主要內容" tabindex="1" class="sr-only sr-only-focusable add_default">跳到主要內容</a>
+<div class="header-nav">
+    <a id="accesskey_top" accesskey="U" title="上方主選單連結區(U)" href="#U" class="ele-nonce-8">:::</a>
+      <a href="/" title="回首頁">回首頁</a>｜<a href="/zh_tw/sitemap" title="網站導覽(W)" accesskey="W" class="ele-nonce-9">網站導覽</a>｜<a href="/zh_tw/siteinfo/contact" title="聯絡我們">聯絡我們</a> ｜<a href="/zh_tw/mailbox" title="所長(民意)信箱">所長(民意)信箱</a>｜<a href="/?locale=en" title="English">English</a> <meta name="google-site-verification" content="M7c6X2dnXD16W8IdV5N4pvmqfKSjwa68xI6vsgci3GM">
+    </div>
+<header class="navbar layout-header no-print" role="navigation">
+  <div class="container">
+
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#layout-navigation">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar icon-bar-top"></span>
+        <span class="icon-bar icon-bar-middle"></span>
+        <span class="icon-bar icon-bar-bottom"></span>
+      </button>
+	  
+	  <script nonce="bed11b2c62865f9d27765a6d28220940">$(document).ready(function(){var url =$('.site-logo').eq(0).attr('src');if(url == "/assets/default-site-logo.png"){$('.navbar-brand').eq(0).remove();};if($('.navbar-brand').length == 2){$('.site-logo').css('height','auto')};$('.site-logo').eq(0).css('margin-right',0);$('.navbar-brand').css('padding-right',0)})</script>
+      <a title="交通部運輸研究所" class="navbar-brand" href="/"><h2 class="default_site_h1">
+<img class="site-logo" src="/uploads/site/site_logo/658286a13673766169dd5812/IOTlogo.png" alt="交通部運輸研究所 Institute of Transportation, MOTC的Logo"> <span class="ele-nonce-10">交通部運輸研究所 Institute of Transportation, MOTC</span>
+</h2></a>
+    </div>
+    <div class="collapse navbar-collapse modules-menu" id="layout-navigation">
+    
+      <ul id="main-nav" class="navbar-right navbar-nav modules-menu-level-0 nav-level-0 no-print" data-menu-level="0">
+<a id="accesskey_menu" title="上方功能選單連結區(M)" accesskey="M" href="#M" class="ele-nonce-11">:::</a><li>
+    <a href="/zh_tw/about" title="關於本所" data-menu-link="true" class="dropdown-toggle" target="_self">關於本所</a>
+    <ul class="modules-menu-level-1 nav-level-1" data-menu-level="1">
+<li>
+        <a href="/zh_tw/about/director" title="所長介紹" data-menu-link="true" target="_self">所長介紹</a>
+        <ul class="modules-menu-level-2 nav-level-2" data-menu-level="2">
+<li>
+            <a href="/zh_tw/about/director/current/%E9%BB%83%E6%96%B0%E8%96%B0-44824971" title="現任所長" data-menu-link="true" target="_self">現任所長</a>
+          </li>
+<li>
+            <a href="/zh_tw/about/director/predecessor" title="歷任所長" data-menu-link="true" target="_self">歷任所長</a>
+          </li>
+</ul>
+      </li>
+<li>
+        <a href="/zh_tw/about/78" title="組織介紹" data-menu-link="true" target="_self">組織介紹</a>
+        <ul class="modules-menu-level-2 nav-level-2" data-menu-level="2">
+<li>
+            <a href="/zh_tw/about/78/organization" title="組織與職掌" data-menu-link="true" target="_self">組織與職掌</a>
+          </li>
+<li>
+            <a href="/zh_tw/about/history" title="沿革" data-menu-link="true" target="_self">沿革</a>
+          </li>
+<li>
+            <a href="/zh_tw/about/78/overview" title="施政概況" data-menu-link="true" target="_self">施政概況</a>
+          </li>
+<li>
+            <a href="/zh_tw/about/78/major" title="重大事蹟" data-menu-link="true" target="_self">重大事蹟</a>
+          </li>
+<li>
+            <a href="/zh_tw/about/78/milestone" title="大事紀要" data-menu-link="true" target="_self">大事紀要</a>
+          </li>
+<li>
+            <a href="/zh_tw/about/location" title="本所位址與行車資訊" data-menu-link="true" target="_self">本所位址與行車資訊</a>
+          </li>
+</ul>
+      </li>
+</ul>
+  </li>
+<li>
+    <a href="/zh_tw/proclamation" title="訊息公告" data-menu-link="true" class="dropdown-toggle" target="_self">訊息公告</a>
+    <ul class="modules-menu-level-1 nav-level-1" data-menu-level="1">
+<li>
+        <a href="/zh_tw/proclamation/news" title="最新消息" data-menu-link="true" target="_self">最新消息</a>
+        <ul class="modules-menu-level-2 nav-level-2" data-menu-level="2">
+<li>
+            <a href="/zh_tw/proclamation/news" title="全部" data-menu-link="true" target="_self">全部</a>
+          </li>
+<li>
+            <a href="/zh_tw/proclamation/news/pr" title="本所新聞稿" data-menu-link="true" target="_self">本所新聞稿</a>
+          </li>
+<li>
+            <a href="/zh_tw/proclamation/news/bookupdate" title="新書快訊" data-menu-link="true" target="_self">新書快訊</a>
+          </li>
+<li>
+            <a href="/zh_tw/proclamation/news/bidann" title="招標公告" data-menu-link="true" target="_self">招標公告</a>
+          </li>
+<li>
+            <a href="/zh_tw/proclamation/news/decidedbid" title="決標公告" data-menu-link="true" target="_self">決標公告</a>
+          </li>
+<li>
+            <a href="/zh_tw/proclamation/news/pendingbid" title="無法決標" data-menu-link="true" target="_self">無法決標</a>
+          </li>
+<li>
+            <a href="/zh_tw/proclamation/news/authorization" title="授權資訊公告" data-menu-link="true" target="_self">授權資訊公告</a>
+          </li>
+<li>
+            <a href="/zh_tw/proclamation/news/recruit" title="徵才資訊" data-menu-link="true" target="_self">徵才資訊</a>
+          </li>
+<li>
+            <a href="/zh_tw/proclamation/news/conf" title="會議資訊" data-menu-link="true" target="_self">會議資訊</a>
+          </li>
+<li>
+            <a href="/zh_tw/proclamation/news/events" title="活動報名" data-menu-link="true" target="_self">活動報名</a>
+          </li>
+<li>
+            <a href="/zh_tw/proclamation/news/confhall" title="本所國際會議廳管理作業須知" data-menu-link="true" target="_self">本所國際會議廳管理作業須知</a>
+          </li>
+<li>
+            <a href="/zh_tw/proclamation/news/media" title="多媒體影音" data-menu-link="true" target="_self">多媒體影音</a>
+          </li>
+<li>
+            <a href="/zh_tw/proclamation/news/58" title="採購案件廠商釋疑" data-menu-link="true" target="_self">採購案件廠商釋疑</a>
+          </li>
+<li>
+            <a href="/zh_tw/proclamation/news/honors" title="本所獎項專區" data-menu-link="true" target="_self">本所獎項專區</a>
+          </li>
+</ul>
+      </li>
+<li>
+        <a href="/zh_tw/proclamation/press" title="本所新聞稿" data-menu-link="true" target="_self">本所新聞稿</a>
+        
+      </li>
+</ul>
+  </li>
+<li>
+    <a href="/zh_tw/research" title="政策與研究" data-menu-link="true" class="dropdown-toggle" target="_self">政策與研究</a>
+    <ul class="modules-menu-level-1 nav-level-1" data-menu-level="1">
+<li>
+        <a href="/zh_tw/research/results" title="研究成果應用採行說明" data-menu-link="true" target="_self">研究成果應用採行說明</a>
+        <ul class="modules-menu-level-2 nav-level-2" data-menu-level="2">
+<li>
+            <a href="/zh_tw/research/results/68" title="114年度" data-menu-link="true" target="_self">114年度</a>
+          </li>
+<li>
+            <a href="/zh_tw/research/results/99" title="113年度" data-menu-link="true" target="_self">113年度</a>
+          </li>
+<li>
+            <a href="/zh_tw/research/results/112" title="112年度" data-menu-link="true" target="_self">112年度</a>
+          </li>
+<li>
+            <a href="/zh_tw/research/results/111" title="111年度" data-menu-link="true" target="_self">111年度</a>
+          </li>
+<li>
+            <a href="/zh_tw/research/results/110" title="110年度" data-menu-link="true" target="_self">110年度</a>
+          </li>
+<li>
+            <a href="/zh_tw/research/results/109" title="109年度" data-menu-link="true" target="_self">109年度</a>
+          </li>
+<li>
+            <a href="/zh_tw/research/results/108" title="108年度" data-menu-link="true" target="_self">108年度</a>
+          </li>
+<li>
+            <a href="/zh_tw/research/results/107" title="107年度" data-menu-link="true" target="_self">107年度</a>
+          </li>
+<li>
+            <a href="/zh_tw/research/results/106" title="106年度" data-menu-link="true" target="_self">106年度</a>
+          </li>
+<li>
+            <a href="/zh_tw/research/results/105" title="105年度" data-menu-link="true" target="_self">105年度</a>
+          </li>
+<li>
+            <a href="/zh_tw/research/results/104" title="104年度" data-menu-link="true" target="_self">104年度</a>
+          </li>
+<li>
+            <a href="/zh_tw/research/results/103" title="103年度" data-menu-link="true" target="_self">103年度</a>
+          </li>
+<li>
+            <a href="/zh_tw/research/results/102" title="102年度" data-menu-link="true" target="_self">102年度</a>
+          </li>
+<li>
+            <a href="/zh_tw/research/results/101" title="101年度" data-menu-link="true" target="_self">101年度</a>
+          </li>
+<li>
+            <a href="/zh_tw/research/results/100" title="100年度" data-menu-link="true" target="_self">100年度</a>
+          </li>
+</ul>
+      </li>
+<li>
+        <a href="/zh_tw/research/policy" title="重大政策" data-menu-link="true" target="_self">重大政策</a>
+        <ul class="modules-menu-level-2 nav-level-2" data-menu-level="2">
+<li>
+            <a href="/zh_tw/research/policy/scheme" title="政策與方案" data-menu-link="true" target="_self">政策與方案</a>
+          </li>
+<li>
+            <a href="/zh_tw/plans" title="施政計畫" data-menu-link="true" target="_self">施政計畫</a>
+          </li>
+<li>
+            <a href="/zh_tw/research/focus" title="亮點主題專區" data-menu-link="true" target="_self">亮點主題專區</a>
+          </li>
+</ul>
+      </li>
+</ul>
+  </li>
+<li>
+    <a href="/zh_tw/service" title="服務專區" data-menu-link="true" class="dropdown-toggle" target="_self">服務專區</a>
+    <ul class="modules-menu-level-1 nav-level-1" data-menu-level="1">
+<li>
+        <a href="/zh_tw/service/opendata" title="政府資訊/資料公開專區" data-menu-link="true" target="_self">政府資訊/資料公開專區</a>
+        <ul class="modules-menu-level-2 nav-level-2" data-menu-level="2">
+<li>
+            <a href="/zh_tw/service/opendata/appform" title="申請說明" data-menu-link="true" target="_self">申請說明</a>
+          </li>
+<li>
+            <a href="/zh_tw/service/opendata/data" title="主動公開之政府資訊專區" data-menu-link="true" target="_self">主動公開之政府資訊專區</a>
+          </li>
+<li>
+            <a href="/zh_tw/service/opendata/eco" title="生態檢核專區" data-menu-link="true" target="_self">生態檢核專區</a>
+          </li>
+<li>
+            <a href="/zh_tw/service/green" title="綠運輸專區" data-menu-link="true" target="_self">綠運輸專區</a>
+          </li>
+<li>
+            <a href="/zh_tw/service/opendata/%E8%81%B7%E6%A5%AD%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F%E5%B0%88%E5%8D%80" title="職業安全衛生專區" data-menu-link="true" target="_self">職業安全衛生專區</a>
+          </li>
+<li>
+            <a href="/zh_tw/service/%E6%B0%91%E9%96%93%E5%9C%98%E9%AB%94%E7%B6%93%E8%B2%BB%E7%94%B3%E8%AB%8B" title="民間團體經費申請" data-menu-link="true" target="_self">民間團體經費申請</a>
+          </li>
+<li>
+            <a href="/zh_tw/service/opendata/121" title="揭弊者保護專區" data-menu-link="true" target="_self">揭弊者保護專區</a>
+          </li>
+<li>
+            <a href="/zh_tw/service/opendata/66" title="交通部重大公共運輸事故支援專線宣導資訊(115年3月26日啟用)" data-menu-link="true" target="_self">交通部重大公共運輸事故支援專線宣導資訊(115年3月26日啟用)</a>
+          </li>
+<li>
+            <a href="/zh_tw/service/gender" title="性別主流化專區" data-menu-link="true" target="_self">性別主流化專區</a>
+          </li>
+<li>
+            <a href="/zh_tw/service/opendata/147" title="職場霸凌防治專區" data-menu-link="true" target="_self">職場霸凌防治專區</a>
+          </li>
+</ul>
+      </li>
+<li>
+        <a href="/zh_tw/service/gender" title="性別主流化區" data-menu-link="true" target="_self">性別主流化區</a>
+        <ul class="modules-menu-level-2 nav-level-2" data-menu-level="2">
+<li>
+            <a href="/zh_tw/service/gender/explain" title="性別主流化宣導事項" data-menu-link="true" target="_self">性別主流化宣導事項</a>
+          </li>
+<li>
+            <a href="/zh_tw/service/gender/psr" title="性騷擾防治" data-menu-link="true" target="_self">性騷擾防治</a>
+          </li>
+<li>
+            <a href="/zh_tw/service/gender/workgroup" title="本所性別平等工作小組會議紀錄" data-menu-link="true" target="_self">本所性別平等工作小組會議紀錄</a>
+          </li>
+<li>
+            <a href="/zh_tw/service/gender/132" title="本所研究人力性別統計分析" data-menu-link="true" target="_self">本所研究人力性別統計分析</a>
+          </li>
+<li>
+            <a href="/zh_tw/service/gender/53" title="交通部性別平等推動計畫(115-118年)" data-menu-link="true" target="_self">交通部性別平等推動計畫(115-118年)</a>
+          </li>
+</ul>
+      </li>
+<li>
+        <a href="/zh_tw/service/links" title="網站連結" data-menu-link="true" target="_self">網站連結</a>
+        <ul class="modules-menu-level-2 nav-level-2" data-menu-level="2">
+<li>
+            <a href="/zh_tw/service/links/odocatt" title="公文附件下載" data-menu-link="true" target="_self">公文附件下載</a>
+          </li>
+<li>
+            <a href="/zh_tw/service/links/hcsc" title="交通安全教育教學輔助軟體" data-menu-link="true" target="_self">交通安全教育教學輔助軟體</a>
+          </li>
+</ul>
+      </li>
+</ul>
+  </li>
+<li>
+    <a href="/zh_tw/archive" title="數位典藏" data-menu-link="true" class="dropdown-toggle" target="_self">數位典藏</a>
+    <ul class="modules-menu-level-1 nav-level-1" data-menu-level="1">
+<li>
+        <a href="/zh_tw/archive/pub" title="本所出版品" data-menu-link="true" target="_self">本所出版品</a>
+        <ul class="modules-menu-level-2 nav-level-2" data-menu-level="2">
+<li>
+            <a href="/zh_tw/archive/pub/reports" title="研究報告下載" data-menu-link="true" target="_self">研究報告下載</a>
+          </li>
+<li>
+            <a href="/zh_tw/archive/pub/tresearch" title="運輸研究專輯下載" data-menu-link="true" target="_self">運輸研究專輯下載</a>
+          </li>
+<li>
+            <a href="/zh_tw/archive/pub/saleinfo" title="本所出版品展售須知" data-menu-link="true" target="_self">本所出版品展售須知</a>
+          </li>
+<li>
+            <a href="/zh_tw/archive/pub/softwareapp" title="本所軟體申請" data-menu-link="true" target="_self">本所軟體申請</a>
+          </li>
+<li>
+            <a href="/zh_tw/archive/pub/135" title="運輸計劃季刊" data-menu-link="true" target="_self">運輸計劃季刊</a>
+          </li>
+<li>
+            <a href="/zh_tw/archive/pub/136" title="港灣技術季刊" data-menu-link="true" target="_self">港灣技術季刊</a>
+          </li>
+<li>
+            <a href="/zh_tw/archive/pub/137" title="電子書" data-menu-link="true" target="_self">電子書</a>
+          </li>
+</ul>
+      </li>
+<li>
+        <a href="/zh_tw/archive/130" title="館藏圖書" data-menu-link="true" target="_self">館藏圖書</a>
+        
+      </li>
+</ul>
+  </li>
+</ul>
+    </div>
+  </div>
+</header>
+
+
+
+  <div class="layout-content">
+    <section class="layout-slide no-print single-child-datapp internal-page-banner" data-pp="300"><div class="w-ba-banner ba-banner-widget-3" data-subpart-id="65aa24cf36737679176c3119">
+  <div class="w-ba-banner__wrap  cycle-slideshow" data-list="images" data-level="0" data-cycle-slides=".w-ba-banner__slide" data-cycle-log="false" data-cycle-auto-height="0" data-cycle-speed="500" data-cycle-timeout="5000" data-cycle-fx="fade" data-cycle-pager=".banner_caption_65aa24cf36737679176c3119" data-pager-template="&lt;li&gt;&lt;a&gt;&lt;/a&gt;&lt;/li&gt;" data-pager-active-class="active-slide" data-cycle-swipe="true" data-cycle-swipe-fx="scrollHorz">
+    <div class="w-ba-banner__slide active" data-link="" data-cycle-title="內頁橫幅裝飾圖片" data-cycle-desc="" data-overlay-template="&lt;h3&gt;內頁橫幅裝飾圖片&lt;/h3&gt;" data-target="" data-category="" data-tags="">
+          <a href="" target="" title="內頁橫幅裝飾圖片">
+              <img class="w-ba-banner__image banner-responsive" src="/uploads/banner_image/file/6593721f36737684416c2fd2/innerpage_bg.jpg?v=1720580256" alt="內頁橫幅裝飾圖片">
+          </a>
+    </div>
+  </div>
+  <ul class="w-ba-banner__pager-3 banner-pager banner_caption_65aa24cf36737679176c3119"></ul>
+	<ul class="controlplay">
+<a role="button" class="resume-slide" title="繼續播放"><i></i></a><a role="button" class="pause-slide" title="暫停播放"><i></i></a>
+</ul>
+	<ul class="button-mid">
+		<button class="prev-button" title="上一張"></button>
+		<button class="next-button" title="下一張"></button>
+	</ul>
+</div>
+<script nonce="bed11b2c62865f9d27765a6d28220940">
+	var flag = 1;
+	$('.pause-slide').click(function(){
+		$(this).parent("ul").parent('.w-ba-banner').find(".cycle-slideshow").cycle('pause');
+	});
+	$('.resume-slide').click(function(){
+		$(this).parent("ul").parent('.w-ba-banner').find(".cycle-slideshow").cycle('resume');
+	});
+	$('.next-button').off('click').on('click',function(){
+		$(this).parent("ul").parent('.w-ba-banner').find(".cycle-slideshow").cycle("next");
+
+	})
+	$('.prev-button').off('click').on('click',function(){
+		$(this).parent("ul").parent('.w-ba-banner').find(".cycle-slideshow").cycle("prev");
+	})
+</script>
+</section>
+    <div class="layout-content-inner container">
+    <a accesskey="C" id="content" href="#C" title="主要內容區(C)" class="ele-nonce-12">:::</a><div class="breadcrumb-wrap pagegap" data-pp="500"></div>
+    <div class="sitemenu-wrap pagegap" data-pp="400"></div>
+    <div class="sitemenu-wrap2" data-pp="401"></div>
+    <div class="content">
+    <section class="page-content-box col-sm-3" data-pp="901"></section>
+    <section class="page-content-box col-sm-6" data-pp="902"></section>
+    <section class="page-content-box col-sm-3" data-pp="903"></section>
+    </div>
+    <div class="row">
+      <aside class="layout-content-box left-column col-sm-3 leftrwd" data-pp="802"><div class="sitemenu-wrap sitemenu-vertical no-print" data-subpart-id="65aa24cf36737679176c3112">
+	<script type="text/javascript" nonce="bed11b2c62865f9d27765a6d28220940">$('div[data-subpart-id=65aa24cf36737679176c3112]').ready(function(){var ul_tp = $('div[data-subpart-id=65aa24cf36737679176c3112]').find('ul.dropdown-menu').eq(0)
+				 ul_tp.removeClass('dropdown-menu').addClass('show');
+				 $('div[data-subpart-id=65aa24cf36737679176c3112]').find('li').eq(0).find('span').eq(0).remove()
+				})</script>
+	
+	<h3 class="sitemenu-title">數位典藏</h3>
+	<ul data-list="pages" class="sitemenu-list level-1 list-unstyled" data-level="0">
+		<li class="sitemenu-item level-1 " data-category="" data-tags="">
+			<a class="sitemenu-link level-1" href="/zh_tw/archive/pub" target="_self">本所出版品</a>
+			<ul class="sitemenu-list level-2 dropdown-menu" data-list="children" data-level="1">
+				<li class="sitemenu-item level-2 ele-nonce-13">
+					<a class="sitemenu-link level-2" href="/zh_tw/archive/pub/reports" target="_self">研究報告下載</a>
+					<ul class="sitemenu-list level-2 " data-list="children" data-level="2"></ul>
+				</li>
+			
+				<li class="sitemenu-item level-2 ele-nonce-14">
+					<a class="sitemenu-link level-2" href="/zh_tw/archive/pub/tresearch" target="_self">運輸研究專輯下載</a>
+					<ul class="sitemenu-list level-2 " data-list="children" data-level="2"></ul>
+				</li>
+			
+				<li class="sitemenu-item level-2 ele-nonce-15">
+					<a class="sitemenu-link level-2" href="/zh_tw/archive/pub/saleinfo" target="_self">本所出版品展售須知</a>
+					<ul class="sitemenu-list level-2 " data-list="children" data-level="2"></ul>
+				</li>
+			
+				<li class="sitemenu-item level-2 ele-nonce-16">
+					<a class="sitemenu-link level-2" href="/zh_tw/archive/pub/softwareapp" target="_self">本所軟體申請</a>
+					<ul class="sitemenu-list level-2 " data-list="children" data-level="2"></ul>
+				</li>
+			
+				<li class="sitemenu-item level-2 ele-nonce-17">
+					<a class="sitemenu-link level-2" href="/zh_tw/archive/pub/135" target="_self">運輸計劃季刊</a>
+					<ul class="sitemenu-list level-2 " data-list="children" data-level="2"></ul>
+				</li>
+			
+				<li class="sitemenu-item level-2 ele-nonce-18">
+					<a class="sitemenu-link level-2" href="/zh_tw/archive/pub/136" target="_self">港灣技術季刊</a>
+					<ul class="sitemenu-list level-2 " data-list="children" data-level="2"></ul>
+				</li>
+			
+				<li class="sitemenu-item level-2 ele-nonce-19">
+					<a class="sitemenu-link level-2" href="/zh_tw/archive/pub/137" target="_self">電子書</a>
+					<ul class="sitemenu-list level-2 " data-list="children" data-level="2"></ul>
+				</li>
+			</ul>
+		</li>
+	
+		<li class="sitemenu-item level-1 " data-category="" data-tags="">
+			<a class="sitemenu-link level-1" href="/zh_tw/archive/130" target="_self">館藏圖書</a>
+			<ul class="sitemenu-list level-2 " data-list="children" data-level="1"></ul>
+		</li>
+	</ul>
+</div></aside>
+      <section class="layout-content-box center-column  col-sm-6">
+      <div class="extra" data-pp="900"></div>
+      <div class="extra" data-pp="600"><div class="widget-breadcrumb widget1 no-print" data-subpart-id="65aa24cf36737679176c3117">
+  <ul class="list-inline breadcrumb" data-list="crumbs" data-level="0">
+  	<li data-category="" data-tags="">
+  		<a href="/?locale=zh_tw">首頁</a>
+  	</li>
+  
+  	<li data-category="" data-tags="">
+  		<a href="/zh_tw/archive">數位典藏</a>
+  	</li>
+  
+  	<li data-category="" data-tags="">
+  		<a href="/zh_tw/archive/pub">本所出版品</a>
+  	</li>
+  
+  	<li data-category="" data-tags="">
+  		<a href="/zh_tw/archive/pub/reports">研究報告下載</a>
+  	</li>
+  </ul>
+</div></div>
+      <main id="main-content" class="main-content" data-content="true"><div>
+
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<style nonce="bed11b2c62865f9d27765a6d28220940">
+  .universal-table-show {
+    border: 0;
+    border-collapse: collapse;
+    tr{
+      display: flex;
+      flex-wrap: wrap;
+    }
+  }
+  .universal-table-show.table td{
+    padding: 0;
+    border: 0;
+  }
+  .table-title {
+    border-right: 0;
+    font-size: 0.8em;
+  }
+
+
+</style>
+
+
+<table class="table table-striped universal-table-show">
+  <tbody data-level="0" data-list="entry">
+    <tr>
+      <td class="col-sm-12 table-title">書名</td>
+      <td class="col-sm-12 table-txt" data-src="{{img_src}}" data-thumb="{{img_thumb}}" data-mobile="{{img_mobile}}">透水混凝土應用在港灣構造物設施與公路路面成效評估之研究(1/2)</td>
+    </tr>
+  
+    <tr>
+      <td class="col-sm-12 table-title">出版單位                      </td>
+      <td class="col-sm-12 table-txt" data-src="{{img_src}}" data-thumb="{{img_thumb}}" data-mobile="{{img_mobile}}">運輸技術研究中心</td>
+    </tr>
+  
+    <tr>
+      <td class="col-sm-12 table-title">出版年份</td>
+      <td class="col-sm-12 table-txt" data-src="{{img_src}}" data-thumb="{{img_thumb}}" data-mobile="{{img_mobile}}">099</td>
+    </tr>
+  
+    <tr>
+      <td class="col-sm-12 table-title">出版月份</td>
+      <td class="col-sm-12 table-txt" data-src="{{img_src}}" data-thumb="{{img_thumb}}" data-mobile="{{img_mobile}}">5</td>
+    </tr>
+  
+    <tr>
+      <td class="col-sm-12 table-title">價格</td>
+      <td class="col-sm-12 table-txt" data-src="{{img_src}}" data-thumb="{{img_thumb}}" data-mobile="{{img_mobile}}">200</td>
+    </tr>
+  
+    <tr>
+      <td class="col-sm-12 table-title">摘要</td>
+      <td class="col-sm-12 table-txt" data-src="{{img_src}}" data-thumb="{{img_thumb}}" data-mobile="{{img_mobile}}">
+<p class="ele-nonce-20">　　本計畫完成透水混凝土路面試鋪規劃座談會、防波堤透水混凝土試鋪規劃座談會、透水混凝土鋪面材料及施工規範研擬座談會辦理與審查。在文獻回顧亦彙整10 個透水混凝土應用案例，具參考價值。現地實驗方面，於透水混凝土路面受落塵量之試驗發現：當飛灰模擬累積20 年落塵量時，透水混凝土之孔隙有部份被阻塞，阻塞造成現地透水能力降低，部分測點現地透水能力下降30％，但停車格整體透水能力仍然良好，其現地透水量超過一般透水鋪面400 ml/15sec 之標準甚多。</p>
+<p class="ele-nonce-21">　　本研究成果之效益，以及可提供本所或其他政府機關後續應用情形，包括(1) 透水混凝土鋪面材料之施工規範草案，具參考價值； (2)獲交通部公路總局第二區養護工程處之應用，預計於2009 年底發包施工興建「埔里工務段辦公大樓新建工程」中，規劃部分停車場與路面採用透水混凝土；(3) 提供各港務局、公路局及相關交通單位推廣應用透水混凝土之參據。</p>
+</td>
+    </tr>
+  
+    <tr>
+      <td class="col-sm-12 table-title">張貼日</td>
+      <td class="col-sm-12 table-txt" data-src="{{img_src}}" data-thumb="{{img_thumb}}" data-mobile="{{img_mobile}}">2010/06/30</td>
+    </tr>
+  
+    <tr>
+      <td class="col-sm-12 table-title">檔案下載</td>
+      <td class="col-sm-12 table-txt" data-src="{{img_src}}" data-thumb="{{img_thumb}}" data-mobile="{{img_mobile}}"><a href="/uploads/asset/data/6619bf18367376304acd5218/B0994060.pdf" target="_blank" rel="noopener noreferrer" title="另開新視窗前往下載B0994060.pdf">B0994060.pdf</a></td>
+    </tr>
+  
+    <tr>
+      <td class="col-sm-12 table-title">Hashtags</td>
+      <td class="col-sm-12 table-txt" data-src="{{img_src}}" data-thumb="{{img_thumb}}" data-mobile="{{img_mobile}}"></td>
+    </tr>
+  </tbody>
+</table>
+<div class="col-sm-12 table-title ele-nonce-22">相關詞目</div>
+<div data-list="related_entries" data-level="0" class="related_entries"></div>
+<div class="view_count pull-right">
+  <i class="fa fa-eye">查看次數:</i>
+  <span class="view-count">381</span>
+</div>
+<script nonce="bed11b2c62865f9d27765a6d28220940">
+$(document).ready(function () {
+  const $tableShow = $('.universal-table-show');
+  if ($tableShow.length > 0) {
+    const firstText = $tableShow.find('tr:first .table-txt:first').text().trim();
+    if (firstText) {
+      const $li = $('<li>').text(firstText);
+      $('.breadcrumb').append($li);
+    }
+  }
+});
+$(document).ready(function () {
+  $('.related_entries').each(function () {
+    const $container = $(this);
+    const children = $container.contents();
+    let wrapper = null;
+
+    children.each(function () {
+      const $el = $(this);
+
+      if ($el.is('a') && !$el.hasClass('tag')) {
+        // 開始一個新的 wrapper
+        wrapper = $('<div class="column_entry_files_wrapper"></div>');
+        $container.append(wrapper); // 先加到底部
+        wrapper.append($el); // 把主詞條加進 wrapper
+      } else if ($el.is('ul.column_entry_files')) {
+        if (wrapper) wrapper.append($el);
+      } else if (this.nodeType === Node.TEXT_NODE && this.textContent.trim() !== '') {
+        if (wrapper) wrapper.append(this);
+      } else if ($el.is('a.tag')) {
+        if (wrapper) wrapper.append($el);
+      }
+    });
+
+    // 第二輪：移除每個 .column_entry_files_wrapper 前的 &nbsp; 空白節點
+    $container.find('.column_entry_files_wrapper').each(function () {
+      let prev = this.previousSibling;
+      while (prev && prev.nodeType === Node.TEXT_NODE) {
+        if (prev.textContent.trim() === '' || prev.textContent.includes('\u00a0')) {
+          let toRemove = prev;
+          prev = prev.previousSibling;
+          toRemove.parentNode.removeChild(toRemove);
+        } else {
+          break;
+        }
+      }
+    });
+  });
+});
+
+/**
+ * 圖片大小控制
+ * 'src'    = 原圖
+ * 'thumb'  = 縮圖 (200x200)
+ * 'mobile' = 行動版 (768px)
+ */
+const IMAGE_SIZE = 'src';
+
+document.addEventListener('DOMContentLoaded', function() {
+  const cells = document.querySelectorAll('td[data-src]');
+  
+  cells.forEach(cell => {
+    const imgSrc = cell.dataset[IMAGE_SIZE];
+    
+    
+    if (imgSrc && imgSrc !== '{{img_src}}' && imgSrc !== '{{img_thumb}}' && imgSrc !== '{{img_mobile}}') {
+      
+      const oldImg = cell.querySelector('img');
+      if (oldImg) {
+        oldImg.remove();
+      }
+      
+      
+      const img = document.createElement('img');
+      img.className = 'image-preview';
+      img.alt = '圖片';
+      img.src = imgSrc;
+      cell.appendChild(img);
+    } else {
+      
+      cell.removeAttribute('data-src');
+      cell.removeAttribute('data-thumb');
+      cell.removeAttribute('data-mobile');    }
+  });
+});
+</script>
+
+
+
+<script nonce="bed11b2c62865f9d27765a6d28220940">
+let audio;
+$(".voice-player").on("click", function(){
+  let status = $(this).attr('status');
+  if (audio) {
+    audio.pause();
+    audio.currentTime = 0;
+  }
+
+  if (status == 'playing') {
+    $(this).attr('status', '');
+    $(this).find('i').removeClass('fa-pause');
+    $(this).find('i').addClass('fa-play');
+  } else {
+    let mp3_url = $(this).attr('data-content');
+    let _this = $(this);
+    audio = new Audio(mp3_url);
+    audio.play();
+    audio.onended = function() {
+      _this.attr('status', '');
+      _this.find('i').removeClass('fa-pause');
+      _this.find('i').addClass('fa-play');
+    };
+    $(this).find('i').removeClass('fa-play');
+    $(this).find('i').addClass('fa-pause');
+    $(this).attr('status', 'playing');
+  }
+  return false;
+})
+</script>
+</div></main>
+      <div class="box-social-share no-print"></div>
+      <div class="extra" data-pp="700"></div>
+      </section>
+      <aside class="layout-content-box aside right-column col-sm-3" data-pp="13"></aside>
+    </div>
+    <div class="extra" data-pp="800"><div data-subpart-id="669872c4085777c1e4b8a74d"> <br>
+ 
+<section class="cp">
+<ul class="info">
+	<li>
+<i class="i_clock"></i>資料發布日期：109-02-14</li>
+	<li>
+<i class="i_clock"></i>最後更新日期：113-12-13</li>
+	<li>
+<i class="i_edit"></i>資料來源：交通部運輸研究所</li>
+</ul>
+</section>
+</div></div>
+    </div>
+  </div>
+  
+<footer class="layout-footer no-print">
+  <div class="container layout-footer-inner">
+      <a accesskey="B" href="#B" title="相關聯絡訊息(電話、地址)(B)" class="ele-nonce-23">:::</a><div class="layout-footer-content">
+<section class="fatfooter ele-nonce-24">
+<div class="container">
+<button aria-pressed="false" class="btn btn-fatfooter close" name="展開選單/OPEN" type="button">展開</button>
+<nav>
+<ul>
+	<li>
+<a href="https://www.iot.gov.tw/zh_tw/about" title="關於本所">關於本所</a>
+	<ul class="ele-nonce-25">
+		<li><a href="https://www.iot.gov.tw/zh_tw/about/director" title="所長介紹">所長介紹</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/about/history" title="沿革">沿革</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/about/organization" title="組織與職掌">組織與職掌</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/about/overview" title="施政概況">施政概況</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/about/projects" title="研究計畫與進度">研究計畫與進度</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/about/major" title="歷年重大事蹟">歷年重大事蹟</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/about/milestone" title="大事紀要">大事紀要</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/about/location" title="本所位址與行車資訊">本所位址與行車資訊</a></li>
+	</ul>
+	</li>
+	<li>
+<a href="https://www.iot.gov.tw/zh_tw/proclamation" title="訊息公告">訊息公告</a>
+	<ul class="ele-nonce-26">
+		<li><a href="https://www.iot.gov.tw/zh_tw/proclamation/news" title="最新消息">最新消息</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/proclamation/press" title="本所新聞稿">本所新聞稿</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/proclamation/newbook" title="新書快訊">新書快訊</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/proclamation/ann" title="行政公告">行政公告</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/proclamation/employment" title="就業資訊">就業資訊</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/proclamation/honors" title="本所獎項專區">本所獎項專區</a></li>
+	</ul>
+	</li>
+	<li>
+<a href="https://www.iot.gov.tw/zh_tw/research" title="政策與研究">政策與研究</a>
+	<ul class="ele-nonce-27">
+		<li><a href="https://www.iot.gov.tw/zh_tw/research/highlight" title="近年重要成果">近年重要成果</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/research/results" title="研究成果應用採行說明">研究成果應用採行說明</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/research/policy" title="重大政策">重大政策</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/research/focus" title="亮點主題專區">亮點主題專區</a></li>
+	</ul>
+	</li>
+	<li>
+<a href="https://www.iot.gov.tw/zh_tw/service" title="服務專區">服務專區</a>
+	<ul class="ele-nonce-28">
+		<li><a href="https://www.iot.gov.tw/zh_tw/service/events" title="活動報名">活動報名</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/service/feedback" title="意見回饋">意見回饋</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/service/opendata" title="政府資訊/資料公開專區">政府資訊/資料公開專區</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/service/gender" title="性別主流化專區">性別主流化專區</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/service/law" title="交通法規">交通法規</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/service/confhall" title="本所國際會議廳管理作業須知">本所國際會議廳管理作業須知</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/service/links" title="網站連結">網站連結</a></li>
+	</ul>
+	</li>
+	<li>
+<a href="https://www.iot.gov.tw/zh_tw/archive" title="數位典藏">數位典藏</a>
+	<ul class="ele-nonce-29">
+		<li><a href="https://www.iot.gov.tw/zh_tw/archive/pub" title="本所出版品">本所出版品</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/archive/books" title="館藏圖書">館藏圖書</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/archive/tjournal" title="運輸計劃季刊">運輸計劃季刊</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/archive/dissertation" title="博碩士論文">博碩士論文</a></li>
+		<li><a href="https://www.iot.gov.tw/zh_tw/archive/journal" title="期刊資訊">期刊資訊</a></li>
+	</ul>
+	</li>
+</ul>
+</nav>
+</div>
+</section>
+<style type="text/css" nonce="bed11b2c62865f9d27765a6d28220940">.btn-fatfooter{
+    font-weight: lighter!important;
+    opacity: 1!important;
+    padding: 0.5em !important;
+    font-size: 0.8em;
+    cursor: pointer;
+    display: inline-block;
+    width: 80px;
+    color: #FFF!important;
+    border: none;
+    background: #14324f!important;
+    position: absolute;
+    right:1.5em;
+    z-index: 990;
+    -moz-border-radius: 4px;
+    -webkit-border-radius: 4px;
+    border-radius: 4px;
+    text-align: center;
+    vertical-align: middle;
+    transition: border,.2s,ease-out;
+    -moz-transition: box-shadow,.2s,ease-out;
+    -o-transition: box-shadow,.2s,ease-out;
+    -webkit-transition: box-shadow,.2s,ease-out;
+    transition: box-shadow,.2s,ease-out;
+}
+
+.fatfooter{
+        position: relative;
+        padding-bottom: 2em;
+        margin: auto;
+        padding-top: 1em;
+        background: #1e5c7c;
+        color: #fff;
+        margin-right: auto;
+        ul{
+        list-style: none;
+        margin: 0;
+        overflow: hidden;
+        width: 100%;
+        padding: 0;
+         }
+        nav{
+        clear: both;
+        color: #fff;
+        overflow: hidden;
+        display: block;
+        position: relative;
+        padding:30px 30px 15px;
+        -moz-box-sizing: border-box;
+        -webkit-box-sizing: border-box;
+        box-sizing: border-box;
+         }
+         a{
+             color:#fff;
+                 opacity: 1;
+         }
+    }
+   .fatfooter nav>ul>li{
+        display: inline-block;
+        text-align: left;
+        vertical-align: top;
+        font-size: 1.5em;
+        line-height: 2.6em;
+        -moz-box-sizing: border-box;
+        -webkit-box-sizing: border-box;
+        box-sizing: border-box;
+        width: 18%;
+   }
+   .fatfooter nav>ul>li a{
+       font-size: 0.8em;
+       color: #fff;
+        text-align: left;
+        line-height: 1.65em;
+        display: block;
+        font-weight: 800;
+        padding: 1% 5%;
+   }
+   .fatfooter nav>ul>li ul li a{
+        display: block;
+        color: #fff;
+        font-weight: normal;
+        text-align: left;
+        text-decoration: none;
+        font-size: 0.675em;
+        font-weight: normal;
+        line-height: 1.4em;
+        padding: 3px 8px;
+        background: none;
+        -moz-box-sizing: border-box;
+        -webkit-box-sizing: border-box;
+        box-sizing: border-box;
+        border-bottom: none;
+        margin-left: 0.125em;
+   }
+   .fatfooter nav>ul>li a:hover, .fatfooter nav>ul>li a:focus{
+           color: #fff;
+    text-decoration: none;
+        background: #51e1ff;
+    color: #14324f;
+    -moz-border-radius: 3px;
+    -webkit-border-radius: 3px;
+    border-radius: 3px;
+   }
+</style>
+<div class="row">
+<div class="footer_logo layout-content-box col-sm-3"><img alt="交通部運輸研究所logo" src="/uploads/asset/data/6597c9383673765a576c2f00/footer_logo.png" title="交通部運輸研究所logo" class="ele-nonce-30"></div>
+
+<div class="layout-content-box col-sm-6">
+<p>電話：(02)2349-6789 傳真：(02)2717-6381 地址：105004 臺北市松山區敦化北路240號<br>
+廉政檢舉專線電話：(02)2349-6780　<br>
+建議使用：IE10.0 以上或 Edge、Firefox、Chrome 瀏覽器 最佳瀏覽解析度：1366*768</p>
+
+<p> </p>
+
+<ul class="footer_link">
+	<li><a href="/zh_tw/siteinfo/proclaim/privacy" title="在本視窗開啟 隱私權宣告">隱私權宣告</a></li>
+	<li><a href="/zh_tw/siteinfo/proclaim/security" title="在本視窗開啟 資訊安全政策">資訊安全政策</a></li>
+	<li><a href="/zh_tw/siteinfo/proclaim/license" title="在本視窗開啟 政府網站資料開放宣告">政府網站資料開放宣告</a></li>
+	<li><a href="/zh_tw/siteinfo/proclaim/emergency" title="在本視窗開啟 災害緊急聯絡電話">災害緊急聯絡電話</a></li>
+</ul>
+</div>
+
+<div class="layout-content-box col-sm-3 footer_icon">  <a href="https://accessibility.moda.gov.tw/Applications/Detail?category=20250610172043" target="_blank" rel="noopener noreferrer"><img alt="無障礙標章" class="img1 ele-nonce-31" src="/uploads/asset/data/685a767d085777b54cd82a48/%E7%B6%B2%E7%AB%99%E7%84%A1%E9%9A%9C%E7%A4%99%E6%A8%99%E7%AB%A0_AA%E7%AD%89%E7%B4%9A%E5%9C%96%E7%A4%BA.png" title="無障礙標章"></a> <a href="https://www.gov.tw/" target="_blank" rel="noopener noreferrer"><img alt="我的E政府" class="img2 ele-nonce-32" src="/uploads/asset/data/6597c9f93673765a576c2f08/2052005041211c4c22.png" title="我的E政府"></a> <a href="/zh_tw/siteinfo/proclaim/rss"><img alt="訂閱本站RSS" class="img3 ele-nonce-33" src="/uploads/asset/data/6597cb193673762eb46c2ec4/18720050611335ec1c.png" title="訂閱本站RSS"></a>
+</div>
+</div>
+<style type="text/css" nonce="bed11b2c62865f9d27765a6d28220940">@media (min-width: 768px){
+        .footer_logo{
+            width:25%;
+        }
+    }
+   .footer_icon img{
+        max-width: 120px;
+        display: inline-block;
+        vertical-align: top;
+        margin-right: 5px;
+   }
+   @media (min-width: 769px){
+       .img1{
+               margin-right: 5px;
+                   width: 80%!important;
+       }
+       .img2{
+               margin-right: 5px;
+                   width: 20%!important;
+       }
+        .img3{
+               margin-right: 5px;
+               margin-top: 5px;
+               margin-left: 5px;
+               width: 20%!important;
+       }
+   }
+   .footer_link{
+       li{
+       float: left;
+    display: block;
+    margin: 0px 10px 5px 0px;
+   }
+   }
+   .col-sm-3.video_snapshot{
+  @media(min-width: 769px){
+    width: 25% !important;
+            height: auto;
+  }
+}
+.video_snapshot{
+  @media(max-width: 768px){
+    width: 100%!important;
+    height: auto!important;
+  }
+}
+</style>
+</div>
+      <div class="footer-counter">造訪人次 : 10925544</div>
+      <div class="footer-updated-date">最後更新日期 : <span class="last-updated-date" date-format="%Y-%m-%d %H:%M"> 2026-12-10 16:52</span>
+</div>
+  </div>
+</footer>
+
+<script nonce="bed11b2c62865f9d27765a6d28220940">document.addEventListener('click',function(e){var el=e.target.closest('[data-track-click-url]');if(!el){var a=e.target.closest('a');if(a){el=a.querySelector('[data-track-click-url]');}}if(!el){var s=e.target.closest('.w-ad-banner__slide');if(s&&!s.querySelector('a')&&s.getAttribute('data-link')&&!s.classList.contains('youtube')){el=s.querySelector('[data-track-click-url]');}}if(el&&navigator.sendBeacon){navigator.sendBeacon(el.getAttribute('data-track-click-url'));}});</script>
+</body>
+</html>
