@@ -1,0 +1,1781 @@
+[
+ {
+  "title": "ALKALI-ACTIVATED SLAG",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 5 docs, no match",
+   "zenodo: 5 hits, no match",
+   "loc.gov: 5 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=ALKALI-ACTIVATED%20SLAG",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:ALKALI-ACTIVATED%20SLAG&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22ALKALI-ACTIVATED%20SLAG%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22ALKALI-ACTIVATED%20SLAG%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=ALKALI-ACTIVATED%20SLAG",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22ALKALI-ACTIVATED%20SLAG%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1987,until-pub-date:1989&query.title=ALKALI-ACTIVATED%20SLAG"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Hydration Characteristics of Sodium Sulfate Slag Cement System",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=Hydration%20Characteristics%20of%20Sodium%20Sulfate%20Slag%20Cement%20System",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:Hydration%20Characteristics%20of%20Sodium%20Sulfate%20Slag%20Cement%20System&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22Hydration%20Characteristics%20of%20Sodium%20Sulfate%20Slag%20Cement%20System%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22Hydration%20Characteristics%20of%20Sodium%20Sulfate%20Slag%20Cement%20System%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=Hydration%20Characteristics%20of%20Sodium%20Sulfate%20Slag%20Cement%20System",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22Hydration%20Characteristics%20of%20Sodium%20Sulfate%20Slag%20Cement%20System%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2000,until-pub-date:2002&query.title=Hydration%20Characteristics%20of%20Sodium%20Sulfate%20Slag%20Cement%20System"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Research on Hydration of Steel Slag Cement Activatedwith Waterglass",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=Research%20on%20Hydration%20of%20Steel%20Slag%20Cement%20Activatedwith%20Waterglass",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:Research%20on%20Hydration%20of%20Steel%20Slag%20Cement%20Activatedwith%20Waterglass&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22Research%20on%20Hydration%20of%20Steel%20Slag%20Cement%20Activatedwith%20Waterglass%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22Research%20on%20Hydration%20of%20Steel%20Slag%20Cement%20Activatedwith%20Waterglass%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=Research%20on%20Hydration%20of%20Steel%20Slag%20Cement%20Activatedwith%20Waterglass",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22Research%20on%20Hydration%20of%20Steel%20Slag%20Cement%20Activatedwith%20Waterglass%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2000,until-pub-date:2002&query.title=Research%20on%20Hydration%20of%20Steel%20Slag%20Cement%20Activatedwith%20Waterglass"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Utilization of Concrete Waste Aggregates Using Geopolymer Cement",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 3 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=Utilization%20of%20Concrete%20Waste%20Aggregates%20Using%20Geopolymer%20Cement",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:Utilization%20of%20Concrete%20Waste%20Aggregates%20Using%20Geopolymer%20Cement&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22Utilization%20of%20Concrete%20Waste%20Aggregates%20Using%20Geopolymer%20Cement%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22Utilization%20of%20Concrete%20Waste%20Aggregates%20Using%20Geopolymer%20Cement%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=Utilization%20of%20Concrete%20Waste%20Aggregates%20Using%20Geopolymer%20Cement",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22Utilization%20of%20Concrete%20Waste%20Aggregates%20Using%20Geopolymer%20Cement%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2009,until-pub-date:2011&query.title=Utilization%20of%20Concrete%20Waste%20Aggregates%20Using%20Geopolymer%20Cement"
+  ],
+  "agg": []
+ },
+ {
+  "title": "NUMERICAL METHOD AND RANDOM ANALYSIS OF CEMENT CONCRETE EXPANSION",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=NUMERICAL%20METHOD%20AND%20RANDOM%20ANALYSIS%20OF%20CEMENT%20CONCRETE%20EXPANSION",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:NUMERICAL%20METHOD%20AND%20RANDOM%20ANALYSIS%20OF%20CEMENT%20CONCRETE%20EXPANSION&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22NUMERICAL%20METHOD%20AND%20RANDOM%20ANALYSIS%20OF%20CEMENT%20CONCRETE%20EXPANSION%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22NUMERICAL%20METHOD%20AND%20RANDOM%20ANALYSIS%20OF%20CEMENT%20CONCRETE%20EXPANSION%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=NUMERICAL%20METHOD%20AND%20RANDOM%20ANALYSIS%20OF%20CEMENT%20CONCRETE%20EXPANSION",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22NUMERICAL%20METHOD%20AND%20RANDOM%20ANALYSIS%20OF%20CEMENT%20CONCRETE%20EXPANSION%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1999,until-pub-date:2001&query.title=NUMERICAL%20METHOD%20AND%20RANDOM%20ANALYSIS%20OF%20CEMENT%20CONCRETE%20EXPANSION"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Lime-pozzolan-cement grouts and their structural effects on composite masonry walls",
+  "result": null,
+  "log": [
+   "direct https://www.lirias.kuleuven.be/handle/123456789/313779 -> 000 match=0.00",
+   "direct https://lirias.kuleuven.be/handle/123456789/313779 -> 200 match=0.00",
+   "direct https://lirias.kuleuven.be/handle/123456789/313779/ -> 404 match=0.00",
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://www.lirias.kuleuven.be/handle/123456789/313779",
+   "https://lirias.kuleuven.be/handle/123456789/313779",
+   "https://lirias.kuleuven.be/handle/123456789/313779/",
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=Lime-pozzolan-cement%20grouts%20and%20their%20structural%20effects%20on%20composite%20masonry%20walls",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:Lime-pozzolan-cement%20grouts%20and%20their%20structural%20effects%20on%20composite%20masonry%20walls&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22Lime-pozzolan-cement%20grouts%20and%20their%20structural%20effects%20on%20composite%20masonry%20walls%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22Lime-pozzolan-cement%20grouts%20and%20their%20structural%20effects%20on%20composite%20masonry%20walls%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=Lime-pozzolan-cement%20grouts%20and%20their%20structural%20effects%20on%20composite%20masonry%20walls",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22Lime-pozzolan-cement%20grouts%20and%20their%20structural%20effects%20on%20composite%20masonry%20walls%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2001,until-pub-date:2003&query.title=Lime-pozzolan-cement%20grouts%20and%20their%20structural%20effects%20on%20composite%20masonry%20walls"
+  ],
+  "agg": []
+ },
+ {
+  "title": "A review of the current Australian standard test for shrinkage of modern concretes and its relevance in concrete specifications",
+  "result": null,
+  "log": [
+   "direct https://www.researchbank.swinburne.edu.au/items/8ee76c7a-a725-4a8d-b43b-39b659feaeda/1/ -> 200 match=0.12",
+   "direct https://researchbank.swinburne.edu.au/items/8ee76c7a-a725-4a8d-b43b-39b659feaeda/1/ -> 200 match=0.12",
+   "direct https://researchbank.swinburne.edu.au/items/8ee76c7a-a725-4a8d-b43b-39b659feaeda/1 -> 200 match=0.12",
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://www.researchbank.swinburne.edu.au/items/8ee76c7a-a725-4a8d-b43b-39b659feaeda/1/",
+   "https://researchbank.swinburne.edu.au/items/8ee76c7a-a725-4a8d-b43b-39b659feaeda/1/",
+   "https://researchbank.swinburne.edu.au/items/8ee76c7a-a725-4a8d-b43b-39b659feaeda/1",
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=A%20review%20of%20the%20current%20Australian%20standard%20test%20for%20shrinkage%20of%20modern%20concretes%20and%20its%20relevance%20in%20concrete%20specifications",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:A%20review%20of%20the%20current%20Australian%20standard%20test%20for%20shrinkage%20of%20modern%20concretes%20and%20its%20relevance%20in%20concrete%20specifications&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22A%20review%20of%20the%20current%20Australian%20standard%20test%20for%20shrinkage%20of%20modern%20concretes%20and%20its%20relevance%20in%20concrete%20specifi%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22A%20review%20of%20the%20current%20Australian%20standard%20test%20for%20shrinkage%20of%20modern%20concretes%20and%20its%20relevance%20in%20concrete%20specifi%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=A%20review%20of%20the%20current%20Australian%20standard%20test%20for%20shrinkage%20of%20modern%20concretes%20and%20its%20relevance",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22A%20review%20of%20the%20current%20Australian%20standard%20test%20for%20shrinkage%20of%20modern%20concretes%20and%20its%20relevance%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2004,until-pub-date:2006&query.title=A%20review%20of%20the%20current%20Australian%20standard%20test%20for%20shrinkage%20of%20modern%20concretes%20and%20its%20relevance%20in%20concrete%20specifications"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Shear and torsion design in the new Australian standard for concrete structures",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1986,until-pub-date:1988&query.title=Shear%20and%20torsion%20design%20in%20the%20new%20Australian%20standard%20for%20concrete%20structures"
+  ],
+  "agg": []
+ },
+ {
+  "title": "钢-混凝土复合的新模式——超高性能混凝土（UHPC／UHPFRC） 之三：收缩与裂缝，耐高温性能，渗透性与耐久性，设计指南",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E9%92%A2-%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%E2%80%94%E2%80%94%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88UHPC%EF%BC%8FUHPFRC%EF%BC%89%20%E4%B9%8B%E4%B8%89%EF%BC%9A%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%EF%BC%8C%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD%EF%BC%8C%E6%B8%97%E9%80%8F%E6%80%A7%E4%B8%8E%E8%80%90%E4%B9%85%E6%80%A7%EF%BC%8C%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E9%92%A2-%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%E2%80%94%E2%80%94%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88UHPC%EF%BC%8FUHPFRC%EF%BC%89%20%E4%B9%8B%E4%B8%89%EF%BC%9A%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%EF%BC%8C%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD%EF%BC%8C%E6%B8%97%E9%80%8F%E6%80%A7%E4%B8%8E%E8%80%90%E4%B9%85%E6%80%A7%EF%BC%8C%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E9%92%A2-%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%E2%80%94%E2%80%94%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88UHPC%EF%BC%8FUHPFRC%EF%BC%89%20%E4%B9%8B%E4%B8%89%EF%BC%9A%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%EF%BC%8C%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD%EF%BC%8C%E6%B8%97%E9%80%8F%E6%80%A7%E4%B8%8E%E8%80%90%E4%B9%85%E6%80%A7%EF%BC%8C%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E9%92%A2-%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%E2%80%94%E2%80%94%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88UHPC%EF%BC%8FUHPFRC%EF%BC%89%20%E4%B9%8B%E4%B8%89%EF%BC%9A%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%EF%BC%8C%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD%EF%BC%8C%E6%B8%97%E9%80%8F%E6%80%A7%E4%B8%8E%E8%80%90%E4%B9%85%E6%80%A7%EF%BC%8C%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E9%92%A2-%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%E2%80%94%E2%80%94%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88UHPC%EF%BC%8FUHPFRC%EF%BC%89%20%E4%B9%8B%E4%B8%89%EF%BC%9A%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%EF%BC%8C%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD%EF%BC%8C%E6%B8%97%E9%80%8F%E6%80%A7%E4%B8%8E%E8%80%90%E4%B9%85%E6%80%A7%EF%BC%8C%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E9%92%A2-%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%E2%80%94%E2%80%94%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88UHPC%EF%BC%8FUHPFRC%EF%BC%89%20%E4%B9%8B%E4%B8%89%EF%BC%9A%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%EF%BC%8C%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD%EF%BC%8C%E6%B8%97%E9%80%8F%E6%80%A7%E4%B8%8E%E8%80%90%E4%B9%85%E6%80%A7%EF%BC%8C%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2012,until-pub-date:2014&query.title=%E9%92%A2-%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%A4%8D%E5%90%88%E7%9A%84%E6%96%B0%E6%A8%A1%E5%BC%8F%E2%80%94%E2%80%94%E8%B6%85%E9%AB%98%E6%80%A7%E8%83%BD%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88UHPC%EF%BC%8FUHPFRC%EF%BC%89%20%E4%B9%8B%E4%B8%89%EF%BC%9A%E6%94%B6%E7%BC%A9%E4%B8%8E%E8%A3%82%E7%BC%9D%EF%BC%8C%E8%80%90%E9%AB%98%E6%B8%A9%E6%80%A7%E8%83%BD%EF%BC%8C%E6%B8%97%E9%80%8F%E6%80%A7%E4%B8%8E%E8%80%90%E4%B9%85%E6%80%A7%EF%BC%8C%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97"
+  ],
+  "agg": []
+ },
+ {
+  "title": "碾压混凝土（RCC）在不同水力梯度下渗透和溶蚀特性研究",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E7%A2%BE%E5%8E%8B%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88RCC%EF%BC%89%E5%9C%A8%E4%B8%8D%E5%90%8C%E6%B0%B4%E5%8A%9B%E6%A2%AF%E5%BA%A6%E4%B8%8B%E6%B8%97%E9%80%8F%E5%92%8C%E6%BA%B6%E8%9A%80%E7%89%B9%E6%80%A7%E7%A0%94%E7%A9%B6",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E7%A2%BE%E5%8E%8B%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88RCC%EF%BC%89%E5%9C%A8%E4%B8%8D%E5%90%8C%E6%B0%B4%E5%8A%9B%E6%A2%AF%E5%BA%A6%E4%B8%8B%E6%B8%97%E9%80%8F%E5%92%8C%E6%BA%B6%E8%9A%80%E7%89%B9%E6%80%A7%E7%A0%94%E7%A9%B6&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E7%A2%BE%E5%8E%8B%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88RCC%EF%BC%89%E5%9C%A8%E4%B8%8D%E5%90%8C%E6%B0%B4%E5%8A%9B%E6%A2%AF%E5%BA%A6%E4%B8%8B%E6%B8%97%E9%80%8F%E5%92%8C%E6%BA%B6%E8%9A%80%E7%89%B9%E6%80%A7%E7%A0%94%E7%A9%B6%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E7%A2%BE%E5%8E%8B%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88RCC%EF%BC%89%E5%9C%A8%E4%B8%8D%E5%90%8C%E6%B0%B4%E5%8A%9B%E6%A2%AF%E5%BA%A6%E4%B8%8B%E6%B8%97%E9%80%8F%E5%92%8C%E6%BA%B6%E8%9A%80%E7%89%B9%E6%80%A7%E7%A0%94%E7%A9%B6%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E7%A2%BE%E5%8E%8B%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88RCC%EF%BC%89%E5%9C%A8%E4%B8%8D%E5%90%8C%E6%B0%B4%E5%8A%9B%E6%A2%AF%E5%BA%A6%E4%B8%8B%E6%B8%97%E9%80%8F%E5%92%8C%E6%BA%B6%E8%9A%80%E7%89%B9%E6%80%A7%E7%A0%94%E7%A9%B6",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E7%A2%BE%E5%8E%8B%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88RCC%EF%BC%89%E5%9C%A8%E4%B8%8D%E5%90%8C%E6%B0%B4%E5%8A%9B%E6%A2%AF%E5%BA%A6%E4%B8%8B%E6%B8%97%E9%80%8F%E5%92%8C%E6%BA%B6%E8%9A%80%E7%89%B9%E6%80%A7%E7%A0%94%E7%A9%B6%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2000,until-pub-date:2002&query.title=%E7%A2%BE%E5%8E%8B%E6%B7%B7%E5%87%9D%E5%9C%9F%EF%BC%88RCC%EF%BC%89%E5%9C%A8%E4%B8%8D%E5%90%8C%E6%B0%B4%E5%8A%9B%E6%A2%AF%E5%BA%A6%E4%B8%8B%E6%B8%97%E9%80%8F%E5%92%8C%E6%BA%B6%E8%9A%80%E7%89%B9%E6%80%A7%E7%A0%94%E7%A9%B6"
+  ],
+  "agg": []
+ },
+ {
+  "title": "CHLORIDE PERMEABILITIES OF RIGID CONCRETE BRIDGE DECK OVERLAYS",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=CHLORIDE%20PERMEABILITIES%20OF%20RIGID%20CONCRETE%20BRIDGE%20DECK%20OVERLAYS",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:CHLORIDE%20PERMEABILITIES%20OF%20RIGID%20CONCRETE%20BRIDGE%20DECK%20OVERLAYS&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22CHLORIDE%20PERMEABILITIES%20OF%20RIGID%20CONCRETE%20BRIDGE%20DECK%20OVERLAYS%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22CHLORIDE%20PERMEABILITIES%20OF%20RIGID%20CONCRETE%20BRIDGE%20DECK%20OVERLAYS%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=CHLORIDE%20PERMEABILITIES%20OF%20RIGID%20CONCRETE%20BRIDGE%20DECK%20OVERLAYS",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22CHLORIDE%20PERMEABILITIES%20OF%20RIGID%20CONCRETE%20BRIDGE%20DECK%20OVERLAYS%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1988,until-pub-date:1990&query.title=CHLORIDE%20PERMEABILITIES%20OF%20RIGID%20CONCRETE%20BRIDGE%20DECK%20OVERLAYS"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Evaluating a 50 year Old Concrete Bridge",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=Evaluating%20a%2050%20year%20Old%20Concrete%20Bridge",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:Evaluating%20a%2050%20year%20Old%20Concrete%20Bridge&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22Evaluating%20a%2050%20year%20Old%20Concrete%20Bridge%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22Evaluating%20a%2050%20year%20Old%20Concrete%20Bridge%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=Evaluating%20a%2050%20year%20Old%20Concrete%20Bridge",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22Evaluating%20a%2050%20year%20Old%20Concrete%20Bridge%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1987,until-pub-date:1989&query.title=Evaluating%20a%2050%20year%20Old%20Concrete%20Bridge"
+  ],
+  "agg": []
+ },
+ {
+  "title": "PERFORMANCE OF BRIDGE DECK CONCRETE OVERLAYS. EXTENDING THE LIFE OF BRIDGES--SYMPOSIUM, LAKE BUENA VISTA, FLORIDA, DECEMBER 5, 1989",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=PERFORMANCE%20OF%20BRIDGE%20DECK%20CONCRETE%20OVERLAYS.%20EXTENDING%20THE%20LIFE%20OF%20BRIDGES--SYMPOSIUM%2C%20LAKE%20BUENA%20VISTA%2C%20FLORIDA%2C%20DECEMBER%205%2C%201989",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:PERFORMANCE%20OF%20BRIDGE%20DECK%20CONCRETE%20OVERLAYS.%20EXTENDING%20THE%20LIFE%20OF%20BRIDGES--SYMPOSIUM%20%20LAKE%20BUENA%20VISTA%20%20FLORIDA%20%20DECEMBER%205%20%201989&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22PERFORMANCE%20OF%20BRIDGE%20DECK%20CONCRETE%20OVERLAYS.%20EXTENDING%20THE%20LIFE%20OF%20BRIDGES--SYMPOSIUM%2C%20LAKE%20BUENA%20VISTA%2C%20FLORIDA%2C%20DECEM%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22PERFORMANCE%20OF%20BRIDGE%20DECK%20CONCRETE%20OVERLAYS.%20EXTENDING%20THE%20LIFE%20OF%20BRIDGES--SYMPOSIUM%2C%20LAKE%20BUENA%20VISTA%2C%20FLORIDA%2C%20DECEM%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=PERFORMANCE%20OF%20BRIDGE%20DECK%20CONCRETE%20OVERLAYS.%20EXTENDING%20THE%20LIFE%20OF%20BRIDGES--SYMPOSIUM%2C%20LAKE%20BUENA%20V",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22PERFORMANCE%20OF%20BRIDGE%20DECK%20CONCRETE%20OVERLAYS.%20EXTENDING%20THE%20LIFE%20OF%20BRIDGES--SYMPOSIUM%2C%20LAKE%20BUENA%20V%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1989,until-pub-date:1991&query.title=PERFORMANCE%20OF%20BRIDGE%20DECK%20CONCRETE%20OVERLAYS.%20EXTENDING%20THE%20LIFE%20OF%20BRIDGES--SYMPOSIUM%2C%20LAKE%20BUENA%20VISTA%2C%20FLORIDA%2C%20DECEMBER%205%2C%201989"
+  ],
+  "agg": []
+ },
+ {
+  "title": "《高层建筑混凝土结构技术规程（JGJ3—2002）》的学习体会",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E3%80%8A%E9%AB%98%E5%B1%82%E5%BB%BA%E7%AD%91%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%EF%BC%88JGJ3%E2%80%942002%EF%BC%89%E3%80%8B%E7%9A%84%E5%AD%A6%E4%B9%A0%E4%BD%93%E4%BC%9A",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E3%80%8A%E9%AB%98%E5%B1%82%E5%BB%BA%E7%AD%91%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%EF%BC%88JGJ3%E2%80%942002%EF%BC%89%E3%80%8B%E7%9A%84%E5%AD%A6%E4%B9%A0%E4%BD%93%E4%BC%9A&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E3%80%8A%E9%AB%98%E5%B1%82%E5%BB%BA%E7%AD%91%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%EF%BC%88JGJ3%E2%80%942002%EF%BC%89%E3%80%8B%E7%9A%84%E5%AD%A6%E4%B9%A0%E4%BD%93%E4%BC%9A%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E3%80%8A%E9%AB%98%E5%B1%82%E5%BB%BA%E7%AD%91%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%EF%BC%88JGJ3%E2%80%942002%EF%BC%89%E3%80%8B%E7%9A%84%E5%AD%A6%E4%B9%A0%E4%BD%93%E4%BC%9A%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E3%80%8A%E9%AB%98%E5%B1%82%E5%BB%BA%E7%AD%91%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%EF%BC%88JGJ3%E2%80%942002%EF%BC%89%E3%80%8B%E7%9A%84%E5%AD%A6%E4%B9%A0%E4%BD%93%E4%BC%9A",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E3%80%8A%E9%AB%98%E5%B1%82%E5%BB%BA%E7%AD%91%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%EF%BC%88JGJ3%E2%80%942002%EF%BC%89%E3%80%8B%E7%9A%84%E5%AD%A6%E4%B9%A0%E4%BD%93%E4%BC%9A%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2002,until-pub-date:2004&query.title=%E3%80%8A%E9%AB%98%E5%B1%82%E5%BB%BA%E7%AD%91%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%EF%BC%88JGJ3%E2%80%942002%EF%BC%89%E3%80%8B%E7%9A%84%E5%AD%A6%E4%B9%A0%E4%BD%93%E4%BC%9A"
+  ],
+  "agg": []
+ },
+ {
+  "title": "纤维增强复合材料(FRP)约束混凝土矩形柱应力-应变关系的研究",
+  "result": null,
+  "log": [
+   "direct https://www.manu25.magtech.com.cn/Jwk3_jzjgxb/CN/abstract/abstract890.shtml -> 000 match=0.00",
+   "direct https://manu25.magtech.com.cn/Jwk3_jzjgxb/CN/abstract/abstract890.shtml/ -> 000 match=0.00",
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://www.manu25.magtech.com.cn/Jwk3_jzjgxb/CN/abstract/abstract890.shtml",
+   "https://manu25.magtech.com.cn/Jwk3_jzjgxb/CN/abstract/abstract890.shtml/",
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E7%BA%A4%E7%BB%B4%E5%A2%9E%E5%BC%BA%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99%28FRP%29%E7%BA%A6%E6%9D%9F%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%9F%A9%E5%BD%A2%E6%9F%B1%E5%BA%94%E5%8A%9B-%E5%BA%94%E5%8F%98%E5%85%B3%E7%B3%BB%E7%9A%84%E7%A0%94%E7%A9%B6",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E7%BA%A4%E7%BB%B4%E5%A2%9E%E5%BC%BA%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99%28FRP%29%E7%BA%A6%E6%9D%9F%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%9F%A9%E5%BD%A2%E6%9F%B1%E5%BA%94%E5%8A%9B-%E5%BA%94%E5%8F%98%E5%85%B3%E7%B3%BB%E7%9A%84%E7%A0%94%E7%A9%B6&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E7%BA%A4%E7%BB%B4%E5%A2%9E%E5%BC%BA%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99%28FRP%29%E7%BA%A6%E6%9D%9F%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%9F%A9%E5%BD%A2%E6%9F%B1%E5%BA%94%E5%8A%9B-%E5%BA%94%E5%8F%98%E5%85%B3%E7%B3%BB%E7%9A%84%E7%A0%94%E7%A9%B6%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E7%BA%A4%E7%BB%B4%E5%A2%9E%E5%BC%BA%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99%28FRP%29%E7%BA%A6%E6%9D%9F%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%9F%A9%E5%BD%A2%E6%9F%B1%E5%BA%94%E5%8A%9B-%E5%BA%94%E5%8F%98%E5%85%B3%E7%B3%BB%E7%9A%84%E7%A0%94%E7%A9%B6%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E7%BA%A4%E7%BB%B4%E5%A2%9E%E5%BC%BA%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99%28FRP%29%E7%BA%A6%E6%9D%9F%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%9F%A9%E5%BD%A2%E6%9F%B1%E5%BA%94%E5%8A%9B-%E5%BA%94%E5%8F%98%E5%85%B3%E7%B3%BB%E7%9A%84%E7%A0%94%E7%A9%B6",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E7%BA%A4%E7%BB%B4%E5%A2%9E%E5%BC%BA%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99%28FRP%29%E7%BA%A6%E6%9D%9F%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%9F%A9%E5%BD%A2%E6%9F%B1%E5%BA%94%E5%8A%9B-%E5%BA%94%E5%8F%98%E5%85%B3%E7%B3%BB%E7%9A%84%E7%A0%94%E7%A9%B6%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2003,until-pub-date:2005&query.title=%E7%BA%A4%E7%BB%B4%E5%A2%9E%E5%BC%BA%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99%28FRP%29%E7%BA%A6%E6%9D%9F%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%9F%A9%E5%BD%A2%E6%9F%B1%E5%BA%94%E5%8A%9B-%E5%BA%94%E5%8F%98%E5%85%B3%E7%B3%BB%E7%9A%84%E7%A0%94%E7%A9%B6"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Influence on the performance of road cement concrete of coarse aggregate content",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=Influence%20on%20the%20performance%20of%20road%20cement%20concrete%20of%20coarse%20aggregate%20content",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:Influence%20on%20the%20performance%20of%20road%20cement%20concrete%20of%20coarse%20aggregate%20content&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22Influence%20on%20the%20performance%20of%20road%20cement%20concrete%20of%20coarse%20aggregate%20content%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22Influence%20on%20the%20performance%20of%20road%20cement%20concrete%20of%20coarse%20aggregate%20content%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=Influence%20on%20the%20performance%20of%20road%20cement%20concrete%20of%20coarse%20aggregate%20content",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22Influence%20on%20the%20performance%20of%20road%20cement%20concrete%20of%20coarse%20aggregate%20content%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2014,until-pub-date:2016&query.title=Influence%20on%20the%20performance%20of%20road%20cement%20concrete%20of%20coarse%20aggregate%20content"
+  ],
+  "agg": []
+ },
+ {
+  "title": "PE01《连锁混凝土路面砖透水路面设计和施工指南》（下）",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=PE01%E3%80%8A%E8%BF%9E%E9%94%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E7%A0%96%E9%80%8F%E6%B0%B4%E8%B7%AF%E9%9D%A2%E8%AE%BE%E8%AE%A1%E5%92%8C%E6%96%BD%E5%B7%A5%E6%8C%87%E5%8D%97%E3%80%8B%EF%BC%88%E4%B8%8B%EF%BC%89",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:PE01%E3%80%8A%E8%BF%9E%E9%94%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E7%A0%96%E9%80%8F%E6%B0%B4%E8%B7%AF%E9%9D%A2%E8%AE%BE%E8%AE%A1%E5%92%8C%E6%96%BD%E5%B7%A5%E6%8C%87%E5%8D%97%E3%80%8B%EF%BC%88%E4%B8%8B%EF%BC%89&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22PE01%E3%80%8A%E8%BF%9E%E9%94%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E7%A0%96%E9%80%8F%E6%B0%B4%E8%B7%AF%E9%9D%A2%E8%AE%BE%E8%AE%A1%E5%92%8C%E6%96%BD%E5%B7%A5%E6%8C%87%E5%8D%97%E3%80%8B%EF%BC%88%E4%B8%8B%EF%BC%89%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22PE01%E3%80%8A%E8%BF%9E%E9%94%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E7%A0%96%E9%80%8F%E6%B0%B4%E8%B7%AF%E9%9D%A2%E8%AE%BE%E8%AE%A1%E5%92%8C%E6%96%BD%E5%B7%A5%E6%8C%87%E5%8D%97%E3%80%8B%EF%BC%88%E4%B8%8B%EF%BC%89%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=PE01%E3%80%8A%E8%BF%9E%E9%94%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E7%A0%96%E9%80%8F%E6%B0%B4%E8%B7%AF%E9%9D%A2%E8%AE%BE%E8%AE%A1%E5%92%8C%E6%96%BD%E5%B7%A5%E6%8C%87%E5%8D%97%E3%80%8B%EF%BC%88%E4%B8%8B%EF%BC%89",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22PE01%E3%80%8A%E8%BF%9E%E9%94%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E7%A0%96%E9%80%8F%E6%B0%B4%E8%B7%AF%E9%9D%A2%E8%AE%BE%E8%AE%A1%E5%92%8C%E6%96%BD%E5%B7%A5%E6%8C%87%E5%8D%97%E3%80%8B%EF%BC%88%E4%B8%8B%EF%BC%89%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2015,until-pub-date:2017&query.title=PE01%E3%80%8A%E8%BF%9E%E9%94%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E7%A0%96%E9%80%8F%E6%B0%B4%E8%B7%AF%E9%9D%A2%E8%AE%BE%E8%AE%A1%E5%92%8C%E6%96%BD%E5%B7%A5%E6%8C%87%E5%8D%97%E3%80%8B%EF%BC%88%E4%B8%8B%EF%BC%89"
+  ],
+  "agg": []
+ },
+ {
+  "title": "REPAIR OF CONCRETE PAVEMENTS USING SYNTHETIC RESINS",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 5 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=REPAIR%20OF%20CONCRETE%20PAVEMENTS%20USING%20SYNTHETIC%20RESINS",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:REPAIR%20OF%20CONCRETE%20PAVEMENTS%20USING%20SYNTHETIC%20RESINS&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22REPAIR%20OF%20CONCRETE%20PAVEMENTS%20USING%20SYNTHETIC%20RESINS%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22REPAIR%20OF%20CONCRETE%20PAVEMENTS%20USING%20SYNTHETIC%20RESINS%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=REPAIR%20OF%20CONCRETE%20PAVEMENTS%20USING%20SYNTHETIC%20RESINS",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22REPAIR%20OF%20CONCRETE%20PAVEMENTS%20USING%20SYNTHETIC%20RESINS%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1975,until-pub-date:1977&query.title=REPAIR%20OF%20CONCRETE%20PAVEMENTS%20USING%20SYNTHETIC%20RESINS"
+  ],
+  "agg": []
+ },
+ {
+  "title": "《透水水泥混凝土路面技术规程》CJJ/T135-2009编制与研究",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E3%80%8A%E9%80%8F%E6%B0%B4%E6%B0%B4%E6%B3%A5%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%E3%80%8BCJJ/T135-2009%E7%BC%96%E5%88%B6%E4%B8%8E%E7%A0%94%E7%A9%B6",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E3%80%8A%E9%80%8F%E6%B0%B4%E6%B0%B4%E6%B3%A5%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%E3%80%8BCJJ/T135-2009%E7%BC%96%E5%88%B6%E4%B8%8E%E7%A0%94%E7%A9%B6&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E3%80%8A%E9%80%8F%E6%B0%B4%E6%B0%B4%E6%B3%A5%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%E3%80%8BCJJ/T135-2009%E7%BC%96%E5%88%B6%E4%B8%8E%E7%A0%94%E7%A9%B6%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E3%80%8A%E9%80%8F%E6%B0%B4%E6%B0%B4%E6%B3%A5%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%E3%80%8BCJJ/T135-2009%E7%BC%96%E5%88%B6%E4%B8%8E%E7%A0%94%E7%A9%B6%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E3%80%8A%E9%80%8F%E6%B0%B4%E6%B0%B4%E6%B3%A5%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%E3%80%8BCJJ/T135-2009%E7%BC%96%E5%88%B6%E4%B8%8E%E7%A0%94%E7%A9%B6",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E3%80%8A%E9%80%8F%E6%B0%B4%E6%B0%B4%E6%B3%A5%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%E3%80%8BCJJ/T135-2009%E7%BC%96%E5%88%B6%E4%B8%8E%E7%A0%94%E7%A9%B6%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2009,until-pub-date:2011&query.title=%E3%80%8A%E9%80%8F%E6%B0%B4%E6%B0%B4%E6%B3%A5%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%B7%AF%E9%9D%A2%E6%8A%80%E6%9C%AF%E8%A7%84%E7%A8%8B%E3%80%8BCJJ/T135-2009%E7%BC%96%E5%88%B6%E4%B8%8E%E7%A0%94%E7%A9%B6"
+  ],
+  "agg": []
+ },
+ {
+  "title": "聚丙烯仿钢纤维（PPTF）透水混凝土试验研究",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%EF%BC%88PPTF%EF%BC%89%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%EF%BC%88PPTF%EF%BC%89%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%EF%BC%88PPTF%EF%BC%89%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%EF%BC%88PPTF%EF%BC%89%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%EF%BC%88PPTF%EF%BC%89%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%EF%BC%88PPTF%EF%BC%89%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2014,until-pub-date:2016&query.title=%E8%81%9A%E4%B8%99%E7%83%AF%E4%BB%BF%E9%92%A2%E7%BA%A4%E7%BB%B4%EF%BC%88PPTF%EF%BC%89%E9%80%8F%E6%B0%B4%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6"
+  ],
+  "agg": []
+ },
+ {
+  "title": "CRACKS IN LATEX-MODIFIED CONCRETE OVERLAYS--HOW THEY GET THERE, HOW SERIOUS THEY ARE, AND WHAT TO DO ABOUT THEM",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 5 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=CRACKS%20IN%20LATEX-MODIFIED%20CONCRETE%20OVERLAYS--HOW%20THEY%20GET%20THERE%2C%20HOW%20SERIOUS%20THEY%20ARE%2C%20AND%20WHAT%20TO%20DO%20ABOUT%20THEM",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:CRACKS%20IN%20LATEX-MODIFIED%20CONCRETE%20OVERLAYS--HOW%20THEY%20GET%20THERE%20%20HOW%20SERIOUS%20THEY%20ARE%20%20AND%20WHAT%20TO%20DO%20ABOUT%20THEM&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22CRACKS%20IN%20LATEX-MODIFIED%20CONCRETE%20OVERLAYS--HOW%20THEY%20GET%20THERE%2C%20HOW%20SERIOUS%20THEY%20ARE%2C%20AND%20WHAT%20TO%20DO%20ABOUT%20THEM%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22CRACKS%20IN%20LATEX-MODIFIED%20CONCRETE%20OVERLAYS--HOW%20THEY%20GET%20THERE%2C%20HOW%20SERIOUS%20THEY%20ARE%2C%20AND%20WHAT%20TO%20DO%20ABOUT%20THEM%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=CRACKS%20IN%20LATEX-MODIFIED%20CONCRETE%20OVERLAYS--HOW%20THEY%20GET%20THERE%2C%20HOW%20SERIOUS%20THEY%20ARE%2C%20AND%20WHAT%20TO%20DO",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22CRACKS%20IN%20LATEX-MODIFIED%20CONCRETE%20OVERLAYS--HOW%20THEY%20GET%20THERE%2C%20HOW%20SERIOUS%20THEY%20ARE%2C%20AND%20WHAT%20TO%20DO%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1990,until-pub-date:1992&query.title=CRACKS%20IN%20LATEX-MODIFIED%20CONCRETE%20OVERLAYS--HOW%20THEY%20GET%20THERE%2C%20HOW%20SERIOUS%20THEY%20ARE%2C%20AND%20WHAT%20TO%20DO%20ABOUT%20THEM"
+  ],
+  "agg": []
+ },
+ {
+  "title": "SEISMIC DESIGN AND PERFORMANCE OF PRECAST CONCRETE SEGMENTAL BRIDGE COLUMNS",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=SEISMIC%20DESIGN%20AND%20PERFORMANCE%20OF%20PRECAST%20CONCRETE%20SEGMENTAL%20BRIDGE%20COLUMNS",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:SEISMIC%20DESIGN%20AND%20PERFORMANCE%20OF%20PRECAST%20CONCRETE%20SEGMENTAL%20BRIDGE%20COLUMNS&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22SEISMIC%20DESIGN%20AND%20PERFORMANCE%20OF%20PRECAST%20CONCRETE%20SEGMENTAL%20BRIDGE%20COLUMNS%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22SEISMIC%20DESIGN%20AND%20PERFORMANCE%20OF%20PRECAST%20CONCRETE%20SEGMENTAL%20BRIDGE%20COLUMNS%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=SEISMIC%20DESIGN%20AND%20PERFORMANCE%20OF%20PRECAST%20CONCRETE%20SEGMENTAL%20BRIDGE%20COLUMNS",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22SEISMIC%20DESIGN%20AND%20PERFORMANCE%20OF%20PRECAST%20CONCRETE%20SEGMENTAL%20BRIDGE%20COLUMNS%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2001,until-pub-date:2003&query.title=SEISMIC%20DESIGN%20AND%20PERFORMANCE%20OF%20PRECAST%20CONCRETE%20SEGMENTAL%20BRIDGE%20COLUMNS"
+  ],
+  "agg": []
+ },
+ {
+  "title": "An investigation on the scope and applications of recycled aggregates in the Hong Kong construction industry",
+  "result": null,
+  "log": [
+   "direct https://www.hdl.handle.net/10397/41289 -> 000 match=0.00",
+   "direct https://hdl.handle.net/10397/41289/ -> 200 match=0.25",
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 5 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://www.hdl.handle.net/10397/41289",
+   "https://hdl.handle.net/10397/41289/",
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=An%20investigation%20on%20the%20scope%20and%20applications%20of%20recycled%20aggregates%20in%20the%20Hong%20Kong%20construction%20industry",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:An%20investigation%20on%20the%20scope%20and%20applications%20of%20recycled%20aggregates%20in%20the%20Hong%20Kong%20construction%20industry&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22An%20investigation%20on%20the%20scope%20and%20applications%20of%20recycled%20aggregates%20in%20the%20Hong%20Kong%20construction%20industry%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22An%20investigation%20on%20the%20scope%20and%20applications%20of%20recycled%20aggregates%20in%20the%20Hong%20Kong%20construction%20industry%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=An%20investigation%20on%20the%20scope%20and%20applications%20of%20recycled%20aggregates%20in%20the%20Hong%20Kong%20construction%20",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22An%20investigation%20on%20the%20scope%20and%20applications%20of%20recycled%20aggregates%20in%20the%20Hong%20Kong%20construction%20%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2000,until-pub-date:2002&query.title=An%20investigation%20on%20the%20scope%20and%20applications%20of%20recycled%20aggregates%20in%20the%20Hong%20Kong%20construction%20industry"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Drying shrinkage behavior of recycled aggregate concrete",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 5 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=Drying%20shrinkage%20behavior%20of%20recycled%20aggregate%20concrete",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:Drying%20shrinkage%20behavior%20of%20recycled%20aggregate%20concrete&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22Drying%20shrinkage%20behavior%20of%20recycled%20aggregate%20concrete%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22Drying%20shrinkage%20behavior%20of%20recycled%20aggregate%20concrete%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=Drying%20shrinkage%20behavior%20of%20recycled%20aggregate%20concrete",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22Drying%20shrinkage%20behavior%20of%20recycled%20aggregate%20concrete%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1995,until-pub-date:1997&query.title=Drying%20shrinkage%20behavior%20of%20recycled%20aggregate%20concrete"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Grundlagen fuer die Verwendung von Recyclingbeton aus Betongranulat",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=Grundlagen%20fuer%20die%20Verwendung%20von%20Recyclingbeton%20aus%20Betongranulat",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:Grundlagen%20fuer%20die%20Verwendung%20von%20Recyclingbeton%20aus%20Betongranulat&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22Grundlagen%20fuer%20die%20Verwendung%20von%20Recyclingbeton%20aus%20Betongranulat%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22Grundlagen%20fuer%20die%20Verwendung%20von%20Recyclingbeton%20aus%20Betongranulat%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=Grundlagen%20fuer%20die%20Verwendung%20von%20Recyclingbeton%20aus%20Betongranulat",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22Grundlagen%20fuer%20die%20Verwendung%20von%20Recyclingbeton%20aus%20Betongranulat%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2009,until-pub-date:2011&query.title=Grundlagen%20fuer%20die%20Verwendung%20von%20Recyclingbeton%20aus%20Betongranulat"
+  ],
+  "agg": []
+ },
+ {
+  "title": "The Properties of Recycled Concrete",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 2 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=The%20Properties%20of%20Recycled%20Concrete",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:The%20Properties%20of%20Recycled%20Concrete&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22The%20Properties%20of%20Recycled%20Concrete%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22The%20Properties%20of%20Recycled%20Concrete%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=The%20Properties%20of%20Recycled%20Concrete",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22The%20Properties%20of%20Recycled%20Concrete%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1996,until-pub-date:1998&query.title=The%20Properties%20of%20Recycled%20Concrete"
+  ],
+  "agg": []
+ },
+ {
+  "title": "天然与再生骨料混凝土水灰比统一定则（I）——粗骨料强度的影响",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E5%A4%A9%E7%84%B6%E4%B8%8E%E5%86%8D%E7%94%9F%E9%AA%A8%E6%96%99%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%B0%B4%E7%81%B0%E6%AF%94%E7%BB%9F%E4%B8%80%E5%AE%9A%E5%88%99%EF%BC%88I%EF%BC%89%E2%80%94%E2%80%94%E7%B2%97%E9%AA%A8%E6%96%99%E5%BC%BA%E5%BA%A6%E7%9A%84%E5%BD%B1%E5%93%8D",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E5%A4%A9%E7%84%B6%E4%B8%8E%E5%86%8D%E7%94%9F%E9%AA%A8%E6%96%99%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%B0%B4%E7%81%B0%E6%AF%94%E7%BB%9F%E4%B8%80%E5%AE%9A%E5%88%99%EF%BC%88I%EF%BC%89%E2%80%94%E2%80%94%E7%B2%97%E9%AA%A8%E6%96%99%E5%BC%BA%E5%BA%A6%E7%9A%84%E5%BD%B1%E5%93%8D&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E5%A4%A9%E7%84%B6%E4%B8%8E%E5%86%8D%E7%94%9F%E9%AA%A8%E6%96%99%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%B0%B4%E7%81%B0%E6%AF%94%E7%BB%9F%E4%B8%80%E5%AE%9A%E5%88%99%EF%BC%88I%EF%BC%89%E2%80%94%E2%80%94%E7%B2%97%E9%AA%A8%E6%96%99%E5%BC%BA%E5%BA%A6%E7%9A%84%E5%BD%B1%E5%93%8D%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E5%A4%A9%E7%84%B6%E4%B8%8E%E5%86%8D%E7%94%9F%E9%AA%A8%E6%96%99%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%B0%B4%E7%81%B0%E6%AF%94%E7%BB%9F%E4%B8%80%E5%AE%9A%E5%88%99%EF%BC%88I%EF%BC%89%E2%80%94%E2%80%94%E7%B2%97%E9%AA%A8%E6%96%99%E5%BC%BA%E5%BA%A6%E7%9A%84%E5%BD%B1%E5%93%8D%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E5%A4%A9%E7%84%B6%E4%B8%8E%E5%86%8D%E7%94%9F%E9%AA%A8%E6%96%99%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%B0%B4%E7%81%B0%E6%AF%94%E7%BB%9F%E4%B8%80%E5%AE%9A%E5%88%99%EF%BC%88I%EF%BC%89%E2%80%94%E2%80%94%E7%B2%97%E9%AA%A8%E6%96%99%E5%BC%BA%E5%BA%A6%E7%9A%84%E5%BD%B1%E5%93%8D",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E5%A4%A9%E7%84%B6%E4%B8%8E%E5%86%8D%E7%94%9F%E9%AA%A8%E6%96%99%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%B0%B4%E7%81%B0%E6%AF%94%E7%BB%9F%E4%B8%80%E5%AE%9A%E5%88%99%EF%BC%88I%EF%BC%89%E2%80%94%E2%80%94%E7%B2%97%E9%AA%A8%E6%96%99%E5%BC%BA%E5%BA%A6%E7%9A%84%E5%BD%B1%E5%93%8D%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2002,until-pub-date:2004&query.title=%E5%A4%A9%E7%84%B6%E4%B8%8E%E5%86%8D%E7%94%9F%E9%AA%A8%E6%96%99%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%B0%B4%E7%81%B0%E6%AF%94%E7%BB%9F%E4%B8%80%E5%AE%9A%E5%88%99%EF%BC%88I%EF%BC%89%E2%80%94%E2%80%94%E7%B2%97%E9%AA%A8%E6%96%99%E5%BC%BA%E5%BA%A6%E7%9A%84%E5%BD%B1%E5%93%8D"
+  ],
+  "agg": []
+ },
+ {
+  "title": "FRP材料加固混凝土结构应用的新领域——嵌入式（NSM）加固法",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=FRP%E6%9D%90%E6%96%99%E5%8A%A0%E5%9B%BA%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E5%BA%94%E7%94%A8%E7%9A%84%E6%96%B0%E9%A2%86%E5%9F%9F%E2%80%94%E2%80%94%E5%B5%8C%E5%85%A5%E5%BC%8F%EF%BC%88NSM%EF%BC%89%E5%8A%A0%E5%9B%BA%E6%B3%95",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:FRP%E6%9D%90%E6%96%99%E5%8A%A0%E5%9B%BA%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E5%BA%94%E7%94%A8%E7%9A%84%E6%96%B0%E9%A2%86%E5%9F%9F%E2%80%94%E2%80%94%E5%B5%8C%E5%85%A5%E5%BC%8F%EF%BC%88NSM%EF%BC%89%E5%8A%A0%E5%9B%BA%E6%B3%95&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22FRP%E6%9D%90%E6%96%99%E5%8A%A0%E5%9B%BA%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E5%BA%94%E7%94%A8%E7%9A%84%E6%96%B0%E9%A2%86%E5%9F%9F%E2%80%94%E2%80%94%E5%B5%8C%E5%85%A5%E5%BC%8F%EF%BC%88NSM%EF%BC%89%E5%8A%A0%E5%9B%BA%E6%B3%95%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22FRP%E6%9D%90%E6%96%99%E5%8A%A0%E5%9B%BA%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E5%BA%94%E7%94%A8%E7%9A%84%E6%96%B0%E9%A2%86%E5%9F%9F%E2%80%94%E2%80%94%E5%B5%8C%E5%85%A5%E5%BC%8F%EF%BC%88NSM%EF%BC%89%E5%8A%A0%E5%9B%BA%E6%B3%95%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=FRP%E6%9D%90%E6%96%99%E5%8A%A0%E5%9B%BA%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E5%BA%94%E7%94%A8%E7%9A%84%E6%96%B0%E9%A2%86%E5%9F%9F%E2%80%94%E2%80%94%E5%B5%8C%E5%85%A5%E5%BC%8F%EF%BC%88NSM%EF%BC%89%E5%8A%A0%E5%9B%BA%E6%B3%95",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22FRP%E6%9D%90%E6%96%99%E5%8A%A0%E5%9B%BA%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E5%BA%94%E7%94%A8%E7%9A%84%E6%96%B0%E9%A2%86%E5%9F%9F%E2%80%94%E2%80%94%E5%B5%8C%E5%85%A5%E5%BC%8F%EF%BC%88NSM%EF%BC%89%E5%8A%A0%E5%9B%BA%E6%B3%95%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2003,until-pub-date:2005&query.title=FRP%E6%9D%90%E6%96%99%E5%8A%A0%E5%9B%BA%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%93%E6%9E%84%E5%BA%94%E7%94%A8%E7%9A%84%E6%96%B0%E9%A2%86%E5%9F%9F%E2%80%94%E2%80%94%E5%B5%8C%E5%85%A5%E5%BC%8F%EF%BC%88NSM%EF%BC%89%E5%8A%A0%E5%9B%BA%E6%B3%95"
+  ],
+  "agg": []
+ },
+ {
+  "title": "28 d和90 d粉煤灰混凝土性能的对比分析",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=28%20d%E5%92%8C90%20d%E7%B2%89%E7%85%A4%E7%81%B0%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%80%A7%E8%83%BD%E7%9A%84%E5%AF%B9%E6%AF%94%E5%88%86%E6%9E%90",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:28%20d%E5%92%8C90%20d%E7%B2%89%E7%85%A4%E7%81%B0%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%80%A7%E8%83%BD%E7%9A%84%E5%AF%B9%E6%AF%94%E5%88%86%E6%9E%90&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%2228%20d%E5%92%8C90%20d%E7%B2%89%E7%85%A4%E7%81%B0%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%80%A7%E8%83%BD%E7%9A%84%E5%AF%B9%E6%AF%94%E5%88%86%E6%9E%90%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%2228%20d%E5%92%8C90%20d%E7%B2%89%E7%85%A4%E7%81%B0%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%80%A7%E8%83%BD%E7%9A%84%E5%AF%B9%E6%AF%94%E5%88%86%E6%9E%90%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=28%20d%E5%92%8C90%20d%E7%B2%89%E7%85%A4%E7%81%B0%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%80%A7%E8%83%BD%E7%9A%84%E5%AF%B9%E6%AF%94%E5%88%86%E6%9E%90",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%2228%20d%E5%92%8C90%20d%E7%B2%89%E7%85%A4%E7%81%B0%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%80%A7%E8%83%BD%E7%9A%84%E5%AF%B9%E6%AF%94%E5%88%86%E6%9E%90%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2013,until-pub-date:2015&query.title=28%20d%E5%92%8C90%20d%E7%B2%89%E7%85%A4%E7%81%B0%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%80%A7%E8%83%BD%E7%9A%84%E5%AF%B9%E6%AF%94%E5%88%86%E6%9E%90"
+  ],
+  "agg": []
+ },
+ {
+  "title": "A 10-YEAR REPORT ON PERFORMANCE OF BONDED CONCRETE RESURFACINGS",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 5 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=A%2010-YEAR%20REPORT%20ON%20PERFORMANCE%20OF%20BONDED%20CONCRETE%20RESURFACINGS",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:A%2010-YEAR%20REPORT%20ON%20PERFORMANCE%20OF%20BONDED%20CONCRETE%20RESURFACINGS&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22A%2010-YEAR%20REPORT%20ON%20PERFORMANCE%20OF%20BONDED%20CONCRETE%20RESURFACINGS%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22A%2010-YEAR%20REPORT%20ON%20PERFORMANCE%20OF%20BONDED%20CONCRETE%20RESURFACINGS%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=A%2010-YEAR%20REPORT%20ON%20PERFORMANCE%20OF%20BONDED%20CONCRETE%20RESURFACINGS",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22A%2010-YEAR%20REPORT%20ON%20PERFORMANCE%20OF%20BONDED%20CONCRETE%20RESURFACINGS%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1964,until-pub-date:1966&query.title=A%2010-YEAR%20REPORT%20ON%20PERFORMANCE%20OF%20BONDED%20CONCRETE%20RESURFACINGS"
+  ],
+  "agg": []
+ },
+ {
+  "title": "ETTRINGITE ET THAUMASITE DANS LE MORTIER DE LA DIGUE DU LARGE DU PORT DE CHERBOURG",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=ETTRINGITE%20ET%20THAUMASITE%20DANS%20LE%20MORTIER%20DE%20LA%20DIGUE%20DU%20LARGE%20DU%20PORT%20DE%20CHERBOURG",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:ETTRINGITE%20ET%20THAUMASITE%20DANS%20LE%20MORTIER%20DE%20LA%20DIGUE%20DU%20LARGE%20DU%20PORT%20DE%20CHERBOURG&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22ETTRINGITE%20ET%20THAUMASITE%20DANS%20LE%20MORTIER%20DE%20LA%20DIGUE%20DU%20LARGE%20DU%20PORT%20DE%20CHERBOURG%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22ETTRINGITE%20ET%20THAUMASITE%20DANS%20LE%20MORTIER%20DE%20LA%20DIGUE%20DU%20LARGE%20DU%20PORT%20DE%20CHERBOURG%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=ETTRINGITE%20ET%20THAUMASITE%20DANS%20LE%20MORTIER%20DE%20LA%20DIGUE%20DU%20LARGE%20DU%20PORT%20DE%20CHERBOURG",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22ETTRINGITE%20ET%20THAUMASITE%20DANS%20LE%20MORTIER%20DE%20LA%20DIGUE%20DU%20LARGE%20DU%20PORT%20DE%20CHERBOURG%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1977,until-pub-date:1979&query.title=ETTRINGITE%20ET%20THAUMASITE%20DANS%20LE%20MORTIER%20DE%20LA%20DIGUE%20DU%20LARGE%20DU%20PORT%20DE%20CHERBOURG"
+  ],
+  "agg": []
+ },
+ {
+  "title": "INTERACTION ENTRE LES REDUCTEURS D'EAU-PLASTIFIANTS ET LES CIMENTS. EXPERIENCE TIREE DES CHAUSSEES EN BETON",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=INTERACTION%20ENTRE%20LES%20REDUCTEURS%20D%27EAU-PLASTIFIANTS%20ET%20LES%20CIMENTS.%20EXPERIENCE%20TIREE%20DES%20CHAUSSEES%20EN%20BETON",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:INTERACTION%20ENTRE%20LES%20REDUCTEURS%20D%27EAU-PLASTIFIANTS%20ET%20LES%20CIMENTS.%20EXPERIENCE%20TIREE%20DES%20CHAUSSEES%20EN%20BETON&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22INTERACTION%20ENTRE%20LES%20REDUCTEURS%20D%27EAU-PLASTIFIANTS%20ET%20LES%20CIMENTS.%20EXPERIENCE%20TIREE%20DES%20CHAUSSEES%20EN%20BETON%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22INTERACTION%20ENTRE%20LES%20REDUCTEURS%20D%27EAU-PLASTIFIANTS%20ET%20LES%20CIMENTS.%20EXPERIENCE%20TIREE%20DES%20CHAUSSEES%20EN%20BETON%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=INTERACTION%20ENTRE%20LES%20REDUCTEURS%20D%27EAU-PLASTIFIANTS%20ET%20LES%20CIMENTS.%20EXPERIENCE%20TIREE%20DES%20CHAUSSEES%20E",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22INTERACTION%20ENTRE%20LES%20REDUCTEURS%20D%27EAU-PLASTIFIANTS%20ET%20LES%20CIMENTS.%20EXPERIENCE%20TIREE%20DES%20CHAUSSEES%20E%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1984,until-pub-date:1986&query.title=INTERACTION%20ENTRE%20LES%20REDUCTEURS%20D%27EAU-PLASTIFIANTS%20ET%20LES%20CIMENTS.%20EXPERIENCE%20TIREE%20DES%20CHAUSSEES%20EN%20BETON"
+  ],
+  "agg": []
+ },
+ {
+  "title": "JC714快硬硫铝酸盐水泥、JC435快硬铁铝酸盐水泥和JC／T 659低碱度硫铝酸盐水泥产品标准修订内容介绍",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=JC714%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%81JC435%E5%BF%AB%E7%A1%AC%E9%93%81%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E5%92%8CJC%EF%BC%8FT%20659%E4%BD%8E%E7%A2%B1%E5%BA%A6%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E4%BA%A7%E5%93%81%E6%A0%87%E5%87%86%E4%BF%AE%E8%AE%A2%E5%86%85%E5%AE%B9%E4%BB%8B%E7%BB%8D",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:JC714%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%81JC435%E5%BF%AB%E7%A1%AC%E9%93%81%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E5%92%8CJC%EF%BC%8FT%20659%E4%BD%8E%E7%A2%B1%E5%BA%A6%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E4%BA%A7%E5%93%81%E6%A0%87%E5%87%86%E4%BF%AE%E8%AE%A2%E5%86%85%E5%AE%B9%E4%BB%8B%E7%BB%8D&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22JC714%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%81JC435%E5%BF%AB%E7%A1%AC%E9%93%81%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E5%92%8CJC%EF%BC%8FT%20659%E4%BD%8E%E7%A2%B1%E5%BA%A6%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E4%BA%A7%E5%93%81%E6%A0%87%E5%87%86%E4%BF%AE%E8%AE%A2%E5%86%85%E5%AE%B9%E4%BB%8B%E7%BB%8D%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22JC714%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%81JC435%E5%BF%AB%E7%A1%AC%E9%93%81%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E5%92%8CJC%EF%BC%8FT%20659%E4%BD%8E%E7%A2%B1%E5%BA%A6%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E4%BA%A7%E5%93%81%E6%A0%87%E5%87%86%E4%BF%AE%E8%AE%A2%E5%86%85%E5%AE%B9%E4%BB%8B%E7%BB%8D%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=JC714%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%81JC435%E5%BF%AB%E7%A1%AC%E9%93%81%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E5%92%8CJC%EF%BC%8FT%20659%E4%BD%8E%E7%A2%B1%E5%BA%A6%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E4%BA%A7%E5%93%81%E6%A0%87%E5%87%86%E4%BF%AE%E8%AE%A2%E5%86%85%E5%AE%B9%E4%BB%8B%E7%BB%8D",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22JC714%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%81JC435%E5%BF%AB%E7%A1%AC%E9%93%81%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E5%92%8CJC%EF%BC%8FT%20659%E4%BD%8E%E7%A2%B1%E5%BA%A6%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E4%BA%A7%E5%93%81%E6%A0%87%E5%87%86%E4%BF%AE%E8%AE%A2%E5%86%85%E5%AE%B9%E4%BB%8B%E7%BB%8D%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2002,until-pub-date:2004&query.title=JC714%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%81JC435%E5%BF%AB%E7%A1%AC%E9%93%81%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E5%92%8CJC%EF%BC%8FT%20659%E4%BD%8E%E7%A2%B1%E5%BA%A6%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E4%BA%A7%E5%93%81%E6%A0%87%E5%87%86%E4%BF%AE%E8%AE%A2%E5%86%85%E5%AE%B9%E4%BB%8B%E7%BB%8D"
+  ],
+  "agg": []
+ },
+ {
+  "title": "JC／T《硫铝酸钙改性硅酸盐水泥》行业标准介绍",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=JC%EF%BC%8FT%E3%80%8A%E7%A1%AB%E9%93%9D%E9%85%B8%E9%92%99%E6%94%B9%E6%80%A7%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%8B%E8%A1%8C%E4%B8%9A%E6%A0%87%E5%87%86%E4%BB%8B%E7%BB%8D",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:JC%EF%BC%8FT%E3%80%8A%E7%A1%AB%E9%93%9D%E9%85%B8%E9%92%99%E6%94%B9%E6%80%A7%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%8B%E8%A1%8C%E4%B8%9A%E6%A0%87%E5%87%86%E4%BB%8B%E7%BB%8D&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22JC%EF%BC%8FT%E3%80%8A%E7%A1%AB%E9%93%9D%E9%85%B8%E9%92%99%E6%94%B9%E6%80%A7%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%8B%E8%A1%8C%E4%B8%9A%E6%A0%87%E5%87%86%E4%BB%8B%E7%BB%8D%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22JC%EF%BC%8FT%E3%80%8A%E7%A1%AB%E9%93%9D%E9%85%B8%E9%92%99%E6%94%B9%E6%80%A7%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%8B%E8%A1%8C%E4%B8%9A%E6%A0%87%E5%87%86%E4%BB%8B%E7%BB%8D%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=JC%EF%BC%8FT%E3%80%8A%E7%A1%AB%E9%93%9D%E9%85%B8%E9%92%99%E6%94%B9%E6%80%A7%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%8B%E8%A1%8C%E4%B8%9A%E6%A0%87%E5%87%86%E4%BB%8B%E7%BB%8D",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22JC%EF%BC%8FT%E3%80%8A%E7%A1%AB%E9%93%9D%E9%85%B8%E9%92%99%E6%94%B9%E6%80%A7%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%8B%E8%A1%8C%E4%B8%9A%E6%A0%87%E5%87%86%E4%BB%8B%E7%BB%8D%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2008,until-pub-date:2010&query.title=JC%EF%BC%8FT%E3%80%8A%E7%A1%AB%E9%93%9D%E9%85%B8%E9%92%99%E6%94%B9%E6%80%A7%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E3%80%8B%E8%A1%8C%E4%B8%9A%E6%A0%87%E5%87%86%E4%BB%8B%E7%BB%8D"
+  ],
+  "agg": []
+ },
+ {
+  "title": "KARAKTERISTIK BETON BUSA YANG MENGALAMI BEBAN TEKAN",
+  "result": null,
+  "log": [
+   "direct https://www.jurnal.pnj.ac.id/index.php/snts/article/download/3705/2136 -> 000 match=0.00",
+   "direct https://jurnal.pnj.ac.id/index.php/snts/article/download/3705/2136/ -> 200 match=0.14",
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://www.jurnal.pnj.ac.id/index.php/snts/article/download/3705/2136",
+   "https://jurnal.pnj.ac.id/index.php/snts/article/download/3705/2136/",
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=KARAKTERISTIK%20BETON%20BUSA%20YANG%20MENGALAMI%20BEBAN%20TEKAN",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:KARAKTERISTIK%20BETON%20BUSA%20YANG%20MENGALAMI%20BEBAN%20TEKAN&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22KARAKTERISTIK%20BETON%20BUSA%20YANG%20MENGALAMI%20BEBAN%20TEKAN%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22KARAKTERISTIK%20BETON%20BUSA%20YANG%20MENGALAMI%20BEBAN%20TEKAN%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=KARAKTERISTIK%20BETON%20BUSA%20YANG%20MENGALAMI%20BEBAN%20TEKAN",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22KARAKTERISTIK%20BETON%20BUSA%20YANG%20MENGALAMI%20BEBAN%20TEKAN%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2019,until-pub-date:2021&query.title=KARAKTERISTIK%20BETON%20BUSA%20YANG%20MENGALAMI%20BEBAN%20TEKAN"
+  ],
+  "agg": []
+ },
+ {
+  "title": "L'ERODABILITE DES MATERIAUX DE LA COUCHE DE FONDATION ET DE LA COUCHE DE FORME DES CHAUSSEES EN BETON",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=L%27ERODABILITE%20DES%20MATERIAUX%20DE%20LA%20COUCHE%20DE%20FONDATION%20ET%20DE%20LA%20COUCHE%20DE%20FORME%20DES%20CHAUSSEES%20EN%20BETON",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:L%27ERODABILITE%20DES%20MATERIAUX%20DE%20LA%20COUCHE%20DE%20FONDATION%20ET%20DE%20LA%20COUCHE%20DE%20FORME%20DES%20CHAUSSEES%20EN%20BETON&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22L%27ERODABILITE%20DES%20MATERIAUX%20DE%20LA%20COUCHE%20DE%20FONDATION%20ET%20DE%20LA%20COUCHE%20DE%20FORME%20DES%20CHAUSSEES%20EN%20BETON%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22L%27ERODABILITE%20DES%20MATERIAUX%20DE%20LA%20COUCHE%20DE%20FONDATION%20ET%20DE%20LA%20COUCHE%20DE%20FORME%20DES%20CHAUSSEES%20EN%20BETON%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=L%27ERODABILITE%20DES%20MATERIAUX%20DE%20LA%20COUCHE%20DE%20FONDATION%20ET%20DE%20LA%20COUCHE%20DE%20FORME%20DES%20CHAUSSEES%20EN%20BETO",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22L%27ERODABILITE%20DES%20MATERIAUX%20DE%20LA%20COUCHE%20DE%20FONDATION%20ET%20DE%20LA%20COUCHE%20DE%20FORME%20DES%20CHAUSSEES%20EN%20BETO%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1978,until-pub-date:1980&query.title=L%27ERODABILITE%20DES%20MATERIAUX%20DE%20LA%20COUCHE%20DE%20FONDATION%20ET%20DE%20LA%20COUCHE%20DE%20FORME%20DES%20CHAUSSEES%20EN%20BETON"
+  ],
+  "agg": []
+ },
+ {
+  "title": "ODOT EXPERIENCE WITH SILICA-FUME CONCRETE",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 5 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=ODOT%20EXPERIENCE%20WITH%20SILICA-FUME%20CONCRETE",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:ODOT%20EXPERIENCE%20WITH%20SILICA-FUME%20CONCRETE&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22ODOT%20EXPERIENCE%20WITH%20SILICA-FUME%20CONCRETE%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22ODOT%20EXPERIENCE%20WITH%20SILICA-FUME%20CONCRETE%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=ODOT%20EXPERIENCE%20WITH%20SILICA-FUME%20CONCRETE",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22ODOT%20EXPERIENCE%20WITH%20SILICA-FUME%20CONCRETE%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1987,until-pub-date:1989&query.title=ODOT%20EXPERIENCE%20WITH%20SILICA-FUME%20CONCRETE"
+  ],
+  "agg": []
+ },
+ {
+  "title": "REVETEMENTS EN BETON. PARTENARIAT CIMBETON, SPECBEA, SNBPE POUR LE DEVELOPPEMENT DU BETON DE CIMENT DANS LES CHAUSSEES",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=REVETEMENTS%20EN%20BETON.%20PARTENARIAT%20CIMBETON%2C%20SPECBEA%2C%20SNBPE%20POUR%20LE%20DEVELOPPEMENT%20DU%20BETON%20DE%20CIMENT%20DANS%20LES%20CHAUSSEES",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:REVETEMENTS%20EN%20BETON.%20PARTENARIAT%20CIMBETON%20%20SPECBEA%20%20SNBPE%20POUR%20LE%20DEVELOPPEMENT%20DU%20BETON%20DE%20CIMENT%20DANS%20LES%20CHAUSSEES&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22REVETEMENTS%20EN%20BETON.%20PARTENARIAT%20CIMBETON%2C%20SPECBEA%2C%20SNBPE%20POUR%20LE%20DEVELOPPEMENT%20DU%20BETON%20DE%20CIMENT%20DANS%20LES%20CHAUSSEES%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22REVETEMENTS%20EN%20BETON.%20PARTENARIAT%20CIMBETON%2C%20SPECBEA%2C%20SNBPE%20POUR%20LE%20DEVELOPPEMENT%20DU%20BETON%20DE%20CIMENT%20DANS%20LES%20CHAUSSEES%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=REVETEMENTS%20EN%20BETON.%20PARTENARIAT%20CIMBETON%2C%20SPECBEA%2C%20SNBPE%20POUR%20LE%20DEVELOPPEMENT%20DU%20BETON%20DE%20CIMENT%20",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22REVETEMENTS%20EN%20BETON.%20PARTENARIAT%20CIMBETON%2C%20SPECBEA%2C%20SNBPE%20POUR%20LE%20DEVELOPPEMENT%20DU%20BETON%20DE%20CIMENT%20%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1999,until-pub-date:2001&query.title=REVETEMENTS%20EN%20BETON.%20PARTENARIAT%20CIMBETON%2C%20SPECBEA%2C%20SNBPE%20POUR%20LE%20DEVELOPPEMENT%20DU%20BETON%20DE%20CIMENT%20DANS%20LES%20CHAUSSEES"
+  ],
+  "agg": []
+ },
+ {
+  "title": "SO3对阿利特—硫铝酸盐水泥熟料中C3S,C4A3S^—矿物形成影响？…",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=SO3%E5%AF%B9%E9%98%BF%E5%88%A9%E7%89%B9%E2%80%94%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%B8%ADC3S%2CC4A3S%5E%E2%80%94%E7%9F%BF%E7%89%A9%E5%BD%A2%E6%88%90%E5%BD%B1%E5%93%8D%EF%BC%9F%E2%80%A6",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:SO3%E5%AF%B9%E9%98%BF%E5%88%A9%E7%89%B9%E2%80%94%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%B8%ADC3S%20C4A3S%5E%E2%80%94%E7%9F%BF%E7%89%A9%E5%BD%A2%E6%88%90%E5%BD%B1%E5%93%8D%EF%BC%9F%E2%80%A6&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22SO3%E5%AF%B9%E9%98%BF%E5%88%A9%E7%89%B9%E2%80%94%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%B8%ADC3S%2CC4A3S%5E%E2%80%94%E7%9F%BF%E7%89%A9%E5%BD%A2%E6%88%90%E5%BD%B1%E5%93%8D%EF%BC%9F%E2%80%A6%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22SO3%E5%AF%B9%E9%98%BF%E5%88%A9%E7%89%B9%E2%80%94%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%B8%ADC3S%2CC4A3S%5E%E2%80%94%E7%9F%BF%E7%89%A9%E5%BD%A2%E6%88%90%E5%BD%B1%E5%93%8D%EF%BC%9F%E2%80%A6%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=SO3%E5%AF%B9%E9%98%BF%E5%88%A9%E7%89%B9%E2%80%94%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%B8%ADC3S%2CC4A3S%5E%E2%80%94%E7%9F%BF%E7%89%A9%E5%BD%A2%E6%88%90%E5%BD%B1%E5%93%8D%EF%BC%9F%E2%80%A6",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22SO3%E5%AF%B9%E9%98%BF%E5%88%A9%E7%89%B9%E2%80%94%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%B8%ADC3S%2CC4A3S%5E%E2%80%94%E7%9F%BF%E7%89%A9%E5%BD%A2%E6%88%90%E5%BD%B1%E5%93%8D%EF%BC%9F%E2%80%A6%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1999,until-pub-date:2001&query.title=SO3%E5%AF%B9%E9%98%BF%E5%88%A9%E7%89%B9%E2%80%94%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%B8%ADC3S%2CC4A3S%5E%E2%80%94%E7%9F%BF%E7%89%A9%E5%BD%A2%E6%88%90%E5%BD%B1%E5%93%8D%EF%BC%9F%E2%80%A6"
+  ],
+  "agg": []
+ },
+ {
+  "title": "UNTERSUCHUNGEN VON MASSENBETON IN DER TEMPERATURSPANNUNGS-PRUEFMASCHINE",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=UNTERSUCHUNGEN%20VON%20MASSENBETON%20IN%20DER%20TEMPERATURSPANNUNGS-PRUEFMASCHINE",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:UNTERSUCHUNGEN%20VON%20MASSENBETON%20IN%20DER%20TEMPERATURSPANNUNGS-PRUEFMASCHINE&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22UNTERSUCHUNGEN%20VON%20MASSENBETON%20IN%20DER%20TEMPERATURSPANNUNGS-PRUEFMASCHINE%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22UNTERSUCHUNGEN%20VON%20MASSENBETON%20IN%20DER%20TEMPERATURSPANNUNGS-PRUEFMASCHINE%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=UNTERSUCHUNGEN%20VON%20MASSENBETON%20IN%20DER%20TEMPERATURSPANNUNGS-PRUEFMASCHINE",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22UNTERSUCHUNGEN%20VON%20MASSENBETON%20IN%20DER%20TEMPERATURSPANNUNGS-PRUEFMASCHINE%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1989,until-pub-date:1991&query.title=UNTERSUCHUNGEN%20VON%20MASSENBETON%20IN%20DER%20TEMPERATURSPANNUNGS-PRUEFMASCHINE"
+  ],
+  "agg": []
+ },
+ {
+  "title": "三掺（S95矿粉＋II级粉煤灰＋石屑）配制C30抗渗P6泵送混凝土在污水处理厂生化池（CASS池）的应用实例",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E4%B8%89%E6%8E%BA%EF%BC%88S95%E7%9F%BF%E7%B2%89%EF%BC%8BII%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%EF%BC%8B%E7%9F%B3%E5%B1%91%EF%BC%89%E9%85%8D%E5%88%B6C30%E6%8A%97%E6%B8%97P6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%EF%BC%88CASS%E6%B1%A0%EF%BC%89%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E4%B8%89%E6%8E%BA%EF%BC%88S95%E7%9F%BF%E7%B2%89%EF%BC%8BII%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%EF%BC%8B%E7%9F%B3%E5%B1%91%EF%BC%89%E9%85%8D%E5%88%B6C30%E6%8A%97%E6%B8%97P6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%EF%BC%88CASS%E6%B1%A0%EF%BC%89%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E4%B8%89%E6%8E%BA%EF%BC%88S95%E7%9F%BF%E7%B2%89%EF%BC%8BII%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%EF%BC%8B%E7%9F%B3%E5%B1%91%EF%BC%89%E9%85%8D%E5%88%B6C30%E6%8A%97%E6%B8%97P6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%EF%BC%88CASS%E6%B1%A0%EF%BC%89%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E4%B8%89%E6%8E%BA%EF%BC%88S95%E7%9F%BF%E7%B2%89%EF%BC%8BII%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%EF%BC%8B%E7%9F%B3%E5%B1%91%EF%BC%89%E9%85%8D%E5%88%B6C30%E6%8A%97%E6%B8%97P6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%EF%BC%88CASS%E6%B1%A0%EF%BC%89%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E4%B8%89%E6%8E%BA%EF%BC%88S95%E7%9F%BF%E7%B2%89%EF%BC%8BII%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%EF%BC%8B%E7%9F%B3%E5%B1%91%EF%BC%89%E9%85%8D%E5%88%B6C30%E6%8A%97%E6%B8%97P6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%EF%BC%88CASS%E6%B1%A0%EF%BC%89%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E4%B8%89%E6%8E%BA%EF%BC%88S95%E7%9F%BF%E7%B2%89%EF%BC%8BII%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%EF%BC%8B%E7%9F%B3%E5%B1%91%EF%BC%89%E9%85%8D%E5%88%B6C30%E6%8A%97%E6%B8%97P6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%EF%BC%88CASS%E6%B1%A0%EF%BC%89%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2011,until-pub-date:2013&query.title=%E4%B8%89%E6%8E%BA%EF%BC%88S95%E7%9F%BF%E7%B2%89%EF%BC%8BII%E7%BA%A7%E7%B2%89%E7%85%A4%E7%81%B0%EF%BC%8B%E7%9F%B3%E5%B1%91%EF%BC%89%E9%85%8D%E5%88%B6C30%E6%8A%97%E6%B8%97P6%E6%B3%B5%E9%80%81%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%9C%A8%E6%B1%A1%E6%B0%B4%E5%A4%84%E7%90%86%E5%8E%82%E7%94%9F%E5%8C%96%E6%B1%A0%EF%BC%88CASS%E6%B1%A0%EF%BC%89%E7%9A%84%E5%BA%94%E7%94%A8%E5%AE%9E%E4%BE%8B"
+  ],
+  "agg": []
+ },
+ {
+  "title": "低温变温（5℃→-3℃）养护下不同水灰比混凝土抗氯离子渗透性试验研究",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E4%BD%8E%E6%B8%A9%E5%8F%98%E6%B8%A9%EF%BC%885%E2%84%83%E2%86%92-3%E2%84%83%EF%BC%89%E5%85%BB%E6%8A%A4%E4%B8%8B%E4%B8%8D%E5%90%8C%E6%B0%B4%E7%81%B0%E6%AF%94%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%8A%97%E6%B0%AF%E7%A6%BB%E5%AD%90%E6%B8%97%E9%80%8F%E6%80%A7%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E4%BD%8E%E6%B8%A9%E5%8F%98%E6%B8%A9%EF%BC%885%E2%84%83%E2%86%92-3%E2%84%83%EF%BC%89%E5%85%BB%E6%8A%A4%E4%B8%8B%E4%B8%8D%E5%90%8C%E6%B0%B4%E7%81%B0%E6%AF%94%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%8A%97%E6%B0%AF%E7%A6%BB%E5%AD%90%E6%B8%97%E9%80%8F%E6%80%A7%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E4%BD%8E%E6%B8%A9%E5%8F%98%E6%B8%A9%EF%BC%885%E2%84%83%E2%86%92-3%E2%84%83%EF%BC%89%E5%85%BB%E6%8A%A4%E4%B8%8B%E4%B8%8D%E5%90%8C%E6%B0%B4%E7%81%B0%E6%AF%94%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%8A%97%E6%B0%AF%E7%A6%BB%E5%AD%90%E6%B8%97%E9%80%8F%E6%80%A7%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E4%BD%8E%E6%B8%A9%E5%8F%98%E6%B8%A9%EF%BC%885%E2%84%83%E2%86%92-3%E2%84%83%EF%BC%89%E5%85%BB%E6%8A%A4%E4%B8%8B%E4%B8%8D%E5%90%8C%E6%B0%B4%E7%81%B0%E6%AF%94%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%8A%97%E6%B0%AF%E7%A6%BB%E5%AD%90%E6%B8%97%E9%80%8F%E6%80%A7%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E4%BD%8E%E6%B8%A9%E5%8F%98%E6%B8%A9%EF%BC%885%E2%84%83%E2%86%92-3%E2%84%83%EF%BC%89%E5%85%BB%E6%8A%A4%E4%B8%8B%E4%B8%8D%E5%90%8C%E6%B0%B4%E7%81%B0%E6%AF%94%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%8A%97%E6%B0%AF%E7%A6%BB%E5%AD%90%E6%B8%97%E9%80%8F%E6%80%A7%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E4%BD%8E%E6%B8%A9%E5%8F%98%E6%B8%A9%EF%BC%885%E2%84%83%E2%86%92-3%E2%84%83%EF%BC%89%E5%85%BB%E6%8A%A4%E4%B8%8B%E4%B8%8D%E5%90%8C%E6%B0%B4%E7%81%B0%E6%AF%94%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%8A%97%E6%B0%AF%E7%A6%BB%E5%AD%90%E6%B8%97%E9%80%8F%E6%80%A7%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2015,until-pub-date:2017&query.title=%E4%BD%8E%E6%B8%A9%E5%8F%98%E6%B8%A9%EF%BC%885%E2%84%83%E2%86%92-3%E2%84%83%EF%BC%89%E5%85%BB%E6%8A%A4%E4%B8%8B%E4%B8%8D%E5%90%8C%E6%B0%B4%E7%81%B0%E6%AF%94%E6%B7%B7%E5%87%9D%E5%9C%9F%E6%8A%97%E6%B0%AF%E7%A6%BB%E5%AD%90%E6%B8%97%E9%80%8F%E6%80%A7%E8%AF%95%E9%AA%8C%E7%A0%94%E7%A9%B6"
+  ],
+  "agg": []
+ },
+ {
+  "title": "含C 4 A 3 S矿物硅酸盐水泥熟料体系研究进展",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E5%90%ABC%204%20A%203%20S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E5%90%ABC%204%20A%203%20S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E5%90%ABC%204%20A%203%20S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E5%90%ABC%204%20A%203%20S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E5%90%ABC%204%20A%203%20S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E5%90%ABC%204%20A%203%20S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2007,until-pub-date:2009&query.title=%E5%90%ABC%204%20A%203%20S%E7%9F%BF%E7%89%A9%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E4%BD%93%E7%B3%BB%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95"
+  ],
+  "agg": []
+ },
+ {
+  "title": "快硬硫铝酸盐水泥（R．SAC）在路面工程中的应用",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%EF%BC%88R%EF%BC%8ESAC%EF%BC%89%E5%9C%A8%E8%B7%AF%E9%9D%A2%E5%B7%A5%E7%A8%8B%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%EF%BC%88R%EF%BC%8ESAC%EF%BC%89%E5%9C%A8%E8%B7%AF%E9%9D%A2%E5%B7%A5%E7%A8%8B%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%EF%BC%88R%EF%BC%8ESAC%EF%BC%89%E5%9C%A8%E8%B7%AF%E9%9D%A2%E5%B7%A5%E7%A8%8B%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%EF%BC%88R%EF%BC%8ESAC%EF%BC%89%E5%9C%A8%E8%B7%AF%E9%9D%A2%E5%B7%A5%E7%A8%8B%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%EF%BC%88R%EF%BC%8ESAC%EF%BC%89%E5%9C%A8%E8%B7%AF%E9%9D%A2%E5%B7%A5%E7%A8%8B%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%EF%BC%88R%EF%BC%8ESAC%EF%BC%89%E5%9C%A8%E8%B7%AF%E9%9D%A2%E5%B7%A5%E7%A8%8B%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2009,until-pub-date:2011&query.title=%E5%BF%AB%E7%A1%AC%E7%A1%AB%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%EF%BC%88R%EF%BC%8ESAC%EF%BC%89%E5%9C%A8%E8%B7%AF%E9%9D%A2%E5%B7%A5%E7%A8%8B%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8"
+  ],
+  "agg": []
+ },
+ {
+  "title": "用Φ3.3m×52m预分解窑煅烧抗硫酸盐硅酸盐水泥熟料",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E7%94%A8%CE%A63.3m%C3%9752m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E7%94%A8%CE%A63.3m%C3%9752m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E7%94%A8%CE%A63.3m%C3%9752m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E7%94%A8%CE%A63.3m%C3%9752m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E7%94%A8%CE%A63.3m%C3%9752m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E7%94%A8%CE%A63.3m%C3%9752m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2006,until-pub-date:2008&query.title=%E7%94%A8%CE%A63.3m%C3%9752m%E9%A2%84%E5%88%86%E8%A7%A3%E7%AA%91%E7%85%85%E7%83%A7%E6%8A%97%E7%A1%AB%E9%85%B8%E7%9B%90%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99"
+  ],
+  "agg": []
+ },
+ {
+  "title": "硫（铁）铝酸盐水泥生料在Φ10m×20m储库中的沉降离析分析",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E7%A1%AB%EF%BC%88%E9%93%81%EF%BC%89%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%94%9F%E6%96%99%E5%9C%A8%CE%A610m%C3%9720m%E5%82%A8%E5%BA%93%E4%B8%AD%E7%9A%84%E6%B2%89%E9%99%8D%E7%A6%BB%E6%9E%90%E5%88%86%E6%9E%90",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E7%A1%AB%EF%BC%88%E9%93%81%EF%BC%89%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%94%9F%E6%96%99%E5%9C%A8%CE%A610m%C3%9720m%E5%82%A8%E5%BA%93%E4%B8%AD%E7%9A%84%E6%B2%89%E9%99%8D%E7%A6%BB%E6%9E%90%E5%88%86%E6%9E%90&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E7%A1%AB%EF%BC%88%E9%93%81%EF%BC%89%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%94%9F%E6%96%99%E5%9C%A8%CE%A610m%C3%9720m%E5%82%A8%E5%BA%93%E4%B8%AD%E7%9A%84%E6%B2%89%E9%99%8D%E7%A6%BB%E6%9E%90%E5%88%86%E6%9E%90%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E7%A1%AB%EF%BC%88%E9%93%81%EF%BC%89%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%94%9F%E6%96%99%E5%9C%A8%CE%A610m%C3%9720m%E5%82%A8%E5%BA%93%E4%B8%AD%E7%9A%84%E6%B2%89%E9%99%8D%E7%A6%BB%E6%9E%90%E5%88%86%E6%9E%90%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E7%A1%AB%EF%BC%88%E9%93%81%EF%BC%89%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%94%9F%E6%96%99%E5%9C%A8%CE%A610m%C3%9720m%E5%82%A8%E5%BA%93%E4%B8%AD%E7%9A%84%E6%B2%89%E9%99%8D%E7%A6%BB%E6%9E%90%E5%88%86%E6%9E%90",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E7%A1%AB%EF%BC%88%E9%93%81%EF%BC%89%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%94%9F%E6%96%99%E5%9C%A8%CE%A610m%C3%9720m%E5%82%A8%E5%BA%93%E4%B8%AD%E7%9A%84%E6%B2%89%E9%99%8D%E7%A6%BB%E6%9E%90%E5%88%86%E6%9E%90%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1998,until-pub-date:2000&query.title=%E7%A1%AB%EF%BC%88%E9%93%81%EF%BC%89%E9%93%9D%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%94%9F%E6%96%99%E5%9C%A8%CE%A610m%C3%9720m%E5%82%A8%E5%BA%93%E4%B8%AD%E7%9A%84%E6%B2%89%E9%99%8D%E7%A6%BB%E6%9E%90%E5%88%86%E6%9E%90"
+  ],
+  "agg": []
+ },
+ {
+  "title": "超大掺量粉煤灰在大体积底板混凝土中的研究应用——深圳平安金融中心4.5m厚大体积底板",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E8%B6%85%E5%A4%A7%E6%8E%BA%E9%87%8F%E7%B2%89%E7%85%A4%E7%81%B0%E5%9C%A8%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF%E6%B7%B7%E5%87%9D%E5%9C%9F%E4%B8%AD%E7%9A%84%E7%A0%94%E7%A9%B6%E5%BA%94%E7%94%A8%E2%80%94%E2%80%94%E6%B7%B1%E5%9C%B3%E5%B9%B3%E5%AE%89%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%834.5m%E5%8E%9A%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E8%B6%85%E5%A4%A7%E6%8E%BA%E9%87%8F%E7%B2%89%E7%85%A4%E7%81%B0%E5%9C%A8%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF%E6%B7%B7%E5%87%9D%E5%9C%9F%E4%B8%AD%E7%9A%84%E7%A0%94%E7%A9%B6%E5%BA%94%E7%94%A8%E2%80%94%E2%80%94%E6%B7%B1%E5%9C%B3%E5%B9%B3%E5%AE%89%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%834.5m%E5%8E%9A%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E8%B6%85%E5%A4%A7%E6%8E%BA%E9%87%8F%E7%B2%89%E7%85%A4%E7%81%B0%E5%9C%A8%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF%E6%B7%B7%E5%87%9D%E5%9C%9F%E4%B8%AD%E7%9A%84%E7%A0%94%E7%A9%B6%E5%BA%94%E7%94%A8%E2%80%94%E2%80%94%E6%B7%B1%E5%9C%B3%E5%B9%B3%E5%AE%89%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%834.5m%E5%8E%9A%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E8%B6%85%E5%A4%A7%E6%8E%BA%E9%87%8F%E7%B2%89%E7%85%A4%E7%81%B0%E5%9C%A8%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF%E6%B7%B7%E5%87%9D%E5%9C%9F%E4%B8%AD%E7%9A%84%E7%A0%94%E7%A9%B6%E5%BA%94%E7%94%A8%E2%80%94%E2%80%94%E6%B7%B1%E5%9C%B3%E5%B9%B3%E5%AE%89%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%834.5m%E5%8E%9A%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E8%B6%85%E5%A4%A7%E6%8E%BA%E9%87%8F%E7%B2%89%E7%85%A4%E7%81%B0%E5%9C%A8%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF%E6%B7%B7%E5%87%9D%E5%9C%9F%E4%B8%AD%E7%9A%84%E7%A0%94%E7%A9%B6%E5%BA%94%E7%94%A8%E2%80%94%E2%80%94%E6%B7%B1%E5%9C%B3%E5%B9%B3%E5%AE%89%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%834.5m%E5%8E%9A%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E8%B6%85%E5%A4%A7%E6%8E%BA%E9%87%8F%E7%B2%89%E7%85%A4%E7%81%B0%E5%9C%A8%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF%E6%B7%B7%E5%87%9D%E5%9C%9F%E4%B8%AD%E7%9A%84%E7%A0%94%E7%A9%B6%E5%BA%94%E7%94%A8%E2%80%94%E2%80%94%E6%B7%B1%E5%9C%B3%E5%B9%B3%E5%AE%89%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%834.5m%E5%8E%9A%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2011,until-pub-date:2013&query.title=%E8%B6%85%E5%A4%A7%E6%8E%BA%E9%87%8F%E7%B2%89%E7%85%A4%E7%81%B0%E5%9C%A8%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF%E6%B7%B7%E5%87%9D%E5%9C%9F%E4%B8%AD%E7%9A%84%E7%A0%94%E7%A9%B6%E5%BA%94%E7%94%A8%E2%80%94%E2%80%94%E6%B7%B1%E5%9C%B3%E5%B9%B3%E5%AE%89%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%834.5m%E5%8E%9A%E5%A4%A7%E4%BD%93%E7%A7%AF%E5%BA%95%E6%9D%BF"
+  ],
+  "agg": []
+ },
+ {
+  "title": "针对JC/T 853-1999《硅酸盐水泥熟料》的看法及几点建议",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E9%92%88%E5%AF%B9JC/T%20853-1999%E3%80%8A%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E3%80%8B%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E9%92%88%E5%AF%B9JC/T%20853-1999%E3%80%8A%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E3%80%8B%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E9%92%88%E5%AF%B9JC/T%20853-1999%E3%80%8A%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E3%80%8B%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E9%92%88%E5%AF%B9JC/T%20853-1999%E3%80%8A%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E3%80%8B%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E9%92%88%E5%AF%B9JC/T%20853-1999%E3%80%8A%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E3%80%8B%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E9%92%88%E5%AF%B9JC/T%20853-1999%E3%80%8A%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E3%80%8B%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2014,until-pub-date:2016&query.title=%E9%92%88%E5%AF%B9JC/T%20853-1999%E3%80%8A%E7%A1%85%E9%85%B8%E7%9B%90%E6%B0%B4%E6%B3%A5%E7%86%9F%E6%96%99%E3%80%8B%E7%9A%84%E7%9C%8B%E6%B3%95%E5%8F%8A%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE"
+  ],
+  "agg": []
+ },
+ {
+  "title": "CARBONATION IN REINFORCED CONCRETE: A BIBLIOGRAPHY",
+  "result": null,
+  "log": [
+   "direct https://www.hdl.handle.net/10068/666217 -> 000 match=0.00",
+   "direct https://hdl.handle.net/10068/666217/ -> 500 match=0.00",
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://www.hdl.handle.net/10068/666217",
+   "https://hdl.handle.net/10068/666217/",
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=CARBONATION%20IN%20REINFORCED%20CONCRETE%3A%20A%20BIBLIOGRAPHY",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:CARBONATION%20IN%20REINFORCED%20CONCRETE%20%20A%20BIBLIOGRAPHY&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22CARBONATION%20IN%20REINFORCED%20CONCRETE%20%20A%20BIBLIOGRAPHY%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22CARBONATION%20IN%20REINFORCED%20CONCRETE%3A%20A%20BIBLIOGRAPHY%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=CARBONATION%20IN%20REINFORCED%20CONCRETE%3A%20A%20BIBLIOGRAPHY",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22CARBONATION%20IN%20REINFORCED%20CONCRETE%3A%20A%20BIBLIOGRAPHY%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1986,until-pub-date:1988&query.title=CARBONATION%20IN%20REINFORCED%20CONCRETE%3A%20A%20BIBLIOGRAPHY"
+  ],
+  "agg": []
+ },
+ {
+  "title": "DURABILITE DES BETONS : CAS DES GRANULATS REACTIFS",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=DURABILITE%20DES%20BETONS%20%3A%20CAS%20DES%20GRANULATS%20REACTIFS",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:DURABILITE%20DES%20BETONS%20%20%20CAS%20DES%20GRANULATS%20REACTIFS&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22DURABILITE%20DES%20BETONS%20%20%20CAS%20DES%20GRANULATS%20REACTIFS%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22DURABILITE%20DES%20BETONS%20%3A%20CAS%20DES%20GRANULATS%20REACTIFS%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=DURABILITE%20DES%20BETONS%20%3A%20CAS%20DES%20GRANULATS%20REACTIFS",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22DURABILITE%20DES%20BETONS%20%3A%20CAS%20DES%20GRANULATS%20REACTIFS%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1982,until-pub-date:1984&query.title=DURABILITE%20DES%20BETONS%20%3A%20CAS%20DES%20GRANULATS%20REACTIFS"
+  ],
+  "agg": []
+ },
+ {
+  "title": "HOW CHLORIDES AFFECT CONCRETE USED WITH REINFORCING STEEL",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=HOW%20CHLORIDES%20AFFECT%20CONCRETE%20USED%20WITH%20REINFORCING%20STEEL",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:HOW%20CHLORIDES%20AFFECT%20CONCRETE%20USED%20WITH%20REINFORCING%20STEEL&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22HOW%20CHLORIDES%20AFFECT%20CONCRETE%20USED%20WITH%20REINFORCING%20STEEL%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22HOW%20CHLORIDES%20AFFECT%20CONCRETE%20USED%20WITH%20REINFORCING%20STEEL%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=HOW%20CHLORIDES%20AFFECT%20CONCRETE%20USED%20WITH%20REINFORCING%20STEEL",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22HOW%20CHLORIDES%20AFFECT%20CONCRETE%20USED%20WITH%20REINFORCING%20STEEL%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1967,until-pub-date:1969&query.title=HOW%20CHLORIDES%20AFFECT%20CONCRETE%20USED%20WITH%20REINFORCING%20STEEL"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Influenţa coroziunii elementelor din beton asupra stabilităţii construcţiilor",
+  "result": null,
+  "log": [
+   "direct https://www.ibn.idsi.md/vizualizare_articol/111617 -> 000 match=0.00",
+   "direct https://ibn.idsi.md/vizualizare_articol/111617 -> 403 match=0.00",
+   "direct https://ibn.idsi.md/vizualizare_articol/111617/ -> 403 match=0.00",
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://www.ibn.idsi.md/vizualizare_articol/111617",
+   "https://ibn.idsi.md/vizualizare_articol/111617",
+   "https://ibn.idsi.md/vizualizare_articol/111617/",
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=Influen%C5%A3a%20coroziunii%20elementelor%20din%20beton%20asupra%20stabilit%C4%83%C5%A3ii%20construc%C5%A3iilor",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:Influen%C5%A3a%20coroziunii%20elementelor%20din%20beton%20asupra%20stabilit%C4%83%C5%A3ii%20construc%C5%A3iilor&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22Influen%C5%A3a%20coroziunii%20elementelor%20din%20beton%20asupra%20stabilit%C4%83%C5%A3ii%20construc%C5%A3iilor%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22Influen%C5%A3a%20coroziunii%20elementelor%20din%20beton%20asupra%20stabilit%C4%83%C5%A3ii%20construc%C5%A3iilor%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=Influen%C5%A3a%20coroziunii%20elementelor%20din%20beton%20asupra%20stabilit%C4%83%C5%A3ii%20construc%C5%A3iilor",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22Influen%C5%A3a%20coroziunii%20elementelor%20din%20beton%20asupra%20stabilit%C4%83%C5%A3ii%20construc%C5%A3iilor%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2011,until-pub-date:2013&query.title=Influen%C5%A3a%20coroziunii%20elementelor%20din%20beton%20asupra%20stabilit%C4%83%C5%A3ii%20construc%C5%A3iilor"
+  ],
+  "agg": []
+ },
+ {
+  "title": "PENETRATION OF CHLORIDE INTO CONCRETE",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 5 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=PENETRATION%20OF%20CHLORIDE%20INTO%20CONCRETE",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:PENETRATION%20OF%20CHLORIDE%20INTO%20CONCRETE&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22PENETRATION%20OF%20CHLORIDE%20INTO%20CONCRETE%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22PENETRATION%20OF%20CHLORIDE%20INTO%20CONCRETE%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=PENETRATION%20OF%20CHLORIDE%20INTO%20CONCRETE",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22PENETRATION%20OF%20CHLORIDE%20INTO%20CONCRETE%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1973,until-pub-date:1975&query.title=PENETRATION%20OF%20CHLORIDE%20INTO%20CONCRETE"
+  ],
+  "agg": []
+ },
+ {
+  "title": "《普通混凝土长期性能和耐久性能试验方法标准》GB/T50082-2009简介",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E3%80%8A%E6%99%AE%E9%80%9A%E6%B7%B7%E5%87%9D%E5%9C%9F%E9%95%BF%E6%9C%9F%E6%80%A7%E8%83%BD%E5%92%8C%E8%80%90%E4%B9%85%E6%80%A7%E8%83%BD%E8%AF%95%E9%AA%8C%E6%96%B9%E6%B3%95%E6%A0%87%E5%87%86%E3%80%8BGB/T50082-2009%E7%AE%80%E4%BB%8B",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E3%80%8A%E6%99%AE%E9%80%9A%E6%B7%B7%E5%87%9D%E5%9C%9F%E9%95%BF%E6%9C%9F%E6%80%A7%E8%83%BD%E5%92%8C%E8%80%90%E4%B9%85%E6%80%A7%E8%83%BD%E8%AF%95%E9%AA%8C%E6%96%B9%E6%B3%95%E6%A0%87%E5%87%86%E3%80%8BGB/T50082-2009%E7%AE%80%E4%BB%8B&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E3%80%8A%E6%99%AE%E9%80%9A%E6%B7%B7%E5%87%9D%E5%9C%9F%E9%95%BF%E6%9C%9F%E6%80%A7%E8%83%BD%E5%92%8C%E8%80%90%E4%B9%85%E6%80%A7%E8%83%BD%E8%AF%95%E9%AA%8C%E6%96%B9%E6%B3%95%E6%A0%87%E5%87%86%E3%80%8BGB/T50082-2009%E7%AE%80%E4%BB%8B%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E3%80%8A%E6%99%AE%E9%80%9A%E6%B7%B7%E5%87%9D%E5%9C%9F%E9%95%BF%E6%9C%9F%E6%80%A7%E8%83%BD%E5%92%8C%E8%80%90%E4%B9%85%E6%80%A7%E8%83%BD%E8%AF%95%E9%AA%8C%E6%96%B9%E6%B3%95%E6%A0%87%E5%87%86%E3%80%8BGB/T50082-2009%E7%AE%80%E4%BB%8B%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E3%80%8A%E6%99%AE%E9%80%9A%E6%B7%B7%E5%87%9D%E5%9C%9F%E9%95%BF%E6%9C%9F%E6%80%A7%E8%83%BD%E5%92%8C%E8%80%90%E4%B9%85%E6%80%A7%E8%83%BD%E8%AF%95%E9%AA%8C%E6%96%B9%E6%B3%95%E6%A0%87%E5%87%86%E3%80%8BGB/T50082-2009%E7%AE%80%E4%BB%8B",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E3%80%8A%E6%99%AE%E9%80%9A%E6%B7%B7%E5%87%9D%E5%9C%9F%E9%95%BF%E6%9C%9F%E6%80%A7%E8%83%BD%E5%92%8C%E8%80%90%E4%B9%85%E6%80%A7%E8%83%BD%E8%AF%95%E9%AA%8C%E6%96%B9%E6%B3%95%E6%A0%87%E5%87%86%E3%80%8BGB/T50082-2009%E7%AE%80%E4%BB%8B%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2009,until-pub-date:2011&query.title=%E3%80%8A%E6%99%AE%E9%80%9A%E6%B7%B7%E5%87%9D%E5%9C%9F%E9%95%BF%E6%9C%9F%E6%80%A7%E8%83%BD%E5%92%8C%E8%80%90%E4%B9%85%E6%80%A7%E8%83%BD%E8%AF%95%E9%AA%8C%E6%96%B9%E6%B3%95%E6%A0%87%E5%87%86%E3%80%8BGB/T50082-2009%E7%AE%80%E4%BB%8B"
+  ],
+  "agg": []
+ },
+ {
+  "title": "混凝土耐久性在线监测（II）：含水量变化",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%80%90%E4%B9%85%E6%80%A7%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%B5%8B%EF%BC%88II%EF%BC%89%EF%BC%9A%E5%90%AB%E6%B0%B4%E9%87%8F%E5%8F%98%E5%8C%96",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%80%90%E4%B9%85%E6%80%A7%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%B5%8B%EF%BC%88II%EF%BC%89%EF%BC%9A%E5%90%AB%E6%B0%B4%E9%87%8F%E5%8F%98%E5%8C%96&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%80%90%E4%B9%85%E6%80%A7%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%B5%8B%EF%BC%88II%EF%BC%89%EF%BC%9A%E5%90%AB%E6%B0%B4%E9%87%8F%E5%8F%98%E5%8C%96%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%80%90%E4%B9%85%E6%80%A7%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%B5%8B%EF%BC%88II%EF%BC%89%EF%BC%9A%E5%90%AB%E6%B0%B4%E9%87%8F%E5%8F%98%E5%8C%96%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%80%90%E4%B9%85%E6%80%A7%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%B5%8B%EF%BC%88II%EF%BC%89%EF%BC%9A%E5%90%AB%E6%B0%B4%E9%87%8F%E5%8F%98%E5%8C%96",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%80%90%E4%B9%85%E6%80%A7%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%B5%8B%EF%BC%88II%EF%BC%89%EF%BC%9A%E5%90%AB%E6%B0%B4%E9%87%8F%E5%8F%98%E5%8C%96%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2014,until-pub-date:2016&query.title=%E6%B7%B7%E5%87%9D%E5%9C%9F%E8%80%90%E4%B9%85%E6%80%A7%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%B5%8B%EF%BC%88II%EF%BC%89%EF%BC%9A%E5%90%AB%E6%B0%B4%E9%87%8F%E5%8F%98%E5%8C%96"
+  ],
+  "agg": []
+ },
+ {
+  "title": "ENVIRONMENTAL IMPACT ASSESSMENT OF CEMENT-CONCRETE SYSTEM",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 5 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=ENVIRONMENTAL%20IMPACT%20ASSESSMENT%20OF%20CEMENT-CONCRETE%20SYSTEM",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:ENVIRONMENTAL%20IMPACT%20ASSESSMENT%20OF%20CEMENT-CONCRETE%20SYSTEM&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22ENVIRONMENTAL%20IMPACT%20ASSESSMENT%20OF%20CEMENT-CONCRETE%20SYSTEM%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22ENVIRONMENTAL%20IMPACT%20ASSESSMENT%20OF%20CEMENT-CONCRETE%20SYSTEM%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=ENVIRONMENTAL%20IMPACT%20ASSESSMENT%20OF%20CEMENT-CONCRETE%20SYSTEM",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22ENVIRONMENTAL%20IMPACT%20ASSESSMENT%20OF%20CEMENT-CONCRETE%20SYSTEM%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1999,until-pub-date:2001&query.title=ENVIRONMENTAL%20IMPACT%20ASSESSMENT%20OF%20CEMENT-CONCRETE%20SYSTEM"
+  ],
+  "agg": []
+ },
+ {
+  "title": "CONTRIBUTION TO THE STUDY OF FRESH CONCRETE RHEOLOGY",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 5 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=CONTRIBUTION%20TO%20THE%20STUDY%20OF%20FRESH%20CONCRETE%20RHEOLOGY",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:CONTRIBUTION%20TO%20THE%20STUDY%20OF%20FRESH%20CONCRETE%20RHEOLOGY&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22CONTRIBUTION%20TO%20THE%20STUDY%20OF%20FRESH%20CONCRETE%20RHEOLOGY%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22CONTRIBUTION%20TO%20THE%20STUDY%20OF%20FRESH%20CONCRETE%20RHEOLOGY%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=CONTRIBUTION%20TO%20THE%20STUDY%20OF%20FRESH%20CONCRETE%20RHEOLOGY",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22CONTRIBUTION%20TO%20THE%20STUDY%20OF%20FRESH%20CONCRETE%20RHEOLOGY%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1971,until-pub-date:1973&query.title=CONTRIBUTION%20TO%20THE%20STUDY%20OF%20FRESH%20CONCRETE%20RHEOLOGY"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Influence of Al 2 O 3 nanoparticles on the compressive strength and workability of blended concrete",
+  "result": null,
+  "log": [
+   "direct https://researchgate.net/profile/Ali_Nazari2/publication/228634954_Influence_of_Al2O3_nanoparticles_on_the_compressive_strength_and_workability_of_blended_concrete/links/02bfe50d07ca02dc20000000.pdf -> 403 match=0.00",
+   "direct https://www.researchgate.net/profile/Ali_Nazari2/publication/228634954_Influence_of_Al2O3_nanoparticles_on_the_compressive_strength_and_workability_of_blended_concrete/links/02bfe50d07ca02dc20000000.pdf -> 403 match=0.00",
+   "direct https://www.researchgate.net/profile/Ali_Nazari2/publication/228634954_Influence_of_Al2O3_nanoparticles_on_the_compressive_strength_and_workability_of_blended_concrete/links/02bfe50d07ca02dc20000000.pdf/ -> 403 match=0.00",
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 5 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://researchgate.net/profile/Ali_Nazari2/publication/228634954_Influence_of_Al2O3_nanoparticles_on_the_compressive_strength_and_workability_of_blended_concrete/links/02bfe50d07ca02dc20000000.pdf",
+   "https://www.researchgate.net/profile/Ali_Nazari2/publication/228634954_Influence_of_Al2O3_nanoparticles_on_the_compressive_strength_and_workability_of_blended_concrete/links/02bfe50d07ca02dc20000000.pdf",
+   "https://www.researchgate.net/profile/Ali_Nazari2/publication/228634954_Influence_of_Al2O3_nanoparticles_on_the_compressive_strength_and_workability_of_blended_concrete/links/02bfe50d07ca02dc20000000.pdf/",
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=Influence%20of%20Al%202%20O%203%20nanoparticles%20on%20the%20compressive%20strength%20and%20workability%20of%20blended%20concrete",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:Influence%20of%20Al%202%20O%203%20nanoparticles%20on%20the%20compressive%20strength%20and%20workability%20of%20blended%20concrete&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22Influence%20of%20Al%202%20O%203%20nanoparticles%20on%20the%20compressive%20strength%20and%20workability%20of%20blended%20concrete%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22Influence%20of%20Al%202%20O%203%20nanoparticles%20on%20the%20compressive%20strength%20and%20workability%20of%20blended%20concrete%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=Influence%20of%20Al%202%20O%203%20nanoparticles%20on%20the%20compressive%20strength%20and%20workability%20of%20blended%20concrete",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22Influence%20of%20Al%202%20O%203%20nanoparticles%20on%20the%20compressive%20strength%20and%20workability%20of%20blended%20concrete%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2009,until-pub-date:2011&query.title=Influence%20of%20Al%202%20O%203%20nanoparticles%20on%20the%20compressive%20strength%20and%20workability%20of%20blended%20concrete"
+  ],
+  "agg": []
+ },
+ {
+  "title": "THERMAL TREATMENT OF CONCRETE",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 5 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=THERMAL%20TREATMENT%20OF%20CONCRETE",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:THERMAL%20TREATMENT%20OF%20CONCRETE&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22THERMAL%20TREATMENT%20OF%20CONCRETE%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22THERMAL%20TREATMENT%20OF%20CONCRETE%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=THERMAL%20TREATMENT%20OF%20CONCRETE",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22THERMAL%20TREATMENT%20OF%20CONCRETE%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1966,until-pub-date:1968&query.title=THERMAL%20TREATMENT%20OF%20CONCRETE"
+  ],
+  "agg": []
+ },
+ {
+  "title": "用ANSYS Solid 65单元分析混凝土组合构件复杂应力",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=%E7%94%A8ANSYS%20Solid%2065%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:%E7%94%A8ANSYS%20Solid%2065%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22%E7%94%A8ANSYS%20Solid%2065%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22%E7%94%A8ANSYS%20Solid%2065%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=%E7%94%A8ANSYS%20Solid%2065%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22%E7%94%A8ANSYS%20Solid%2065%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2002,until-pub-date:2004&query.title=%E7%94%A8ANSYS%20Solid%2065%E5%8D%95%E5%85%83%E5%88%86%E6%9E%90%E6%B7%B7%E5%87%9D%E5%9C%9F%E7%BB%84%E5%90%88%E6%9E%84%E4%BB%B6%E5%A4%8D%E6%9D%82%E5%BA%94%E5%8A%9B"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Deneysel Sonuçların Analizinde Yapay Sinir Ağları Kullanımı Ve Beton Dayanım Testi İçin Bir Uygulama",
+  "result": null,
+  "log": [
+   "direct https://www.acikerisim.ticaret.edu.tr/xmlui/handle/11467/776 -> 000 match=0.00",
+   "direct https://acikerisim.ticaret.edu.tr/xmlui/handle/11467/776/ -> 000 match=0.00",
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://www.acikerisim.ticaret.edu.tr/xmlui/handle/11467/776",
+   "https://acikerisim.ticaret.edu.tr/xmlui/handle/11467/776/",
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=Deneysel%20Sonu%C3%A7lar%C4%B1n%20Analizinde%20Yapay%20Sinir%20A%C4%9Flar%C4%B1%20Kullan%C4%B1m%C4%B1%20Ve%20Beton%20Dayan%C4%B1m%20Testi%20%C4%B0%C3%A7in%20Bir%20Uygulama",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:Deneysel%20Sonu%C3%A7lar%C4%B1n%20Analizinde%20Yapay%20Sinir%20A%C4%9Flar%C4%B1%20Kullan%C4%B1m%C4%B1%20Ve%20Beton%20Dayan%C4%B1m%20Testi%20%C4%B0%C3%A7in%20Bir%20Uygulama&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22Deneysel%20Sonu%C3%A7lar%C4%B1n%20Analizinde%20Yapay%20Sinir%20A%C4%9Flar%C4%B1%20Kullan%C4%B1m%C4%B1%20Ve%20Beton%20Dayan%C4%B1m%20Testi%20%C4%B0%C3%A7in%20Bir%20Uygulama%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22Deneysel%20Sonu%C3%A7lar%C4%B1n%20Analizinde%20Yapay%20Sinir%20A%C4%9Flar%C4%B1%20Kullan%C4%B1m%C4%B1%20Ve%20Beton%20Dayan%C4%B1m%20Testi%20%C4%B0%C3%A7in%20Bir%20Uygulama%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=Deneysel%20Sonu%C3%A7lar%C4%B1n%20Analizinde%20Yapay%20Sinir%20A%C4%9Flar%C4%B1%20Kullan%C4%B1m%C4%B1%20Ve%20Beton%20Dayan%C4%B1m%20Testi%20%C4%B0%C3%A7in%20Bir%20Uygulama",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22Deneysel%20Sonu%C3%A7lar%C4%B1n%20Analizinde%20Yapay%20Sinir%20A%C4%9Flar%C4%B1%20Kullan%C4%B1m%C4%B1%20Ve%20Beton%20Dayan%C4%B1m%20Testi%20%C4%B0%C3%A7in%20Bir%20Uygulama%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2004,until-pub-date:2006&query.title=Deneysel%20Sonu%C3%A7lar%C4%B1n%20Analizinde%20Yapay%20Sinir%20A%C4%9Flar%C4%B1%20Kullan%C4%B1m%C4%B1%20Ve%20Beton%20Dayan%C4%B1m%20Testi%20%C4%B0%C3%A7in%20Bir%20Uygulama"
+  ],
+  "agg": []
+ },
+ {
+  "title": "LIME-CLAY MINERAL REACTION PRODUCTS",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=LIME-CLAY%20MINERAL%20REACTION%20PRODUCTS",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:LIME-CLAY%20MINERAL%20REACTION%20PRODUCTS&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22LIME-CLAY%20MINERAL%20REACTION%20PRODUCTS%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22LIME-CLAY%20MINERAL%20REACTION%20PRODUCTS%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=LIME-CLAY%20MINERAL%20REACTION%20PRODUCTS",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22LIME-CLAY%20MINERAL%20REACTION%20PRODUCTS%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1962,until-pub-date:1964&query.title=LIME-CLAY%20MINERAL%20REACTION%20PRODUCTS"
+  ],
+  "agg": []
+ },
+ {
+  "title": "X-ray diffraction studies on the transformation of kaolinite into metakaolin: I. Variability of interlayer spacings",
+  "result": null,
+  "log": [
+   "direct https://www.pubs.geoscienceworld.org/msa/ammin/article/54/9-10/1409/540554/X-ray-diffraction-studies-on-the-transformation-of -> 000 match=0.00",
+   "direct https://pubs.geoscienceworld.org/msa/ammin/article/54/9-10/1409/540554/X-ray-diffraction-studies-on-the-transformation-of -> 403 match=0.00",
+   "direct https://pubs.geoscienceworld.org/msa/ammin/article/54/9-10/1409/540554/X-ray-diffraction-studies-on-the-transformation-of/ -> 403 match=0.00",
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://www.pubs.geoscienceworld.org/msa/ammin/article/54/9-10/1409/540554/X-ray-diffraction-studies-on-the-transformation-of",
+   "https://pubs.geoscienceworld.org/msa/ammin/article/54/9-10/1409/540554/X-ray-diffraction-studies-on-the-transformation-of",
+   "https://pubs.geoscienceworld.org/msa/ammin/article/54/9-10/1409/540554/X-ray-diffraction-studies-on-the-transformation-of/",
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=X-ray%20diffraction%20studies%20on%20the%20transformation%20of%20kaolinite%20into%20metakaolin%3A%20I.%20Variability%20of%20interlayer%20spacings",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:X-ray%20diffraction%20studies%20on%20the%20transformation%20of%20kaolinite%20into%20metakaolin%20%20I.%20Variability%20of%20interlayer%20spacings&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22X-ray%20diffraction%20studies%20on%20the%20transformation%20of%20kaolinite%20into%20metakaolin%20%20I.%20Variability%20of%20interlayer%20spacings%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22X-ray%20diffraction%20studies%20on%20the%20transformation%20of%20kaolinite%20into%20metakaolin%3A%20I.%20Variability%20of%20interlayer%20spacings%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=X-ray%20diffraction%20studies%20on%20the%20transformation%20of%20kaolinite%20into%20metakaolin%3A%20I.%20Variability%20of%20inte",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22X-ray%20diffraction%20studies%20on%20the%20transformation%20of%20kaolinite%20into%20metakaolin%3A%20I.%20Variability%20of%20inte%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1968,until-pub-date:1970&query.title=X-ray%20diffraction%20studies%20on%20the%20transformation%20of%20kaolinite%20into%20metakaolin%3A%20I.%20Variability%20of%20interlayer%20spacings"
+  ],
+  "agg": []
+ },
+ {
+  "title": "STRENGTH EFFECT OF F MINERAL ADMIXTURE ON CEMENT CONCRETE",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=STRENGTH%20EFFECT%20OF%20F%20MINERAL%20ADMIXTURE%20ON%20CEMENT%20CONCRETE",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:STRENGTH%20EFFECT%20OF%20F%20MINERAL%20ADMIXTURE%20ON%20CEMENT%20CONCRETE&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22STRENGTH%20EFFECT%20OF%20F%20MINERAL%20ADMIXTURE%20ON%20CEMENT%20CONCRETE%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22STRENGTH%20EFFECT%20OF%20F%20MINERAL%20ADMIXTURE%20ON%20CEMENT%20CONCRETE%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=STRENGTH%20EFFECT%20OF%20F%20MINERAL%20ADMIXTURE%20ON%20CEMENT%20CONCRETE",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22STRENGTH%20EFFECT%20OF%20F%20MINERAL%20ADMIXTURE%20ON%20CEMENT%20CONCRETE%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1989,until-pub-date:1991&query.title=STRENGTH%20EFFECT%20OF%20F%20MINERAL%20ADMIXTURE%20ON%20CEMENT%20CONCRETE"
+  ],
+  "agg": []
+ },
+ {
+  "title": "EXPERIMENTAL INSTALLATION OF A CONCRETE BRIDGE-DECK OVERLAY CONTAINING SILICA FUME",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=EXPERIMENTAL%20INSTALLATION%20OF%20A%20CONCRETE%20BRIDGE-DECK%20OVERLAY%20CONTAINING%20SILICA%20FUME",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:EXPERIMENTAL%20INSTALLATION%20OF%20A%20CONCRETE%20BRIDGE-DECK%20OVERLAY%20CONTAINING%20SILICA%20FUME&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22EXPERIMENTAL%20INSTALLATION%20OF%20A%20CONCRETE%20BRIDGE-DECK%20OVERLAY%20CONTAINING%20SILICA%20FUME%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22EXPERIMENTAL%20INSTALLATION%20OF%20A%20CONCRETE%20BRIDGE-DECK%20OVERLAY%20CONTAINING%20SILICA%20FUME%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=EXPERIMENTAL%20INSTALLATION%20OF%20A%20CONCRETE%20BRIDGE-DECK%20OVERLAY%20CONTAINING%20SILICA%20FUME",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22EXPERIMENTAL%20INSTALLATION%20OF%20A%20CONCRETE%20BRIDGE-DECK%20OVERLAY%20CONTAINING%20SILICA%20FUME%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1987,until-pub-date:1989&query.title=EXPERIMENTAL%20INSTALLATION%20OF%20A%20CONCRETE%20BRIDGE-DECK%20OVERLAY%20CONTAINING%20SILICA%20FUME"
+  ],
+  "agg": []
+ },
+ {
+  "title": "MICROSILICA IN CONCRETE",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 5 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=MICROSILICA%20IN%20CONCRETE",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:MICROSILICA%20IN%20CONCRETE&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22MICROSILICA%20IN%20CONCRETE%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22MICROSILICA%20IN%20CONCRETE%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=MICROSILICA%20IN%20CONCRETE",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22MICROSILICA%20IN%20CONCRETE%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1981,until-pub-date:1983&query.title=MICROSILICA%20IN%20CONCRETE"
+  ],
+  "agg": []
+ },
+ {
+  "title": "ROCKBOND: A NEW MICROSILICA CONCRETE BRIDGE DECK OVERLAY MATERIAL",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=ROCKBOND%3A%20A%20NEW%20MICROSILICA%20CONCRETE%20BRIDGE%20DECK%20OVERLAY%20MATERIAL",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:ROCKBOND%20%20A%20NEW%20MICROSILICA%20CONCRETE%20BRIDGE%20DECK%20OVERLAY%20MATERIAL&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22ROCKBOND%20%20A%20NEW%20MICROSILICA%20CONCRETE%20BRIDGE%20DECK%20OVERLAY%20MATERIAL%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22ROCKBOND%3A%20A%20NEW%20MICROSILICA%20CONCRETE%20BRIDGE%20DECK%20OVERLAY%20MATERIAL%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=ROCKBOND%3A%20A%20NEW%20MICROSILICA%20CONCRETE%20BRIDGE%20DECK%20OVERLAY%20MATERIAL",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22ROCKBOND%3A%20A%20NEW%20MICROSILICA%20CONCRETE%20BRIDGE%20DECK%20OVERLAY%20MATERIAL%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1983,until-pub-date:1985&query.title=ROCKBOND%3A%20A%20NEW%20MICROSILICA%20CONCRETE%20BRIDGE%20DECK%20OVERLAY%20MATERIAL"
+  ],
+  "agg": []
+ },
+ {
+  "title": "SILICA FUME, LATEX-MODIFIED PORTLAND CEMENT MORTARS AND CONCRETES",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=SILICA%20FUME%2C%20LATEX-MODIFIED%20PORTLAND%20CEMENT%20MORTARS%20AND%20CONCRETES",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:SILICA%20FUME%20%20LATEX-MODIFIED%20PORTLAND%20CEMENT%20MORTARS%20AND%20CONCRETES&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22SILICA%20FUME%2C%20LATEX-MODIFIED%20PORTLAND%20CEMENT%20MORTARS%20AND%20CONCRETES%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22SILICA%20FUME%2C%20LATEX-MODIFIED%20PORTLAND%20CEMENT%20MORTARS%20AND%20CONCRETES%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=SILICA%20FUME%2C%20LATEX-MODIFIED%20PORTLAND%20CEMENT%20MORTARS%20AND%20CONCRETES",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22SILICA%20FUME%2C%20LATEX-MODIFIED%20PORTLAND%20CEMENT%20MORTARS%20AND%20CONCRETES%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1990,until-pub-date:1992&query.title=SILICA%20FUME%2C%20LATEX-MODIFIED%20PORTLAND%20CEMENT%20MORTARS%20AND%20CONCRETES"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Using microsilica to increase concrete's resistance to aggressive chemicals",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=Using%20microsilica%20to%20increase%20concrete%27s%20resistance%20to%20aggressive%20chemicals",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:Using%20microsilica%20to%20increase%20concrete%27s%20resistance%20to%20aggressive%20chemicals&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22Using%20microsilica%20to%20increase%20concrete%27s%20resistance%20to%20aggressive%20chemicals%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22Using%20microsilica%20to%20increase%20concrete%27s%20resistance%20to%20aggressive%20chemicals%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=Using%20microsilica%20to%20increase%20concrete%27s%20resistance%20to%20aggressive%20chemicals",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22Using%20microsilica%20to%20increase%20concrete%27s%20resistance%20to%20aggressive%20chemicals%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1990,until-pub-date:1992&query.title=Using%20microsilica%20to%20increase%20concrete%27s%20resistance%20to%20aggressive%20chemicals"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Optimierter Einsatz von feinzerkleinertem Recyclingbeton in Schlackenzement / Optimizing the use of recycled concrete fines in slag-cement",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=Optimierter%20Einsatz%20von%20feinzerkleinertem%20Recyclingbeton%20in%20Schlackenzement%20/%20Optimizing%20the%20use%20of%20recycled%20concrete%20fines%20in%20slag-cement",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:Optimierter%20Einsatz%20von%20feinzerkleinertem%20Recyclingbeton%20in%20Schlackenzement%20/%20Optimizing%20the%20use%20of%20recycled%20concrete%20fines%20in%20slag-cement&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22Optimierter%20Einsatz%20von%20feinzerkleinertem%20Recyclingbeton%20in%20Schlackenzement%20/%20Optimizing%20the%20use%20of%20recycled%20concrete%20fi%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22Optimierter%20Einsatz%20von%20feinzerkleinertem%20Recyclingbeton%20in%20Schlackenzement%20/%20Optimizing%20the%20use%20of%20recycled%20concrete%20fi%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=Optimierter%20Einsatz%20von%20feinzerkleinertem%20Recyclingbeton%20in%20Schlackenzement%20/%20Optimizing%20the%20use%20of%20",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22Optimierter%20Einsatz%20von%20feinzerkleinertem%20Recyclingbeton%20in%20Schlackenzement%20/%20Optimizing%20the%20use%20of%20%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2006,until-pub-date:2008&query.title=Optimierter%20Einsatz%20von%20feinzerkleinertem%20Recyclingbeton%20in%20Schlackenzement%20/%20Optimizing%20the%20use%20of%20recycled%20concrete%20fines%20in%20slag-cement"
+  ],
+  "agg": []
+ },
+ {
+  "title": "THE GLASS CONTENT OF SLAG AND HYDRAULIC ACTIVITY",
+  "result": null,
+  "log": [
+   "direct https://www.pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=PASCAL83X0476081 -> 000 match=0.00",
+   "direct https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=PASCAL83X0476081/ -> 000 match=0.00",
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://www.pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=PASCAL83X0476081",
+   "https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=PASCAL83X0476081/",
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=THE%20GLASS%20CONTENT%20OF%20SLAG%20AND%20HYDRAULIC%20ACTIVITY",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:THE%20GLASS%20CONTENT%20OF%20SLAG%20AND%20HYDRAULIC%20ACTIVITY&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22THE%20GLASS%20CONTENT%20OF%20SLAG%20AND%20HYDRAULIC%20ACTIVITY%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22THE%20GLASS%20CONTENT%20OF%20SLAG%20AND%20HYDRAULIC%20ACTIVITY%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=THE%20GLASS%20CONTENT%20OF%20SLAG%20AND%20HYDRAULIC%20ACTIVITY",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22THE%20GLASS%20CONTENT%20OF%20SLAG%20AND%20HYDRAULIC%20ACTIVITY%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:1982,until-pub-date:1984&query.title=THE%20GLASS%20CONTENT%20OF%20SLAG%20AND%20HYDRAULIC%20ACTIVITY"
+  ],
+  "agg": []
+ },
+ {
+  "title": "THE NEW CONCRETE STANDARDS - GETTING STARTED - AN INTRODUCTORY GUIDE TO THE NEW STANDARDS FOR CONCRETE BS EN 206-1 AND BS 8500",
+  "result": null,
+  "log": [
+   "direct https://www.hdl.handle.net/10068/654745 -> 000 match=0.00",
+   "direct https://hdl.handle.net/10068/654745/ -> 500 match=0.00",
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://www.hdl.handle.net/10068/654745",
+   "https://hdl.handle.net/10068/654745/",
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=THE%20NEW%20CONCRETE%20STANDARDS%20-%20GETTING%20STARTED%20-%20AN%20INTRODUCTORY%20GUIDE%20TO%20THE%20NEW%20STANDARDS%20FOR%20CONCRETE%20BS%20EN%20206-1%20AND%20BS%208500",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:THE%20NEW%20CONCRETE%20STANDARDS%20-%20GETTING%20STARTED%20-%20AN%20INTRODUCTORY%20GUIDE%20TO%20THE%20NEW%20STANDARDS%20FOR%20CONCRETE%20BS%20EN%20206-1%20AND%20BS%208500&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22THE%20NEW%20CONCRETE%20STANDARDS%20-%20GETTING%20STARTED%20-%20AN%20INTRODUCTORY%20GUIDE%20TO%20THE%20NEW%20STANDARDS%20FOR%20CONCRETE%20BS%20EN%20206-1%20AND%20B%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22THE%20NEW%20CONCRETE%20STANDARDS%20-%20GETTING%20STARTED%20-%20AN%20INTRODUCTORY%20GUIDE%20TO%20THE%20NEW%20STANDARDS%20FOR%20CONCRETE%20BS%20EN%20206-1%20AND%20B%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=THE%20NEW%20CONCRETE%20STANDARDS%20-%20GETTING%20STARTED%20-%20AN%20INTRODUCTORY%20GUIDE%20TO%20THE%20NEW%20STANDARDS%20FOR%20CONCRE",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22THE%20NEW%20CONCRETE%20STANDARDS%20-%20GETTING%20STARTED%20-%20AN%20INTRODUCTORY%20GUIDE%20TO%20THE%20NEW%20STANDARDS%20FOR%20CONCRE%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2002,until-pub-date:2004&query.title=THE%20NEW%20CONCRETE%20STANDARDS%20-%20GETTING%20STARTED%20-%20AN%20INTRODUCTORY%20GUIDE%20TO%20THE%20NEW%20STANDARDS%20FOR%20CONCRETE%20BS%20EN%20206-1%20AND%20BS%208500"
+  ],
+  "agg": []
+ },
+ {
+  "title": "D-Cracking Field Performance of Kansas Portland Cement Concrete Pavements Containing Limestone",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "osti: 0 records, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=D-Cracking%20Field%20Performance%20of%20Kansas%20Portland%20Cement%20Concrete%20Pavements%20Containing%20Limestone",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:D-Cracking%20Field%20Performance%20of%20Kansas%20Portland%20Cement%20Concrete%20Pavements%20Containing%20Limestone&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22D-Cracking%20Field%20Performance%20of%20Kansas%20Portland%20Cement%20Concrete%20Pavements%20Containing%20Limestone%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22D-Cracking%20Field%20Performance%20of%20Kansas%20Portland%20Cement%20Concrete%20Pavements%20Containing%20Limestone%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=D-Cracking%20Field%20Performance%20of%20Kansas%20Portland%20Cement%20Concrete%20Pavements%20Containing%20Limestone",
+   "https://www.osti.gov/api/v1/records?rows=5&title=%22D-Cracking%20Field%20Performance%20of%20Kansas%20Portland%20Cement%20Concrete%20Pavements%20Containing%20Limestone%22",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2011,until-pub-date:2013&query.title=D-Cracking%20Field%20Performance%20of%20Kansas%20Portland%20Cement%20Concrete%20Pavements%20Containing%20Limestone"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Duracem Evaluation for Kansas Paving Applications",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=Duracem%20Evaluation%20for%20Kansas%20Paving%20Applications",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:Duracem%20Evaluation%20for%20Kansas%20Paving%20Applications&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22Duracem%20Evaluation%20for%20Kansas%20Paving%20Applications%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22Duracem%20Evaluation%20for%20Kansas%20Paving%20Applications%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=Duracem%20Evaluation%20for%20Kansas%20Paving%20Applications",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2025,until-pub-date:2027&query.title=Duracem%20Evaluation%20for%20Kansas%20Paving%20Applications"
+  ],
+  "agg": []
+ },
+ {
+  "title": "Type IL cement effects on prestressing strand bond (K-TRAN KSU-25-1, active)",
+  "result": null,
+  "log": [
+   "openaire: 0 title hits, 0 candidate URLs",
+   "openalex title search: 0 extra location URLs",
+   "hal api: 0 docs, no match",
+   "zenodo: 0 hits, no match",
+   "loc.gov: 0 results, no match",
+   "crossref title+year window: 5 items, no match"
+  ],
+  "urlsTried": [
+   "https://api.openaire.eu/graph/v1/researchProducts?pageSize=5&mainTitle=Type%20IL%20cement%20effects%20on%20prestressing%20strand%20bond%20%28K-TRAN%20KSU-25-1%2C%20active%29",
+   "https://api.openalex.org/works?per-page=5&filter=title.search:Type%20IL%20cement%20effects%20on%20prestressing%20strand%20bond%20%28K-TRAN%20KSU-25-1%20%20active%29&select=id,title,publication_year,locations,doi&mailto=research@example.org",
+   "https://api.archives-ouvertes.fr/search/?wt=json&rows=5&fl=title_s,authFullName_s,producedDateY_i,uri_s,docType_s,journalTitle_s,abstract_s,language_s,doiId_s,halId_s&q=title_t%3A%22Type%20IL%20cement%20effects%20on%20prestressing%20strand%20bond%20%28K-TRAN%20KSU-25-1%2C%20active%29%22",
+   "https://zenodo.org/api/records?size=5&q=title%3A%22Type%20IL%20cement%20effects%20on%20prestressing%20strand%20bond%20%28K-TRAN%20KSU-25-1%2C%20active%29%22",
+   "https://www.loc.gov/search/?fo=json&c=5&q=Type%20IL%20cement%20effects%20on%20prestressing%20strand%20bond%20%28K-TRAN%20KSU-25-1%2C%20active%29",
+   "https://api.crossref.org/works?rows=5&filter=from-pub-date:2023,until-pub-date:2025&query.title=Type%20IL%20cement%20effects%20on%20prestressing%20strand%20bond%20%28K-TRAN%20KSU-25-1%2C%20active%29"
+  ],
+  "agg": []
+ }
+]
