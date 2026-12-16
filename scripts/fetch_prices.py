@@ -17,6 +17,7 @@ writing everything else that succeeded.
   python3 scripts/fetch_prices.py
   python3 scripts/fetch_prices.py --dry-run
 """
+import csv
 import json
 import re
 import sys
@@ -98,7 +99,9 @@ USGS = {
     "sand": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/myb1-2023-sandc-ert.xlsx",
     "slag": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/myb1-2021-fesla-ert.xlsx",
 }
-NHCCI_URL = "https://data.transportation.gov/api/views/r94d-n4f9/rows.csv?accessType=DOWNLOAD"
+# The rows.csv export returned HTTP 410 on 2026-12-16 (Socrata feature_deprecated).
+# data.transportation.gov now publishes the same view as a v3 CSV export.
+NHCCI_URL = "https://data.transportation.gov/api/v3/views/r94d-n4f9/export.csv?accessType=DOWNLOAD"
 STATES = {
     "Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado", "Connecticut",
     "Delaware", "District of Columbia", "Florida", "Georgia", "Hawaii", "Idaho",
@@ -471,14 +474,13 @@ def fetch_usgs():
 
 
 def fetch_nhcci():
-    text = fetch(NHCCI_URL).decode("utf-8")
-    lines = text.splitlines()
-    header = lines[0].split(",")
+    text = fetch(NHCCI_URL).decode("utf-8-sig")
+    reader = csv.reader(text.splitlines())
+    header = [h.strip() for h in next(reader)]
     qi, ii = header.index("quarter"), header.index("NHCCI")
     rows = []
-    for line in lines[1:]:
-        parts = line.split(",")
-        if len(parts) <= ii or not parts[qi]:
+    for parts in reader:
+        if len(parts) <= ii or not parts[qi].strip():
             continue
         value = num(parts[ii])
         if value is None:
