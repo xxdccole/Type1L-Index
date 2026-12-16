@@ -1,0 +1,2510 @@
+{
+"rows": [
+[
+"R8574",
+"A review of the current Australian standard test for shrinkage of modern concretes and its relevance in concrete specifications",
+"Concrete Institute of Australia (Concrete in Australia)",
+"Paper",
+"2005",
+"cross-mechanics,standards,cross-tests-codes",
+"https://research.monash.edu/en/publications/a-review-of-the-current-australian-standard-test-for-shrinkage-of/"
+],
+[
+"R8575",
+"Evaluating a 50 year Old Concrete Bridge",
+"American Concrete Institute (Concrete International)",
+"Paper",
+"1988-05",
+"concrete-structural,cross-failure-repair,apps",
+"https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=3618&m=details"
+],
+[
+"R8576",
+"An investigation on the scope and applications of recycled aggregates in the Hong Kong construction industry",
+"Conference presentation, Environmentally Friendly Structures (2001); PolyU Scholars Hub record",
+"Conference paper",
+"2001",
+"concrete-circular,cross-supply-region",
+"https://research.polyu.edu.hk/en/publications/an-investigation-on-the-scope-and-applications-of-recycled-aggreg/"
+],
+[
+"R8577",
+"Grundlagen für die Verwendung von Recyclingbeton aus Betongranulat",
+"Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK, Bundesamt für Strassen (ASTRA), Forschungsbericht 645",
+"Report",
+"2010",
+"concrete-circular,cross-mechanics,cross-durability",
+"https://permalink.snl.ch/bib/sz001615588"
+],
+[
+"R8578",
+"Contribution à l'étude de la rhéologie du béton frais - I : Les mesures en rhéologie des mortiers. Les comportements rhéologiques des mortiers",
+"RILEM (Matériaux et Constructions / Materials and Structures)",
+"Paper",
+"1972-09",
+"cross-mix,fresh",
+"https://doi.org/10.1007/bf02474870"
+],
+[
+"R8579",
+"Contribution à l'étude de la rhéologie du béton frais - 2e partie",
+"RILEM (Matériaux et Constructions / Materials and Structures)",
+"Paper",
+"1972-11",
+"cross-mix,fresh",
+"https://doi.org/10.1007/bf02476286"
+],
+[
+"R8580",
+"X-ray diffraction studies on the transformation of kaolinite into metakaolin: I. Variability of interlayer spacings",
+"Mineralogical Society of America (American Mineralogist)",
+"Paper",
+"1969",
+"scm-clay,cross-chemistry",
+"http://www.minsocam.org/ammin/AM54/AM54_1409.pdf"
+],
+[
+"R8581",
+"Microsilica in Concrete",
+"Nordic Concrete Federation (Nordic Concrete Research no. 1, 1982)",
+"Review paper",
+"1982-12",
+"scm-silica,cross-chemistry,durability",
+"https://nordicconcrete.net/wp-content/uploads/2017/11/Publication-no-01-09.pdf"
+],
+[
+"R8582",
+"Using Microsilica to Increase Concrete's Resistance to Aggressive Chemicals",
+"American Concrete Institute (Concrete International)",
+"Paper",
+"1991-03",
+"scm-silica,durability,cross-durability",
+"https://www.concrete.org/publications/internationalconcreteabstractsportal.aspx?id=2496&m=details"
+],
+[
+"R8583",
+"Optimierter Einsatz von feinzerkleinertem Recyclingbeton in Schlackenzement / Optimizing the use of recycled concrete fines in slag-cement",
+"ZKG International",
+"Paper",
+"2007",
+"scm-slag,concrete-circular,binder-blended",
+"https://engineering.pitt.edu/contentassets/9865e9cb15c84b08818ea688b40dfc3d/zkginternationalno3v60.pdf"
+],
+[
+"R8584",
+"Effect of Polypropylene Fibres on Strength and Plastic Shrinkage of High Volume Fly Ash Self Compacting Concrete",
+"Indian Society for Education and Environment (Indian Journal of Science and Technology)",
+"Paper",
+"2016-11-11",
+"concrete-fibers,scm-flyash,concrete-scc,strength",
+"https://doi.org/10.17485/ijst/2016/v9i41/99236"
+],
+[
+"R8585",
+"Fracture modelling of steel fibre reinforced concrete structures by the lumped damage mechanics: Application in precast tunnel segments",
+"Elsevier BV (Engineering Structures)",
+"Paper",
+"2023-03",
+"concrete-fibers,concrete-precast-insitu-print,concrete-structural,cross-mechanics",
+"https://doi.org/10.1016/j.engstruct.2022.115487"
+],
+[
+"R8586",
+"Steel fibre reinforced concrete for the future of tunnel lining segments – A durable solution",
+"CRC Press (Tunnels and Underground Cities: Engineering and Innovation meet Archaeology, Architecture and Art)",
+"Book chapter",
+"2019-04-17",
+"concrete-fibers,apps,cross-durability,concrete-structural",
+"https://doi.org/10.1201/9780429424441-315"
+],
+[
+"R8587",
+"Precast Tunnel Segments Reinforced with Steel Wire Fibre Reinforced Concrete (SFRC)—A State of the Art",
+"CRC Press (Tunnel Boring Machines)",
+"Book chapter",
+"2020-08-26",
+"concrete-fibers,guides,concrete-precast-insitu-print,concrete-structural",
+"https://doi.org/10.1201/9781003078081-29"
+],
+[
+"R8588",
+"Influence of curing conditions on durability of alkali-resistant glass fibres in cement matrix",
+"Springer Science and Business Media LLC (Bulletin of Materials Science)",
+"Paper",
+"2011-07",
+"concrete-fibers,cross-durability,scm-emerging,field",
+"https://doi.org/10.1007/s12034-011-0194-1"
+],
+[
+"R8589",
+"The durability of alkali-resistant glass fibres in cement matrix",
+"EDP Sciences (Journal de Physique IV (Proceedings))",
+"Paper",
+"2005-03",
+"concrete-fibers,cross-durability,scm-emerging",
+"https://doi.org/10.1051/jp4:2005123026"
+],
+[
+"R8590",
+"Silica Fume Treatment for Improving Durability of Alkali Resistant Glass Fibres in Cement Matrixes",
+"Trans Tech Publications, Ltd. (Solid State Phenomena)",
+"Paper",
+"2003-04-03",
+"concrete-fibers,scm-silica,cross-durability,scm-emerging",
+"https://doi.org/10.4028/www.scientific.net/ssp.90-91.209"
+],
+[
+"R8591",
+"Effects of natural weathering on microstructure and mineral composition of cementitious roofing tiles reinforced with fique fibre",
+"Elsevier BV (Cement and Concrete Composites)",
+"Paper",
+"2011-02",
+"concrete-fibers",
+"https://doi.org/10.1016/j.cemconcomp.2010.10.013"
+],
+[
+"R8592",
+"In situ determination of toughness indices of fibre reinforced concrete",
+"Springer Science and Business Media LLC (Materials and Structures)",
+"Paper",
+"2007-08-15",
+"concrete-fibers,concrete-structural",
+"https://doi.org/10.1007/s11527-005-9003-x"
+],
+[
+"R8593",
+"Strength Properties and Toughness Indices of Hybrid Polymeric Fibre Reinforced Renewable Oil Palm Shell Concrete",
+"Trans Tech Publications, Ltd. (Key Engineering Materials)",
+"Paper",
+"2022-08-24",
+"concrete-fibers,strength",
+"https://doi.org/10.4028/p-j04y2x"
+],
+[
+"R8594",
+"Mechanical and durability properties of basalt-steel wool hybrid fibre reinforced pervious concrete – A Box Behnken approach",
+"Elsevier BV (Journal of Building Engineering)",
+"Paper",
+"2023-07",
+"concrete-fibers,concrete-pavement-pervious,cross-durability",
+"https://doi.org/10.1016/j.jobe.2023.106307"
+],
+[
+"R8595",
+"Durability of coral-reef-sand concrete beams reinforced with basalt fibre-reinforced polymer bars in seawater",
+"SAGE Publications (Advances in Structural Engineering)",
+"Paper",
+"2021-04",
+"concrete-fibers,cross-durability,concrete-structural",
+"https://doi.org/10.1177/1369433220981661"
+],
+[
+"R8596",
+"Durability experimental study and service life evaluation of basalt-PVA fibre-reinforced concrete in chloride-rich environments",
+"Elsevier BV (Case Studies in Construction Materials)",
+"Paper",
+"2025-12",
+"concrete-fibers,cross-durability,concrete-structural",
+"https://doi.org/10.1016/j.cscm.2025.e05060"
+],
+[
+"R8597",
+"Influence of class F fly ash on the abrasion–erosion resistance of high-strength concrete",
+"Elsevier BV (Construction and Building Materials)",
+"Paper",
+"2007-02",
+"scm-flyash,concrete-hpc,strength",
+"https://doi.org/10.1016/j.conbuildmat.2005.06.051"
+],
+[
+"R8598",
+"Effect of fine aggregate replacement with Class F fly ash on the abrasion resistance of concrete",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"2003-11",
+"scm-flyash,cross-mix",
+"https://doi.org/10.1016/s0008-8846(03)00212-6"
+],
+[
+"R8599",
+"Mechanical and abrasion resistance performance of silica fume, marble slurry powder, and fly ash amalgamated high strength self-consolidating concrete",
+"Elsevier BV (Construction and Building Materials)",
+"Paper",
+"2021-02",
+"scm-flyash,scm-silica,concrete-hpc,concrete-scc,strength",
+"https://doi.org/10.1016/j.conbuildmat.2020.121282"
+],
+[
+"R8600",
+"Fresh, mechanical, sorptivity and rapid chloride permeability properties of self-compacting concrete with silica fume and fly ash",
+"Springer Science and Business Media LLC (Iranian Journal of Science and Technology, Transactions of Civil Engineering)",
+"Paper",
+"2022-04",
+"scm-flyash,scm-silica,concrete-scc,cross-durability",
+"https://doi.org/10.1007/s40996-021-00676-x"
+],
+[
+"R8601",
+"Indicative tests on the effect of fly ash-&beta; cyclodextrin composite on mortar and concrete permeability, sorptivity and porosity",
+"IOS Press (Construction Materials and Structures)",
+"Book chapter",
+"2014",
+"scm-flyash,cross-tests-codes",
+"https://doi.org/10.3233/978-1-61499-466-4-825"
+],
+[
+"R8602",
+"Calorimetric and thermal analysis studies on the influence of waste aluminosilicate catalyst on the hydration of fly ash–cement paste",
+"Springer Science and Business Media LLC (Journal of Thermal Analysis and Calorimetry)",
+"Paper",
+"2014-05",
+"scm-flyash,cross-chemistry",
+"https://doi.org/10.1007/s10973-014-3749-8"
+],
+[
+"R8603",
+"Consideration of strength development by three-dimensional visualization of porosity distribution in coal fly ash concrete",
+"Elsevier BV (Journal of Building Engineering)",
+"Paper",
+"2021-03",
+"scm-flyash,strength",
+"https://doi.org/10.1016/j.jobe.2020.101948"
+],
+[
+"R8604",
+"Toward Sustainable Construction: Modeling the Strength Development and Microstructural Mechanisms of Fly Ash–Metakaolin-Modified Coal Gangue Concrete",
+"MDPI AG (Buildings)",
+"Paper",
+"2026-04-29",
+"scm-flyash,scm-clay,strength",
+"https://doi.org/10.3390/buildings16091767"
+],
+[
+"R8605",
+"Synergistic effects of basalt powder and coal bottom ash on the strength development, durability, and microstructural stability of alkali-activated two-part geopolymer concrete",
+"Informa UK Limited (International Journal of Coal Preparation and Utilization)",
+"Paper",
+"2026-12-02",
+"scm-flyash,binder-activated,cross-durability,concrete-polymer-refractory,strength",
+"https://doi.org/10.1080/19392699.2026.2677828"
+],
+[
+"R8606",
+"Micromechanical analysis of interfacial transition zone in alkali-activated fly ash-slag concrete",
+"Elsevier BV (Cement and Concrete Composites)",
+"Paper",
+"2021-05",
+"scm-flyash,microcracking,scm-slag,binder-activated",
+"https://doi.org/10.1016/j.cemconcomp.2021.103990"
+],
+[
+"R8607",
+"Characterization of interfacial transition zone of fly ash concrete with different coarse-aggregates by optical microscopy and digital image correlation coupled method",
+"Elsevier BV (Materials Today Communications)",
+"Paper",
+"2023-03",
+"scm-flyash,microcracking,cross-mix",
+"https://doi.org/10.1016/j.mtcomm.2022.105099"
+],
+[
+"R8608",
+"Nano/micro characterization on interfacial transition zones in fly ash–based geopolymer concrete",
+"Elsevier (The Path to Green Concrete)",
+"Book chapter",
+"2024",
+"scm-flyash,microcracking,binder-activated,concrete-polymer-refractory,scm-emerging",
+"https://doi.org/10.1016/b978-0-443-19165-7.00011-3"
+],
+[
+"R8609",
+"Autogenous Volume Deformation and Creep Properties Analysis of C60 High Performance Concrete and C60 High Strength Concrete",
+"Trans Tech Publications, Ltd. (Advanced Materials Research)",
+"Paper",
+"2013-01",
+"concrete-hpc,cross-mechanics,strength",
+"https://doi.org/10.4028/www.scientific.net/amr.639-640.364"
+],
+[
+"R8610",
+"Autogenous deformation and resultant induced stress in low-shrinkage high-strength concrete",
+"Taylor & Francis (Creep, Shrinkage and Durability Mechanics of Concrete and Concrete Structures)",
+"Book chapter",
+"2008-12-10",
+"concrete-hpc,strength",
+"https://doi.org/10.1201/9780203882955.ch116"
+],
+[
+"R8611",
+"Deformation and stress in high-strength concrete due to autogenous shrinkage and thermal expansion",
+"CRC Press (Control of Cracking in Early Age Concrete)",
+"Book chapter",
+"2026-01-19",
+"concrete-hpc,strength",
+"https://doi.org/10.1201/9781003762423-20"
+],
+[
+"R8612",
+"Experimental and numerical study on bond strength between conventional concrete and Ultra High-Performance Concrete (UHPC)",
+"Elsevier BV (Engineering Structures)",
+"Paper",
+"2019-05",
+"concrete-hpc,strength",
+"https://doi.org/10.1016/j.engstruct.2019.02.030"
+],
+[
+"R8613",
+"The bond properties between ultra-high-performance concrete and normal strength concrete substrate: Bond macro-performance and overlay transition zone microstructure",
+"Elsevier BV (Cement and Concrete Composites)",
+"Paper",
+"2022-04",
+"concrete-hpc,concrete-repair-grout-overlay,strength",
+"https://doi.org/10.1016/j.cemconcomp.2022.104436"
+],
+[
+"R8614",
+"Bond performance of steel rebar embedded in 80–180 MPa ultra-high-strength concrete",
+"Elsevier BV (Cement and Concrete Composites)",
+"Paper",
+"2018-10",
+"concrete-hpc,strength",
+"https://doi.org/10.1016/j.cemconcomp.2018.07.017"
+],
+[
+"R8615",
+"Long-Term Performance of Prestressed, Pretensioned High Strength Concrete Bridge Girders",
+"Precast/Prestressed Concrete Institute (PCI Journal)",
+"Paper",
+"1995-11-01",
+"concrete-hpc,apps,concrete-structural,strength",
+"https://doi.org/10.15554/pcij.11011995.48.59"
+],
+[
+"R8616",
+"Creep and Shrinkage of High Performance Concrete, and Prediction of Long-Term Camber of Prestressed Bridge Girders",
+"Iowa State University",
+"Thesis",
+"2013",
+"concrete-hpc,apps,concrete-structural,cross-mechanics",
+"https://doi.org/10.31274/etd-180810-3293"
+],
+[
+"R8617",
+"Reactive powder based concretes: Mechanical properties, durability and hybrid use with OPC",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"2008-10",
+"concrete-hpc,cross-durability",
+"https://doi.org/10.1016/j.cemconres.2008.03.013"
+],
+[
+"R8618",
+"Effects of elevated temperatures on mechanical properties of reactive powder concrete elements",
+"Elsevier BV (Construction and Building Materials)",
+"Paper",
+"2020-11",
+"concrete-hpc",
+"https://doi.org/10.1016/j.conbuildmat.2020.120555"
+],
+[
+"R8619",
+"Studying the production process and mechanical properties of reactive powder concrete: a Hong Kong study",
+"Emerald (Magazine of Concrete Research)",
+"Paper",
+"2010-09",
+"concrete-hpc",
+"https://doi.org/10.1680/macr.9.00063"
+],
+[
+"R8620",
+"Durability of the Initially Cracked Ultra High Performance Concrete Subjected to Coupled Chloride and Freeze-Thaw Attacks",
+"Iowa State University Digital Press (Third International Interactive Symposium on Ultra-High Performance Concrete)",
+"Conference paper",
+"2023-06-04",
+"concrete-hpc,microcracking,cross-durability",
+"https://doi.org/10.21838/uhpc.16693"
+],
+[
+"R8621",
+"Lanthanum-modified calcined layered double hydroxides for enhanced chloride adsorption and durability of ultra-high performance concrete",
+"Elsevier BV (Case Studies in Construction Materials)",
+"Paper",
+"2026-07",
+"concrete-hpc,cross-durability",
+"https://doi.org/10.1016/j.cscm.2026.e06113"
+],
+[
+"R8622",
+"Brittleness versus Ductility of High Strength Concrete",
+"Informa UK Limited (Structural Engineering International)",
+"Paper",
+"1991-11",
+"concrete-hpc,strength",
+"https://doi.org/10.2749/101686691780617166"
+],
+[
+"R8623",
+"Influence of curing temperature dependent microstructure on early-age concrete strength development",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"2017-12",
+"cross-construction,strength,field",
+"https://doi.org/10.1016/j.cemconres.2017.08.022"
+],
+[
+"R8624",
+"Strength development characteristics of UP-MMA based polymer concrete with different curing temperature",
+"Elsevier BV (Construction and Building Materials)",
+"Paper",
+"2012-12",
+"cross-construction,concrete-polymer-refractory,strength,field",
+"https://doi.org/10.1016/j.conbuildmat.2012.07.094"
+],
+[
+"R8625",
+"Supplementary Cementitious Materials: Strength Development of Self-compacting Concrete Under Different Curing Temperature",
+"Elsevier BV (Procedia Engineering)",
+"Paper",
+"2015",
+"cross-construction,concrete-scc,strength,field",
+"https://doi.org/10.1016/j.proeng.2015.11.109"
+],
+[
+"R8626",
+"FORMWORK STRIKING TIMES FOR GROUND GRANULATED BLAST FURNACE SLAG CONCRETE: TEST AND SITE RESULTS.",
+"Emerald (Proceedings of the Institution of Civil Engineers - Structures and Buildings)",
+"Paper",
+"1994-11",
+"cross-construction,scm-slag,cross-tests-codes",
+"https://doi.org/10.1680/istbu.1994.27202"
+],
+[
+"R8627",
+"ESTIMATING FORMWORK STRIKING TIME FOR CONCRETE MIXES",
+"University of Nigeria (Nigerian Journal of Technology)",
+"Paper",
+"2015-12-25",
+"cross-construction",
+"https://doi.org/10.4314/njt.v35i1.1"
+],
+[
+"R8628",
+"Quantitative Verification of Concrete Formwork-Striking-Time Reduction by High Blaine Ordinary Portland Cement",
+"MDPI AG (Materials)",
+"Paper",
+"2023-01-26",
+"cross-construction,binder-portland",
+"https://doi.org/10.3390/ma16031077"
+],
+[
+"R8629",
+"Pumping influence on fresh properties of self-consolidating concrete",
+"CRC Press (Concrete Solutions 2011)",
+"Book chapter",
+"2011-09-08",
+"cross-construction,concrete-scc",
+"https://doi.org/10.1201/b11585-35"
+],
+[
+"R8630",
+"A study of self consolidating concrete for cast in place applications: Current practices, rapid wcm determination, and stability effects of pumping",
+"West Virginia University Libraries",
+"Thesis",
+"2015-01-01",
+"cross-construction,concrete-scc",
+"https://doi.org/10.33915/etd.5796"
+],
+[
+"R8631",
+"Durability of Local Repair Measures on Concrete Structures Damaged by Reinforcement Corrosion",
+"American Concrete Institute (\"SP-145: Durability of Concrete -- Proceedings Third CANMET - ACI International Conference, Nice, France 1994\")",
+"Conference paper",
+"1994",
+"cross-failure-repair,cross-durability",
+"https://doi.org/10.14359/4513"
+],
+[
+"R8632",
+"Structural Strengthening of Concrete Footings Using External Prestressing",
+"Springer Singapore (Lecture Notes in Civil Engineering)",
+"Book chapter",
+"2021",
+"cross-failure-repair,strength",
+"https://doi.org/10.1007/978-981-15-8079-6_29"
+],
+[
+"R8633",
+"Cement production in Japan",
+"Editorial CSIC (Materiales de Construcción)",
+"Paper",
+"1950-07-30",
+"cross-supply-region",
+"https://doi.org/10.3989/mc.1950.i015.3106"
+],
+[
+"R8634",
+"A history of aggregate demand and supply shocks for the United Kingdom, 1900 to 2016",
+"Elsevier BV (Explorations in Economic History)",
+"Paper",
+"2022-07",
+"cross-supply-region,cross-mix",
+"https://doi.org/10.1016/j.eeh.2022.101448"
+],
+[
+"R8635",
+"Analysis of the Environmental and Economic Effect of the Co-Processing of Waste in the Cement Industry in Korea",
+"MDPI AG (Sustainability)",
+"Paper",
+"2022-11-28",
+"cross-supply-region,supply",
+"https://doi.org/10.3390/su142315820"
+],
+[
+"R8636",
+"Seismic performance of reinforced concrete beam–column joint strengthening by frp sheets",
+"Elsevier BV (Structures)",
+"Paper",
+"2019-08",
+"concrete-structural,cross-failure-repair,strength",
+"https://doi.org/10.1016/j.istruc.2019.04.007"
+],
+[
+"R8637",
+"Reinforced Concrete Beam-Column Joints Under Seismic Actions",
+"American Concrete Institute (ACI Journal Proceedings)",
+"Paper",
+"1978",
+"concrete-structural",
+"https://doi.org/10.14359/10971"
+],
+[
+"R8638",
+"Seismic performance of exterior reinforced concrete beam-column joint with corroded reinforcement",
+"Elsevier BV (Engineering Structures)",
+"Paper",
+"2021-02",
+"concrete-structural",
+"https://doi.org/10.1016/j.engstruct.2020.111556"
+],
+[
+"R8639",
+"Design Of Reinforced Cement Concrete Corbel And Perform Free Vibration And Buckling Analysis",
+"i-manager Publications (i-manager's Journal on Structural Engineering)",
+"Paper",
+"2020",
+"concrete-structural,field",
+"https://doi.org/10.26634/jste.9.1.16479"
+],
+[
+"R8640",
+"Reinforced wide concrete corbel: design problems and numerical analysis",
+"Springer Science and Business Media LLC (Materials and Structures)",
+"Paper",
+"2026-09",
+"concrete-structural",
+"https://doi.org/10.1617/s11527-026-03238-7"
+],
+[
+"R8641",
+"Flexurally-triggered punching shear failure of reinforced concrete slab–column connections reinforced with headed shear studs arranged in orthogonal and radial layouts",
+"Elsevier BV (Engineering Structures)",
+"Paper",
+"2016-03",
+"concrete-structural",
+"https://doi.org/10.1016/j.engstruct.2015.11.050"
+],
+[
+"R8642",
+"Punching Shear Behavior of Glass Fiber-Reinforced Polymer-Reinforced Concrete Slab-Column Interior Connections",
+"American Concrete Institute (ACI Structural Journal)",
+"Paper",
+"2018-07-01",
+"concrete-structural,concrete-fibers,scm-emerging",
+"https://doi.org/10.14359/51702134"
+],
+[
+"R8643",
+"Levels of approximation for the shear assessment of reinforced concrete slab bridges",
+"Wiley (Structural Concrete)",
+"Paper",
+"2017-02",
+"concrete-structural",
+"https://doi.org/10.1002/suco.201600012"
+],
+[
+"R8644",
+"Feasibility of using Fe-SMA rebar as cracking resistance spiral stirrup in the anchorage zone of post-tensioned prestressed concrete",
+"Elsevier BV (Structures)",
+"Paper",
+"2023-02",
+"concrete-structural,microcracking",
+"https://doi.org/10.1016/j.istruc.2023.01.011"
+],
+[
+"R8645",
+"Design of Anchorage-Zone Reinforcement in Prestressed Concrete Beams",
+"Precast/Prestressed Concrete Institute (PCI Journal)",
+"Paper",
+"1967-04-01",
+"concrete-structural",
+"https://doi.org/10.15554/pcij.04011967.63.75"
+],
+[
+"R8646",
+"Influence of technological and environmental factors on the behaviour of the reinforcement anchorage zone of prestressed concrete sleepers",
+"Elsevier BV (Construction and Building Materials)",
+"Paper",
+"2016-09",
+"concrete-structural",
+"https://doi.org/10.1016/j.conbuildmat.2016.06.025"
+],
+[
+"R8647",
+"Cyclic Tests of Reinforced Concrete Coupling Beam with Intermediate Span-Depth Ratio",
+"American Concrete Institute (ACI Structural Journal)",
+"Paper",
+"2016-05-01",
+"concrete-structural,cross-tests-codes",
+"https://doi.org/10.14359/51688473"
+],
+[
+"R8648",
+"Seismic Performance of Innovative Reinforced Concrete Coupling Beam—Double-Beam Coupling Beam",
+"American Concrete Institute (ACI Structural Journal)",
+"Paper",
+"2018-01-01",
+"concrete-structural",
+"https://doi.org/10.14359/51700951"
+],
+[
+"R8649",
+"Bearing strength of steel coupling beam connections embedded reinforced concrete shear walls",
+"Elsevier BV (Engineering Structures)",
+"Paper",
+"2006-07",
+"concrete-structural,strength",
+"https://doi.org/10.1016/j.engstruct.2006.01.003"
+],
+[
+"R8650",
+"Proposed Slenderness Limit for Glass Fiber-Reinforced Polymer-Reinforced Concrete Columns Based on Experiments and Buckling Analysis",
+"American Concrete Institute (ACI Structural Journal)",
+"Paper",
+"2020-01-01",
+"concrete-structural,concrete-fibers,scm-emerging",
+"https://doi.org/10.14359/51718073"
+],
+[
+"R8651",
+"Influence of Slenderness Ratio on Buckling Behavior of Reinforced Concrete Columns: A Finite Element Analysis",
+"Wiley (Advances in Materials Science and Engineering)",
+"Paper",
+"2025-01",
+"concrete-structural",
+"https://doi.org/10.1155/amse/9978864"
+],
+[
+"R8652",
+"Splitting tensile test for fibre reinforced concrete",
+"Springer Science and Business Media LLC (Materials and Structures)",
+"Paper",
+"2011-10",
+"cross-tests-codes,concrete-fibers,concrete-structural",
+"https://doi.org/10.1617/s11527-011-9709-x"
+],
+[
+"R8653",
+"Concrete Uniaxial Tensile Strength and Cylinder Splitting Test",
+"American Society of Civil Engineers (ASCE) (Journal of Structural Engineering)",
+"Paper",
+"2003-05",
+"cross-tests-codes,cross-mechanics,strength",
+"https://doi.org/10.1061/(asce)0733-9445(2003)129:5(692)"
+],
+[
+"R8654",
+"PCM-Concrete Interfacial Tensile Behavior Using Nano-SiO 2 Based on Splitting-Tensile Test",
+"Japan Concrete Institute (Journal of Advanced Concrete Technology)",
+"Paper",
+"2021-04-24",
+"cross-tests-codes,scm-emerging",
+"https://doi.org/10.3151/jact.19.321"
+],
+[
+"R8655",
+"Test Method for Flexural Toughness and First-Crack Strength of Fiber-Reinforced Concrete (Using Beam With Third-Point Loading)",
+"ASTM International",
+"Standard",
+"1997-12-10",
+"cross-tests-codes,concrete-fibers,microcracking,concrete-structural,strength",
+"https://doi.org/10.1520/c1018-97"
+],
+[
+"R8656",
+"Test Methods for Time of Setting of Hydraulic Cement by Vicat Needle",
+"ASTM International",
+"Standard",
+"2021-10-01",
+"cross-tests-codes",
+"https://doi.org/10.1520/c0191-21"
+],
+[
+"R8657",
+"The determination of setting time of portland cement by the vicat test",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"1984-09",
+"cross-tests-codes,binder-portland",
+"https://doi.org/10.1016/0008-8846(84)90015-2"
+],
+[
+"R8658",
+"Test Method for Time of Setting of Hydraulic Cement Mortar by Modified Vicat Needle",
+"ASTM International",
+"Standard",
+"2021-10-01",
+"cross-tests-codes",
+"https://doi.org/10.1520/c0807-21"
+],
+[
+"R8659",
+"Automated air void analysis of hardened concrete — a Round Robin study",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"2006-08",
+"cross-tests-codes",
+"https://doi.org/10.1016/j.cemconres.2006.03.005"
+],
+[
+"R8660",
+"Some findings on the usefulness of image analysis for determining the characteristics of the air-void system on hardened concrete",
+"Elsevier BV (Cement and Concrete Composites)",
+"Paper",
+"2001-04",
+"cross-tests-codes",
+"https://doi.org/10.1016/s0958-9465(00)00079-2"
+],
+[
+"R8661",
+"A probabilistic technique for entrained air void analysis in hardened concrete",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"2014-05",
+"cross-tests-codes",
+"https://doi.org/10.1016/j.cemconres.2014.01.023"
+],
+[
+"R8662",
+"Round-Robin test on chloride analysis in concrete—Part I: Analysis of total chloride content",
+"Springer Science and Business Media LLC (Materials and Structures)",
+"Paper",
+"2001-11",
+"cross-tests-codes,cross-durability",
+"https://doi.org/10.1007/bf02482181"
+],
+[
+"R8663",
+"Round-robin test on chloride analysis in concrete — Part II: Analysis of water soluble chloride content",
+"Springer Science and Business Media LLC (Materials and Structures)",
+"Paper",
+"2001-12",
+"cross-tests-codes,cross-durability",
+"https://doi.org/10.1007/bf02482124"
+],
+[
+"R8664",
+"Evaluation of concrete creep properties based on indentation test and multiscale homogenization method",
+"Elsevier BV (Cement and Concrete Composites)",
+"Paper",
+"2021-10",
+"cross-tests-codes,cross-mechanics",
+"https://doi.org/10.1016/j.cemconcomp.2021.104135"
+],
+[
+"R8665",
+"A two-scale method to rapidly characterize the logarithmic basic creep of concrete by coupling microindentation and uniaxial compression creep test",
+"Elsevier BV (Cement and Concrete Composites)",
+"Paper",
+"2022-01",
+"cross-tests-codes,cross-mechanics",
+"https://doi.org/10.1016/j.cemconcomp.2021.104274"
+],
+[
+"R8666",
+"Test Method for Creep of Concrete in Compression",
+"ASTM International",
+"Standard",
+"2015-10-01",
+"cross-tests-codes,cross-mechanics",
+"https://doi.org/10.1520/c0512_c0512m-15"
+],
+[
+"R8667",
+"Environmental impact assessment of mass timber, structural steel, and reinforced concrete buildings based on the 2021 international building code provisions",
+"Elsevier BV (Building and Environment)",
+"Paper",
+"2024-03",
+"cross-environment-cost,concrete-structural",
+"https://doi.org/10.1016/j.buildenv.2024.111195"
+],
+[
+"R8668",
+"Assessing the Environmental Impact of Diverse Slab Designs in Timber, Concrete, and Steel on the Life Cycle Assessment of a high-rise building",
+"International Center for Research & Development (International Multidisciplinary Research Journal)",
+"Paper",
+"2025-03-15",
+"cross-environment-cost,concrete-structural",
+"https://doi.org/10.47722/imrj.2001.38"
+],
+[
+"R8669",
+"Influence of Functional Unit Selection on Environmental Impact Assessment of Reinforced Concrete, Mass Timber, and Structural Steel Buildings",
+"Elsevier BV (Journal of Building Engineering)",
+"Paper",
+"2026-12",
+"cross-environment-cost,concrete-structural",
+"https://doi.org/10.1016/j.jobe.2026.117739"
+],
+[
+"R8670",
+"Prediction of electricity consumption in cement production: a time-varying delay deep belief network prediction method",
+"Springer Science and Business Media LLC (Neural Computing and Applications)",
+"Paper",
+"2019-11",
+"cross-environment-cost",
+"https://doi.org/10.1007/s00521-018-3540-z"
+],
+[
+"R8671",
+"Decision support system in management of concrete demolition waste",
+"Elsevier BV (Automation in Construction)",
+"Paper",
+"2021-08",
+"cross-environment-cost",
+"https://doi.org/10.1016/j.autcon.2021.103734"
+],
+[
+"R8672",
+"Decision-based territorial life cycle assessment for the management of cement concrete demolition waste",
+"SAGE Publications (Waste Management & Research: The Journal for a Sustainable Circular Economy)",
+"Paper",
+"2020-12",
+"cross-environment-cost",
+"https://doi.org/10.1177/0734242x20965676"
+],
+[
+"R8673",
+"Management of Concrete Demolition Waste",
+"CRC Press (Concrete Technology for a Sustainable Development in the 21st Century)",
+"Book chapter",
+"1999-12-23",
+"cross-environment-cost",
+"https://doi.org/10.1201/9781482272215-33"
+],
+[
+"R8674",
+"Implications of global CO2 emissions on natural carbonation and service lifespan of concrete infrastructures – Reliability analysis",
+"Elsevier BV (Cement and Concrete Composites)",
+"Paper",
+"2020-11",
+"cross-environment-cost,cross-durability",
+"https://doi.org/10.1016/j.cemconcomp.2020.103744"
+],
+[
+"R8675",
+"Enhancing CO2 balance in concrete through carbonation during a service life using organic liquid emitting diode (OLED) as a binder",
+"Elsevier BV (Journal of Cleaner Production)",
+"Paper",
+"2022-04",
+"cross-environment-cost,cross-durability",
+"https://doi.org/10.1016/j.jclepro.2022.130936"
+],
+[
+"R8676",
+"Insight on Tricalcium Silicate Hydration and Dissolution Mechanism from Molecular Simulations",
+"American Chemical Society (ACS) (ACS Applied Materials & Interfaces)",
+"Paper",
+"2015-07-15",
+"cross-chemistry",
+"https://doi.org/10.1021/acsami.5b02505"
+],
+[
+"R8677",
+"A proposed mechanism for the growth of CSH during the hydration of tricalcium silicate",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"1997-05",
+"cross-chemistry",
+"https://doi.org/10.1016/s0008-8846(97)00049-5"
+],
+[
+"R8678",
+"Effect of calcium–silicon ratio on microstructure and nanostructure of calcium silicate hydrate synthesized by reaction of fumed silica and calcium oxide at room temperature",
+"Springer Science and Business Media LLC (Materials and Structures)",
+"Paper",
+"2014-01",
+"cross-chemistry,scm-emerging",
+"https://doi.org/10.1617/s11527-013-0062-0"
+],
+[
+"R8679",
+"Nanostructure of Calcium Silicate Hydrate Gels in Cement Paste",
+"Wiley (Journal of the American Ceramic Society)",
+"Paper",
+"2000-10",
+"cross-chemistry,scm-emerging",
+"https://doi.org/10.1111/j.1151-2916.2000.tb01595.x"
+],
+[
+"R8680",
+"In situ TEM observation of calcium silicate hydrate nanostructure at high temperatures",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"2021-11",
+"cross-chemistry,scm-emerging",
+"https://doi.org/10.1016/j.cemconres.2021.106579"
+],
+[
+"R8681",
+"Nucleation and growth models for hydration of cement",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"2012-07",
+"cross-chemistry",
+"https://doi.org/10.1016/j.cemconres.2012.03.019"
+],
+[
+"R8682",
+"Whether do nano-particles act as nucleation sites for C-S-H gel growth during cement hydration?",
+"Elsevier BV (Cement and Concrete Composites)",
+"Paper",
+"2018-03",
+"cross-chemistry,scm-emerging",
+"https://doi.org/10.1016/j.cemconcomp.2017.12.007"
+],
+[
+"R8683",
+"Nuclei growth model in kinetic analysis of cement hydration",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"1986-07",
+"cross-chemistry",
+"https://doi.org/10.1016/0008-8846(86)90099-2"
+],
+[
+"R8684",
+"A concept for a polycarboxylate superplasticizer possessing enhanced clay tolerance",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"2012-10",
+"cross-mix",
+"https://doi.org/10.1016/j.cemconres.2012.07.001"
+],
+[
+"R8685",
+"Synthesis and Properties of a Vinyl Ether-Based Polycarboxylate Superplasticizer for Concrete Possessing Clay Tolerance",
+"American Chemical Society (ACS) (Industrial & Engineering Chemistry Research)",
+"Paper",
+"2014-01-22",
+"cross-mix",
+"https://doi.org/10.1021/ie4035913"
+],
+[
+"R8686",
+"β-Cyclodextrin as Pendant Groups of a Polycarboxylate Superplasticizer for Enhancing Clay Tolerance",
+"American Chemical Society (ACS) (Industrial & Engineering Chemistry Research)",
+"Paper",
+"2015-09-23",
+"cross-mix",
+"https://doi.org/10.1021/acs.iecr.5b02578"
+],
+[
+"R8687",
+"Performance of Electric and Microwave Batch Plant Moisture Meters in Determining the Moisture Contents of Fine-Aggregate Materials for Concrete Production",
+"Defense Technical Information Center",
+"Report",
+"1998-09-01",
+"cross-mix",
+"https://doi.org/10.21236/ada354051"
+],
+[
+"R8688",
+"Determining the air-entraining admixture dosage in concrete with non-traditional coal ash",
+"Springer Science and Business Media LLC (Materials and Structures)",
+"Paper",
+"2023-02",
+"cross-mix,binder-portland",
+"https://doi.org/10.1617/s11527-022-02098-1"
+],
+[
+"R8689",
+"Investigation of Air-Entraining Admixture Dosage in Fly Ash Concrete",
+"American Concrete Institute (ACI Materials Journal)",
+"Paper",
+"2008",
+"cross-mix,binder-portland,scm-flyash",
+"https://doi.org/10.14359/19979"
+],
+[
+"R8690",
+"The Use of the Foam Index Test to Predict Air-Entraining Admixture Dosage in Concrete Containing Fly Ash: Part II—Development of a Standard Test Method: Apparatus and Procedure",
+"ASTM International (Journal of ASTM International)",
+"Paper",
+"2008-07-01",
+"cross-mix,binder-portland,scm-flyash,cross-tests-codes,concrete-lightweight",
+"https://doi.org/10.1520/jai101602"
+],
+[
+"R8691",
+"Effect of coal bottom ash as partial replacement of sand on workability and strength properties of concrete",
+"Elsevier BV (Journal of Cleaner Production)",
+"Paper",
+"2016-01",
+"cross-mix,strength",
+"https://doi.org/10.1016/j.jclepro.2015.08.001"
+],
+[
+"R8692",
+"Workability and mechanical properties of mortar containing recycled sand from aerated concrete blocks and sintered clay bricks",
+"Elsevier BV (Resources, Conservation and Recycling)",
+"Paper",
+"2020-06",
+"cross-mix,concrete-circular,concrete-lightweight",
+"https://doi.org/10.1016/j.resconrec.2020.104728"
+],
+[
+"R8693",
+"The Effect of Copper Tailings Sand on the Workability and Mechanical Properties of Concrete",
+"MDPI AG (Buildings)",
+"Paper",
+"2024-06-13",
+"cross-mix",
+"https://doi.org/10.3390/buildings14061789"
+],
+[
+"R8694",
+"Influences of superplasticizers on the basic and drying creep of concrete",
+"Wiley (Structural Concrete)",
+"Paper",
+"2016-12",
+"cross-mechanics,cross-mix",
+"https://doi.org/10.1002/suco.201500185"
+],
+[
+"R8695",
+"Experimental study on basic and drying creep for an alkali‐activated slag concrete and comparison with existing creep models",
+"Wiley (Structural Concrete)",
+"Paper",
+"2023-10",
+"cross-mechanics,scm-slag",
+"https://doi.org/10.1002/suco.202300134"
+],
+[
+"R8696",
+"Experimental and numerical study on nonlinear basic and drying creep of normal strength concrete under uniaxial compression",
+"Elsevier BV (Construction and Building Materials)",
+"Paper",
+"2023-01",
+"cross-mechanics,strength",
+"https://doi.org/10.1016/j.conbuildmat.2022.129726"
+],
+[
+"R8697",
+"Fracture process zone in concrete tension specimen",
+"Elsevier BV (Engineering Fracture Mechanics)",
+"Paper",
+"2000-01",
+"cross-mechanics",
+"https://doi.org/10.1016/s0013-7944(99)00111-3"
+],
+[
+"R8698",
+"An experimental approach for characterization of fracture process zone in concrete",
+"Elsevier BV (Engineering Fracture Mechanics)",
+"Paper",
+"2019-04",
+"cross-mechanics",
+"https://doi.org/10.1016/j.engfracmech.2019.02.026"
+],
+[
+"R8699",
+"Modelling fracture process zone width and length for quasi-brittle fracture of rock, concrete and ceramics",
+"Elsevier BV (Engineering Fracture Mechanics)",
+"Paper",
+"2022-01",
+"cross-mechanics",
+"https://doi.org/10.1016/j.engfracmech.2021.108158"
+],
+[
+"R8700",
+"Effect of Steel Fibers in Compressive Strength of Concrete Cube and Cylinder Specimens",
+"International Journal of Innovative Science and Research Technology",
+"Paper",
+"2025-03-15",
+"cross-mechanics,concrete-fibers,cross-tests-codes,strength",
+"https://doi.org/10.38124/ijisrt/25mar170"
+],
+[
+"R8701",
+"Prediction of differential drying shrinkage in concrete",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"1998-07",
+"cross-mechanics",
+"https://doi.org/10.1016/s0008-8846(98)00077-5"
+],
+[
+"R8702",
+"Prediction equation of drying shrinkage of concrete based on composite model",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"2005-03",
+"cross-mechanics",
+"https://doi.org/10.1016/j.cemconres.2004.08.002"
+],
+[
+"R8703",
+"Modeling for prediction of restrained shrinkage effect in concrete repair",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"2003-03",
+"cross-mechanics,cross-failure-repair",
+"https://doi.org/10.1016/s0008-8846(02)00960-2"
+],
+[
+"R8704",
+"Dynamic Poisson's ratio of portland cement paste, mortar and concrete",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"1971-09",
+"cross-mechanics,binder-portland",
+"https://doi.org/10.1016/0008-8846(71)90060-3"
+],
+[
+"R8705",
+"Dynamic Measurements for Determining Poisson’s Ratio of Young Concrete",
+"Walter de Gruyter GmbH (Nordic Concrete Research)",
+"Paper",
+"2018-06-01",
+"cross-mechanics",
+"https://doi.org/10.2478/ncr-2018-0006"
+],
+[
+"R8706",
+"Poisson's ratio of concrete: a comparison of dynamic and static measurements",
+"Emerald (Magazine of Concrete Research)",
+"Paper",
+"1955-07",
+"cross-mechanics",
+"https://doi.org/10.1680/macr.1955.7.20.61"
+],
+[
+"R8707",
+"Tension softening curves of plain concrete",
+"Elsevier BV (Construction and Building Materials)",
+"Paper",
+"2013-07",
+"cross-mechanics",
+"https://doi.org/10.1016/j.conbuildmat.2013.03.040"
+],
+[
+"R8708",
+"A method for constructing the bilinear tension softening diagram of concrete corresponding to its true fracture energy",
+"Emerald (Magazine of Concrete Research)",
+"Paper",
+"2004-12",
+"cross-mechanics",
+"https://doi.org/10.1680/macr.2004.56.10.597"
+],
+[
+"R8709",
+"Correlation between characteristics of fracture process zone and tension-softening properties of concrete",
+"Elsevier BV (Nuclear Engineering and Design)",
+"Paper",
+"1996-09",
+"cross-mechanics",
+"https://doi.org/10.1016/0029-5493(96)01205-8"
+],
+[
+"R8710",
+"Rheology and mechanical properties of limestone calcined clay based engineered cementitious composites with nano CaCO3",
+"Elsevier BV (Cement and Concrete Composites)",
+"Paper",
+"2025-03",
+"scm-limestone,scm-clay,cross-mix,scm-emerging",
+"https://doi.org/10.1016/j.cemconcomp.2025.105923"
+],
+[
+"R8711",
+"Rheology control of limestone calcined clay cement pastes by modifying the content of fine-grained metakaolin",
+"Informa UK Limited (Journal of Sustainable Cement-Based Materials)",
+"Paper",
+"2023-09-02",
+"scm-limestone,scm-clay,cross-mix",
+"https://doi.org/10.1080/21650373.2023.2169965"
+],
+[
+"R8712",
+"Effect of sodium sulphate on the rheology, reaction kinetics and early-age strength of limestone calcined clay cements (LC3)",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"2026-07",
+"scm-limestone,scm-clay,cross-chemistry,cross-mix,strength",
+"https://doi.org/10.1016/j.cemconres.2026.108239"
+],
+[
+"R8713",
+"Effect of ultrafine limestone powder on the hydration heat and rheological properties of Portland cement paste",
+"Elsevier BV (Powder Technology)",
+"Paper",
+"2025-03",
+"scm-limestone,mass,binder-portland,cross-chemistry,cross-mix",
+"https://doi.org/10.1016/j.powtec.2025.120717"
+],
+[
+"R8714",
+"Heat of Hydration, Shrinkage, and Flexural Strength of Portland Limestone Cement Mortar",
+"ASTM International (Advances in Civil Engineering Materials)",
+"Paper",
+"2022-12-15",
+"scm-limestone,mass,binder-blended,cross-chemistry,strength",
+"https://doi.org/10.1520/acem20210132"
+],
+[
+"R8715",
+"Carbonation and CO2 reabsorption of cement-based materials: Influence of limestone filler and ground-granulated blast-furnace slag",
+"Elsevier BV (Construction and Building Materials)",
+"Paper",
+"2024-02",
+"scm-limestone,scm-slag,cross-durability,cross-environment-cost",
+"https://doi.org/10.1016/j.conbuildmat.2024.135166"
+],
+[
+"R8716",
+"Influence of magnesium sulphate concentration on durability of concrete containing micro-silica, slag and limestone powder using durability index",
+"Elsevier BV (Construction and Building Materials)",
+"Paper",
+"2016-08",
+"scm-limestone,scm-slag,cross-durability",
+"https://doi.org/10.1016/j.conbuildmat.2016.04.091"
+],
+[
+"R8717",
+"Properties and durability of self‐compacting concrete incorporated with nanosilica, fly ash, and limestone powder",
+"Wiley (Structural Concrete)",
+"Paper",
+"2023-10",
+"scm-limestone,scm-flyash,cross-durability,scm-emerging",
+"https://doi.org/10.1002/suco.202300121"
+],
+[
+"R8718",
+"Investigation of durability of CEM II B-M mortars and concrete with limestone powder, calcite powder and fly ash",
+"Elsevier BV (Construction and Building Materials)",
+"Paper",
+"2014-10",
+"scm-limestone,binder-international,scm-flyash,cross-durability",
+"https://doi.org/10.1016/j.conbuildmat.2014.06.078"
+],
+[
+"R8719",
+"Quantification methods for chloride binding in Portland cement and limestone systems",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"2019-11",
+"scm-limestone,binder-portland,cross-durability",
+"https://doi.org/10.1016/j.cemconres.2019.105864"
+],
+[
+"R8720",
+"Understanding the chloride binding and diffusion behaviors of marine concrete based on Portland limestone cement-alumina enriched pozzolans",
+"Elsevier BV (Construction and Building Materials)",
+"Paper",
+"2019-02",
+"scm-limestone,scm-natural,binder-blended,cross-durability",
+"https://doi.org/10.1016/j.conbuildmat.2018.11.270"
+],
+[
+"R8721",
+"Effects of pore structure and chloride binding capacity on chloride diffusion in limestone cement paste",
+"Elsevier BV (Construction and Building Materials)",
+"Paper",
+"2024-07",
+"scm-limestone,cross-durability",
+"https://doi.org/10.1016/j.conbuildmat.2024.136854"
+],
+[
+"R8722",
+"Mechanical Performance and Physico-Chemical Properties of Limestone Calcined Clay Cement (LC3) in Malawi",
+"MDPI AG (Buildings)",
+"Paper",
+"2023-03-11",
+"scm-limestone,scm-clay",
+"https://doi.org/10.3390/buildings13030740"
+],
+[
+"R8723",
+"Sustainability-driven atomistic model for exploring the mechanical properties of low carbon limestone calcined clay cement (LC3)",
+"Elsevier BV (Journal of Cleaner Production)",
+"Paper",
+"2023-08",
+"scm-limestone,scm-clay",
+"https://doi.org/10.1016/j.jclepro.2023.137394"
+],
+[
+"R8724",
+"Carbon mineralization, microstructure development and mechanical properties of limestone calcined clay cement enhanced with rice husk ash and biochar (bio-LC3)",
+"Elsevier BV (Journal of Cleaner Production)",
+"Paper",
+"2025-08",
+"scm-limestone,scm-clay",
+"https://doi.org/10.1016/j.jclepro.2025.146091"
+],
+[
+"R8725",
+"Toughness behaviour of fibre reinforced concrete",
+"CRC Press (Fibre Reinforced Cement and Concrete)",
+"Book chapter",
+"1992-07-23",
+"concrete-fibers,concrete-structural",
+"https://doi.org/10.1201/9781482271225-34"
+],
+[
+"R8726",
+"Design of fibre reinforced concrete floors",
+"CRC Press (Fibre Reinforced Cement and Concrete)",
+"Book chapter",
+"1992-07-23",
+"concrete-fibers,concrete-structural",
+"https://doi.org/10.1201/9781482271225-69"
+],
+[
+"R8727",
+"Fastening technology in fibre reinforced concrete",
+"CRC Press (Fibre Reinforced Cement and Concrete)",
+"Book chapter",
+"1992-07-23",
+"concrete-fibers,concrete-structural",
+"https://doi.org/10.1201/9781482271225-64"
+],
+[
+"R8728",
+"An X‐ray study of pulverised fuel ash",
+"Wiley (Journal of Applied Chemistry)",
+"Paper",
+"1960-08",
+"scm-flyash,cross-environment-cost",
+"https://doi.org/10.1002/jctb.5010100804"
+],
+[
+"R8729",
+"High-Strength Concrete (ACI 363R)",
+"American Concrete Institute (SP-228: 7th Intl Symposium on the Utilization of High-Strength/High-Performance Concrete)",
+"Conference paper",
+"2005",
+"concrete-hpc,strength",
+"https://doi.org/10.14359/14461"
+],
+[
+"R8730",
+"Application of High-Strength Concrete in Seismic Regions",
+"American Concrete Institute (SP-176: High-Strength Concrete in Seismic Regions)",
+"Conference paper",
+"1998",
+"concrete-hpc,strength",
+"https://doi.org/10.14359/5909"
+],
+[
+"R8731",
+"Transmission of Loads from High-Strength Concrete Columns through Normal-Strength Concrete Floors",
+"American Concrete Institute (SP-167: High-Strength Concrete: An International Perspective)",
+"Conference paper",
+"1997",
+"concrete-hpc,concrete-structural,strength",
+"https://doi.org/10.14359/6284"
+],
+[
+"R8732",
+"Electrical curing of concrete",
+"Emerald (Magazine of Concrete Research)",
+"Paper",
+"1949-01",
+"cross-construction,field",
+"https://doi.org/10.1680/macr.1959.1.1.21"
+],
+[
+"R8733",
+"Early Strength of Concrete as Affected by Steam Curing Temperatures",
+"American Concrete Institute (ACI Journal Proceedings)",
+"Paper",
+"1949",
+"cross-construction,strength,field",
+"https://doi.org/10.14359/12057"
+],
+[
+"R8734",
+"Studies OF High Pressure Steam curing Of Tamped Hollow Concrete Block",
+"American Concrete Institute (ACI Journal Proceedings)",
+"Paper",
+"1935",
+"cross-construction,field",
+"https://doi.org/10.14359/8369"
+],
+[
+"R8735",
+"Significance of property mismatch in the patch repair of structural concrete Part 1: Properties of repair systems",
+"Emerald (Magazine of Concrete Research)",
+"Paper",
+"1990-09",
+"cross-failure-repair",
+"https://doi.org/10.1680/macr.1990.42.152.147"
+],
+[
+"R8736",
+"Polymers for concrete repair",
+"Springer US (The Repair of Concrete Structures)",
+"Book chapter",
+"1993",
+"cross-failure-repair",
+"https://doi.org/10.1007/978-1-4899-7208-8_4"
+],
+[
+"R8737",
+"Non-structural Repairs To Reinforced Concrete",
+"Spon Press (Repair, Protection and Waterproofing of Concrete Structures)",
+"Book chapter",
+"1997-07",
+"cross-failure-repair,concrete-structural",
+"https://doi.org/10.4324/9780203475720.ch5"
+],
+[
+"R8738",
+"A plastic theory of design for ordinary reinforced and prestressed concrete including moment re-distribution in continuous members",
+"Emerald (Magazine of Concrete Research)",
+"Paper",
+"1949-06",
+"concrete-structural",
+"https://doi.org/10.1680/macr.1949.1.2.57"
+],
+[
+"R8739",
+"Plastic Theory of Reinforced Concrete Design",
+"American Society of Civil Engineers (ASCE) (Transactions of the American Society of Civil Engineers)",
+"Paper",
+"1942-01",
+"concrete-structural",
+"https://doi.org/10.1061/taceat.0005554"
+],
+[
+"R8740",
+"A plastic design theory for reinforced and prestressed concrete shell roofs",
+"Emerald (Magazine of Concrete Research)",
+"Paper",
+"1950-07",
+"concrete-structural",
+"https://doi.org/10.1680/macr.1950.2.4.27"
+],
+[
+"R8741",
+"Errors caused by Partial Drying of Hardened Portland Cement during Testing",
+"Springer Science and Business Media LLC (Nature)",
+"Paper",
+"1959-03",
+"cross-tests-codes,binder-portland",
+"https://doi.org/10.1038/183885a0"
+],
+[
+"R8742",
+"Laboratory Evaluations and Field Testing of Silica-CMHEC-Cement Mixtures",
+"Society of Petroleum Engineers (SPE) (Journal of Petroleum Technology)",
+"Paper",
+"1960-11-01",
+"cross-tests-codes",
+"https://doi.org/10.2118/1416-g"
+],
+[
+"R8743",
+"The use of small specimens in cement testing",
+"Wiley (Journal of Applied Chemistry)",
+"Paper",
+"1960-09",
+"cross-tests-codes",
+"https://doi.org/10.1002/jctb.5010100903"
+],
+[
+"R8744",
+"Use of Fuel in the Manufacture of Portland Cement",
+"ASME International (Journal of Fluids Engineering)",
+"Paper",
+"1930-01-01",
+"cross-environment-cost,binder-portland",
+"https://doi.org/10.1115/1.4057448"
+],
+[
+"R8745",
+"X-ray method applied to a study of the constitution of Portland cement",
+"American Journal of Science (AJS)",
+"Paper",
+"1930-10-01",
+"cross-chemistry,binder-portland",
+"https://doi.org/10.2475/ajs.s5-20.118.241"
+],
+[
+"R8746",
+"The constitution and hydration of Portland cement",
+"Royal Society of Chemistry (RSC) (Transactions of the Faraday Society)",
+"Paper",
+"1919",
+"cross-chemistry,binder-portland",
+"https://doi.org/10.1039/tf9191400014"
+],
+[
+"R8747",
+"The constitution of Portland cement",
+"Royal Society of Chemistry (RSC) (Quarterly Reviews, Chemical Society)",
+"Paper",
+"1949",
+"cross-chemistry,binder-portland",
+"https://doi.org/10.1039/qr9490300082"
+],
+[
+"R8748",
+"Ratioanl Proportioning of Preformed Foam Cellular Concrete",
+"American Concrete Institute (ACI Journal Proceedings)",
+"Paper",
+"1967",
+"cross-mix,mix,concrete-lightweight",
+"https://doi.org/10.14359/7547"
+],
+[
+"R8749",
+"Concrete Optimized Mix Proportioning (COMP)",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"1971-07",
+"cross-mix,mix",
+"https://doi.org/10.1016/0008-8846(71)90029-9"
+],
+[
+"R8750",
+"New proportioning method for set mortars and concretes, applying digital computers. (Comparison of the method with the «Full method for the chemical analysis of hardened concrete» of Cembureau)",
+"Editorial CSIC (Materiales de Construcción)",
+"Paper",
+"1971-09-30",
+"cross-mix,mix",
+"https://doi.org/10.3989/mc.1971.v21.i143.1501"
+],
+[
+"R8751",
+"Concrete creep and shrinkage at cyclic ambient conditions",
+"Elsevier BV (Cement and Concrete Composites)",
+"Paper",
+"2000-06",
+"cross-mechanics",
+"https://doi.org/10.1016/s0958-9465(00)00004-4"
+],
+[
+"R8752",
+"Creep of a silica fume concrete",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"1985-05",
+"cross-mechanics,scm-silica",
+"https://doi.org/10.1016/0008-8846(85)90119-x"
+],
+[
+"R8753",
+"Variability of Creep and Shrinkage of Concrete",
+"Springer Netherlands (Fundamental Research on Creep and Shrinkage of Concrete)",
+"Book chapter",
+"1982",
+"cross-mechanics",
+"https://doi.org/10.1007/978-94-010-3716-7_8"
+],
+[
+"R8754",
+"Reuse of local sand: effect of limestone filler proportion on the rheological and mechanical properties of different sand concretes",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"2005-06",
+"scm-limestone,mix,cross-mix",
+"https://doi.org/10.1016/j.cemconres.2004.07.006"
+],
+[
+"R8755",
+"Limestone as an accelerator and filler in limestone-substituted alumina cement",
+"Elsevier BV (Ceramics International)",
+"Paper",
+"2004-01",
+"scm-limestone",
+"https://doi.org/10.1016/s0272-8842(03)00073-7"
+],
+[
+"R8756",
+"Optimizing Self-Consolidating Concrete with Limestone Filler by using Statistical Factorial Design Methods",
+"American Concrete Institute (ACI Materials Journal)",
+"Paper",
+"2002",
+"scm-limestone,concrete-scc",
+"https://doi.org/10.14359/11972"
+],
+[
+"R8757",
+"Fire Performance of High Strength Concrete: Research Needs",
+"American Society of Civil Engineers (Advanced Technology in Structural Engineering)",
+"Conference paper",
+"2000-04-27",
+"gaps,concrete-hpc,cross-failure-repair,strength",
+"https://doi.org/10.1061/40492(2000)181"
+],
+[
+"R8758",
+"Nonlinear dynamic response of reinforced concrete under impulsive loading: Research status and needs",
+"Elsevier BV (Nuclear Engineering and Design)",
+"Paper",
+"1978-10",
+"gaps,concrete-structural",
+"https://doi.org/10.1016/0029-5493(78)90137-1"
+],
+[
+"R8759",
+"Research Needs for High-Srength Concrete",
+"American Concrete Institute (ACI Materials Journal)",
+"Paper",
+"1987",
+"gaps",
+"https://doi.org/10.14359/2474"
+],
+[
+"R8760",
+"Utilization of phosphogypsum in portland cement industry",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"1977-09",
+"news,supply,binder-portland,cross-supply-region",
+"https://doi.org/10.1016/0008-8846(77)90115-6"
+],
+[
+"R8761",
+"Asbestos substitution in the fibre cement industry",
+"Elsevier BV (International Journal of Cement Composites and Lightweight Concrete)",
+"Paper",
+"1989-05",
+"news,supply,concrete-fibers,cross-supply-region",
+"https://doi.org/10.1016/0262-5075(89)90117-6"
+],
+[
+"R8762",
+"Potential use of coal ash in the Israel cement industry",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"1988-07",
+"news,supply,cross-supply-region",
+"https://doi.org/10.1016/0008-8846(88)90043-9"
+],
+[
+"R8763",
+"Beton – Stahlbeton – Faserbeton: Eigenschaften und Unterschiede",
+"Springer Fachmedien Wiesbaden",
+"Book",
+"2019",
+"concrete-fibers",
+"https://doi.org/10.1007/978-3-658-27707-9"
+],
+[
+"R8764",
+"Diseño óptimo de dovelas de hormigón reforzado con fibras para el revestimiento de túneles",
+"CINTER (Hormigón y Acero)",
+"Paper",
+"2014-10",
+"concrete-fibers",
+"https://doi.org/10.1016/j.hya.2014.11.002"
+],
+[
+"R8765",
+"Análisis experimental del comportamiento mecánico de tubos de hormigón reforzado con fibras híbridas",
+"Editorial CSIC (Informes de la Construcción)",
+"Paper",
+"2022-03-09",
+"concrete-fibers",
+"https://doi.org/10.3989/ic.85975"
+],
+[
+"R8766",
+"Análisis numérico-experimental de elementos de hormigón reforzado con fibras de acero",
+"Universitat Politecnica de Valencia",
+"Thesis",
+"2011-03-01",
+"concrete-fibers",
+"https://doi.org/10.4995/thesis/10251/10360"
+],
+[
+"R8767",
+"La résistance en compression des bétons de structure aux cendres volantes",
+"Springer Science and Business Media LLC (Materials and Structures)",
+"Paper",
+"1995-10",
+"scm-flyash",
+"https://doi.org/10.1007/bf02473165"
+],
+[
+"R8768",
+"Caractérisation des cendres volantes Canadiennes et leur performance relative dans le béton",
+"Natural Resources Canada/CMSS/Information Management",
+"Report",
+"1986",
+"scm-flyash,intl",
+"https://doi.org/10.4095/307074"
+],
+[
+"R8769",
+"Chapitre 1. Étude territoriale et environnementale de la valorisation des cendres volantes de chaufferie biomasse dans la filière béton",
+"Presses universitaires du Septentrion (Fabriquer l'économie circulaire)",
+"Book chapter",
+"2024",
+"scm-flyash",
+"https://doi.org/10.4000/15275"
+],
+[
+"R8770",
+"Caractérisation expérimentale de l'auto-cicatrisation des fissures dans un béton à ultra-hautes performances",
+"Informa UK Limited (Revue Européenne de Génie Civil)",
+"Paper",
+"2006-03",
+"concrete-hpc,microcracking",
+"https://doi.org/10.1080/17747120.2006.9692828"
+],
+[
+"R8771",
+"Fonctionnement des jonctions âmes-membrures en Béton Fibrés à Ultra-Hautes Performances (BFUP)",
+"Agence Bibliographique de l'Enseignement Supérieur",
+"Thesis",
+"2017-06-20",
+"concrete-hpc,concrete-fibers",
+"https://doi.org/10.70675/074a9b20z362ez4e79z82d9z9553540fd610"
+],
+[
+"R8772",
+"Modélisation du comportement mécanique des structures en bétons fibrés à ultra-hautes performances",
+"Agence Bibliographique de l'Enseignement Supérieur",
+"Thesis",
+"2022-08-23",
+"concrete-hpc,concrete-fibers",
+"https://doi.org/10.70675/89a39ce1zbfd5z4d0cz9a1czcd8b8979977c"
+],
+[
+"R8773",
+"Geräte zur Betonaufbereitung und Betonverarbeitung",
+"Vieweg+Teubner (Maschinen im Baubetrieb)",
+"Book chapter",
+"2008",
+"cross-construction",
+"https://doi.org/10.1007/978-3-8351-9238-6_3"
+],
+[
+"R8774",
+"Betoninstandsetzung 2000",
+"Wiley (Bautechnik)",
+"Paper",
+"1999-09",
+"cross-failure-repair",
+"https://doi.org/10.1002/bate.199905200"
+],
+[
+"R8775",
+"Beispiel Betoninstandsetzung",
+"Teubner (Beispiele für die Baubetriebspraxis)",
+"Book chapter",
+"",
+"cross-failure-repair",
+"https://doi.org/10.1007/978-3-8351-9025-2_6"
+],
+[
+"R8776",
+"Ratgeber Betoninstandsetzung",
+"Wiley (Bautechnik)",
+"Paper",
+"2003-09",
+"cross-failure-repair",
+"https://doi.org/10.1002/bate.200304990"
+],
+[
+"R8777",
+"Consideraciones para la definición de los ensayos de control de permeabilidad al agua del hormigón",
+"Universidad de Navarra (Re. Revista de Edificación)",
+"Paper",
+"1970-01-01",
+"cross-tests-codes",
+"https://doi.org/10.15581/020.10.35025"
+],
+[
+"R8778",
+"Determinación de la resistencia del hormigón mediante ensayos no destructivos realizados con esclerómetro y ultrasonidos",
+"Editorial CSIC (Informes de la Construcción)",
+"Paper",
+"1982-03-30",
+"cross-tests-codes",
+"https://doi.org/10.3989/ic.1982.v33.i338.2141"
+],
+[
+"R8779",
+"Resistencia a flexion de vigas postensadas de hormigón con corrosión. Ensayos a gran escala y simulación numérica.",
+"CINTER (Hormigón y Acero)",
+"Paper",
+"2020-12-17",
+"cross-tests-codes",
+"https://doi.org/10.33586/hya.2020.2102"
+],
+[
+"R8780",
+"Etude de formulation d'un béton de sable à base de sable de dragage",
+"Editions Paralia (Edition 1, Hammamet, Tunisie)",
+"Conference paper",
+"2009",
+"cross-mix",
+"https://doi.org/10.5150/cmcm.2009.017"
+],
+[
+"R8781",
+"Comportement tribologique des huiles de décoffrage à l'interface béton/coffrage : influence de la formulation du béton",
+"Agence Bibliographique de l'Enseignement Supérieur",
+"Thesis",
+"2011-12-05",
+"cross-mix",
+"https://doi.org/10.70675/5ad8e966za379z43f3z8418z345af111e569"
+],
+[
+"R8782",
+"Formulation, performances mécaniques, et applications, d’un matériau TRC pour le renforcement et la réparation de structures en béton/et béton armé : Approches expérimentale et numérique",
+"Agence Bibliographique de l'Enseignement Supérieur",
+"Thesis",
+"2016-07-19",
+"cross-mix",
+"https://doi.org/10.70675/e6283349z021bz44aazba90zb09c0f686360"
+],
+[
+"R8783",
+"Vers une modélisation simple et unifiée du fluage propre, du retrait et du fluage en dessiccation du béton",
+"Informa UK Limited (European Journal of Environmental and Civil Engineering)",
+"Paper",
+"2009-12",
+"cross-mechanics",
+"https://doi.org/10.1080/19648189.2009.9693184"
+],
+[
+"R8784",
+"Sur les origines du retrait et du fluage du béton",
+"Informa UK Limited (Revue Française de Génie Civil)",
+"Paper",
+"2003-06",
+"cross-mechanics",
+"https://doi.org/10.1080/12795119.2003.9692521"
+],
+[
+"R8785",
+"Fluage et retrait du béton de sable",
+"Springer Science and Business Media LLC (Materials and Structures)",
+"Paper",
+"1993-07",
+"cross-mechanics",
+"https://doi.org/10.1007/bf02472958"
+],
+[
+"R8786",
+"Resíduo de cerâmica vermelha e fíler calcário em compósito de cimento Portland: efeito no ataque por sulfatos e na reação álcali-sílica",
+"FapUNIFESP (SciELO) (Matéria (Rio de Janeiro))",
+"Paper",
+"2016-06",
+"scm-limestone",
+"https://doi.org/10.1590/s1517-707620160002.0028"
+],
+[
+"R8787",
+"Reuso de cinza de lenha de algaroba como fíler calcário alternativo no desenvolvimento de cimento LC3",
+"FapUNIFESP (SciELO) (Cerâmica)",
+"Paper",
+"2023-07",
+"scm-limestone,scm-clay",
+"https://doi.org/10.1590/0366-69132023693913452"
+],
+[
+"R8788",
+"Avaliação da durabilidade do concreto autoadensável com diferentes teores de fíler calcário em substituição ao cimento Portland",
+"Universitat Politècnica València (Libro de Comunicaciones / Livro das Comunicações)",
+"Conference paper",
+"2018-03-05",
+"scm-limestone,cross-durability",
+"https://doi.org/10.4995/hac2018.2018.6242"
+],
+[
+"R8789",
+"Zementindustrie: Kreisläufe und Kohlendioxid",
+"Wiley (Nachrichten aus der Chemie)",
+"Paper",
+"2022-11",
+"cross-supply-region",
+"https://doi.org/10.1002/nadc.20224131156"
+],
+[
+"R8790",
+"Mathematische Programmierung in der Zementindustrie",
+"Springer Science and Business Media LLC (Unternehmensforschung Operations Research - Recherche Opérationnelle)",
+"Paper",
+"1964-12",
+"cross-supply-region",
+"https://doi.org/10.1007/bf01918347"
+],
+[
+"R8791",
+"Ein interregionales Programmierungsmodell für die Westfälische Zementindustrie",
+"Mohr Siebeck",
+"Book",
+"2025",
+"cross-supply-region",
+"https://doi.org/10.1628/978-3-16-169118-8"
+],
+[
+"R8792",
+"Sustainable Utilization of Industrial Wastes in Concrete: Comparative Assessment of Embodied Carbon and Cost of Hybrid Fiber Reinforced Concrete with SCMs",
+"University of West London (New Vistas)",
+"Paper",
+"2026-12-18",
+"concrete-fibers,concrete-structural,cross-environment-cost",
+"https://doi.org/10.36828/newvistas.515"
+],
+[
+"R8793",
+"Synergistic Surface Treatments for Sustainable Recycled Aggregate Concrete",
+"University of West London (New Vistas)",
+"Paper",
+"2026-12-18",
+"concrete-circular,cross-mix,concrete-architectural",
+"https://doi.org/10.36828/newvistas.516"
+],
+[
+"R8794",
+"Sustainable Design of Reinforced Concrete Continuous Beams Using Multi-objective Cost and CO₂ Optimization",
+"Springer Science and Business Media LLC (International Journal of Civil Engineering)",
+"Paper",
+"2026-12-16",
+"concrete-structural",
+"https://doi.org/10.1007/s40999-026-01338-7"
+],
+[
+"R8795",
+"Influence of Waste Tea Powder Particle Size as a Partial Cement Replacement on the Porosity and Electrical Resistivity of Seawater-Based Mortar",
+"Universitas Borneo Tarakan (Borneo Engineering: Jurnal Teknik Sipil)",
+"Paper",
+"2026-12-15",
+"cross-mix",
+"https://doi.org/10.35334/be.v10i3.1169"
+],
+[
+"R8796",
+"MAGNESIUM OXYCHLORIDE (SOREL) CEMENT: A CRITICAL REVIEW OF RAW MATERIALS, WATER RESISTANCE, COMPOSITES AND ENVIRONMENTAL PERFORMANCE, 2018–2026",
+"Institute of Rock Structure and Mechanics, AS CR (Ceramics - Silikaty)",
+"Review paper",
+"2026-12-15",
+"cross-durability",
+"https://doi.org/10.13168/cs.2026.0046"
+],
+[
+"R8797",
+"Cementing an electric route to clinker",
+"Springer Science and Business Media LLC (Nature Chemical Engineering)",
+"Paper",
+"2026-12-15",
+"binder-portland",
+"https://doi.org/10.1038/s44286-026-00515-8"
+],
+[
+"R8798",
+"Controlled synthesis of γ-C2S clinkers and their accelerated carbonation mechanism for high-strength carbonate products",
+"Springer Science and Business Media LLC (Materials and Structures)",
+"Paper",
+"2027-02",
+"binder-portland,concrete-hpc,cross-durability,strength",
+"https://doi.org/10.1617/s11527-026-03400-1"
+],
+[
+"R8799",
+"Impact load behavior of corroded shear deficient RC beams strengthened with textile reinforced mortar strip",
+"Elsevier BV (Structures)",
+"Paper",
+"2027-01",
+"concrete-structural,cross-failure-repair,strength",
+"https://doi.org/10.1016/j.istruc.2026.113796"
+],
+[
+"R8800",
+"IMPROVING THE EFFICIENCY OF RAPID-HARDENING ASSEMBLY MORTARS FOR CRITICAL INFRASTRUCTURE FACILITIES",
+"Vinnytsia National Technical University (Modern technology, materials and design in construction)",
+"Paper",
+"2026-12-15",
+"cross-mix",
+"https://doi.org/10.31649/2311-1429-2026-2-32-43"
+],
+[
+"R8801",
+"Cattle manure and lime for earthen coating mortars stabilization: performance and reusability",
+"Springer Science and Business Media LLC (Materials and Structures)",
+"Paper",
+"2027-02",
+"cross-mix",
+"https://doi.org/10.1617/s11527-026-03403-y"
+],
+[
+"R8802",
+"Artificial neural network–grey wolf optimiser prediction and optimisation of seismic damage in carbon fibre-reinforced polymer-retrofitted reinforced concrete connections",
+"Emerald (Proceedings of the Institution of Civil Engineers - Structures and Buildings)",
+"Paper",
+"2026-12-16",
+"concrete-fibers,concrete-structural",
+"https://doi.org/10.1680/jstbu.25.00108"
+],
+[
+"R8803",
+"Close-range blast resistance of ultra-high performance fiber-reinforced concrete panels with varying strengths",
+"Elsevier BV (Structures)",
+"Paper",
+"2027-01",
+"concrete-fibers,concrete-hpc,concrete-structural,strength",
+"https://doi.org/10.1016/j.istruc.2026.113801"
+],
+[
+"R8804",
+"Mechanical properties, impact resistance and microstructure of hybrid-fibre-reinforced geopolymer concrete",
+"Emerald (Magazine of Concrete Research)",
+"Paper",
+"2026-12-15",
+"concrete-fibers,binder-activated,concrete-polymer-refractory",
+"https://doi.org/10.1680/jmacr.26.00136"
+],
+[
+"R8805",
+"Effect of Sulfate-Bearing Sand on the Microstructure of Metakaolin-Based Geopolymer Mortar",
+"Acadlore Publishing Services Limited (Journal of Civil and Hydraulic Engineering)",
+"Paper",
+"2026-12-15",
+"scm-clay,binder-activated,cross-durability",
+"https://doi.org/10.56578/jche050101"
+],
+[
+"R8806",
+"Influence of Silica Fume Content and Curing Regime on the Expansion, Microstructure, and Mechanical Properties of Fly Ash-Based Geopolymers",
+"MDPI AG (Materials)",
+"Paper",
+"2026-12-15",
+"scm-silica,scm-flyash,binder-activated,field",
+"https://doi.org/10.3390/ma19245351"
+],
+[
+"R8807",
+"Hygrothermal performance for the retrofitting of existing building walls with CDW-based geopolymer 3D-printed parametric facade panels",
+"Informa UK Limited (Journal of Asian Architecture and Building Engineering)",
+"Paper",
+"2026-12-15",
+"binder-activated,concrete-architectural",
+"https://doi.org/10.1080/13467581.2026.2778933"
+],
+[
+"R8808",
+"Soil stabilisation using fly ash: a systematic review",
+"Emerald (Proceedings of the Institution of Civil Engineers - Ground Improvement)",
+"Review paper",
+"2026-12-16",
+"scm-flyash",
+"https://doi.org/10.1680/jgrim.26.00026"
+],
+[
+"R8809",
+"Effect of calcium nitrate and fly ash on the mechanical properties of grout for two-stage concrete",
+"Polish Academy of Sciences Chancellery (Archives of Civil Engineering)",
+"Paper",
+"2026-12-15",
+"concrete-repair-grout-overlay,scm-flyash",
+"https://doi.org/10.24425/ace.2026.6443"
+],
+[
+"R8810",
+"Alkali Activation of Bottom Ash and Basic Oxygen Furnace Slag for Low-Strength Binders",
+"Springer Science and Business Media LLC (International Journal of Civil Engineering)",
+"Paper",
+"2026-12-16",
+"scm-slag,strength",
+"https://doi.org/10.1007/s40999-026-01330-1"
+],
+[
+"R8811",
+"Predicting the Strength of Concrete with Unseen Combinations of Supplementary Cementitious Materials: Binder-System Holdout Validation of a Physics-Informed Hybrid Model",
+"MDPI AG (Buildings)",
+"Paper",
+"2026-12-14",
+"strength",
+"https://doi.org/10.3390/buildings16244988"
+],
+[
+"R8812",
+"DURABILITY AND CRACKING OF CONCRETE PAVEMENTS: COMBINED ANALYSIS OF LABORATORY AND FIELD OBSERVATIONS",
+"Uludag University Journal of the Faculty of Engineering (Uludağ University Journal of The Faculty of Engineering)",
+"Paper",
+"2026-12-15",
+"microcracking,cross-durability,pavement",
+"https://doi.org/10.17482/uumfd.1800104"
+],
+[
+"R8813",
+"Reassessing the Durability of Waste Foundry Sand Concrete: A Systematic Review and Dependence-Aware Meta-Regression",
+"MDPI AG (Construction Materials)",
+"Review paper",
+"2026-12-14",
+"cross-durability",
+"https://doi.org/10.3390/constrmater6060124"
+],
+[
+"R8814",
+"From Moroccan geological resource to smart concrete: machine and deep learning prediction of mechanical, thermal and durability performance",
+"Politechnika Lubelska (Budownictwo i Architektura / Civil and Architectural Engineering)",
+"Paper",
+"2026-12-14",
+"cross-durability",
+"https://doi.org/10.35784/bud-arch.9461"
+],
+[
+"R8815",
+"Comparative Workability and Mechanical Performance of Ultra-High-Performance Concrete with Four Aggregate Systems",
+"MDPI AG (Materials)",
+"Paper",
+"2026-12-15",
+"concrete-hpc,cross-mix",
+"https://doi.org/10.3390/ma19245347"
+],
+[
+"R8816",
+"Bond behavior and theoretical bond strength model for lapped bars in ultra-high performance concrete (UHPC)",
+"Elsevier BV (Structures)",
+"Paper",
+"2027-01",
+"concrete-hpc,strength",
+"https://doi.org/10.1016/j.istruc.2026.113842"
+],
+[
+"R8817",
+"Optimizing electromagnetic induction heating and de-icing of ultra-high performance concrete",
+"Elsevier BV (Applied Thermal Engineering)",
+"Paper",
+"2027-02",
+"concrete-hpc",
+"https://doi.org/10.1016/j.applthermaleng.2026.134346"
+],
+[
+"R8818",
+"Low-carbon cementitious materials: Scale-up potential, environmental impact and barriers",
+"Elsevier BV (Construction and Building Materials)",
+"Paper",
+"2024-12",
+"cross-mix",
+"https://doi.org/10.1016/j.conbuildmat.2024.139087"
+],
+[
+"R8819",
+"An Insight into the Chemistry of Cement—A Review",
+"MDPI AG (Applied Sciences)",
+"Review paper",
+"2022-12-23",
+"cross-mix",
+"https://doi.org/10.3390/app13010203"
+],
+[
+"R8820",
+"Limestone Calcined Clay Cements (LC3)",
+"American Concrete Institute (ACI Materials Journal)",
+"Paper",
+"2021-05-01",
+"scm-clay,scm-limestone",
+"https://doi.org/10.14359/51730422"
+],
+[
+"R8821",
+"Factors affecting the reactivity of slag at early and late ages",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"2021-12",
+"scm-slag",
+"https://doi.org/10.1016/j.cemconres.2021.106604"
+],
+[
+"R8822",
+"Predicting thermal performance of a mass concrete foundation – A field monitoring case study",
+"Elsevier BV (Case Studies in Construction Materials)",
+"Paper",
+"2019-12",
+"concrete-mass-rcc,mass",
+"https://doi.org/10.1016/j.cscm.2019.e00289"
+],
+[
+"R8823",
+"Investigating thermal cracking in mass concrete of a bridge abutment: field measurements and numerical modelling",
+"Informa UK Limited (Australian Journal of Civil Engineering)",
+"Paper",
+"2024-07-02",
+"concrete-mass-rcc,mass,microcracking",
+"https://doi.org/10.1080/14488353.2022.2145031"
+],
+[
+"R8824",
+"Utilizing of waste ceramic powders as filler material in self-consolidating concrete",
+"Elsevier BV (Construction and Building Materials)",
+"Paper",
+"2017-09",
+"concrete-scc",
+"https://doi.org/10.1016/j.conbuildmat.2017.05.180"
+],
+[
+"R8825",
+"A TOPSIS-based Taguchi optimization to determine optimal mixture proportions of the high strength self-compacting concrete",
+"Elsevier BV (Chemometrics and Intelligent Laboratory Systems)",
+"Paper",
+"2013-06",
+"mix,concrete-hpc,concrete-scc,strength",
+"https://doi.org/10.1016/j.chemolab.2013.03.012"
+],
+[
+"R8826",
+"Backscattered electron imaging of cementitious microstructures: understanding and quantification",
+"Elsevier BV (Cement and Concrete Composites)",
+"Paper",
+"2004-11",
+"scm-flyash",
+"https://doi.org/10.1016/j.cemconcomp.2004.02.029"
+],
+[
+"R8827",
+"Comparison of methods for arresting hydration of cement",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"2011-10",
+"cross-chemistry",
+"https://doi.org/10.1016/j.cemconres.2011.06.003"
+],
+[
+"R8828",
+"The ITZ in concrete – a different view based on image analysis and SEM observations",
+"Elsevier BV (Cement and Concrete Composites)",
+"Paper",
+"2001-04",
+"microcracking",
+"https://doi.org/10.1016/s0958-9465(00)00065-2"
+],
+[
+"R8829",
+"Assessment of pore structure evolution in the limestone calcined clay cementitious system and its implications for performance",
+"Elsevier BV (Cement and Concrete Composites)",
+"Paper",
+"2017-11",
+"scm-clay,scm-limestone",
+"https://doi.org/10.1016/j.cemconcomp.2017.08.012"
+],
+[
+"R8830",
+"Nanoindentation investigation of creep properties of calcium silicate hydrates",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"2013-10",
+"cross-mechanics,cross-chemistry,scm-emerging",
+"https://doi.org/10.1016/j.cemconres.2013.05.006"
+],
+[
+"R8831",
+"Hybrid short fiber reinforcement system in concrete: A review",
+"Elsevier BV (Construction and Building Materials)",
+"Review paper",
+"2017-07",
+"concrete-fibers",
+"https://doi.org/10.1016/j.conbuildmat.2017.03.059"
+],
+[
+"R8832",
+"The percolation of pore space in the cement paste/aggregate interfacial zone of concrete",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"1996-01",
+"cross-mix",
+"https://doi.org/10.1016/0008-8846(95)00185-9"
+],
+[
+"R8833",
+"Determination of the amount of reacted metakaolin in calcined clay blends",
+"Elsevier BV (Cement and Concrete Research)",
+"Paper",
+"2018-04",
+"scm-clay",
+"https://doi.org/10.1016/j.cemconres.2018.01.009"
+],
+[
+"R8834",
+"Effect of coarse aggregate size and matrix quality on ITZ and failure behavior of concrete under uniaxial compression",
+"Elsevier BV (Cement and Concrete Composites)",
+"Paper",
+"2004-08",
+"microcracking,cross-mix",
+"https://doi.org/10.1016/s0958-9465(03)00092-1"
+],
+[
+"R8835",
+"Impact of silica fume, fly ash, and metakaolin on the thickness and strength of the ITZ in concrete",
+"Elsevier BV (Cement and Concrete Composites)",
+"Paper",
+"2019-10",
+"microcracking,scm-silica,scm-clay,scm-flyash,strength",
+"https://doi.org/10.1016/j.cemconcomp.2019.05.012"
+]
+],
+"news": {
+"date": "Dec 16",
+"title": "Daily pass: 262 verified additions (R8574–R8835), 10 from the review list",
+"detail": "Retry list first: all 61 leads retried again (retry route sets re-run with OpenAlex skipped, plus web searches for alternative public records); 9 leads promoted from newly found public records as 10 resources — two Concrete International articles (ACI abstracts portal), a 1982 Nordic Concrete Research microsilica review (Nordic Concrete Federation PDF), a 2005 Concrete in Australia article (Monash repository record) and a 2001 PolyU conference paper (PolyU Scholars Hub record), a 2010 Swiss ASTRA/Empa report on recycled concrete (Swiss National Library catalogue via swisscovery), a 2007 ZKG International paper on recycled concrete fines in slag cement (University of Pittsburgh-hosted PDF), a 1969 American Mineralogist paper on kaolinite-to-metakaolin (Wayback capture) and the two French parts of Legrand's 1972 study of fresh-concrete rheology (Crossref DOIs and RILEM contents): R8574–R8583; 52 still unavailable. Open queue empty. Discovery on the next 15 rotation topics (Crossref topical, historical and non-English searches; OpenAlex current awareness and forward chase; Crossref backward chase): 252 leads promoted (R8584–R8835), 1 rejected as duplicates, 0 added to the review list."
+},
+"change": {
+"date": "2026-12-16",
+"entry": "Daily pass 2026-12-16: 262 verified additions R8574–R8835. Retry list: 61 retried, 9 leads promoted as 10 resources (R8574–R8583), 0 rejected, 52 remain. Open queue: 0. Discovery: 252 leads verified (Crossref/DataCite + doi.org) and promoted, 0 moved to the review list, 1 rejected as duplicates; 14 screened out at hand screening (off-topic homonyms, legal, medical/bone-cement, agronomy, geochemistry, metallurgy and adsorbent items, journal news sections, a duplicate record and two off-topic backward-chase hits). Evidence: abstract-level 57, DOI metadata 199, record page read 3, open full text or PDF opened 3. No corrections to R1–R8573."
+},
+"gap": "Daily pass 2026-12-16: discovery additions are Crossref/DOI-registry verified (57 with abstracts, 199 DOI metadata only), not full-text reviewed; of the 10 retry-list resources, three were read in full-text PDFs (Nordic Concrete Federation, ZKG International via the University of Pittsburgh, American Mineralogist via a Wayback Machine capture) and the rest on public record pages (ACI portal, Monash and PolyU repositories via the WebFetch reader, Swiss National Library catalogue) or Crossref/RILEM contents. Non-English additions (33) mostly carry English title glosses. OpenAlex meters anonymous use (1,000 credits/day), so topical, historical and language queries again ran on Crossref (title-word match, citation-ranked; no language filter). Review list: 52 leads still not inspectable (TRID-only records, CQVIP/CNKI, repositories answering HTTP 403 or not at all). No daily runs took place on 2026-12-13 to 2026-12-15.",
+"total": 8834,
+"summary": {
+"n": 262,
+"first": "R8574",
+"last": "R8835",
+"retryStart": 61,
+"retryPromoted": 10,
+"retryPromotedLeads": 9,
+"retryPromotedIds": [
+"R8574",
+"R8575",
+"R8576",
+"R8577",
+"R8578",
+"R8579",
+"R8580",
+"R8581",
+"R8582",
+"R8583"
+],
+"retryRejected": 0,
+"retryNew": 0,
+"retryStill": 52,
+"retryTotal": 52,
+"retryRoutesRun": [
+"retry-c",
+"retry-d",
+"retry-e",
+"retry-g",
+"retry-h"
+],
+"openQueueStart": 0,
+"discoveryLeadsChecked": 253,
+"discoveryPromoted": 252,
+"discoveryPromotedFromDec3": 0,
+"discoveryPromotedToday": 252,
+"discoveryRetry": 0,
+"discoveryRejected": 1,
+"discoveryRejectedDetail": [
+{
+"set": "9",
+"i": 132,
+"title": "Effect of w/c and temperature on the early-stage hydration heat development in Portland-limestone cement",
+"why": "duplicate of existing record R109 (same DOI 10.1016/j.conbuildmat.2013.09.020 and same title; R109 title carries the appended author suffix \"(Tydlitát et al.)\", which is why title dedupe missed it)"
+}
+],
+"discoveryRetryDetail": [],
+"discoveryOpen": 0,
+"discoveryRange": "R8584–R8835",
+"manualVerifications": [],
+"harvestHitsDec3": 0,
+"harvestHitsToday": 267,
+"screenedOutDec3": 0,
+"screenedOutToday": 14,
+"forwardChase": 8,
+"backwardChase": 10,
+"access": {
+"landing_page_inspected": 3,
+"abstract_metadata": 57,
+"doi_metadata": 199,
+"open_full_text_inspected": 3
+},
+"types": {
+"Paper": 213,
+"Conference paper": 9,
+"Report": 3,
+"Review paper": 6,
+"Book chapter": 18,
+"Thesis": 7,
+"Standard": 4,
+"Book": 2
+},
+"languages": {
+"en": 229,
+"de": 10,
+"fr": 14,
+"es": 6,
+"pt": 3
+},
+"topics": {
+"concrete-structural": 44,
+"strength": 41,
+"cross-mix": 36,
+"cross-durability": 33,
+"concrete-fibers": 33,
+"cross-mechanics": 32,
+"concrete-hpc": 29,
+"cross-tests-codes": 27,
+"scm-flyash": 26,
+"scm-limestone": 23,
+"cross-chemistry": 19,
+"binder-portland": 16,
+"scm-clay": 14,
+"scm-emerging": 14,
+"cross-failure-repair": 13,
+"cross-environment-cost": 13,
+"microcracking": 12,
+"cross-construction": 12,
+"cross-supply-region": 10,
+"concrete-scc": 9,
+"field": 9,
+"scm-silica": 8,
+"scm-slag": 8,
+"binder-activated": 7,
+"concrete-circular": 5,
+"mix": 5,
+"apps": 4,
+"concrete-polymer-refractory": 4,
+"supply": 4,
+"mass": 4,
+"binder-blended": 3,
+"concrete-lightweight": 3,
+"gaps": 3,
+"news": 3,
+"fresh": 2,
+"durability": 2,
+"concrete-precast-insitu-print": 2,
+"concrete-repair-grout-overlay": 2,
+"concrete-architectural": 2,
+"concrete-mass-rcc": 2,
+"standards": 1,
+"guides": 1,
+"concrete-pavement-pervious": 1,
+"binder-international": 1,
+"scm-natural": 1,
+"intl": 1,
+"pavement": 1
+},
+"current2026": 33,
+"candStatus": {
+"promoted": 8475,
+"matched-verified": 24,
+"rejected": 275,
+"retry": 52
+},
+"total": 8834,
+"topicsTotal": 59
+}
+}

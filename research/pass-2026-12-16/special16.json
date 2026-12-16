@@ -1,0 +1,1 @@
+{"9:132": {"action": "reject", "why": "duplicate of existing record R109 (same DOI 10.1016/j.conbuildmat.2013.09.020 and same title; R109 title carries the appended author suffix \"(Tydlitát et al.)\", which is why title dedupe missed it)"}}

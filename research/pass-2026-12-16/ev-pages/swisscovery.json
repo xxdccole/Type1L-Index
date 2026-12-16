@@ -1,0 +1,526 @@
+{"beaconO22":"1666",
+  "info" : {
+    "totalResultsLocal" : 3,
+    "totalResultsPC" : -1,
+    "total" : 3,
+    "first" : 1,
+    "last" : 3
+  },
+  "highlights" : {
+    "general" : [ ],
+    "creator" : [ ],
+    "contributor" : [ ],
+    "series" : [ ],
+    "toc" : [ ],
+    "title" : [ "Grundlagen", "die Verwendung", "Verwendung", "von Recyclingbeton", "Recyclingbeton" ],
+    "termsUnion" : [ "Grundlagen", "die Verwendung", "Verwendung", "von Recyclingbeton", "Recyclingbeton" ]
+  },
+  "docs" : [ {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://eu03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991171222386105501",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "ger" ],
+        "title" : [ "Grundlagen für die Verwendung von Recyclingbeton aus Betongranulat  = Bases pour l'utilisation du béton de recyclage en granulats de béton = Fundamentals for the use of recycled concrete comprised of concrete material" ],
+        "format" : [ "1 Online-Resource (78 Seiten) : Illustrationen" ],
+        "creationdate" : [ "2010" ],
+        "publisher" : [ "[Bern] :  Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK, Bundesamt für Strassen " ],
+        "mms" : [ "991171222386105501" ],
+        "dedupmemberids" : [ "991082656729705501" ],
+        "contributor" : [ "Schubert, Sandy$$QSchubert, Sandy", "Hoffmann, Cathleen$$QHoffmann, Cathleen", "Empa Körperschaft Abteilung Ingenieur-Strukturen$$QEmpa Abteilung Ingenieur-Strukturen", "EMPA Dübendorf / St. Gallen Abteilung Beton/Bauchemie$$QEMPA Abteilung Beton/Bauchemie", "Schweiz Arbeitsgruppe Brückenforschung$$QSchweiz Arbeitsgruppe Brückenforschung" ],
+        "addtitle" : [ "$$CPARALLEL$$VBases pour l'utilisation du béton de recyclage en granulats de béton", "$$CPARALLEL$$VFundamentals for the use of recycled concrete comprised of concrete material" ],
+        "series" : [ "Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK, Bundesamt für Strassen 645 991019745079705501$$QEidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK, Bundesamt für Strassen$$Z991019745079705501" ],
+        "place" : [ "Bern]" ],
+        "version" : [ "1" ],
+        "lds03" : [ "GND: <a target=\"_blank\" href=\"https://explore.gnd.network/gnd/10006397-4\"> Empa Abteilung Ingenieur-Strukturen Körperschaft</a>", "GND: <a target=\"_blank\" href=\"https://explore.gnd.network/gnd/1087537967\"> EMPA Abteilung Beton/Bauchemie Dübendorf / St. Gallen</a>", "GND: <a target=\"_blank\" href=\"https://explore.gnd.network/gnd/1090519141\"> Schweiz Arbeitsgruppe Brückenforschung</a>" ],
+        "lds11" : [ "Eidgenössische Materialsprüfung- und Forschungsanstalt, Abteilung Ingenieur-Strukturen, Sandy Schubert ; Eidgenössische Materialsprüfung- und Forschungsanstalt, Abteilung Beton / Bauchemie, Cathleen Hoffmann" ],
+        "lds56" : [ "691.3 (Dewey)" ],
+        "lds76" : [ "Forschungsauftrag AGB 2005/021 auf Antrag der Arbeitsgruppe Brückenforschung (AGB)", "Text deutsch, Résumé en français, Summary in english" ],
+        "subject" : [ "BAUSTOFFRECYCLING", "BETONZUSCHLAGSTOFFE (BAUSTOFFE)", "GEBÄUDEABBRUCH (BAUWERKSUNTERHALT)", "RECYCLINGBAUSTOFFE (BAUSTOFFE)", "ZEMENTBETON (BAUSTOFFE)" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991171222386105501" ],
+        "recordid" : [ "alma991171222386105501" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "991171222386105501" ],
+        "sourcesystem" : [ "41SLSP_NETWORK" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.035793107" ],
+        "isDedup" : true
+      },
+      "addata" : {
+        "originatingSystemIDContributor" : [ "1090519141", "959475117", "1087537967" ],
+        "aulast" : [ "Schubert", "Hoffmann" ],
+        "aufirst" : [ "Sandy", "Cathleen" ],
+        "auinit" : [ "S", "C" ],
+        "addau" : [ "Schubert, Sandy", "Hoffmann, Cathleen", "Empa Abteilung Ingenieur-Strukturen", "EMPA Abteilung Beton/Bauchemie", "Schweiz Arbeitsgruppe Brückenforschung" ],
+        "contributorfull" : [ "$$NSchubert, Sandy$$LSchubert$$FSandy$$Rcontributor", "$$NHoffmann, Cathleen$$Rcontributor" ],
+        "addtitle" : [ "Bases pour l'utilisation du béton de recyclage en granulats de béton", "Fundamentals for the use of recycled concrete comprised of concrete material" ],
+        "date" : [ "2010" ],
+        "cop" : [ "Bern" ],
+        "pub" : [ "Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK, Bundesamt für Strassen" ],
+        "seriestitle" : [ "Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK, Bundesamt für Strassen 645" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Grundlagen für die Verwendung von Recyclingbeton aus Betongranulat = Bases pour l'utilisation du béton de recyclage en granulats de béton = Fundamentals for the use of recycled concrete comprised of concrete material" ]
+      },
+      "sort" : {
+        "title" : [ "Grundlagen für die Verwendung von Recyclingbeton aus Betongranulat = Bases pour l'utilisation du béton de recyclage en granulats de béton = Fundamentals for the use of recycled concrete comprised of concrete material" ],
+        "author" : [ "Schubert, Sandy" ],
+        "creationdate" : [ "2010" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9001591384227544019" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991082656729705501"
+        } ],
+        "instCode" : "41SLSP_ETH",
+        "instName" : "ETH Zürich",
+        "instId" : "5503",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991082656729705501"
+        } ],
+        "instCode" : "41SLSP_LIB",
+        "instName" : "Lib4RI",
+        "instId" : "5522",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-P",
+          "linkRecordId" : "991082656729705501"
+        } ],
+        "instCode" : "41SLSP_ZAW",
+        "instName" : "ZHAW",
+        "instId" : "5510",
+        "availabilityStatus" : "available_in_institution",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-E",
+          "linkRecordId" : "991171222386105501"
+        } ],
+        "instCode" : "41SLSP_HES",
+        "instName" : "HES-SO",
+        "instId" : "5514",
+        "availabilityStatus" : "available_online",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "41SLSP_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "691.3",
+        "callNumberBrowseField" : "DEWEY_DECIMAL_CLASSIFICATION"
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://eu03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991171440774305501",
+    "pnx" : {
+      "display" : {
+        "source" : [ "NL_Helveticat" ],
+        "type" : [ "book" ],
+        "language" : [ "ger" ],
+        "title" : [ "Grundlagen für die Verwendung von Recyclingbeton aus Betongranulat  = Bases pour l'utilisation du béton de recyclage en granulats de béton = Fundamentals for the use of recycled concrete comprised of concrete material" ],
+        "format" : [ "78 S. : Ill. ; 30 cm" ],
+        "identifier" : [ "$$CURI$$Vhttps://permalink.snl.ch/bib/sz001615588;<a target=\"_blank\" href=\"https://permalink.snl.ch/bib/sz001615588\">https://permalink.snl.ch/bib/sz001615588</a>" ],
+        "creationdate" : [ "2010" ],
+        "creator" : [ "Schubert, Sandy$$QSchubert, Sandy" ],
+        "publisher" : [ "[Bern] [Zürich] : Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK, Bundesamt für Strassen Bezug: Schweizerischer Verband der Strassen- und Verkehrsfachleute (VSS)" ],
+        "mms" : [ "991171440774305501" ],
+        "contributor" : [ "Hoffmann, Cathleen$$QHoffmann, Cathleen", "Schweiz Bundesamt für Strassen$$QSchweiz Bundesamt für Strassen" ],
+        "addtitle" : [ "$$CPARALLEL$$VBases pour l'utilisation du béton de recyclage en granulats de béton", "$$CPARALLEL$$VFundamentals for the use of recycled concrete comprised of concrete material" ],
+        "series" : [ "Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation, Bundesamt für Strassen 645 (Sz)001179528$$QEidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation, Bundesamt für Strassen" ],
+        "place" : [ "Bern] Zürich]" ],
+        "version" : [ "1" ],
+        "lds02" : [ "(Sz)1615588-41snl_51", "(Sz)vtls001615588", "(Sz)001615588", "oai:helveticat.nb.admin.ch:991015297899703976" ],
+        "lds03" : [ "GND: <a target=\"_blank\" href=\"https://explore.gnd.network/gnd/5303338-3\"> Schweiz Bundesamt für Strassen</a>" ],
+        "lds11" : [ "Sandy Schubert, Cathleen Hoffmann" ],
+        "lds56" : [ "624.18340286 DE-101 (Dewey)", "620 (Dewey)", "624.1834 (Synthesized classification)", "1 0286 (Synthesized classification)" ],
+        "lds75" : [ "Deutscher Text mit engl., franz. und deutscher Zusfassung" ],
+        "lds76" : [ "\"Forschungsauftrag AGB 2005/021 auf Antrag der Arbeitsgruppe Brückenforschung (AGB)\"", "Literaturverz." ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991171440774305501" ],
+        "recordid" : [ "alma991171440774305501" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "(Sz)1615588-41snl_51" ],
+        "sourcesystem" : [ "Other" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "0.013395899" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "aulast" : [ "Schubert" ],
+        "aufirst" : [ "Sandy" ],
+        "auinit" : [ "S" ],
+        "au" : [ "Schubert, Sandy" ],
+        "addau" : [ "Hoffmann, Cathleen", "Schweiz Bundesamt für Strassen" ],
+        "creatorfull" : [ "$$NSchubert, Sandy$$LSchubert$$FSandy$$Rauthor" ],
+        "contributorfull" : [ "$$NHoffmann, Cathleen$$LHoffmann$$FCathleen$$Rcontributor" ],
+        "addtitle" : [ "Bases pour l'utilisation du béton de recyclage en granulats de béton", "Fundamentals for the use of recycled concrete comprised of concrete material" ],
+        "date" : [ "2010" ],
+        "notes" : [ "Literaturverz." ],
+        "cop" : [ "Bern" ],
+        "pub" : [ "Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK, Bundesamt für Strassen" ],
+        "oclcid" : [ "(sz)1615588-41snl_51", "(sz)vtls1615588", "(sz)1615588", "oai:helveticat.nb.admin.ch:991015297899703976" ],
+        "seriestitle" : [ "Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation, Bundesamt für Strassen = Département fédéral de l'environnement, des transports, de l'énergie et de la communication, Office fédéral des routes 645" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Grundlagen für die Verwendung von Recyclingbeton aus Betongranulat = Bases pour l'utilisation du béton de recyclage en granulats de béton = Fundamentals for the use of recycled concrete comprised of concrete material" ]
+      },
+      "sort" : {
+        "title" : [ "Grundlagen für die Verwendung von Recyclingbeton aus Betongranulat = Bases pour l'utilisation du béton de recyclage en granulats de béton = Fundamentals for the use of recycled concrete comprised of concrete material" ],
+        "author" : [ "Schubert, Sandy" ],
+        "creationdate" : [ "2010" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "991171440774305501" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : [ ],
+      "electronicServices" : [ ],
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "EXTERNAL-P" ],
+      "serviceMode" : [ ],
+      "availability" : [ "check_holdings" ],
+      "availabilityLinks" : [ ],
+      "availabilityLinksUrl" : [ "https://nb-helveticat.primo.exlibrisgroup.com/discovery/fulldisplay?vid=41SNL_51_INST:helveticat&docid=alma991015297899703976" ],
+      "displayedAvailability" : "Not available",
+      "displayLocation" : false,
+      "additionalLocations" : false,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : "",
+      "feDisplayOtherLocations" : false,
+      "almaInstitutionsList" : [ ],
+      "recordInstitutionCode" : "",
+      "recordOwner" : "41SLSP_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ ],
+      "physicalServiceId" : "",
+      "link" : [ {
+        "displayLabel" : "Zugang und Anfrage im Helveticat-Katalog",
+        "linkURL" : "https://nb-helveticat.primo.exlibrisgroup.com/discovery/fulldisplay?vid=41SNL_51_INST:helveticat&docid=alma991015297899703976",
+        "linkType" : "addlink",
+        "publicNote" : null,
+        "@id" : "_:0"
+      } ],
+      "hasD" : false
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      }
+    }
+  }, {
+    "context" : "L",
+    "adaptor" : "Local Search Engine",
+    "@id" : "https://eu03.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/991171771368005501",
+    "pnx" : {
+      "display" : {
+        "source" : [ "Alma" ],
+        "type" : [ "book" ],
+        "language" : [ "ger" ],
+        "title" : [ "Beton-Kalender 2024 : Schwerpunkte: Digitales Planen und Baurobotik; Hochbau (2 Teile)." ],
+        "format" : [ "1 online resource (907 pages)" ],
+        "identifier" : [ "$$CISBN$$V9783433611500;$$CISBN$$V3433611505" ],
+        "creationdate" : [ "2023." ],
+        "creator" : [ "Bergmeister, Konrad$$QBergmeister, Konrad." ],
+        "publisher" : [ "Newark :  Wilhelm Ernst & Sohn Verlag fur Architektur und Technische, " ],
+        "description" : [ "This book focuses on innovative trends and practical experiences in digital planning and construction robotics, emphasizing the latest advancements in concrete technology and sustainable building practices. It addresses topics such as the use of recycled aggregates, carbon concrete, and geopolymers, along with the implications of new European standards. The text explores high-rise construction techniques, the integration of digital tools like Building Information Modeling (BIM), and the role of artificial intelligence in early design phases. Additionally, it discusses sustainable building foundations and the importance of extending building lifecycles through structural health monitoring. Intended for professionals and researchers in civil engineering and construction, the book provides comprehensive insights into modern engineering challenges and solutions." ],
+        "mms" : [ "991171771368005501" ],
+        "contributor" : [ "Fingerloos, Frank$$QFingerloos, Frank.", "Wörner, Johann Dietrich$$QWörner, Johann Dietrich." ],
+        "edition" : [ "1st ed." ],
+        "series" : [ "Beton-Kalender Series$$QBeton-Kalender Series" ],
+        "contents" : [ "Cover <br> Vorwort <br> Inhaltsübersicht <br> Inhaltsverzeichnis <br> Autor:innenverzeichnis <br> I Beton <br> 1 Einführung und Definition <br> 1.1 Allgemeines <br> 1.2 Definition <br> 1.3 Klassifizierung von Beton <br> 2 Ausgangsstoffe <br> 2.1 Zement <br> 2.2 Gesteinskörnungen für Beton <br> 2.3 Betonzusatzmittel <br> 2.4 Betonzusatzstoffe <br> 2.5 Zugabewasser <br> 3 Frischbeton und Nachbehandlung <br> 3.1 Allgemeine Anforderungen <br> 3.2 Mehlkorngehalt <br> 3.3 Rohdichte und Luftgehalt <br> 3.4 Verarbeitbarkeit und Konsistenz <br> 3.5 Transport und Einbau <br> 3.6 Entmischen <br> 3.7 Nachbehandlung <br> 4 Junger Beton <br> 4.1 Bedeutung und Definition <br> 4.2 Hydratationswärme <br> 4.3 Verformungen <br> 4.4 Dehnfähigkeit und Rissneigung <br> 4.5 Bestimmung der Festigkeit von jungem Beton <br> 5 Lastunabhängige Verformungen <br> 5.1 Allgemeines <br> 5.2 Temperaturdehnung <br> 5.3 Schwinden <br> 6 Festigkeit und Verformung von Festbeton <br> 6.1 Strukturmerkmale <br> 6.2 Druckfestigkeit <br> 6.3 Zugfestigkeit <br> 6.4 Festigkeit bei mehrachsiger Beanspruchung <br> 6.5 Spannungs-Dehnungsbeziehungen <br> 6.6 Einfluss der Zeit auf Festigkeit und Verformung <br> 7 Dauerhaftigkeit <br> 7.1 Überblick über die Umweltbedingungen, Schädigungsmechanismen und Mindestanforderungen <br> 7.2 Widerstand gegen das Eindringen aggressiver Stoffe <br> 7.3 Korrosionsschutz der Bewehrung im Beton <br> 7.4 Frostwiderstand und Frost-Taumittel-Widerstand <br> 7.5 Widerstand gegen chemische Angriffe <br> 7.6 Verschleißwiderstand <br> 7.7 Feuchtigkeitsklassen nach DAfStb-Alkali-Richtlinie <br> 8 Selbstverdichtender Beton <br> 8.1 Allgemeines <br> 8.2 Mischungsentwurf <br> 8.3 Frischbetonprüfverfahren an Mörtel <br> 8.4 Prüfungen am Beton <br> 8.5 Eigenschaften <br> 9 Sichtbeton <br> 9.1 Einführung <br> 9.2 Planung und Ausschreibung <br> 9.3 Betonzusammensetzung und Betonherstellung <br> 9.4 Einbau und Nachbehandlung <br> 9.5 Beurteilung <br> 9.6 Mängel und Mängelbeseitigung.", "9.7 Sonder-Sichtbetone <br> 10 Leichtbeton <br> 10.1 Einführung und Überblick <br> 10.2 Konstruktionsleichtbeton nach DIN EN 1992-1-1 <br> 10.3 Porenbeton <br> 10.4 Haufwerksporiger Leichtbeton <br> 11 Faserbeton <br> 11.1 Allgemeines <br> 11.2 Zusammenwirken von Fasern und Matrix <br> 11.3 Fasern <br> 11.4 Zusammensetzung <br> 11.5 Eigenschaften <br> 11.6 Normen und Grundlagen <br> 12 Ultrahochfester Beton <br> 13 Carbonbeton <br> 14 Betone unter Verwendung von Geopolymeren und alkalisch-aktivierten Bindemitteln <br> 15 Nachhaltigkeit im Betonbau <br> 15.1 Einführung <br> 15.2 Nachhaltigkeitsbewertung <br> 15.3 Klinkereffiziente Zemente <br> 15.4 Ökobetone <br> 15.5 Neue Bindemittel <br> 16 Betonrecycling <br> 16.1 Allgemeines <br> 16.2 Rezyklierte Gesteinskörnungen aus Betonbruch <br> 16.3 Betonbrechsande als Bindemittelkomponente <br> 16.4 Frischbetonrecycling <br> 17 Numerische Simulation des Betonverhaltens <br> 18 Normative Entwicklungen und neue Richtlinien <br> 18.1 Die neue Normenreihe DIN 1045 - Weiterentwicklung der Betonbauqualität (BBQ) <br> 18.2 Dauerhaftigkeitskonzept im neuen Eurocode 2 - Expositions-Widerstandsklassen <br> 18.3 Neue DAfStb-Richtlinien <br> II Klima- und ressourcenschonendes Bauen mit Beton <br> 1 Einführung <br> 2 Ressourcenverbrauch, Abfallaufkommen und Ansätze zur Kreislaufwirtschaft <br> 2.1 Einleitung <br> 2.2 Sachstand <br> 2.3 Ressourcenverbrauch international in Hinblick auf Verfügbarkeit von Sand, Kies <br> 2.4 Abfallaufkommen <br> 2.5 Recycling <br> 2.6 Tunnelausbruchmaterial in der Kreislaufwirtschaft <br> 3 Potenziale zur Klima- und Ressourcenschonung im Bauwesen <br> 3.1 Einleitung <br> 3.2 Effiziente Strukturen und Prozesse <br> 3.3 Optimierung von Entwurf, Tragwerk und Bauteilen <br> 3.4 Bedarfsgerechter Einsatz von Baumaterialien <br> 3.5 Bestandserhalt durch Um- und Weiternutzung <br> 3.6 Verlängerung der Nutzungsdauer <br> 3.7 Überlegungen zu einem Grenzzustand der Ressourcenverträglichkeit.", "3.8 Fokussierung der Forschung und Lehre <br> 4 Rechtliche und normative Grundlagen für Recyclingbeton in DACH <br> 4.1 Gesetzliche Grundlagen <br> 4.2 Normen und Richtlinien <br> 5 Zusammensetzung und Aufbereitung von rezyklierter Gesteinskörnung <br> 5.1 Allgemeines <br> 5.2 Abbruch und Rückbau von Bauwerken <br> 5.3 Aufbereitung von Abbruchmaterial <br> 6 Umwelt- und ressourceneffiziente Betone <br> 6.1 Grundsätze zur Herstellung umwelt- und ressourceneffizienter Betone <br> 6.2 Anforderungen an klima- und ressourcenschonende Betone <br> 6.3 Potenziale für eine klima- und ressourcenschonende Betonindustrie und ihre Wirkung <br> 6.4 CO2 und Ressourcenschutz im Transportbetonwerk - Beispiel Deutschland <br> 6.5 Klima- und Ressourcenoptimierung durch digitale Produktionsregelungsmethoden <br> 7 Recycling und Kreislaufwirtschaft bei Bewehrungsmaterialien <br> 7.1 Einführung <br> 7.2 Abbruch und Trennung <br> 7.3 Recycling von Stahlbewehrung <br> 7.4 Recycling von nichtmetallischer Bewehrung <br> 8 Hemmnisse für nachhaltiges Bauen sowie Lösungsansätze <br> 8.1 Ökobilanzierung - Grundlagen und offene Fragen <br> 8.2 Analyse aktueller Hemmnisse <br> 8.3 Lösungsansätze zur Reduktion der Hemmnisse <br> 9 Schlussfolgerungen - „Update des Betriebssystems\" Bauen <br> 9.1 Helfen Digitalisierung und Automatisierung beim klima- und ressourceneffizienten Planen und Bauen? <br> 9.2 Brauchen wir zur Erzielung der Klima- und Ressourceneffizienz neue Formen der Projektabwicklung? <br> 9.3 Wie kann die Nutzungsdauer des Gebäudebestandes maximiert werden? <br> 9.4 Wie gelingt über zielgerichtete Forschung und zeitgemäße Lehre ein schneller Wissenstransfer? <br> 9.5 Kann ein Nachweis zur Klimaverträglichkeit hilfreich sein? <br> 9.6 Führen geänderte Anreizstrukturen zu effizienterer Planung? <br> III Hochhausbau in der Praxis <br> 1 Allgemeines <br> 1.1 Einführung <br> 1.2 Kontext <br> 1.3 Literatur <br> 1.4 Warum hoch hinaus?.", "1.5 Architektur und Gestaltung <br> 1.6 Ingenieuraufgabe Hochhaus <br> 2 Lastannahmen <br> 2.1 Vertikale Lasten und Imperfektion <br> 2.2 Windlasten und windinduzierte Bauwerksreaktionen <br> 2.3 Erdbeben <br> 3 Tragwerk <br> 3.1 Entwurfskriterien <br> 3.2 Berechnungsmethoden <br> 3.3 Decken <br> 3.4 Stützen <br> 3.5 Wände <br> 3.6 Tragsysteme Aussteifung <br> 3.7 Gründung <br> 4 Schnittstellen zum Tragwerk <br> 4.1 Fassade <br> 4.2 Ausbau <br> 4.3 Toleranzen <br> 4.4 Stützenstauchung <br> 4.5 Setzungen <br> 4.6 Interstory-Drift <br> 4.7 Zusammenfassung <br> 5 Ausführung <br> 5.1 Baulogistik <br> 5.2 Geschosstakt <br> 5.3 Betontechnologien <br> 5.4 Schalungstechniken <br> 5.5 Vermessungstechnik <br> 6 Ausblick, neue Technologien <br> 6.1 Nachhaltigkeit im Fokus <br> 6.2 Hybride Konstruktionen <br> IV Nachhaltige Gründungen im Hoch- und Ingenieurbau - die Kombinierte Pfahl-Plattengründung (KPP) als wirksames Instrumentarium zur CO2-Reduktion <br> 1 Einleitung <br> 2 Grundlagen <br> 2.1 Baugrund-Tragwerk-Interaktion <br> 2.2 Baugrunderkundung gemäß DIN EN 1997 <br> 2.3 Vier-Augen-Prinzip <br> 2.4 Beobachtungsmethode <br> 3 Kombinierte Pfahl-Plattengründung <br> 3.1 Trag- und Verformungsverhalten <br> 3.2 Tiefgründungselemente <br> 3.3 Herstellung von Tiefgründungselementen <br> 3.4 Berechnungsmethoden <br> 3.5 Geotechnische Nachweisführung <br> 3.6 KPP-Richtlinie <br> 3.7 Messtechnische Überwachung einer KPP <br> 3.8 Gewährleistung der Sicherheit, Qualität und Nachhaltigkeit <br> 4 Geothermisch aktivierte Gründungssysteme <br> 4.1 Physikalische Grundlagen <br> 4.2 Massivabsorber <br> 4.3 Dimensionierung und Nachweisführung <br> 4.4 Herstellung und konstruktive Durchbildung <br> 4.5 Energiepfahlanlage eines innerstädtischen Großbauprojekts <br> 5 Wiedernutzung von Bestandsgründungen <br> 5.1 Zielstellung der Wiedernutzung <br> 5.2 Geotechnische Nachweisführung <br> 5.3 Notwendige Untersuchungen.", "5.4 Wiedernutzung bestehender Gründungen - Beispiele aus der Ingenieurpraxis <br> 6 Beispiele <br> 6.1 Hochhausgründung im Standardfall <br> 6.2 KPP in nichtbindigem Baugrund <br> 6.3 KPP in setzungsaktivem, bindigem Baugrund <br> 6.4 KPP mit exzentrischer Belastung <br> 6.5 KPP in Kombination mit Deckelbauweise <br> 6.6 Hochhausgründung neben S-Bahn-Tunnel in setzungsaktivem Baugrund <br> 6.7 Spezialgründung auf der Rheintalgrabenrandverwerfung <br> 6.8 Hochhausgründung in Hanglage <br> 6.9 Horizontal belastete KPP <br> 6.10 CO2-Reduktion durch den Einsatz von Kombinierten Pfahl-Plattengründungen (KPP) <br> V Nachträglich eingemörtelte Bewehrungsstäbe <br> 1 Einleitung <br> 2 Verankerungsmörtel <br> 2.1 Allgemeines <br> 2.2 Bestandteile <br> 2.3 Montage der nachträglich zu setzenden Bewehrungsstäbe <br> 3 Tragverhalten <br> 4 Lasteinleitung <br> 5 Anwendungsbereiche <br> 5.1 Allgemeines <br> 5.2 Statische Gesichtspunkte <br> 6 Vorschriften <br> 6.1 Allgemeines <br> 6.2 Vorschriften für die Bewertung/Qualifizierung von Verankerungsmörteln <br> 6.3 Vorschriften für die Bemessung von nachträglich eingemörtelten Bewehrungsstäben <br> 6.4 Vorschriften für die Montage von nachträglich eingemörtelten Bewehrungsstäben <br> 7 Auswahl des Verankerungsmörtels <br> VI Tragende wärme- und schallgedämmte Bauteilanschlüsse und Querkraftdorne <br> 1 Einleitung <br> 2 Anschlüsse mit Wärmedämmung - Platten <br> 2.1 Anwendungsbereich <br> 2.2 Konstruktive Durchbildung <br> 2.3 Statische Nachweise <br> 2.4 Nachweise der Gebrauchstauglichkeit <br> 2.5 Brandschutz <br> 2.6 Schwingungen, Erdbeben <br> 2.7 Wärmeschutz <br> 2.8 Trittschallschutz <br> 2.9 Produkte der Hersteller/Anbieter <br> 3 Anschlüsse mit Wärmedämmung - Stützen und Wände <br> 3.1 Allgemeines <br> 3.2 Wärmedämmende Stützenanschlüsse <br> 3.3 Wärmedämmende Wandanschlüsse <br> 4 Treppenanschlüsse <br> 4.1 Allgemeines/Anwendungsbereich <br> 4.2 Trittschallschutz <br> 4.3 Brandschutz.", "4.4 Anschlussvarianten." ],
+        "place" : [ "Newark :" ],
+        "version" : [ "1" ],
+        "lds02" : [ "(MiAaPQ)EBC30941286", "(Au-PeEL)EBL30941286", "(CKB)28846373900041", "(Perlego)4279573", "(OCoLC)1409682342" ],
+        "lds33" : [ "Description based on publisher supplied metadata and other sources." ],
+        "subject" : [ "Building information modeling", "Sustainable buildings" ]
+      },
+      "control" : {
+        "sourcerecordid" : [ "991171771368005501" ],
+        "recordid" : [ "alma991171771368005501" ],
+        "sourceid" : "alma",
+        "originalsourceid" : [ "9928846373900041" ],
+        "sourcesystem" : [ "EBC" ],
+        "sourceformat" : [ "MARC21" ],
+        "score" : [ "1.4541675E-6" ],
+        "isDedup" : false
+      },
+      "addata" : {
+        "aulast" : [ "Bergmeister" ],
+        "aufirst" : [ "Konrad." ],
+        "auinit" : [ "K" ],
+        "au" : [ "Bergmeister, Konrad." ],
+        "addau" : [ "Fingerloos, Frank.", "Wörner, Johann Dietrich." ],
+        "creatorfull" : [ "$$NBergmeister, Konrad.$$LBergmeister$$FKonrad.$$Rauthor" ],
+        "contributorfull" : [ "$$NFingerloos, Frank.$$LFingerloos$$FFrank.$$Rcontributor", "$$NWörner, Johann Dietrich.$$Rcontributor" ],
+        "date" : [ "2023", "2023." ],
+        "isbn" : [ "9783433611500", "3433611505", "9783433034064" ],
+        "abstract" : [ "This book focuses on innovative trends and practical experiences in digital planning and construction robotics, emphasizing the latest advancements in concrete technology and sustainable building practices. It addresses topics such as the use of recycled aggregates, carbon concrete, and geopolymers, along with the implications of new European standards. The text explores high-rise construction techniques, the integration of digital tools like Building Information Modeling (BIM), and the role of artificial intelligence in early design phases. Additionally, it discusses sustainable building foundations and the importance of extending building lifecycles through structural health monitoring. Intended for professionals and researchers in civil engineering and construction, the book provides comprehensive insights into modern engineering challenges and solutions." ],
+        "cop" : [ "Newark" ],
+        "pub" : [ "Wilhelm Ernst & Sohn Verlag fur Architektur und Technische" ],
+        "oclcid" : [ "(ocolc)1409682342" ],
+        "edition" : [ "1st ed." ],
+        "seriestitle" : [ "Beton-Kalender Series" ],
+        "format" : [ "book" ],
+        "genre" : [ "book" ],
+        "ristype" : [ "BOOK" ],
+        "btitle" : [ "Beton-Kalender 2024 : Schwerpunkte: Digitales Planen und Baurobotik; Hochbau (2 Teile)." ]
+      },
+      "sort" : {
+        "title" : [ "Beton-Kalender 2024 : Schwerpunkte: Digitales Planen und Baurobotik; Hochbau (2 Teile)." ],
+        "author" : [ "Bergmeister, Konrad." ],
+        "creationdate" : [ "2023" ]
+      },
+      "facets" : {
+        "frbrtype" : [ "6" ],
+        "frbrgroupid" : [ "9035323008923655203" ]
+      }
+    },
+    "delivery" : {
+      "bestlocation" : null,
+      "holding" : null,
+      "electronicServices" : null,
+      "additionalElectronicServices" : null,
+      "filteredByGroupServices" : null,
+      "quickAccessService" : null,
+      "deliveryCategory" : [ "Alma-P" ],
+      "serviceMode" : [ "howovp" ],
+      "availability" : [ "no_inventory" ],
+      "availabilityLinks" : [ "detailsgetit1" ],
+      "availabilityLinksUrl" : [ "detailsgetit1" ],
+      "displayedAvailability" : "no_inventory",
+      "displayLocation" : null,
+      "additionalLocations" : null,
+      "titleRequestableAtItemLevel" : null,
+      "physicalItemTextCodes" : null,
+      "feDisplayOtherLocations" : null,
+      "almaInstitutionsList" : [ {
+        "getitLink" : [ {
+          "displayText" : "Alma-E",
+          "linkRecordId" : "991171771368005501"
+        } ],
+        "instCode" : "41SLSP_RZS",
+        "instName" : "Region Zentralschweiz",
+        "instId" : "5505",
+        "availabilityStatus" : "available_online",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-E",
+          "linkRecordId" : "991171771368005501"
+        } ],
+        "instCode" : "41SLSP_UNE",
+        "instName" : "Université de Neuchâtel",
+        "instId" : "5517",
+        "availabilityStatus" : "available_online",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-E",
+          "linkRecordId" : "991171771368005501"
+        } ],
+        "instCode" : "41SLSP_FNW",
+        "instName" : "FHNW",
+        "instId" : "5518",
+        "availabilityStatus" : "available_online",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-E",
+          "linkRecordId" : "991171771368005501"
+        } ],
+        "instCode" : "41SLSP_ZAW",
+        "instName" : "ZHAW",
+        "instId" : "5510",
+        "availabilityStatus" : "available_online",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-E",
+          "linkRecordId" : "991171771368005501"
+        } ],
+        "instCode" : "41SLSP_UBE",
+        "instName" : "Universität und PH Bern",
+        "instId" : "5511",
+        "availabilityStatus" : "available_online",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-E",
+          "linkRecordId" : "991171771368005501"
+        } ],
+        "instCode" : "41SLSP_LIB",
+        "instName" : "Lib4RI",
+        "instId" : "5522",
+        "availabilityStatus" : "available_online",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-E",
+          "linkRecordId" : "991171771368005501"
+        } ],
+        "instCode" : "41SLSP_ETH",
+        "instName" : "ETH Zürich",
+        "instId" : "5503",
+        "availabilityStatus" : "available_online",
+        "envURL" : ""
+      }, {
+        "getitLink" : [ {
+          "displayText" : "Alma-E",
+          "linkRecordId" : "991171771368005501"
+        } ],
+        "instCode" : "41SLSP_UBS",
+        "instName" : "Region Basel",
+        "instId" : "5504",
+        "availabilityStatus" : "available_online",
+        "envURL" : ""
+      } ],
+      "recordInstitutionCode" : null,
+      "recordOwner" : "41SLSP_NETWORK",
+      "hasFilteredServices" : null,
+      "digitalAuxiliaryMode" : false,
+      "digitalAuxiliaryThumbnail" : false,
+      "hideResourceSharing" : false,
+      "sharedDigitalCandidates" : null,
+      "consolidatedCoverage" : null,
+      "electronicContextObjectId" : null,
+      "almaOpenurl" : null,
+      "GetIt1" : [ {
+        "category" : "Alma-P",
+        "links" : [ {
+          "isLinktoOnline" : false,
+          "getItTabText" : "service_howtogetit",
+          "adaptorid" : "ALMA_01",
+          "ilsApiId" : "",
+          "link" : "HowToGetIt",
+          "inst4opac" : "",
+          "displayText" : null,
+          "@id" : "_:0"
+        } ]
+      } ],
+      "physicalServiceId" : null,
+      "link" : [ {
+        "@id" : ":_0",
+        "linkType" : "thumbnail",
+        "linkURL" : "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:3433611505,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+        "displayLabel" : "thumbnail"
+      } ],
+      "hasD" : null
+    },
+    "enrichment" : {
+      "virtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : false,
+        "callNumber" : "",
+        "callNumberBrowseField" : ""
+      },
+      "bibVirtualBrowseObject" : {
+        "isVirtualBrowseEnabled" : true,
+        "callNumber" : "ta\"680",
+        "callNumberBrowseField" : "LOC_CL"
+      }
+    }
+  } ],
+  "timelog" : {
+    "BUILD_RESULTS_RETRIVE_FROM_DB" : "46",
+    "CALL_SOLR_GET_IDS_LIST" : "1366",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY" : "55",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO" : "8",
+    "RETRIVE_FROM_DB_COURSE_INFO" : "1",
+    "RETRIVE_FROM_DB_RECORDS" : "28",
+    "RETRIVE_FROM_DB_RELATIONS" : "1",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS" : "49",
+    "SET_AVAILABILTY_HOLDING_DEDUPS" : "6",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS" : "57",
+    "PRIMA_LOCAL_SEARCH_TOTAL" : "1583",
+    "BUILD_BLEND_AND_CACHE_RESULTS" : 1,
+    "BUILD_COMBINED_RESULTS_MAP" : 1655,
+    "COMBINED_SEARCH_TIME" : 1661,
+    "PROCESS_COMBINED_RESULTS" : 0,
+    "FEATURED_SEARCH_TIME" : 0
+  },
+  "facets" : [ ],
+  "facetsCacheKey" : 1980745533
+}
