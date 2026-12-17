@@ -1,0 +1,26 @@
+"""pass-2026-12-17: English descriptions (glosses of the title) for non-English discovery hits (keyed by index in hits17new.json)."""
+GL17={
+251:'Spanish-language doctoral thesis (Universitat Politècnica de València) on electronic tongues for evaluating the durability of reinforced-concrete structures and monitoring corrosion (English gloss of the title).',
+252:'Spanish-language doctoral thesis (Universitat Politècnica de València) on monitoring the durability of existing reinforced-concrete structures by inserting a sensor network (English gloss of the title).',
+253:'German-language paper (Bautechnik, 2002) on structural elements made of polymer concrete (English gloss of the title).',
+254:'German-language experimental investigations of the material behaviour of polymer concrete (Beton- und Stahlbetonbau, 2021) (English gloss of the title).',
+255:'German/English paper (2014) on polymer concrete produced with desert sand, a project of applied research (English gloss of the title).',
+256:'German-language book chapter (Sichtbeton, 2023) on guidance sheets (Merkblätter) relevant to exposed concrete (Sichtbeton) (English gloss of the title).',
+258:'German-language book chapter (Sichtbeton, 2023) on standards relevant to exposed concrete (Sichtbeton) (English gloss of the title).',
+259:'Portuguese-language analysis of the infiltration capacity of a permeable pavement made of unidirectionally articulated concrete blocks (Transportes, 2017) (English gloss of the title).',
+260:'Portuguese-language thesis (Unicamp) on steel fibres in Portland-cement concrete applied to pavements (English gloss of the title).',
+261:'Portuguese-language dissertation (Universidade de São Paulo) analysing the structural and functional behaviour of an experimental pavement with precast concrete blocks (English gloss of the title).',
+262:'French-language paper (Materials and Structures, 1985) on compression tests of precast concrete elements (English gloss of the title).',
+263:'French-language doctoral thesis (defended 2021) on the thermal comfort of dwellings with precast concrete facade panels containing phase-change materials in a Mediterranean-type climate (English gloss of the title).',
+264:'French-language reference article (Techniques de l\'Ingénieur, 2007) on precast concrete products for civil engineering (English gloss of the title).',
+265:'Portuguese-language study (Cerâmica, 2006) on secondary recycling of electrical-porcelain waste in concrete structures: determination of performance under accelerated ageing (English gloss of the title).',
+266:'Portuguese-language study (Transportes, 2015) of the costs of recycling concrete pavements and their economic potential in the Brazilian context (English gloss of the title).',
+267:'Portuguese-language study (2013) on the use of polymer waste from the plastics recycling industry in concrete blocks (English gloss of the title).',
+268:'German-language book chapter ("Beton- und Mörtelsysteme", concrete and mortar systems) in "Kunststoffe für den Bautenschutz und die Betoninstandsetzung" (plastics for building protection and concrete repair) (English gloss of the title).',
+269:'French-language paper (Materials and Structures, 1993) on the contribution of the topology of the granular skeleton to the compressive strength of concrete (English gloss of the title).',
+270:'French-language paper (Materials and Structures, 2002) on the pull-out strength of reinforcement anchored in self-compacting concrete (English gloss of the title).',
+271:'French-language RILEM committee report 32-RCA (Matériaux et Constructions, 1981) on the chemical resistance of concrete (English gloss of the title).',
+272:'German-language book chapter (Die Eigenschaften des Betons, 1960) on the frost resistance of concrete (English gloss of the title).',
+273:'French-language study (Matériaux & Techniques, 2008) on the influence of additions of sandy and/or muddy clays on the properties of cementitious materials (English gloss of the title).',
+274:'French-language doctoral thesis (defended 2020) on the rheology of hybrid matrices composed of cement and activated cementitious additions (English gloss of the title).'}
+LANG17={}

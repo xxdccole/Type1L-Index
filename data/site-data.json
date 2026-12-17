@@ -2,8 +2,13 @@
   "title": "Cement & Concrete Index",
   "summary": "A living research index spanning cement and binder families, supplementary materials, concrete families and applications, and cross-cutting engineering topics. Daily updates; foundational coverage, not an exhaustive catalogue.",
   "summaryText": "Expanded on 2026-11-08 from the Type IL index. All 139 original records and their caveats remain intact. Four taxonomy axes separate binder chemistry, SCMs/additions, concrete/application families and cross-cutting topics. New sources seed major families; coverage ranges from full technical guides to abstracts, previews and official catalogue scopes. Historical Type IL findings apply to their stated mixtures and exposures, not all cements. Verify current adopted standards and local approvals before use.",
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "whatsNew": [
+    {
+      "date": "Dec 17",
+      "title": "Daily pass: 307 verified additions (R8836–R9142), 0 from the review list",
+      "detail": "Retry list first: all 52 leads retried again (retry route sets re-run with OpenAlex skipped, plus web searches and hand checks for alternative public records: repository and library pages, IFSTTAR BLPC article pages, HAL, Internet Archive, Istanbul Ticaret University proceedings PDFs, K-REx, Crossref); none could be inspected, so 0 promoted, 0 rejected, 52 remain. Open queue empty. Discovery on the next 15 rotation topics (Crossref topical, historical and non-English searches; OpenAlex current awareness from 2026-12-16 and forward chase; Crossref backward chase): 307 leads promoted (R8836–R9142), 15 rejected (off-topic or duplicate), 0 added to the review list."
+    },
     {
       "date": "Dec 16",
       "title": "Daily pass: 262 verified additions (R8574–R8835), 10 from the review list",
@@ -400,7 +405,13 @@
         "R8215",
         "R8318",
         "R8404",
-        "R8574"
+        "R8574",
+        "R8953",
+        "R8954",
+        "R8955",
+        "R9065",
+        "R9066",
+        "R9067"
       ]
     },
     {
@@ -575,7 +586,11 @@
         "R8307",
         "R8308",
         "R8313",
-        "R8316"
+        "R8316",
+        "R8956",
+        "R8957",
+        "R9068",
+        "R9069"
       ]
     },
     {
@@ -690,7 +705,20 @@
         "R8116",
         "R8219",
         "R8220",
-        "R8221"
+        "R8221",
+        "R8958",
+        "R8959",
+        "R8960",
+        "R8961",
+        "R8962",
+        "R8963",
+        "R8964",
+        "R8965",
+        "R8966",
+        "R8967",
+        "R8968",
+        "R8969",
+        "R9070"
       ]
     },
     {
@@ -809,7 +837,21 @@
         "R8311",
         "R8521",
         "R8578",
-        "R8579"
+        "R8579",
+        "R8970",
+        "R8971",
+        "R8972",
+        "R8973",
+        "R8974",
+        "R8975",
+        "R8976",
+        "R8977",
+        "R8978",
+        "R8979",
+        "R8980",
+        "R8981",
+        "R9071",
+        "R9072"
       ]
     },
     {
@@ -1294,7 +1336,62 @@
         "R8811",
         "R8816",
         "R8825",
-        "R8835"
+        "R8835",
+        "R8873",
+        "R8881",
+        "R8898",
+        "R8912",
+        "R8929",
+        "R8930",
+        "R8932",
+        "R8962",
+        "R8981",
+        "R8982",
+        "R8983",
+        "R8984",
+        "R8985",
+        "R8986",
+        "R8987",
+        "R8988",
+        "R8989",
+        "R8990",
+        "R8991",
+        "R8992",
+        "R8993",
+        "R8994",
+        "R8995",
+        "R8996",
+        "R8997",
+        "R8998",
+        "R8999",
+        "R9000",
+        "R9001",
+        "R9002",
+        "R9003",
+        "R9004",
+        "R9005",
+        "R9026",
+        "R9027",
+        "R9045",
+        "R9052",
+        "R9073",
+        "R9074",
+        "R9075",
+        "R9076",
+        "R9078",
+        "R9079",
+        "R9099",
+        "R9100",
+        "R9101",
+        "R9105",
+        "R9106",
+        "R9108",
+        "R9117",
+        "R9122",
+        "R9125",
+        "R9126",
+        "R9129",
+        "R9135"
       ]
     },
     {
@@ -1510,7 +1607,33 @@
         "R8307",
         "R8310",
         "R8581",
-        "R8582"
+        "R8582",
+        "R9006",
+        "R9007",
+        "R9008",
+        "R9009",
+        "R9010",
+        "R9011",
+        "R9012",
+        "R9013",
+        "R9014",
+        "R9015",
+        "R9016",
+        "R9017",
+        "R9018",
+        "R9019",
+        "R9020",
+        "R9021",
+        "R9022",
+        "R9023",
+        "R9024",
+        "R9025",
+        "R9026",
+        "R9027",
+        "R9076",
+        "R9077",
+        "R9078",
+        "R9102"
       ]
     },
     {
@@ -1640,7 +1763,29 @@
         "R8174",
         "R8175",
         "R8231",
-        "R8232"
+        "R8232",
+        "R9028",
+        "R9029",
+        "R9030",
+        "R9031",
+        "R9032",
+        "R9033",
+        "R9034",
+        "R9035",
+        "R9036",
+        "R9037",
+        "R9038",
+        "R9039",
+        "R9040",
+        "R9041",
+        "R9042",
+        "R9043",
+        "R9044",
+        "R9079",
+        "R9080",
+        "R9081",
+        "R9103",
+        "R9104"
       ]
     },
     {
@@ -1821,7 +1966,25 @@
         "R8287",
         "R8304",
         "R8312",
-        "R8812"
+        "R8812",
+        "R8894",
+        "R8895",
+        "R8896",
+        "R8897",
+        "R8898",
+        "R8899",
+        "R8900",
+        "R8901",
+        "R8902",
+        "R8903",
+        "R8922",
+        "R8956",
+        "R8957",
+        "R9057",
+        "R9058",
+        "R9059",
+        "R9068",
+        "R9069"
       ]
     },
     {
@@ -1987,7 +2150,14 @@
         "R8575",
         "R8586",
         "R8615",
-        "R8616"
+        "R8616",
+        "R8880",
+        "R8905",
+        "R8906",
+        "R8912",
+        "R8951",
+        "R8952",
+        "R9064"
       ]
     },
     {
@@ -2143,7 +2313,12 @@
         "R8749",
         "R8750",
         "R8754",
-        "R8825"
+        "R8825",
+        "R8961",
+        "R8962",
+        "R8963",
+        "R8966",
+        "R9124"
       ]
     },
     {
@@ -2339,7 +2514,20 @@
         "R8732",
         "R8733",
         "R8734",
-        "R8806"
+        "R8806",
+        "R8855",
+        "R8866",
+        "R8867",
+        "R8914",
+        "R8915",
+        "R8921",
+        "R8935",
+        "R8936",
+        "R8982",
+        "R8983",
+        "R8984",
+        "R8994",
+        "R9106"
       ]
     },
     {
@@ -2450,7 +2638,12 @@
         "R8635",
         "R8760",
         "R8761",
-        "R8762"
+        "R8762",
+        "R8958",
+        "R8959",
+        "R8960",
+        "R8967",
+        "R9070"
       ]
     },
     {
@@ -2560,7 +2753,8 @@
         "R8524",
         "R8525",
         "R8526",
-        "R8768"
+        "R8768",
+        "R9130"
       ]
     },
     {
@@ -2979,7 +3173,16 @@
         "R8823",
         "R8828",
         "R8834",
-        "R8835"
+        "R8835",
+        "R8859",
+        "R8940",
+        "R8941",
+        "R8942",
+        "R8948",
+        "R8949",
+        "R8950",
+        "R9013",
+        "R9063"
       ]
     },
     {
@@ -3794,7 +3997,22 @@
         "R8747",
         "R8760",
         "R8797",
-        "R8798"
+        "R8798",
+        "R8852",
+        "R8921",
+        "R8955",
+        "R8975",
+        "R9031",
+        "R9039",
+        "R9041",
+        "R9066",
+        "R9067",
+        "R9068",
+        "R9069",
+        "R9080",
+        "R9108",
+        "R9128",
+        "R9142"
       ]
     },
     {
@@ -4203,7 +4421,13 @@
         "R8562",
         "R8583",
         "R8714",
-        "R8720"
+        "R8720",
+        "R8969",
+        "R9028",
+        "R9030",
+        "R9032",
+        "R9040",
+        "R9139"
       ]
     },
     {
@@ -4563,7 +4787,11 @@
         "R7844",
         "R7916",
         "R7917",
-        "R8133"
+        "R8133",
+        "R8853",
+        "R8945",
+        "R8947",
+        "R9121"
       ]
     },
     {
@@ -5466,7 +5694,15 @@
         "R8804",
         "R8805",
         "R8806",
-        "R8807"
+        "R8807",
+        "R9106",
+        "R9110",
+        "R9111",
+        "R9115",
+        "R9116",
+        "R9118",
+        "R9119",
+        "R9127"
       ]
     },
     {
@@ -6279,7 +6515,24 @@
         "R8715",
         "R8716",
         "R8810",
-        "R8821"
+        "R8821",
+        "R8871",
+        "R8936",
+        "R8969",
+        "R8990",
+        "R9021",
+        "R9033",
+        "R9042",
+        "R9043",
+        "R9044",
+        "R9079",
+        "R9080",
+        "R9081",
+        "R9110",
+        "R9118",
+        "R9119",
+        "R9139",
+        "R9142"
       ]
     },
     {
@@ -6948,7 +7201,21 @@
         "R8808",
         "R8809",
         "R8826",
-        "R8835"
+        "R8835",
+        "R8871",
+        "R8884",
+        "R9002",
+        "R9028",
+        "R9041",
+        "R9106",
+        "R9110",
+        "R9111",
+        "R9115",
+        "R9116",
+        "R9117",
+        "R9126",
+        "R9127",
+        "R9134"
       ]
     },
     {
@@ -7222,7 +7489,15 @@
         "R8363",
         "R8467",
         "R8503",
-        "R8720"
+        "R8720",
+        "R8988",
+        "R9021",
+        "R9028",
+        "R9029",
+        "R9030",
+        "R9031",
+        "R9032",
+        "R9115"
       ]
     },
     {
@@ -7641,7 +7916,13 @@
         "R8820",
         "R8829",
         "R8833",
-        "R8835"
+        "R8835",
+        "R9028",
+        "R9029",
+        "R9039",
+        "R9040",
+        "R9041",
+        "R9128"
       ]
     },
     {
@@ -7866,7 +8147,14 @@
         "R8600",
         "R8752",
         "R8806",
-        "R8835"
+        "R8835",
+        "R8871",
+        "R8988",
+        "R9026",
+        "R9033",
+        "R9034",
+        "R9035",
+        "R9129"
       ]
     },
     {
@@ -8208,7 +8496,9 @@
         "R8787",
         "R8788",
         "R8820",
-        "R8829"
+        "R8829",
+        "R8876",
+        "R8883"
       ]
     },
     {
@@ -8572,7 +8862,10 @@
         "R8682",
         "R8710",
         "R8717",
-        "R8830"
+        "R8830",
+        "R8860",
+        "R8928",
+        "R8939"
       ]
     },
     {
@@ -9462,7 +9755,33 @@
         "R8794",
         "R8799",
         "R8802",
-        "R8803"
+        "R8803",
+        "R8849",
+        "R8851",
+        "R8859",
+        "R8875",
+        "R8879",
+        "R8880",
+        "R8881",
+        "R8912",
+        "R8917",
+        "R8918",
+        "R8919",
+        "R8920",
+        "R8922",
+        "R8925",
+        "R8931",
+        "R8951",
+        "R8995",
+        "R9013",
+        "R9018",
+        "R9019",
+        "R9022",
+        "R9023",
+        "R9113",
+        "R9114",
+        "R9123",
+        "R9124"
       ]
     },
     {
@@ -10027,7 +10346,23 @@
         "R8815",
         "R8816",
         "R8817",
-        "R8825"
+        "R8825",
+        "R8873",
+        "R8884",
+        "R8912",
+        "R8919",
+        "R8924",
+        "R8951",
+        "R8952",
+        "R8988",
+        "R8995",
+        "R9005",
+        "R9033",
+        "R9036",
+        "R9037",
+        "R9038",
+        "R9052",
+        "R9137"
       ]
     },
     {
@@ -10352,7 +10687,32 @@
         "R8630",
         "R8756",
         "R8824",
-        "R8825"
+        "R8825",
+        "R8868",
+        "R8869",
+        "R8870",
+        "R8871",
+        "R8872",
+        "R8873",
+        "R8874",
+        "R8875",
+        "R8876",
+        "R8877",
+        "R8878",
+        "R8879",
+        "R8880",
+        "R8881",
+        "R8882",
+        "R8883",
+        "R8884",
+        "R8893",
+        "R8982",
+        "R8983",
+        "R9001",
+        "R9051",
+        "R9052",
+        "R9053",
+        "R9114"
       ]
     },
     {
@@ -10969,7 +11329,23 @@
         "R8802",
         "R8803",
         "R8804",
-        "R8831"
+        "R8831",
+        "R8859",
+        "R8872",
+        "R8875",
+        "R8879",
+        "R8904",
+        "R8973",
+        "R8995",
+        "R9001",
+        "R9019",
+        "R9046",
+        "R9090",
+        "R9107",
+        "R9113",
+        "R9114",
+        "R9120",
+        "R9123"
       ]
     },
     {
@@ -11213,7 +11589,12 @@
         "R8548",
         "R8690",
         "R8692",
-        "R8748"
+        "R8748",
+        "R8870",
+        "R8890",
+        "R9025",
+        "R9027",
+        "R9052"
       ]
     },
     {
@@ -11730,7 +12111,11 @@
         "R8513",
         "R8514",
         "R8822",
-        "R8823"
+        "R8823",
+        "R8899",
+        "R8900",
+        "R8901",
+        "R8981"
       ]
     },
     {
@@ -12092,7 +12477,23 @@
         "R8288",
         "R8304",
         "R8419",
-        "R8594"
+        "R8594",
+        "R8894",
+        "R8895",
+        "R8896",
+        "R8897",
+        "R8898",
+        "R8899",
+        "R8900",
+        "R8901",
+        "R8902",
+        "R8903",
+        "R9057",
+        "R9058",
+        "R9059",
+        "R9089",
+        "R9090",
+        "R9091"
       ]
     },
     {
@@ -12528,7 +12929,45 @@
         "R8417",
         "R8432",
         "R8585",
-        "R8587"
+        "R8587",
+        "R8879",
+        "R8880",
+        "R8881",
+        "R8885",
+        "R8886",
+        "R8887",
+        "R8889",
+        "R8891",
+        "R8893",
+        "R8904",
+        "R8905",
+        "R8906",
+        "R8907",
+        "R8908",
+        "R8909",
+        "R8910",
+        "R8911",
+        "R8912",
+        "R8913",
+        "R8914",
+        "R8915",
+        "R8916",
+        "R8917",
+        "R8918",
+        "R8919",
+        "R8920",
+        "R8921",
+        "R8922",
+        "R8925",
+        "R9054",
+        "R9055",
+        "R9056",
+        "R9060",
+        "R9061",
+        "R9062",
+        "R9092",
+        "R9093",
+        "R9094"
       ]
     },
     {
@@ -13067,7 +13506,43 @@
         "R8577",
         "R8583",
         "R8692",
-        "R8793"
+        "R8793",
+        "R8871",
+        "R8923",
+        "R8924",
+        "R8925",
+        "R8926",
+        "R8927",
+        "R8928",
+        "R8929",
+        "R8930",
+        "R8931",
+        "R8932",
+        "R8933",
+        "R8934",
+        "R8935",
+        "R8936",
+        "R8937",
+        "R8938",
+        "R8939",
+        "R8963",
+        "R8964",
+        "R8966",
+        "R9008",
+        "R9095",
+        "R9096",
+        "R9097",
+        "R9120",
+        "R9122",
+        "R9124",
+        "R9125",
+        "R9131",
+        "R9133",
+        "R9134",
+        "R9137",
+        "R9138",
+        "R9140",
+        "R9141"
       ]
     },
     {
@@ -13349,7 +13824,30 @@
         "R8605",
         "R8608",
         "R8624",
-        "R8804"
+        "R8804",
+        "R8852",
+        "R8853",
+        "R8854",
+        "R8855",
+        "R8856",
+        "R8857",
+        "R8858",
+        "R8859",
+        "R8860",
+        "R8861",
+        "R8862",
+        "R8863",
+        "R8864",
+        "R8865",
+        "R8866",
+        "R8867",
+        "R9048",
+        "R9049",
+        "R9050",
+        "R9084",
+        "R9085",
+        "R9086",
+        "R9127"
       ]
     },
     {
@@ -13500,7 +13998,27 @@
         "R8343",
         "R8364",
         "R8793",
-        "R8807"
+        "R8807",
+        "R8885",
+        "R8886",
+        "R8887",
+        "R8888",
+        "R8889",
+        "R8890",
+        "R8891",
+        "R8892",
+        "R8893",
+        "R8896",
+        "R9054",
+        "R9055",
+        "R9056",
+        "R9087",
+        "R9088",
+        "R9093",
+        "R9107",
+        "R9112",
+        "R9123",
+        "R9141"
       ]
     },
     {
@@ -13795,7 +14313,24 @@
         "R8539",
         "R8541",
         "R8613",
-        "R8809"
+        "R8809",
+        "R8940",
+        "R8941",
+        "R8942",
+        "R8943",
+        "R8944",
+        "R8945",
+        "R8946",
+        "R8947",
+        "R8948",
+        "R8949",
+        "R8950",
+        "R8951",
+        "R8952",
+        "R8957",
+        "R9063",
+        "R9064",
+        "R9098"
       ]
     },
     {
@@ -14955,7 +15490,31 @@
         "R8746",
         "R8747",
         "R8827",
-        "R8830"
+        "R8830",
+        "R8945",
+        "R8946",
+        "R8947",
+        "R8970",
+        "R8971",
+        "R8975",
+        "R8976",
+        "R8977",
+        "R8985",
+        "R8996",
+        "R9029",
+        "R9033",
+        "R9034",
+        "R9035",
+        "R9039",
+        "R9040",
+        "R9041",
+        "R9042",
+        "R9043",
+        "R9044",
+        "R9108",
+        "R9110",
+        "R9136",
+        "R9142"
       ]
     },
     {
@@ -16156,7 +16715,59 @@
         "R8818",
         "R8819",
         "R8832",
-        "R8834"
+        "R8834",
+        "R8842",
+        "R8870",
+        "R8874",
+        "R8876",
+        "R8888",
+        "R8904",
+        "R8923",
+        "R8924",
+        "R8925",
+        "R8926",
+        "R8927",
+        "R8928",
+        "R8929",
+        "R8930",
+        "R8931",
+        "R8932",
+        "R8933",
+        "R8934",
+        "R8937",
+        "R8938",
+        "R8939",
+        "R8947",
+        "R8963",
+        "R8964",
+        "R8966",
+        "R8970",
+        "R8971",
+        "R8972",
+        "R8974",
+        "R8975",
+        "R8978",
+        "R8979",
+        "R8980",
+        "R9008",
+        "R9025",
+        "R9027",
+        "R9055",
+        "R9071",
+        "R9072",
+        "R9114",
+        "R9119",
+        "R9120",
+        "R9122",
+        "R9124",
+        "R9125",
+        "R9132",
+        "R9133",
+        "R9134",
+        "R9137",
+        "R9138",
+        "R9140",
+        "R9141"
       ]
     },
     {
@@ -18262,7 +18873,22 @@
         "R8783",
         "R8784",
         "R8785",
-        "R8830"
+        "R8830",
+        "R8857",
+        "R8858",
+        "R8859",
+        "R8872",
+        "R8873",
+        "R8988",
+        "R8989",
+        "R8990",
+        "R8993",
+        "R8997",
+        "R8998",
+        "R8999",
+        "R9000",
+        "R9001",
+        "R9003"
       ]
     },
     {
@@ -19709,7 +20335,76 @@
         "R8805",
         "R8812",
         "R8813",
-        "R8814"
+        "R8814",
+        "R8836",
+        "R8837",
+        "R8838",
+        "R8839",
+        "R8840",
+        "R8841",
+        "R8842",
+        "R8843",
+        "R8844",
+        "R8845",
+        "R8846",
+        "R8847",
+        "R8848",
+        "R8849",
+        "R8850",
+        "R8851",
+        "R8852",
+        "R8860",
+        "R8861",
+        "R8862",
+        "R8881",
+        "R8934",
+        "R8937",
+        "R8938",
+        "R8968",
+        "R8969",
+        "R8985",
+        "R8987",
+        "R9006",
+        "R9007",
+        "R9008",
+        "R9009",
+        "R9010",
+        "R9011",
+        "R9012",
+        "R9013",
+        "R9014",
+        "R9015",
+        "R9016",
+        "R9017",
+        "R9018",
+        "R9019",
+        "R9020",
+        "R9021",
+        "R9022",
+        "R9023",
+        "R9024",
+        "R9025",
+        "R9026",
+        "R9027",
+        "R9029",
+        "R9031",
+        "R9037",
+        "R9042",
+        "R9045",
+        "R9046",
+        "R9047",
+        "R9076",
+        "R9077",
+        "R9078",
+        "R9082",
+        "R9083",
+        "R9102",
+        "R9109",
+        "R9121",
+        "R9122",
+        "R9123",
+        "R9129",
+        "R9130"
       ]
     },
     {
@@ -20191,7 +20886,23 @@
         "R8743",
         "R8777",
         "R8778",
-        "R8779"
+        "R8779",
+        "R8836",
+        "R8864",
+        "R8878",
+        "R8931",
+        "R8951",
+        "R8954",
+        "R8955",
+        "R8973",
+        "R8981",
+        "R8986",
+        "R8991",
+        "R8992",
+        "R8993",
+        "R9000",
+        "R9021",
+        "R9063"
       ]
     },
     {
@@ -20397,7 +21108,20 @@
         "R8774",
         "R8775",
         "R8776",
-        "R8799"
+        "R8799",
+        "R8907",
+        "R8940",
+        "R8941",
+        "R8942",
+        "R8943",
+        "R8944",
+        "R8948",
+        "R8949",
+        "R8950",
+        "R9063",
+        "R9064",
+        "R9068",
+        "R9114"
       ]
     },
     {
@@ -21145,7 +21869,19 @@
         "R8715",
         "R8728",
         "R8744",
-        "R8792"
+        "R8792",
+        "R8958",
+        "R8959",
+        "R8960",
+        "R8961",
+        "R8963",
+        "R8964",
+        "R8965",
+        "R8966",
+        "R8967",
+        "R8968",
+        "R9009",
+        "R9118"
       ]
     },
     {
@@ -21274,7 +22010,9 @@
         "R8762",
         "R8789",
         "R8790",
-        "R8791"
+        "R8791",
+        "R8967",
+        "R9070"
       ]
     }
   ],
@@ -129840,6 +130578,3809 @@
         "scm-flyash",
         "strength"
       ]
+    },
+    {
+      "id": "R8836",
+      "title": "A new way for determining the chloride diffusion coefficient in concrete from steady state migration test",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2000-02",
+      "url": "https://doi.org/10.1016/s0008-8846(99)00232-x",
+      "topics": [
+        "cross-durability",
+        "cross-tests-codes"
+      ]
+    },
+    {
+      "id": "R8837",
+      "title": "On the time dependency of the chloride migration coefficient in concrete",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2010-03",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2009.07.003",
+      "topics": [
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R8838",
+      "title": "A machine learning method for predicting the chloride migration coefficient of concrete",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2022-09",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2022.128566",
+      "topics": [
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R8839",
+      "title": "Computer Modeling of Effect of Corrosion Macrocells on Measurement of Corrosion Rate of Reinforcing Steel in Concrete",
+      "publisher": "ASTM International100 Barr Harbor Drive, PO Box C700, West Conshohocken, PA 19428-2959 (Techniques to Assess the Corrosion Activity of Steel Reinforced Concrete Structures)",
+      "type": "Book chapter",
+      "date": "1996-01-01",
+      "url": "https://doi.org/10.1520/stp16967s",
+      "topics": [
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R8840",
+      "title": "Measuring the corrosion rate of reinforcing steel concrete - final report",
+      "publisher": "National Bureau of Standards",
+      "type": "Report",
+      "date": "1986",
+      "url": "https://doi.org/10.6028/nbs.ir.86-3456",
+      "topics": [
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R8841",
+      "title": "Measuring the corrosion rate of reinforcing steel in concrete",
+      "publisher": "National Bureau of Standards",
+      "type": "Report",
+      "date": "1984",
+      "url": "https://doi.org/10.6028/nbs.ir.84-2853",
+      "topics": [
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R8842",
+      "title": "Hydrophobic Admixtures to Control Corrosion of Galvanized Steel Reinforcement in Concrete",
+      "publisher": "American Concrete Institute (SP-239: 8th CanMET/ACI International Conference on Superplasticizers and Other Chemical Admixtures in Concrete)",
+      "type": "Conference paper",
+      "date": "2006",
+      "url": "https://doi.org/10.14359/18395",
+      "topics": [
+        "cross-durability",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8843",
+      "title": "Corrosion behaviour of stainless steel reinforcement in concrete",
+      "publisher": "Walter de Gruyter GmbH (Corrosion Reviews)",
+      "type": "Paper",
+      "date": "2019-01-28",
+      "url": "https://doi.org/10.1515/corrrev-2017-0088",
+      "topics": [
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R8844",
+      "title": "Corrosion resistance of chromium‐steel and stainless steel reinforcement in concrete",
+      "publisher": "Wiley (Materials and Corrosion)",
+      "type": "Paper",
+      "date": "2019-02",
+      "url": "https://doi.org/10.1002/maco.201709942",
+      "topics": [
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R8845",
+      "title": "Corrosion of stainless steel reinforcemnt in concrete",
+      "publisher": "Elsevier (Corrosion of Steel in Concrete Structures)",
+      "type": "Book chapter",
+      "date": "2023",
+      "url": "https://doi.org/10.1016/b978-0-12-821840-2.00010-9",
+      "topics": [
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R8846",
+      "title": "Abrasion Resistance of Concrete Exposed to Organic Acids",
+      "publisher": "American Society of Civil Engineers (ASCE) (Journal of Materials in Civil Engineering)",
+      "type": "Paper",
+      "date": "2020-08",
+      "url": "https://doi.org/10.1061/(asce)mt.1943-5533.0003251",
+      "topics": [
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R8847",
+      "title": "Advances in concrete materials for sewer systems affected by microbial induced concrete corrosion: A review",
+      "publisher": "Elsevier BV (Water Research)",
+      "type": "Review paper",
+      "date": "2018-05",
+      "url": "https://doi.org/10.1016/j.watres.2018.01.043",
+      "topics": [
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R8848",
+      "title": "Microbial-induced concrete corrosion under high-salt conditions: Microbial community composition and environmental multivariate association analysis",
+      "publisher": "Elsevier BV (International Biodeterioration & Biodegradation)",
+      "type": "Paper",
+      "date": "2021-10",
+      "url": "https://doi.org/10.1016/j.ibiod.2021.105287",
+      "topics": [
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R8849",
+      "title": "Microbial-induced stable iron mineral production for corrosion mitigation application in reinforced concrete",
+      "publisher": "Elsevier BV (Cement and Concrete Composites)",
+      "type": "Paper",
+      "date": "2025-10",
+      "url": "https://doi.org/10.1016/j.cemconcomp.2025.106214",
+      "topics": [
+        "cross-durability",
+        "concrete-structural"
+      ]
+    },
+    {
+      "id": "R8850",
+      "title": "Applications using measured values of the transport properties of concrete 4: modelling the durability of concrete structures",
+      "publisher": "Elsevier (Transport Properties of Concrete)",
+      "type": "Book chapter",
+      "date": "2021",
+      "url": "https://doi.org/10.1016/b978-0-12-820249-4.00016-x",
+      "topics": [
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R8851",
+      "title": "Multiscale modelling of transport properties for durability assessment of reinforced concrete in marine environment",
+      "publisher": "Agence Bibliographique de l'Enseignement Supérieur",
+      "type": "Thesis",
+      "date": "2024-11-13",
+      "url": "https://doi.org/10.70675/9a105467ze44dz4bd1z9444z04999d2854a3",
+      "topics": [
+        "cross-durability",
+        "concrete-structural"
+      ]
+    },
+    {
+      "id": "R8852",
+      "title": "Effect of styrene–butadiene rubber latex on the chloride permeability and microstructure of Portland cement mortar",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2009-06",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2008.11.011",
+      "topics": [
+        "concrete-polymer-refractory",
+        "binder-portland",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R8853",
+      "title": "Styrene–butadiene latex modified calcium aluminate cement mortar",
+      "publisher": "Elsevier BV (Cement and Concrete Composites)",
+      "type": "Paper",
+      "date": "2013-08",
+      "url": "https://doi.org/10.1016/j.cemconcomp.2013.04.012",
+      "topics": [
+        "concrete-polymer-refractory",
+        "binder-cac-csa"
+      ]
+    },
+    {
+      "id": "R8854",
+      "title": "Mechanical properties and fractal analysis of cement mortar incorporating styrene-butadiene rubber latex and carboxylated MWCNTs",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2021-11",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2021.125175",
+      "topics": [
+        "concrete-polymer-refractory"
+      ]
+    },
+    {
+      "id": "R8855",
+      "title": "EFFECT OF POLYMER/CEMENT RATIO AND CURING REGIME ON POLYMER MODIFIED MORTAR PROPERTIES",
+      "publisher": "College Publishing (Journal of Green Building)",
+      "type": "Paper",
+      "date": "2020",
+      "url": "https://doi.org/10.3992/jgb.15.3.177",
+      "topics": [
+        "concrete-polymer-refractory",
+        "field"
+      ]
+    },
+    {
+      "id": "R8856",
+      "title": "Properties of Color Polymer Cement Mortar according to Polymer-binder ratio and Dosage of Pigment",
+      "publisher": "Korean Society of Hazard Mitigation (Journal of the Korean Society of Hazard Mitigation)",
+      "type": "Paper",
+      "date": "2018-06-30",
+      "url": "https://doi.org/10.9798/kosham.2018.18.4.19",
+      "topics": [
+        "concrete-polymer-refractory"
+      ]
+    },
+    {
+      "id": "R8857",
+      "title": "Creep behaviour of FRP-reinforced polymer concrete",
+      "publisher": "Elsevier BV (Composite Structures)",
+      "type": "Paper",
+      "date": "2002-07",
+      "url": "https://doi.org/10.1016/s0263-8223(02)00061-2",
+      "topics": [
+        "concrete-polymer-refractory",
+        "cross-mechanics"
+      ]
+    },
+    {
+      "id": "R8858",
+      "title": "Prediction of creep of polymer concrete",
+      "publisher": "Springer Science and Business Media LLC (Mechanics of Composite Materials)",
+      "type": "Paper",
+      "date": "1995",
+      "url": "https://doi.org/10.1007/bf00615633",
+      "topics": [
+        "concrete-polymer-refractory",
+        "cross-mechanics"
+      ]
+    },
+    {
+      "id": "R8859",
+      "title": "Creep of cracked polymer fiber reinforced concrete under sustained tensile loading",
+      "publisher": "IA-FraMCoS (Proceedings of the 9th International Conference on Fracture Mechanics of Concrete and Concrete Structures)",
+      "type": "Conference paper",
+      "date": "2016-05-29",
+      "url": "https://doi.org/10.21012/fc9.059",
+      "topics": [
+        "concrete-polymer-refractory",
+        "concrete-fibers",
+        "microcracking",
+        "concrete-structural",
+        "cross-mechanics"
+      ]
+    },
+    {
+      "id": "R8860",
+      "title": "Long-term effectiveness of carbonation resistance of concrete treated with nano-SiO2 modified polymer coatings",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2019-03",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2019.01.004",
+      "topics": [
+        "concrete-polymer-refractory",
+        "cross-durability",
+        "scm-emerging"
+      ]
+    },
+    {
+      "id": "R8861",
+      "title": "Carbonation and Electrochemical Corrosion Resistance of Mild Steel Rebar in Concrete Modified by Sodium Polyacrylate as Super Absorbent Polymer exposed to 3.5 wt% NaCl Solution",
+      "publisher": "Elsevier BV (International Journal of Electrochemical Science)",
+      "type": "Paper",
+      "date": "2021-06",
+      "url": "https://doi.org/10.20964/2021.06.56",
+      "topics": [
+        "concrete-polymer-refractory",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R8862",
+      "title": "PROPOSAL OF EQUATION FOR ESTIMATING CARBONATION DEPTH OF POLYMER-MODIFIED MORTAR COATED CONCRETE",
+      "publisher": "Japan Cement Association (Cement Science and Concrete Technology)",
+      "type": "Paper",
+      "date": "2025-03-31",
+      "url": "https://doi.org/10.14250/cement.78.263",
+      "topics": [
+        "concrete-polymer-refractory",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R8863",
+      "title": "Influence of sintering temperature on thermal shock behavior of low cement high alumina refractory concrete",
+      "publisher": "Elsevier BV (Composites Part B: Engineering)",
+      "type": "Paper",
+      "date": "2014-04",
+      "url": "https://doi.org/10.1016/j.compositesb.2013.12.077",
+      "topics": [
+        "concrete-polymer-refractory"
+      ]
+    },
+    {
+      "id": "R8864",
+      "title": "Implementation of image analysis on thermal shock and cavitation resistance testing of refractory concrete",
+      "publisher": "Elsevier BV (Journal of the European Ceramic Society)",
+      "type": "Paper",
+      "date": "2010-12",
+      "url": "https://doi.org/10.1016/j.jeurceramsoc.2010.07.041",
+      "topics": [
+        "concrete-polymer-refractory",
+        "cross-tests-codes"
+      ]
+    },
+    {
+      "id": "R8865",
+      "title": "Procedural elements in estimation of the thermal shock resistance of different types of refractory concrete based on chamotte filler",
+      "publisher": "Springer Science and Business Media LLC (Refractories and Industrial Ceramics)",
+      "type": "Paper",
+      "date": "2011-05",
+      "url": "https://doi.org/10.1007/s11148-011-9369-y",
+      "topics": [
+        "concrete-polymer-refractory"
+      ]
+    },
+    {
+      "id": "R8866",
+      "title": "Polymer concrete periodic meta-structure to enhance damping for vibration reduction",
+      "publisher": "Elsevier BV (Composite Structures)",
+      "type": "Paper",
+      "date": "2019-05",
+      "url": "https://doi.org/10.1016/j.compstruct.2019.02.022",
+      "topics": [
+        "concrete-polymer-refractory",
+        "field"
+      ]
+    },
+    {
+      "id": "R8867",
+      "title": "Concept and prototype of a 3-component extruder for fusion deposition of vibration-damping polymer concrete",
+      "publisher": "Materials Research Forum LLC (Materials Research Proceedings)",
+      "type": "Conference paper",
+      "date": "2025",
+      "url": "https://doi.org/10.21741/9781644903599-222",
+      "topics": [
+        "concrete-polymer-refractory",
+        "field"
+      ]
+    },
+    {
+      "id": "R8868",
+      "title": "Bond and interfacial properties of reinforcement in self-compacting concrete",
+      "publisher": "Springer Science and Business Media LLC (Materials and Structures)",
+      "type": "Paper",
+      "date": "2004-08",
+      "url": "https://doi.org/10.1007/bf02481580",
+      "topics": [
+        "concrete-scc"
+      ]
+    },
+    {
+      "id": "R8869",
+      "title": "Bond Behavior of Reinforcement in Conventional and Self-Compacting Concrete",
+      "publisher": "SAGE Publications (Advances in Structural Engineering)",
+      "type": "Paper",
+      "date": "2012-12",
+      "url": "https://doi.org/10.1260/1369-4332.15.12.2033",
+      "topics": [
+        "concrete-scc"
+      ]
+    },
+    {
+      "id": "R8870",
+      "title": "Bond behavior of reinforcement in Lightweight Aggregate Self-Compacting Concrete",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2016-06",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2016.03.081",
+      "topics": [
+        "concrete-scc",
+        "cross-mix",
+        "concrete-lightweight"
+      ]
+    },
+    {
+      "id": "R8871",
+      "title": "Shrinkage and Creep of Sustainable Self-Compacting Concrete with Recycled Concrete Aggregates, Fly Ash, Slag, and Silica Fume",
+      "publisher": "American Society of Civil Engineers (ASCE) (Journal of Materials in Civil Engineering)",
+      "type": "Paper",
+      "date": "2022-09",
+      "url": "https://doi.org/10.1061/(asce)mt.1943-5533.0004393",
+      "topics": [
+        "concrete-scc",
+        "scm-silica",
+        "scm-flyash",
+        "scm-slag",
+        "concrete-circular"
+      ]
+    },
+    {
+      "id": "R8872",
+      "title": "Creep and Shrinkage of Self-Compacting Concrete with and without Fibers",
+      "publisher": "Japan Concrete Institute (Journal of Advanced Concrete Technology)",
+      "type": "Paper",
+      "date": "2013-10-02",
+      "url": "https://doi.org/10.3151/jact.11.251",
+      "topics": [
+        "concrete-scc",
+        "concrete-fibers",
+        "cross-mechanics"
+      ]
+    },
+    {
+      "id": "R8873",
+      "title": "Creep and shrinkage of high-strength self-compacting concrete: experimental and analytical analysis",
+      "publisher": "Emerald (Magazine of Concrete Research)",
+      "type": "Paper",
+      "date": "2013-09",
+      "url": "https://doi.org/10.1680/macr.13.00048",
+      "topics": [
+        "concrete-scc",
+        "concrete-hpc",
+        "cross-mechanics",
+        "strength"
+      ]
+    },
+    {
+      "id": "R8874",
+      "title": "Effects of air content on rheological behavior and segregation of self-compacting concrete",
+      "publisher": "Elsevier BV (Hybrid Advances)",
+      "type": "Paper",
+      "date": "2024-12",
+      "url": "https://doi.org/10.1016/j.hybadv.2024.100337",
+      "topics": [
+        "concrete-scc",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8875",
+      "title": "Prediction of the plastic viscosity of self-compacting steel fibre reinforced concrete",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2009-12",
+      "url": "https://doi.org/10.1016/j.cemconres.2009.08.018",
+      "topics": [
+        "concrete-scc",
+        "concrete-fibers",
+        "concrete-structural"
+      ]
+    },
+    {
+      "id": "R8876",
+      "title": "Influence of limestone filler and viscosity-modifying admixture on the shrinkage of self-compacting concrete",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2012-04",
+      "url": "https://doi.org/10.1016/j.cemconres.2012.01.001",
+      "topics": [
+        "concrete-scc",
+        "scm-limestone",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8877",
+      "title": "Theoretical calculation of self‐compacting concrete plastic viscosity",
+      "publisher": "Wiley (Structural Concrete)",
+      "type": "Paper",
+      "date": "2017-10",
+      "url": "https://doi.org/10.1002/suco.201600064",
+      "topics": [
+        "concrete-scc"
+      ]
+    },
+    {
+      "id": "R8878",
+      "title": "Simulating passing ability of self-compacting concrete in the J-ring test using cohesive particle liquid bridge model",
+      "publisher": "Elsevier BV (Powder Technology)",
+      "type": "Paper",
+      "date": "2023-02",
+      "url": "https://doi.org/10.1016/j.powtec.2023.118218",
+      "topics": [
+        "concrete-scc",
+        "cross-tests-codes"
+      ]
+    },
+    {
+      "id": "R8879",
+      "title": "Shear behavior of prestressed precast beams made of self-compacting fiber reinforced concrete",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2013-08",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2013.03.096",
+      "topics": [
+        "concrete-scc",
+        "concrete-precast-insitu-print",
+        "concrete-fibers",
+        "concrete-structural"
+      ]
+    },
+    {
+      "id": "R8880",
+      "title": "Development Length of Prestressing Strands in Precast/Prestressed Girders using Self Compacting Concrete",
+      "publisher": "American Society of Civil Engineers (Structures Congress 2005)",
+      "type": "Conference paper",
+      "date": "2005-04-18",
+      "url": "https://doi.org/10.1061/40753(171)167",
+      "topics": [
+        "concrete-scc",
+        "apps",
+        "concrete-precast-insitu-print",
+        "concrete-structural"
+      ]
+    },
+    {
+      "id": "R8881",
+      "title": "Strength and Durability Assessment of Prestressed Precast Self Compacting Concrete of Beams",
+      "publisher": "Researcher Connect Innovation and Impact Private Limited and MRI (International Journal of Recent Advances in Engineering and Technology)",
+      "type": "Paper",
+      "date": "2025-05-30",
+      "url": "https://doi.org/10.65521/intjournalrecadvengtech.v14i1.485",
+      "topics": [
+        "concrete-scc",
+        "concrete-precast-insitu-print",
+        "cross-durability",
+        "concrete-structural",
+        "strength"
+      ]
+    },
+    {
+      "id": "R8882",
+      "title": "Experimental investigation of some fresh and hardened properties of rubberized self-compacting concrete",
+      "publisher": "Elsevier BV (Materials & Design)",
+      "type": "Paper",
+      "date": "2009-09",
+      "url": "https://doi.org/10.1016/j.matdes.2008.12.011",
+      "topics": [
+        "concrete-scc"
+      ]
+    },
+    {
+      "id": "R8883",
+      "title": "Effect of limestone filler BET(H2O)-area on the fresh and hardened properties of self-compacting concrete",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2008-07",
+      "url": "https://doi.org/10.1016/j.cemconres.2008.03.010",
+      "topics": [
+        "concrete-scc",
+        "scm-limestone"
+      ]
+    },
+    {
+      "id": "R8884",
+      "title": "The influence of high-calcium fly ash on the properties of fresh and hardened self-compacting concrete and high performance self-compacting concrete",
+      "publisher": "Elsevier BV (Journal of Cleaner Production)",
+      "type": "Paper",
+      "date": "2014-06",
+      "url": "https://doi.org/10.1016/j.jclepro.2014.02.058",
+      "topics": [
+        "concrete-scc",
+        "scm-flyash",
+        "concrete-hpc"
+      ]
+    },
+    {
+      "id": "R8885",
+      "title": "Loadbearing Architectural Precast Concrete Wall Panels",
+      "publisher": "Precast/Prestressed Concrete Institute (PCI Journal)",
+      "type": "Paper",
+      "date": "1999-09-01",
+      "url": "https://doi.org/10.15554/pcij.09011999.92.115",
+      "topics": [
+        "concrete-architectural",
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R8886",
+      "title": "Architectural Precast Concrete Panels Beautify Façade of Kuwait Scientific Center",
+      "publisher": "Precast/Prestressed Concrete Institute (PCI Journal)",
+      "type": "Paper",
+      "date": "2002-05-01",
+      "url": "https://doi.org/10.15554/pcij.05012002.46.57",
+      "topics": [
+        "concrete-architectural",
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R8887",
+      "title": "Approaches to Standardization of Architectural Precast Concrete Panels",
+      "publisher": "Precast/Prestressed Concrete Institute (PCI Journal)",
+      "type": "Paper",
+      "date": "1978-11-01",
+      "url": "https://doi.org/10.15554/pcij.11011978.36.52",
+      "topics": [
+        "concrete-architectural",
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R8888",
+      "title": "Surface Properties of Exposed-Aggregate Concrete Depending on Retarder and Water Jet Washing Timing",
+      "publisher": "The Korean Institute of Building Construction (Journal of the Korea Institute of Building Construction)",
+      "type": "Paper",
+      "date": "2015-04-20",
+      "url": "https://doi.org/10.5345/jkibc.2015.15.2.169",
+      "topics": [
+        "concrete-architectural",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8889",
+      "title": "Horizontal cladding panels: in-plane seismic performance in precast concrete buildings",
+      "publisher": "Springer Science and Business Media LLC (Bulletin of Earthquake Engineering)",
+      "type": "Paper",
+      "date": "2016-04",
+      "url": "https://doi.org/10.1007/s10518-015-9861-8",
+      "topics": [
+        "concrete-architectural",
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R8890",
+      "title": "Innovative PCM-incorporated foamed concrete panels for walls’ exterior cladding: An experimental assessment in real-weather conditions",
+      "publisher": "Elsevier BV (Energy and Buildings)",
+      "type": "Paper",
+      "date": "2023-06",
+      "url": "https://doi.org/10.1016/j.enbuild.2023.113003",
+      "topics": [
+        "concrete-architectural",
+        "concrete-lightweight"
+      ]
+    },
+    {
+      "id": "R8891",
+      "title": "Diaphragm effectiveness of precast concrete structures with cladding panels under seismic action",
+      "publisher": "Springer Science and Business Media LLC (Bulletin of Earthquake Engineering)",
+      "type": "Paper",
+      "date": "2019-01",
+      "url": "https://doi.org/10.1007/s10518-018-0452-3",
+      "topics": [
+        "concrete-architectural",
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R8892",
+      "title": "DCC Best Practices in Decorative Concrete: Sealing Stamped Concrete",
+      "publisher": "American Concrete Institute (ACI Concrete International)",
+      "type": "Paper",
+      "date": "2025-03-01",
+      "url": "https://doi.org/10.14359/51745650",
+      "topics": [
+        "concrete-architectural"
+      ]
+    },
+    {
+      "id": "R8893",
+      "title": "Evaluation of the effect of concrete compositional changes and the use of ethyl-alcohol and biodegradable-oil-based release agents on the final surface appearance of self-compacting concrete precast elements",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2014-02",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2013.10.102",
+      "topics": [
+        "concrete-architectural",
+        "concrete-precast-insitu-print",
+        "concrete-scc"
+      ]
+    },
+    {
+      "id": "R8894",
+      "title": "A Parametric Study Investigating the Dowel Bar Load Transfer Efficiency in Jointed Plain Concrete Pavement Using a Finite Element Model",
+      "publisher": "MDPI AG (Buildings)",
+      "type": "Paper",
+      "date": "2024-04-08",
+      "url": "https://doi.org/10.3390/buildings14041039",
+      "topics": [
+        "concrete-pavement-pervious",
+        "pavement"
+      ]
+    },
+    {
+      "id": "R8895",
+      "title": "Research on Load Transfer Efficiency of GFRP Dowel in Jointed Plain Concrete Pavement",
+      "publisher": "Trans Tech Publications, Ltd. (Applied Mechanics and Materials)",
+      "type": "Paper",
+      "date": "2012-05",
+      "url": "https://doi.org/10.4028/www.scientific.net/amm.178-181.1152",
+      "topics": [
+        "concrete-pavement-pervious",
+        "pavement"
+      ]
+    },
+    {
+      "id": "R8896",
+      "title": "Dowels and Load Transfer Across Transverse Joints of Concrete Surface in Rigid Pavement",
+      "publisher": "American Society of Civil Engineers (ICTE 2013)",
+      "type": "Conference paper",
+      "date": "2013-10-09",
+      "url": "https://doi.org/10.1061/9780784413159.268",
+      "topics": [
+        "concrete-pavement-pervious",
+        "pavement",
+        "concrete-architectural"
+      ]
+    },
+    {
+      "id": "R8897",
+      "title": "Pavement Thickness Design for No-Fines Concrete Parking Lots",
+      "publisher": "American Society of Civil Engineers (ASCE) (Journal of Transportation Engineering)",
+      "type": "Paper",
+      "date": "1995-11",
+      "url": "https://doi.org/10.1061/(asce)0733-947x(1995)121:6(476)",
+      "topics": [
+        "concrete-pavement-pervious",
+        "pavement"
+      ]
+    },
+    {
+      "id": "R8898",
+      "title": "Exploring the Challenge of Selecting, Specifying, and Verifying a Concrete Flexural Strength Value for Rigid Aircraft Pavement Thickness Design",
+      "publisher": "American Society of Civil Engineers (Airfield and Highway Pavements 2023)",
+      "type": "Conference paper",
+      "date": "2023-06-13",
+      "url": "https://doi.org/10.1061/9780784484913.023",
+      "topics": [
+        "concrete-pavement-pervious",
+        "strength",
+        "pavement"
+      ]
+    },
+    {
+      "id": "R8899",
+      "title": "Optimum moisture content in roller-compacted concrete pavement",
+      "publisher": "Informa UK Limited (International Journal of Pavement Engineering)",
+      "type": "Paper",
+      "date": "2020-12-05",
+      "url": "https://doi.org/10.1080/10298436.2019.1567919",
+      "topics": [
+        "concrete-pavement-pervious",
+        "concrete-mass-rcc",
+        "pavement"
+      ]
+    },
+    {
+      "id": "R8900",
+      "title": "Comparative investigation of laboratory and field compaction techniques for designing roller compacted concrete pavements (RCCP)",
+      "publisher": "Informa UK Limited (International Journal of Pavement Engineering)",
+      "type": "Paper",
+      "date": "2023-12-06",
+      "url": "https://doi.org/10.1080/10298436.2023.2177850",
+      "topics": [
+        "concrete-pavement-pervious",
+        "concrete-mass-rcc",
+        "pavement"
+      ]
+    },
+    {
+      "id": "R8901",
+      "title": "Experimental study of compaction quality for roller compacted concrete pavement containing rubber tire wastes",
+      "publisher": "CRC Press (Sustainability, Eco-efficiency, and Conservation in Transportation Infrastructure Asset Management)",
+      "type": "Book chapter",
+      "date": "2014-04-04",
+      "url": "https://doi.org/10.1201/b16730-41",
+      "topics": [
+        "concrete-pavement-pervious",
+        "concrete-mass-rcc",
+        "pavement"
+      ]
+    },
+    {
+      "id": "R8902",
+      "title": "Initial Improvement in Ride Quality of Jointed, Plain Concrete Pavement with Microsurfacing: Case Study",
+      "publisher": "SAGE Publications (Transportation Research Record: Journal of the Transportation Research Board)",
+      "type": "Paper",
+      "date": "1996-01",
+      "url": "https://doi.org/10.1177/0361198196154500101",
+      "topics": [
+        "concrete-pavement-pervious",
+        "pavement"
+      ]
+    },
+    {
+      "id": "R8903",
+      "title": "IMPROVED TECHNIQUES FOR ASSESSING RIDE QUALITY ON CONCRETE PAVEMENTS",
+      "publisher": "International Society for Concrete Pavements, Inc (Proceedings of the International Conference on Concrete Pavements)",
+      "type": "Paper",
+      "date": "2025-01-17",
+      "url": "https://doi.org/10.33593/iccp.v8i1.572",
+      "topics": [
+        "concrete-pavement-pervious",
+        "pavement"
+      ]
+    },
+    {
+      "id": "R8904",
+      "title": "Exploring the fresh and rheology properties of 3D printed concrete with fiber reinforced composites (3DP-FRC): a novel approach using machine learning techniques",
+      "publisher": "IOP Publishing (Materials Research Express)",
+      "type": "Paper",
+      "date": "2024-12-01",
+      "url": "https://doi.org/10.1088/2053-1591/ad9890",
+      "topics": [
+        "concrete-precast-insitu-print",
+        "concrete-fibers",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8905",
+      "title": "Application of a constitutive model for concrete to the analysis of a precast segmental tunnel lining",
+      "publisher": "Wiley (International Journal for Numerical and Analytical Methods in Geomechanics)",
+      "type": "Paper",
+      "date": "2004-06",
+      "url": "https://doi.org/10.1002/nag.362",
+      "topics": [
+        "concrete-precast-insitu-print",
+        "apps"
+      ]
+    },
+    {
+      "id": "R8906",
+      "title": "Design of precast concrete segmental tunnel linings",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "1987-09",
+      "url": "https://doi.org/10.1016/0950-0618(87)90014-6",
+      "topics": [
+        "concrete-precast-insitu-print",
+        "apps"
+      ]
+    },
+    {
+      "id": "R8907",
+      "title": "Fire Resistance Performance of Precast Segmental Concrete Lining for Shield Tunnel",
+      "publisher": "Korean Society of Civil Engineers (Journal of the Korean Society of Civil Engineers)",
+      "type": "Paper",
+      "date": "2014",
+      "url": "https://doi.org/10.12652/ksce.2014.34.1.0095",
+      "topics": [
+        "concrete-precast-insitu-print",
+        "cross-failure-repair"
+      ]
+    },
+    {
+      "id": "R8908",
+      "title": "Investigation of Various GFRP Shear Connectors for Insulated Precast Concrete Sandwich Wall Panels",
+      "publisher": "American Society of Civil Engineers (ASCE) (Journal of Composites for Construction)",
+      "type": "Paper",
+      "date": "2013-10",
+      "url": "https://doi.org/10.1061/(asce)cc.1943-5614.0000373",
+      "topics": [
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R8909",
+      "title": "Experimental and Numerical Investigation of Novel I-Shaped GFRP Connectors for Insulated Precast Concrete Sandwich Wall Panels",
+      "publisher": "American Society of Civil Engineers (ASCE) (Journal of Composites for Construction)",
+      "type": "Paper",
+      "date": "2020-10",
+      "url": "https://doi.org/10.1061/(asce)cc.1943-5614.0001053",
+      "topics": [
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R8910",
+      "title": "Finite Element Analysis on the Effect of Concrete Bridging on Thermal Conductivity of Sandwich (Insulated) Precast Wall Panels",
+      "publisher": "Horizon Research Publishing Co., Ltd. (Civil Engineering and Architecture)",
+      "type": "Paper",
+      "date": "2024-01",
+      "url": "https://doi.org/10.13189/cea.2024.120128",
+      "topics": [
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R8911",
+      "title": "Precast concrete double-tee connections, part 1: Tension behavior",
+      "publisher": "Precast/Prestressed Concrete Institute (PCI Journal)",
+      "type": "Paper",
+      "date": "2009-01-01",
+      "url": "https://doi.org/10.15554/pcij.01012009.49.66",
+      "topics": [
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R8912",
+      "title": "Structural Performance of Precast/Prestressed Bridge Double-Tee Girders Made of High-Strength Concrete, Welded Wire Reinforcement, and 18-mm-Diameter Strands",
+      "publisher": "American Society of Civil Engineers (ASCE) (Journal of Bridge Engineering)",
+      "type": "Paper",
+      "date": "2013-10",
+      "url": "https://doi.org/10.1061/(asce)be.1943-5592.0000458",
+      "topics": [
+        "concrete-precast-insitu-print",
+        "apps",
+        "concrete-hpc",
+        "concrete-structural",
+        "strength"
+      ]
+    },
+    {
+      "id": "R8913",
+      "title": "Precast concrete double-tee connectors, part 2: Shear behavior",
+      "publisher": "Precast/Prestressed Concrete Institute (PCI Journal)",
+      "type": "Paper",
+      "date": "2009-03-01",
+      "url": "https://doi.org/10.15554/pcij.03012009.97.115",
+      "topics": [
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R8914",
+      "title": "Energy-efficient algorithms of the steam curing for the in situ production of precast concrete members",
+      "publisher": "Elsevier BV (Energy and Buildings)",
+      "type": "Paper",
+      "date": "2013-09",
+      "url": "https://doi.org/10.1016/j.enbuild.2013.05.019",
+      "topics": [
+        "concrete-precast-insitu-print",
+        "field"
+      ]
+    },
+    {
+      "id": "R8915",
+      "title": "Low Temperature Curing of Precast Prestressed Concrete Products",
+      "publisher": "Precast/Prestressed Concrete Institute (PCI Journal)",
+      "type": "Paper",
+      "date": "1977-07-01",
+      "url": "https://doi.org/10.15554/pcij.07011977.40.49",
+      "topics": [
+        "concrete-precast-insitu-print",
+        "field"
+      ]
+    },
+    {
+      "id": "R8916",
+      "title": "Influence of Printing Direction and Interlayer Printing Time on the Bond Characteristics and Hardened Mechanical Properties of Agro-Industrial Waste–Based 3D Printed Concrete",
+      "publisher": "American Society of Civil Engineers (ASCE) (Journal of Materials in Civil Engineering)",
+      "type": "Paper",
+      "date": "2025-04",
+      "url": "https://doi.org/10.1061/jmcee7.mteng-18196",
+      "topics": [
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R8917",
+      "title": "Seismic performance of innovative hybrid precast reinforced concrete beam-to-column connections",
+      "publisher": "Elsevier BV (Engineering Structures)",
+      "type": "Paper",
+      "date": "2020-01",
+      "url": "https://doi.org/10.1016/j.engstruct.2019.109886",
+      "topics": [
+        "concrete-precast-insitu-print",
+        "concrete-structural"
+      ]
+    },
+    {
+      "id": "R8918",
+      "title": "Seismic performance of precast reinforced concrete buildings with dowel pin connections",
+      "publisher": "Elsevier BV (Journal of Building Engineering)",
+      "type": "Paper",
+      "date": "2016-09",
+      "url": "https://doi.org/10.1016/j.jobe.2016.06.013",
+      "topics": [
+        "concrete-precast-insitu-print",
+        "concrete-structural"
+      ]
+    },
+    {
+      "id": "R8919",
+      "title": "Experimental study on seismic behavior of precast concrete beam-column joints using UHPC-based connections",
+      "publisher": "Elsevier BV (Structures)",
+      "type": "Paper",
+      "date": "2021-12",
+      "url": "https://doi.org/10.1016/j.istruc.2021.10.067",
+      "topics": [
+        "concrete-precast-insitu-print",
+        "concrete-hpc",
+        "concrete-structural"
+      ]
+    },
+    {
+      "id": "R8920",
+      "title": "Forecasting slipform labor productivity in the construction of reinforced concrete chimneys",
+      "publisher": "Elsevier BV (Ain Shams Engineering Journal)",
+      "type": "Paper",
+      "date": "2025-01",
+      "url": "https://doi.org/10.1016/j.asej.2024.103192",
+      "topics": [
+        "concrete-precast-insitu-print",
+        "concrete-structural"
+      ]
+    },
+    {
+      "id": "R8921",
+      "title": "Vibration Characteristics of Air-Entrained Concrete Based on Slipform Construction",
+      "publisher": "Trans Tech Publications, Ltd. (Applied Mechanics and Materials)",
+      "type": "Paper",
+      "date": "2012-10",
+      "url": "https://doi.org/10.4028/www.scientific.net/amm.204-208.1549",
+      "topics": [
+        "concrete-precast-insitu-print",
+        "field",
+        "binder-portland"
+      ]
+    },
+    {
+      "id": "R8922",
+      "title": "Mechanical Methods of Steel Placement For the Slipform Construction of Continuously Reinforced Concrete Pavements : Technical Paper",
+      "publisher": "Purdue University",
+      "type": "Report",
+      "date": "1971",
+      "url": "https://doi.org/10.5703/1288284313807",
+      "topics": [
+        "concrete-precast-insitu-print",
+        "concrete-structural",
+        "pavement"
+      ]
+    },
+    {
+      "id": "R8923",
+      "title": "Mechanical behaviour of structural concrete with ground recycled concrete cement and mixed recycled aggregate",
+      "publisher": "Elsevier BV (Journal of Cleaner Production)",
+      "type": "Paper",
+      "date": "2020-12",
+      "url": "https://doi.org/10.1016/j.jclepro.2020.122913",
+      "topics": [
+        "concrete-circular",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8924",
+      "title": "Structural behaviour of prestressed concrete sleepers produced with high performance recycled aggregate concrete",
+      "publisher": "Springer Science and Business Media LLC (Materials and Structures)",
+      "type": "Paper",
+      "date": "2017-02",
+      "url": "https://doi.org/10.1617/s11527-016-0966-6",
+      "topics": [
+        "concrete-circular",
+        "concrete-hpc",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8925",
+      "title": "IMPROVING THE STRUCTURAL BEHAVIOUR RC PRECAST CONCRETE BEAMS MADE OF RECYCLED AGGREGATE CONCRETE",
+      "publisher": "Vilnius Gediminas Technical University (JOURNAL OF CIVIL ENGINEERING AND MANAGEMENT)",
+      "type": "Paper",
+      "date": "2016-03-01",
+      "url": "https://doi.org/10.3846/13923730.2015.1023346",
+      "topics": [
+        "concrete-circular",
+        "concrete-precast-insitu-print",
+        "concrete-structural",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8926",
+      "title": "Comparison of recycled aggregate treatment methods on the performance for recycled concrete",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2020-02",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2019.117366",
+      "topics": [
+        "concrete-circular",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8927",
+      "title": "Influence of pre-treatment methods for recycled concrete aggregate on the performance of recycled concrete: A review",
+      "publisher": "Elsevier BV (Resources, Conservation and Recycling)",
+      "type": "Review paper",
+      "date": "2023-01",
+      "url": "https://doi.org/10.1016/j.resconrec.2022.106717",
+      "topics": [
+        "concrete-circular",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8928",
+      "title": "Development of nano-silica treatment methods to enhance recycled aggregate concrete",
+      "publisher": "Elsevier BV (Cement and Concrete Composites)",
+      "type": "Paper",
+      "date": "2021-04",
+      "url": "https://doi.org/10.1016/j.cemconcomp.2021.103963",
+      "topics": [
+        "concrete-circular",
+        "cross-mix",
+        "scm-emerging"
+      ]
+    },
+    {
+      "id": "R8929",
+      "title": "Bond strength between corroded steel reinforcement and recycled aggregate concrete",
+      "publisher": "Elsevier BV (Structures)",
+      "type": "Paper",
+      "date": "2019-06",
+      "url": "https://doi.org/10.1016/j.istruc.2019.02.001",
+      "topics": [
+        "concrete-circular",
+        "cross-mix",
+        "strength"
+      ]
+    },
+    {
+      "id": "R8930",
+      "title": "Evaluation of the Bond Strengths Between Concrete and Reinforcement as a Function of Recycled Concrete Aggregate Replacement Level",
+      "publisher": "Elsevier BV (Structures)",
+      "type": "Paper",
+      "date": "2018-11",
+      "url": "https://doi.org/10.1016/j.istruc.2018.08.012",
+      "topics": [
+        "concrete-circular",
+        "cross-mix",
+        "strength"
+      ]
+    },
+    {
+      "id": "R8931",
+      "title": "Bond position function between corroded reinforcement and recycled aggregate concrete using beam tests",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2016-11",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2016.10.008",
+      "topics": [
+        "concrete-circular",
+        "concrete-structural",
+        "cross-mix",
+        "cross-tests-codes"
+      ]
+    },
+    {
+      "id": "R8932",
+      "title": "Residue strength, water absorption and pore size distributions of recycled aggregate concrete after exposure to elevated temperatures",
+      "publisher": "Elsevier BV (Cement and Concrete Composites)",
+      "type": "Paper",
+      "date": "2014-10",
+      "url": "https://doi.org/10.1016/j.cemconcomp.2014.06.001",
+      "topics": [
+        "concrete-circular",
+        "cross-mix",
+        "strength"
+      ]
+    },
+    {
+      "id": "R8933",
+      "title": "Mitigation of the negative effects of recycled aggregate water absorption in concrete technology",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2017-02",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2016.12.132",
+      "topics": [
+        "concrete-circular",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8934",
+      "title": "Saline water absorption behavior and critical saturation degree of recycled aggregate concrete during freeze-thaw cycles",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2020-10",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2020.119640",
+      "topics": [
+        "concrete-circular",
+        "cross-durability",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8935",
+      "title": "Research progress on carbon dioxide curing of cementitious materials: a review",
+      "publisher": "Canadian Science Publishing (Canadian Journal of Civil Engineering)",
+      "type": "Review paper",
+      "date": "2025-06-01",
+      "url": "https://doi.org/10.1139/cjce-2024-0425",
+      "topics": [
+        "concrete-circular",
+        "field"
+      ]
+    },
+    {
+      "id": "R8936",
+      "title": "Carbon dioxide mineralization curing process and mechanism of a porous low carbon cementitious material composed of steel slag and cement",
+      "publisher": "Elsevier BV (Case Studies in Construction Materials)",
+      "type": "Paper",
+      "date": "2026-12",
+      "url": "https://doi.org/10.1016/j.cscm.2026.e06304",
+      "topics": [
+        "concrete-circular",
+        "scm-slag",
+        "field"
+      ]
+    },
+    {
+      "id": "R8937",
+      "title": "A Review on Alkali-Silica Reaction Evolution in Recycled Aggregate Concrete",
+      "publisher": "MDPI AG (Materials)",
+      "type": "Review paper",
+      "date": "2020-06-09",
+      "url": "https://doi.org/10.3390/ma13112625",
+      "topics": [
+        "concrete-circular",
+        "cross-durability",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8938",
+      "title": "Overall assessment of alkali-silica reaction affected recycled concrete aggregate mixtures derived from construction and demolition waste",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2021-04",
+      "url": "https://doi.org/10.1016/j.cemconres.2020.106350",
+      "topics": [
+        "concrete-circular",
+        "cross-durability",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8939",
+      "title": "Concrete containing recycled concrete coarse aggregate and crushed glass sand: Mitigating the effect of alkali–silica reaction",
+      "publisher": "Wiley (Structural Concrete)",
+      "type": "Paper",
+      "date": "2024-10",
+      "url": "https://doi.org/10.1002/suco.202301029",
+      "topics": [
+        "concrete-circular",
+        "cross-mix",
+        "scm-emerging"
+      ]
+    },
+    {
+      "id": "R8940",
+      "title": "Development of Low-Shrinkage Rapid Set Composite and Simulation of Shrinkage Cracking in Concrete Patch Repair",
+      "publisher": "American Society of Civil Engineers (International Conference on Transportation and Development 2018)",
+      "type": "Conference paper",
+      "date": "2018-07-12",
+      "url": "https://doi.org/10.1061/9780784481554.022",
+      "topics": [
+        "concrete-repair-grout-overlay",
+        "microcracking",
+        "cross-failure-repair"
+      ]
+    },
+    {
+      "id": "R8941",
+      "title": "Towards improved cracking resistance in concrete patch repair mortars",
+      "publisher": "CRC Press (Concrete Repair, Rehabilitation and Retrofitting IV)",
+      "type": "Book chapter",
+      "date": "2015-09-17",
+      "url": "https://doi.org/10.1201/b18972-93",
+      "topics": [
+        "concrete-repair-grout-overlay",
+        "microcracking",
+        "cross-failure-repair"
+      ]
+    },
+    {
+      "id": "R8942",
+      "title": "Influence of Redispersible Polymer Type and Content on Restrained Shrinkage Cracking in Non-Structural Concrete Patch Repair Mortars",
+      "publisher": "Trans Tech Publications, Ltd. (Materials Science Forum)",
+      "type": "Paper",
+      "date": "2025-10-28",
+      "url": "https://doi.org/10.4028/p-luex8m",
+      "topics": [
+        "concrete-repair-grout-overlay",
+        "microcracking",
+        "cross-failure-repair"
+      ]
+    },
+    {
+      "id": "R8943",
+      "title": "Application of Shotcrete in the Repair and Rehabilitation of Concrete Structures: A State-of-the-Art Review",
+      "publisher": "MDPI AG (Construction Materials)",
+      "type": "Review paper",
+      "date": "2026-09-14",
+      "url": "https://doi.org/10.3390/constrmater6050064",
+      "topics": [
+        "concrete-repair-grout-overlay",
+        "cross-failure-repair"
+      ]
+    },
+    {
+      "id": "R8944",
+      "title": "USING SHOTCRETE FOR REPAIR OF CONCRETE STRUCTURES IN A HIGH PURITY OXYGEN ACTIVATED SLUDGE SYSTEM",
+      "publisher": "Water Environment Federation (Proceedings of the Water Environment Federation)",
+      "type": "Paper",
+      "date": "2000-01-01",
+      "url": "https://doi.org/10.2175/193864700784546053",
+      "topics": [
+        "concrete-repair-grout-overlay",
+        "cross-failure-repair"
+      ]
+    },
+    {
+      "id": "R8945",
+      "title": "Performance and hydration study of ultra-fine sulfoaluminate cement-based double liquid grouting material",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2017-02",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2016.11.135",
+      "topics": [
+        "concrete-repair-grout-overlay",
+        "binder-cac-csa",
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R8946",
+      "title": "Effect of fluorogypsum and KH2PO4 on physical properties and hydration mechanisms of aluminate cement based grouting materials",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2024-02",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2024.135346",
+      "topics": [
+        "concrete-repair-grout-overlay",
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R8947",
+      "title": "Effect of superplasticizers on hydration kinetics of ultrafine sulfoaluminate cement-based grouting material",
+      "publisher": "Elsevier BV (Thermochimica Acta)",
+      "type": "Paper",
+      "date": "2021-09",
+      "url": "https://doi.org/10.1016/j.tca.2021.178988",
+      "topics": [
+        "concrete-repair-grout-overlay",
+        "binder-cac-csa",
+        "cross-chemistry",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8948",
+      "title": "Biologically Induced Self Healing Concrete: A Futuristic Solution for Crack Repair",
+      "publisher": "Nepal Journals Online (JOL) (International Journal of Applied Sciences and Biotechnology)",
+      "type": "Paper",
+      "date": "2013-09-25",
+      "url": "https://doi.org/10.3126/ijasbt.v1i3.8582",
+      "topics": [
+        "concrete-repair-grout-overlay",
+        "microcracking",
+        "cross-failure-repair"
+      ]
+    },
+    {
+      "id": "R8949",
+      "title": "Prediction of crack repair percentage in self-healing concrete using machine learning",
+      "publisher": "Springer Science and Business Media LLC (Scientific Reports)",
+      "type": "Paper",
+      "date": "2025-12-09",
+      "url": "https://doi.org/10.1038/s41598-025-30158-3",
+      "topics": [
+        "concrete-repair-grout-overlay",
+        "microcracking",
+        "cross-failure-repair"
+      ]
+    },
+    {
+      "id": "R8950",
+      "title": "Predicting the crack repair rate of self-healing concrete using soft-computing tools",
+      "publisher": "Elsevier BV (Materials Today Communications)",
+      "type": "Paper",
+      "date": "2024-03",
+      "url": "https://doi.org/10.1016/j.mtcomm.2024.108043",
+      "topics": [
+        "concrete-repair-grout-overlay",
+        "microcracking",
+        "cross-failure-repair"
+      ]
+    },
+    {
+      "id": "R8951",
+      "title": "Low-Cycle Fatigue Testing of High-Performance Concrete Bonded Overlay–Bridge Deck Slab Systems",
+      "publisher": "American Society of Civil Engineers (ASCE) (Journal of Bridge Engineering)",
+      "type": "Paper",
+      "date": "2007-07",
+      "url": "https://doi.org/10.1061/(asce)1084-0702(2007)12:4(419)",
+      "topics": [
+        "concrete-repair-grout-overlay",
+        "apps",
+        "concrete-hpc",
+        "concrete-structural",
+        "cross-tests-codes"
+      ]
+    },
+    {
+      "id": "R8952",
+      "title": "Development of Ultra-High-Performance Concrete (UHPC) for Bridge Deck Overlay",
+      "publisher": "Iowa State University Digital Press (Third International Interactive Symposium on Ultra-High Performance Concrete)",
+      "type": "Conference paper",
+      "date": "2023-06-04",
+      "url": "https://doi.org/10.21838/uhpc.16671",
+      "topics": [
+        "concrete-repair-grout-overlay",
+        "apps",
+        "concrete-hpc"
+      ]
+    },
+    {
+      "id": "R8953",
+      "title": "Certification of standard reference material® 46h: fineness of cement - addition of Blaine and particle size distribution",
+      "publisher": "National Institute of Standards and Technology",
+      "type": "Report",
+      "date": "2018-08",
+      "url": "https://doi.org/10.6028/nist.sp.260-190",
+      "topics": [
+        "standards"
+      ]
+    },
+    {
+      "id": "R8954",
+      "title": "Standard Test Method for Fineness of Hydraulic Cement by Air Jet Sieving at 45-m (No. 325)",
+      "publisher": "ASTM International",
+      "type": "Standard",
+      "date": null,
+      "url": "https://doi.org/10.1520/c1891",
+      "topics": [
+        "standards",
+        "cross-tests-codes"
+      ]
+    },
+    {
+      "id": "R8955",
+      "title": "Standard method of test for fineness of portland cement by the turbidimeter",
+      "publisher": "Editorial CSIC (Materiales de Construcción)",
+      "type": "Paper",
+      "date": "1955-04-30",
+      "url": "https://doi.org/10.3989/mc.1955.v05.i061.2479",
+      "topics": [
+        "standards",
+        "binder-portland",
+        "cross-tests-codes"
+      ]
+    },
+    {
+      "id": "R8956",
+      "title": "Performance Evaluation of Pebble Concrete for Pavement: A Study on the Sucre Highway Project",
+      "publisher": "MDPI AG (Materials)",
+      "type": "Paper",
+      "date": "2024-10-12",
+      "url": "https://doi.org/10.3390/ma17204994",
+      "topics": [
+        "dot",
+        "pavement"
+      ]
+    },
+    {
+      "id": "R8957",
+      "title": "Study on influencing factors of bond performance between cement concrete pavement and overlay layer in highway tunnel",
+      "publisher": "SPIE (Sixth International Conference on Electromechanical Control Technology and Transportation (ICECTT 2021))",
+      "type": "Conference paper",
+      "date": "2022-02-07",
+      "url": "https://doi.org/10.1117/12.2623972",
+      "topics": [
+        "dot",
+        "concrete-repair-grout-overlay",
+        "pavement"
+      ]
+    },
+    {
+      "id": "R8958",
+      "title": "Carbon Footprint Evaluation of a Ready-Mixed Concrete Plant",
+      "publisher": "AVES YAYINCILIK A.Ş. (NanoEra)",
+      "type": "Paper",
+      "date": "2023-06-26",
+      "url": "https://doi.org/10.5152/nanoera.2023.1233774",
+      "topics": [
+        "carbon",
+        "supply",
+        "cross-environment-cost"
+      ]
+    },
+    {
+      "id": "R8959",
+      "title": "Corporate carbon footprint analysis of ready-mixed concrete facilities",
+      "publisher": "Golden Light Publishing (4th International Civil Engineering & Architecture Conference Volume 1: Civil Engineering)",
+      "type": "Conference paper",
+      "date": "2025-07-01",
+      "url": "https://doi.org/10.31462/icearc2025_ce_mat_107",
+      "topics": [
+        "carbon",
+        "supply",
+        "cross-environment-cost"
+      ]
+    },
+    {
+      "id": "R8960",
+      "title": "Investigation of the embodied carbon-water footprint of ready-mixed concrete mixtures in four U.S. metropolitans",
+      "publisher": "CRC Press (Structures and Architecture)",
+      "type": "Book chapter",
+      "date": "2025-06-30",
+      "url": "https://doi.org/10.1201/9781003658641-168",
+      "topics": [
+        "carbon",
+        "supply",
+        "cross-environment-cost"
+      ]
+    },
+    {
+      "id": "R8961",
+      "title": "Assessment of the CO2 emission and cost reduction performance of a low-carbon-emission concrete mix design using an optimal mix design system",
+      "publisher": "Elsevier BV (Renewable and Sustainable Energy Reviews)",
+      "type": "Paper",
+      "date": "2013-09",
+      "url": "https://doi.org/10.1016/j.rser.2013.05.013",
+      "topics": [
+        "carbon",
+        "mix",
+        "cross-environment-cost"
+      ]
+    },
+    {
+      "id": "R8962",
+      "title": "Residual-corrected stacking ensemble learning for concrete strength prediction and optimization of low-carbon mix design",
+      "publisher": "AIP Publishing (AIP Advances)",
+      "type": "Paper",
+      "date": "2025-11-01",
+      "url": "https://doi.org/10.1063/5.0297693",
+      "topics": [
+        "carbon",
+        "mix",
+        "strength"
+      ]
+    },
+    {
+      "id": "R8963",
+      "title": "Towards Carbon-Negative Concrete Using Low-Carbon Binders and Carbonated Recycled Aggregates: MAA-Based Mix Design Optimization, Carbon Emission and Cost Assessment",
+      "publisher": "MDPI AG (Buildings)",
+      "type": "Paper",
+      "date": "2026-01-22",
+      "url": "https://doi.org/10.3390/buildings16020462",
+      "topics": [
+        "carbon",
+        "mix",
+        "concrete-circular",
+        "cross-mix",
+        "cross-environment-cost"
+      ]
+    },
+    {
+      "id": "R8964",
+      "title": "A large-scale life-cycle assessment of recycled aggregate concrete: The influence of functional unit, emissions allocation and carbon dioxide uptake",
+      "publisher": "Elsevier BV (Journal of Cleaner Production)",
+      "type": "Paper",
+      "date": "2020-03",
+      "url": "https://doi.org/10.1016/j.jclepro.2019.119243",
+      "topics": [
+        "carbon",
+        "concrete-circular",
+        "cross-mix",
+        "cross-environment-cost"
+      ]
+    },
+    {
+      "id": "R8965",
+      "title": "Impact of the selection of functional unit on the life cycle assessment of green concrete",
+      "publisher": "Springer Science and Business Media LLC (The International Journal of Life Cycle Assessment)",
+      "type": "Paper",
+      "date": "2017-12",
+      "url": "https://doi.org/10.1007/s11367-017-1284-0",
+      "topics": [
+        "carbon",
+        "cross-environment-cost"
+      ]
+    },
+    {
+      "id": "R8966",
+      "title": "Effects of mix design and functional unit on life cycle assessment of recycled aggregate concrete: Evidence from CO2 concrete",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2022-09",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2022.128712",
+      "topics": [
+        "carbon",
+        "mix",
+        "concrete-circular",
+        "cross-mix",
+        "cross-environment-cost"
+      ]
+    },
+    {
+      "id": "R8967",
+      "title": "Techno-Economic Analysis of a Solar Calciner for CO2 Emissions Reduction in the Chilean Cement Industry",
+      "publisher": "TIB Open Publishing (SolarPACES Conference Proceedings)",
+      "type": "Paper",
+      "date": "2025-10-14",
+      "url": "https://doi.org/10.52825/solarpaces.v3i.2340",
+      "topics": [
+        "carbon",
+        "supply",
+        "cross-supply-region",
+        "cross-environment-cost"
+      ]
+    },
+    {
+      "id": "R8968",
+      "title": "CO2 uptake by carbonation of concrete during life cycle of building structures",
+      "publisher": "Springer Science and Business Media LLC (Journal of Building Pathology and Rehabilitation)",
+      "type": "Paper",
+      "date": "2016-12",
+      "url": "https://doi.org/10.1007/s41024-016-0010-9",
+      "topics": [
+        "carbon",
+        "cross-durability",
+        "cross-environment-cost"
+      ]
+    },
+    {
+      "id": "R8969",
+      "title": "Evaluation of the Carbon Dioxide Uptake of Slag-Blended Concrete Structures, Considering the Effect of Carbonation",
+      "publisher": "MDPI AG (Sustainability)",
+      "type": "Paper",
+      "date": "2016-03-30",
+      "url": "https://doi.org/10.3390/su8040312",
+      "topics": [
+        "carbon",
+        "binder-blended",
+        "scm-slag",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R8970",
+      "title": "Impact of zeta potential of early cement hydration phases on superplasticizer adsorption",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2007-04",
+      "url": "https://doi.org/10.1016/j.cemconres.2007.01.007",
+      "topics": [
+        "fresh",
+        "cross-chemistry",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8971",
+      "title": "Correlations of the dispersing capability of NSF and PCE types of superplasticizer and their impacts on cement hydration with the adsorption in fresh cement pastes",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2015-03",
+      "url": "https://doi.org/10.1016/j.cemconres.2014.11.009",
+      "topics": [
+        "fresh",
+        "cross-chemistry",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8972",
+      "title": "The adsorption behavior of PNS superplasticizer and its relation to fluidity of cement paste",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2000-06",
+      "url": "https://doi.org/10.1016/s0008-8846(00)00256-8",
+      "topics": [
+        "fresh",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8973",
+      "title": "Comparison of Slump Cone and V-B Tests as Measures of Workability for Fiber-Reinforced and Plain Concrete",
+      "publisher": "ASTM International (Cement, Concrete, and Aggregates)",
+      "type": "Paper",
+      "date": "1987-07-01",
+      "url": "https://doi.org/10.1520/cca10400j",
+      "topics": [
+        "fresh",
+        "concrete-fibers",
+        "cross-tests-codes"
+      ]
+    },
+    {
+      "id": "R8974",
+      "title": "Prediction of nonlinear pumping pressure loss of concrete induced by rheological property changes",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2023-07",
+      "url": "https://doi.org/10.1016/j.cemconres.2023.107182",
+      "topics": [
+        "fresh",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8975",
+      "title": "Effect of viscosity modifier admixture on Portland cement paste hydration and microstructure",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2019-07",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2019.04.020",
+      "topics": [
+        "fresh",
+        "binder-portland",
+        "cross-chemistry",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8976",
+      "title": "Understanding hydration process and paste viscosity evolution of magnesium potassium phosphate cement",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2023-07",
+      "url": "https://doi.org/10.1016/j.cemconres.2023.107177",
+      "topics": [
+        "fresh",
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R8977",
+      "title": "BASIC STUDY ON THE VISCOSITY CHANGE PROCESS OF CEMENT PASTE BY FLOCCULATION AND HYDRATION",
+      "publisher": "Japan Cement Association (Cement Science and Concrete Technology)",
+      "type": "Paper",
+      "date": "2012",
+      "url": "https://doi.org/10.14250/cement.66.653",
+      "topics": [
+        "fresh",
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R8978",
+      "title": "Admixture compatibility with natural supplementary cementitious materials",
+      "publisher": "Elsevier BV (Cement and Concrete Composites)",
+      "type": "Paper",
+      "date": "2020-09",
+      "url": "https://doi.org/10.1016/j.cemconcomp.2020.103683",
+      "topics": [
+        "fresh",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8979",
+      "title": "The Use of Chemical Admixtures in Concrete. Part I: Admixture-Cement Compatibility",
+      "publisher": "American Society of Civil Engineers (ASCE) (Journal of Performance of Constructed Facilities)",
+      "type": "Paper",
+      "date": "2005-11",
+      "url": "https://doi.org/10.1061/(asce)0887-3828(2005)19:4(263)",
+      "topics": [
+        "fresh",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8980",
+      "title": "Compatibility issues of cement with water reducing admixture in concrete",
+      "publisher": "Elsevier BV (Perspectives in Science)",
+      "type": "Paper",
+      "date": "2016-09",
+      "url": "https://doi.org/10.1016/j.pisc.2016.04.055",
+      "topics": [
+        "fresh",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R8981",
+      "title": "Diamond-Shaped Strength Control Prediction Model for CSG Dam Concrete Considering the Compressive Strength and Vebe Test Results",
+      "publisher": "Korea Concrete Institute (Journal of the Korea Concrete Institute)",
+      "type": "Paper",
+      "date": "2026-08-31",
+      "url": "https://doi.org/10.4334/jkci.2026.38.4.561",
+      "topics": [
+        "fresh",
+        "concrete-mass-rcc",
+        "cross-tests-codes",
+        "strength"
+      ]
+    },
+    {
+      "id": "R8982",
+      "title": "Influence of heat curing on the pore structure and compressive strength of self-compacting concrete (SCC)",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2006-05",
+      "url": "https://doi.org/10.1016/j.cemconres.2005.12.004",
+      "topics": [
+        "strength",
+        "concrete-scc",
+        "field"
+      ]
+    },
+    {
+      "id": "R8983",
+      "title": "Effect of Mix Constituents and Curing Conditions on Compressive Strength of Sustainable Self-Consolidating Concrete",
+      "publisher": "MDPI AG (Sustainability)",
+      "type": "Paper",
+      "date": "2019-04-08",
+      "url": "https://doi.org/10.3390/su11072094",
+      "topics": [
+        "strength",
+        "concrete-scc",
+        "field"
+      ]
+    },
+    {
+      "id": "R8984",
+      "title": "Effect of Curing Method and Final Moisture Condition on Compressive Strength of Concrete",
+      "publisher": "American Concrete Institute (ACI Journal Proceedings)",
+      "type": "Paper",
+      "date": "1986",
+      "url": "https://doi.org/10.14359/10658",
+      "topics": [
+        "strength",
+        "field"
+      ]
+    },
+    {
+      "id": "R8985",
+      "title": "Carbonated MgO concrete with improved performance: The influence of temperature and hydration agent on hydration, carbonation and strength gain",
+      "publisher": "Elsevier BV (Cement and Concrete Composites)",
+      "type": "Paper",
+      "date": "2017-09",
+      "url": "https://doi.org/10.1016/j.cemconcomp.2017.06.006",
+      "topics": [
+        "strength",
+        "cross-durability",
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R8986",
+      "title": "Nondestructive Wireless Monitoring of Early-Age Concrete Strength Gain Using an Innovative Electromechanical Impedance Sensing System",
+      "publisher": "Wiley (Smart Materials Research)",
+      "type": "Paper",
+      "date": "2013-04-16",
+      "url": "https://doi.org/10.1155/2013/932568",
+      "topics": [
+        "strength",
+        "cross-tests-codes"
+      ]
+    },
+    {
+      "id": "R8987",
+      "title": "Effect of Sand Replacement on the Early-Age Strength Gain and Long-Term Corrosion-Resisting Characteristics of Fy Ash Concrete",
+      "publisher": "American Concrete Institute (ACI Materials Journal)",
+      "type": "Paper",
+      "date": "1989",
+      "url": "https://doi.org/10.14359/1856",
+      "topics": [
+        "strength",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R8988",
+      "title": "Effect of silica fume and ground pumice on compressive strength and modulus of elasticity of high strength concrete",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2013-12",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2013.08.091",
+      "topics": [
+        "strength",
+        "scm-natural",
+        "scm-silica",
+        "concrete-hpc",
+        "cross-mechanics"
+      ]
+    },
+    {
+      "id": "R8989",
+      "title": "Compressive strength and modulus of elasticity of freshly compressed concrete",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2012-09",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2012.02.055",
+      "topics": [
+        "strength",
+        "cross-mechanics"
+      ]
+    },
+    {
+      "id": "R8990",
+      "title": "Analyzing the Relationship between Compressive Strength and Modulus of Elasticity in Concrete with Ladle Furnace Slag",
+      "publisher": "MDPI AG (Buildings)",
+      "type": "Paper",
+      "date": "2023-12-13",
+      "url": "https://doi.org/10.3390/buildings13123100",
+      "topics": [
+        "strength",
+        "scm-slag",
+        "cross-mechanics"
+      ]
+    },
+    {
+      "id": "R8991",
+      "title": "The assessment of the compressive strength and thickness of concrete structures using nondestructive testing and an artificial neural network",
+      "publisher": "Informa UK Limited (Nondestructive Testing and Evaluation)",
+      "type": "Paper",
+      "date": "2009-09",
+      "url": "https://doi.org/10.1080/10589750802375970",
+      "topics": [
+        "strength",
+        "cross-tests-codes"
+      ]
+    },
+    {
+      "id": "R8992",
+      "title": "A New Nomogram Proposal to Determine Concrete Compressive Strength by Combined Nondestructive Testing Methods",
+      "publisher": "Informa UK Limited (Research in Nondestructive Evaluation)",
+      "type": "Paper",
+      "date": "2018-01-02",
+      "url": "https://doi.org/10.1080/09349847.2016.1195466",
+      "topics": [
+        "strength",
+        "cross-tests-codes"
+      ]
+    },
+    {
+      "id": "R8993",
+      "title": "Tensile Strength Prediction in Concrete Using Nondestructive Testing Techniques",
+      "publisher": "Informa UK Limited (Research in Nondestructive Evaluation)",
+      "type": "Paper",
+      "date": "2006-12",
+      "url": "https://doi.org/10.1080/09349840600981112",
+      "topics": [
+        "strength",
+        "cross-mechanics",
+        "cross-tests-codes"
+      ]
+    },
+    {
+      "id": "R8994",
+      "title": "A humidity-adjusted maturity function for the early age strength prediction of concrete",
+      "publisher": "Elsevier BV (Cement and Concrete Composites)",
+      "type": "Paper",
+      "date": "2008-07",
+      "url": "https://doi.org/10.1016/j.cemconcomp.2008.02.006",
+      "topics": [
+        "strength",
+        "field"
+      ]
+    },
+    {
+      "id": "R8995",
+      "title": "AI driven prediction of early age compressive strength in ultra high performance fiber reinforced concrete",
+      "publisher": "Springer Science and Business Media LLC (Scientific Reports)",
+      "type": "Paper",
+      "date": "2025-06-26",
+      "url": "https://doi.org/10.1038/s41598-025-06725-z",
+      "topics": [
+        "strength",
+        "concrete-fibers",
+        "concrete-hpc",
+        "concrete-structural"
+      ]
+    },
+    {
+      "id": "R8996",
+      "title": "Real-time prediction of early concrete compressive strength using AI and hydration monitoring",
+      "publisher": "Springer Science and Business Media LLC (Scientific Reports)",
+      "type": "Paper",
+      "date": "2025-05-02",
+      "url": "https://doi.org/10.1038/s41598-025-97060-w",
+      "topics": [
+        "strength",
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R8997",
+      "title": "Evaluating the co-relationship between concrete flexural tensile strength and compressive strength",
+      "publisher": "Inderscience Publishers (International Journal of Structural Engineering)",
+      "type": "Paper",
+      "date": "2014",
+      "url": "https://doi.org/10.1504/ijstructe.2014.060902",
+      "topics": [
+        "strength",
+        "cross-mechanics"
+      ]
+    },
+    {
+      "id": "R8998",
+      "title": "Prediction of Concrete Tensile Strength from its Compressive Strength: an Evaluation of Existing Relations for Normal Weight Concrete",
+      "publisher": "American Concrete Institute (ACI Materials Journal)",
+      "type": "Paper",
+      "date": "1991",
+      "url": "https://doi.org/10.14359/1942",
+      "topics": [
+        "strength",
+        "cross-mechanics"
+      ]
+    },
+    {
+      "id": "R8999",
+      "title": "Experimental and Numerical Study to Determine the Relationship between Tensile Strength and Compressive Strength of Concrete",
+      "publisher": "Ital Publication (Civil Engineering Journal)",
+      "type": "Paper",
+      "date": "2018-11-30",
+      "url": "https://doi.org/10.28991/cej-03091198",
+      "topics": [
+        "strength",
+        "cross-mechanics"
+      ]
+    },
+    {
+      "id": "R9000",
+      "title": "Specimen shape and size effects on the concrete compressive strength under static and dynamic tests",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2018-02",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2017.11.069",
+      "topics": [
+        "strength",
+        "cross-mechanics",
+        "cross-tests-codes"
+      ]
+    },
+    {
+      "id": "R9001",
+      "title": "Effects of specimen size and shape on compressive and tensile strengths of self-compacting concrete with or without fibres",
+      "publisher": "Emerald (Magazine of Concrete Research)",
+      "type": "Paper",
+      "date": "2013-08",
+      "url": "https://doi.org/10.1680/macr.13.00016",
+      "topics": [
+        "strength",
+        "concrete-fibers",
+        "concrete-scc",
+        "cross-mechanics"
+      ]
+    },
+    {
+      "id": "R9002",
+      "title": "Effect of specimen size and shape on compressive strength of concrete containing fly ash: Application of genetic programming for design",
+      "publisher": "Elsevier BV (Materials & Design (1980-2015))",
+      "type": "Paper",
+      "date": "2014-04",
+      "url": "https://doi.org/10.1016/j.matdes.2013.10.073",
+      "topics": [
+        "strength",
+        "scm-flyash"
+      ]
+    },
+    {
+      "id": "R9003",
+      "title": "Tensile strength of plain concrete under sustained load by PT machine",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2019-06",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2019.03.005",
+      "topics": [
+        "strength",
+        "cross-mechanics"
+      ]
+    },
+    {
+      "id": "R9004",
+      "title": "Strength and failure of concrete under short-term, cyclic and sustained loading",
+      "publisher": "Elsevier (Advanced Concrete Technology)",
+      "type": "Book chapter",
+      "date": "2003",
+      "url": "https://doi.org/10.1016/b978-075065686-3/50253-6",
+      "topics": [
+        "strength"
+      ]
+    },
+    {
+      "id": "R9005",
+      "title": "Investigations on the ageing of GFRP rebar-concrete bond under sustained load for a high strength concrete",
+      "publisher": "Elsevier BV (Procedia Structural Integrity)",
+      "type": "Paper",
+      "date": "2024",
+      "url": "https://doi.org/10.1016/j.prostr.2024.09.399",
+      "topics": [
+        "strength",
+        "concrete-hpc"
+      ]
+    },
+    {
+      "id": "R9006",
+      "title": "Damage Mechanism and Modeling of Concrete in Freeze–Thaw Cycles: A Review",
+      "publisher": "MDPI AG (Buildings)",
+      "type": "Review paper",
+      "date": "2022-08-28",
+      "url": "https://doi.org/10.3390/buildings12091317",
+      "topics": [
+        "durability",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9007",
+      "title": "Study of Damage Mechanism and Evolution Model of Concrete under Freeze–Thaw Cycles",
+      "publisher": "MDPI AG (Applied Sciences)",
+      "type": "Paper",
+      "date": "2024-08-30",
+      "url": "https://doi.org/10.3390/app14177693",
+      "topics": [
+        "durability",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9008",
+      "title": "Mechanism Analysis of Freeze–Thaw Cycles and Chloride Erosion on Damage to Recycled Aggregate Concrete",
+      "publisher": "American Society of Civil Engineers (ASCE) (Journal of Cold Regions Engineering)",
+      "type": "Paper",
+      "date": "2025-09",
+      "url": "https://doi.org/10.1061/jcrgei.creng-920",
+      "topics": [
+        "durability",
+        "concrete-circular",
+        "cross-durability",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R9009",
+      "title": "Carbonation of concrete: the role of CO2 concentration, relative humidity and CO2 buffer capacity",
+      "publisher": "Springer Science and Business Media LLC (Materials and Structures)",
+      "type": "Paper",
+      "date": "2017-02",
+      "url": "https://doi.org/10.1617/s11527-016-0917-2",
+      "topics": [
+        "durability",
+        "cross-durability",
+        "cross-environment-cost"
+      ]
+    },
+    {
+      "id": "R9010",
+      "title": "The role of relative humidity and cement type on carbonation resistance of concrete",
+      "publisher": "Elsevier BV (Alexandria Engineering Journal)",
+      "type": "Paper",
+      "date": "2019-12",
+      "url": "https://doi.org/10.1016/j.aej.2019.10.008",
+      "topics": [
+        "durability",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9011",
+      "title": "Effects of temperature, relative humidity and carbon dioxide concentration on concrete carbonation",
+      "publisher": "Emerald (Magazine of Concrete Research)",
+      "type": "Paper",
+      "date": "2020-09",
+      "url": "https://doi.org/10.1680/jmacr.18.00496",
+      "topics": [
+        "durability",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9012",
+      "title": "Effects of cyclic chloride exposure on penetration of concrete cover",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "1999-09",
+      "url": "https://doi.org/10.1016/s0008-8846(99)00073-3",
+      "topics": [
+        "durability",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9013",
+      "title": "Cover cracking of reinforced concrete due to rebar corrosion induced by chloride penetration",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2011-08",
+      "url": "https://doi.org/10.1016/j.cemconres.2011.04.008",
+      "topics": [
+        "durability",
+        "microcracking",
+        "cross-durability",
+        "concrete-structural"
+      ]
+    },
+    {
+      "id": "R9014",
+      "title": "Quality and Cover Thickness of Concrete Based on the Estimation of Chloride Penetration in Marine Environments",
+      "publisher": "American Concrete Institute (SP-109: Concrete in Marine Environment)",
+      "type": "Conference paper",
+      "date": "1988",
+      "url": "https://doi.org/10.14359/2124",
+      "topics": [
+        "durability",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9015",
+      "title": "Empirical Models to Predict Concrete Expansion Caused by Sulfate Attack",
+      "publisher": "American Concrete Institute (ACI Materials Journal)",
+      "type": "Paper",
+      "date": "2000",
+      "url": "https://doi.org/10.14359/818",
+      "topics": [
+        "durability",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9016",
+      "title": "Effects of Cement Type and Water to Cement Ratio on Concrete Expansion Caused by Sulfate Attack",
+      "publisher": "Elsevier (Structural Engineering, Mechanics and Computation)",
+      "type": "Book chapter",
+      "date": "2001",
+      "url": "https://doi.org/10.1016/b978-008043948-8/50181-8",
+      "topics": [
+        "durability",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9017",
+      "title": "Experimental Asymptotic Analysis of Expansion of Concrete Exposed to Sulfate Attack",
+      "publisher": "American Concrete Institute (ACI Materials Journal)",
+      "type": "Paper",
+      "date": "2008",
+      "url": "https://doi.org/10.14359/19208",
+      "topics": [
+        "durability",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9018",
+      "title": "Durability of Normal and Lghtweight Prestressed Concrete Beams in Marine Environment",
+      "publisher": "American Concrete Institute (SP-109: Concrete in Marine Environment)",
+      "type": "Conference paper",
+      "date": "1988",
+      "url": "https://doi.org/10.14359/2011",
+      "topics": [
+        "durability",
+        "cross-durability",
+        "concrete-structural"
+      ]
+    },
+    {
+      "id": "R9019",
+      "title": "Durability of Fiber Reinforced Concrete in a Severe Marine Environment",
+      "publisher": "American Concrete Institute (SP-100: Concrete Durability: Proceedings of Katharine and Bryant Mather International Symposium)",
+      "type": "Conference paper",
+      "date": "1987",
+      "url": "https://doi.org/10.14359/2034",
+      "topics": [
+        "durability",
+        "concrete-fibers",
+        "cross-durability",
+        "concrete-structural"
+      ]
+    },
+    {
+      "id": "R9020",
+      "title": "Durability of Concrete Exposed to Marine Environment--A Fresh Look",
+      "publisher": "American Concrete Institute (SP-109: Concrete in Marine Environment)",
+      "type": "Conference paper",
+      "date": "1988",
+      "url": "https://doi.org/10.14359/1899",
+      "topics": [
+        "durability",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9021",
+      "title": "Test Method for Effectiveness of Pozzolans or Ground Blast-Furnace Slag in Preventing Excessive Expansion of Concrete Due to the Alkali-Silica Reaction",
+      "publisher": "ASTM International",
+      "type": "Standard",
+      "date": null,
+      "url": "https://doi.org/10.1520/c0441",
+      "topics": [
+        "durability",
+        "scm-natural",
+        "scm-slag",
+        "cross-durability",
+        "cross-tests-codes"
+      ]
+    },
+    {
+      "id": "R9022",
+      "title": "A methodology for durability-based service life design of reinforced concrete flexural members",
+      "publisher": "Emerald (Magazine of Concrete Research)",
+      "type": "Paper",
+      "date": "2003-06",
+      "url": "https://doi.org/10.1680/macr.2003.55.3.289",
+      "topics": [
+        "durability",
+        "cross-durability",
+        "concrete-structural"
+      ]
+    },
+    {
+      "id": "R9023",
+      "title": "Normative Service Life Of Concrete And Reinforced Concrete Structures And Principles Of Their Design Based On Durability Parameters",
+      "publisher": "Izdatelstvo PGS (Promyshlennoe i Grazhdanskoe Stroitel'stvo)",
+      "type": "Paper",
+      "date": "2019-06",
+      "url": "https://doi.org/10.33622/0869-7019.2019.06.13-22",
+      "topics": [
+        "durability",
+        "cross-durability",
+        "concrete-structural"
+      ]
+    },
+    {
+      "id": "R9024",
+      "title": "Conformity control of concrete durability parameters and its filtering effect on the design service life",
+      "publisher": "Wiley (Structural Concrete)",
+      "type": "Paper",
+      "date": "2022-04",
+      "url": "https://doi.org/10.1002/suco.202100459",
+      "topics": [
+        "durability",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9025",
+      "title": "Water absorption, permeability, and resistance to chloride-ion penetration of lightweight aggregate concrete",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2011-01",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2010.06.020",
+      "topics": [
+        "durability",
+        "cross-durability",
+        "cross-mix",
+        "concrete-lightweight"
+      ]
+    },
+    {
+      "id": "R9026",
+      "title": "Influence of bacteria on the compressive strength, water absorption and rapid chloride permeability of concrete incorporating silica fume",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2012-12",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2012.07.029",
+      "topics": [
+        "durability",
+        "scm-silica",
+        "cross-durability",
+        "strength"
+      ]
+    },
+    {
+      "id": "R9027",
+      "title": "Effects of bacterial remediation on compressive strength, water absorption, and chloride permeability of lightweight aggregate concrete",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2017-08",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2017.04.003",
+      "topics": [
+        "durability",
+        "cross-durability",
+        "cross-mix",
+        "strength",
+        "concrete-lightweight"
+      ]
+    },
+    {
+      "id": "R9028",
+      "title": "Activation of Early Age Strength in Fly Ash Blended Cement by Adding Limestone Calcined Clay (LC2) Pozzolan",
+      "publisher": "Springer Singapore (RILEM Bookseries)",
+      "type": "Book chapter",
+      "date": "2020",
+      "url": "https://doi.org/10.1007/978-981-15-2806-4_46",
+      "topics": [
+        "scm",
+        "scm-natural",
+        "binder-blended",
+        "scm-clay",
+        "scm-flyash"
+      ]
+    },
+    {
+      "id": "R9029",
+      "title": "Effects of Calcium Silicate Hydrate Seeding on the Strength and Durability of Calcined Clay Pozzolan Cement",
+      "publisher": "Wiley (Advances in Materials Science and Engineering)",
+      "type": "Paper",
+      "date": "2025-01",
+      "url": "https://doi.org/10.1155/amse/7864653",
+      "topics": [
+        "scm",
+        "scm-natural",
+        "scm-clay",
+        "cross-durability",
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R9030",
+      "title": "Effect of large amounts of natural pozzolan addition on properties of blended cements",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2005-06",
+      "url": "https://doi.org/10.1016/j.cemconres.2004.07.022",
+      "topics": [
+        "scm",
+        "scm-natural",
+        "binder-blended"
+      ]
+    },
+    {
+      "id": "R9031",
+      "title": "The long-term durability performance of gypsum–Portland cement–natural pozzolan blends",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2002-01",
+      "url": "https://doi.org/10.1016/s0008-8846(01)00637-8",
+      "topics": [
+        "scm",
+        "scm-natural",
+        "binder-portland",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9032",
+      "title": "Comparison of intergrinding and separate grinding for the production of natural pozzolan and GBFS-incorporated blended cements",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "1999-05",
+      "url": "https://doi.org/10.1016/s0008-8846(99)00039-3",
+      "topics": [
+        "scm",
+        "scm-natural",
+        "binder-blended"
+      ]
+    },
+    {
+      "id": "R9033",
+      "title": "The hydration and microstructure of ultra high-strength concrete with cement–silica fume–slag binder",
+      "publisher": "Elsevier BV (Cement and Concrete Composites)",
+      "type": "Paper",
+      "date": "2015-08",
+      "url": "https://doi.org/10.1016/j.cemconcomp.2015.04.013",
+      "topics": [
+        "scm",
+        "scm-silica",
+        "scm-slag",
+        "concrete-hpc",
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R9034",
+      "title": "The role of silica fume in the kinetics and mechanisms during the early stage of cement hydration",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2000-10",
+      "url": "https://doi.org/10.1016/s0008-8846(00)00374-4",
+      "topics": [
+        "scm",
+        "scm-silica",
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R9035",
+      "title": "Acceleration of cement hydration from supplementary cementitious materials: Performance comparison between silica fume and hydrophobic silica",
+      "publisher": "Elsevier BV (Cement and Concrete Composites)",
+      "type": "Paper",
+      "date": "2020-09",
+      "url": "https://doi.org/10.1016/j.cemconcomp.2020.103688",
+      "topics": [
+        "scm",
+        "scm-silica",
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R9036",
+      "title": "The Role of Supplementary Cementitious Materials (SCMs) in Ultra High Performance Concrete (UHPC): A Review",
+      "publisher": "MDPI AG (Materials)",
+      "type": "Review paper",
+      "date": "2021-03-17",
+      "url": "https://doi.org/10.3390/ma14061472",
+      "topics": [
+        "scm",
+        "concrete-hpc"
+      ]
+    },
+    {
+      "id": "R9037",
+      "title": "Effect of supplementary cementitious materials on durability of ultra-high-performance concrete: A review",
+      "publisher": "Elsevier BV (Cement and Concrete Composites)",
+      "type": "Review paper",
+      "date": "2025-10",
+      "url": "https://doi.org/10.1016/j.cemconcomp.2025.106198",
+      "topics": [
+        "scm",
+        "concrete-hpc",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9038",
+      "title": "Microstructure and shrinkage behavior of high-performance concrete containing supplementary cementitious materials",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2021-11",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2021.125045",
+      "topics": [
+        "scm",
+        "concrete-hpc"
+      ]
+    },
+    {
+      "id": "R9039",
+      "title": "Effect of metakaolin substitution on physical, mechanical and hydration process of White Portland cement",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2015-10",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2015.07.125",
+      "topics": [
+        "scm",
+        "binder-portland",
+        "scm-clay",
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R9040",
+      "title": "The early hydration of metakaolin blended cements by non-contact impedance measurement",
+      "publisher": "Elsevier BV (Cement and Concrete Composites)",
+      "type": "Paper",
+      "date": "2018-09",
+      "url": "https://doi.org/10.1016/j.cemconcomp.2018.06.001",
+      "topics": [
+        "scm",
+        "binder-blended",
+        "scm-clay",
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R9041",
+      "title": "Effect of metakaolin and fly ash on the early hydration and pore structure of Portland cement",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2025-10",
+      "url": "https://doi.org/10.1016/j.cemconres.2025.107928",
+      "topics": [
+        "scm",
+        "binder-portland",
+        "scm-clay",
+        "scm-flyash",
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R9042",
+      "title": "Effects of carbonation degree on the hydration reactivity of steel slag in cement-based materials",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2023-03",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2023.130653",
+      "topics": [
+        "scm",
+        "scm-slag",
+        "cross-durability",
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R9043",
+      "title": "Determining the slag fraction, water/binder ratio and degree of hydration in hardened cement pastes",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2014-02",
+      "url": "https://doi.org/10.1016/j.cemconres.2013.12.002",
+      "topics": [
+        "scm",
+        "scm-slag",
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R9044",
+      "title": "Calcium hydroxide content and hydration degree of cement in cementitious composites containing calcium silicate slag",
+      "publisher": "Elsevier BV (Chemosphere)",
+      "type": "Paper",
+      "date": "2021-10",
+      "url": "https://doi.org/10.1016/j.chemosphere.2021.130918",
+      "topics": [
+        "scm",
+        "scm-slag",
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R9045",
+      "title": "Concrete compressive strength, transport characteristics and durability",
+      "publisher": "CRC Press (Performance Criteria for Concrete Durability)",
+      "type": "Book chapter",
+      "date": "1995-07-27",
+      "url": "https://doi.org/10.1201/9781482271522-13",
+      "topics": [
+        "cross-durability",
+        "strength"
+      ]
+    },
+    {
+      "id": "R9046",
+      "title": "Long Term Durability of Synthetic Fibers in Concrete",
+      "publisher": "American Concrete Institute (\"SP-126: Durability of Concrete: Second International Conference, Montreal, Canada 1991\")",
+      "type": "Conference paper",
+      "date": "1991",
+      "url": "https://doi.org/10.14359/2419",
+      "topics": [
+        "cross-durability",
+        "concrete-fibers"
+      ]
+    },
+    {
+      "id": "R9047",
+      "title": "Quantifying Microscopical Examination of Concrete for AAR and other Durability Aspects",
+      "publisher": "American Concrete Institute (SP-131: Durability of Concrete--G.M. Idorn International Symposium)",
+      "type": "Conference paper",
+      "date": "1992",
+      "url": "https://doi.org/10.14359/1213",
+      "topics": [
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9048",
+      "title": "Polymer reinforcement of cement systems: Part 1 Polymer impregnated concrete",
+      "publisher": "Springer Science and Business Media LLC (Journal of Materials Science)",
+      "type": "Paper",
+      "date": "1979-07",
+      "url": "https://doi.org/10.1007/bf00569273",
+      "topics": [
+        "concrete-polymer-refractory"
+      ]
+    },
+    {
+      "id": "R9049",
+      "title": "Products formed in aged Ca-polyester complexed polymer concrete containing cement paste",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "1982-11",
+      "url": "https://doi.org/10.1016/0008-8846(82)90044-8",
+      "topics": [
+        "concrete-polymer-refractory"
+      ]
+    },
+    {
+      "id": "R9050",
+      "title": "Studies on premix water-soluble polymer cement pastes - I",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "1983-03",
+      "url": "https://doi.org/10.1016/0008-8846(83)90103-5",
+      "topics": [
+        "concrete-polymer-refractory"
+      ]
+    },
+    {
+      "id": "R9051",
+      "title": "Pouring Works of High Fluidity Concrete for Kobe Port Minatojima Tunnel",
+      "publisher": "Japan Concrete Institute (Concrete Journal)",
+      "type": "Paper",
+      "date": "1996",
+      "url": "https://doi.org/10.3151/coj1975.34.8_21",
+      "topics": [
+        "concrete-scc"
+      ]
+    },
+    {
+      "id": "R9052",
+      "title": "Properties of High-Strength and High-Fluidity Lightweight Concrete",
+      "publisher": "American Concrete Institute (SP-179: Fourth CANMET/ACI/JCI Conference: Advances in Concrete Technology)",
+      "type": "Conference paper",
+      "date": "1998",
+      "url": "https://doi.org/10.14359/6032",
+      "topics": [
+        "concrete-scc",
+        "concrete-hpc",
+        "strength",
+        "concrete-lightweight"
+      ]
+    },
+    {
+      "id": "R9053",
+      "title": "INFLUENCE OF CHANGES IN MATERIALS STATE ON PROPERTIES OF FRESH HIGH FLUIDITY CONCRETE",
+      "publisher": "Japan Society of Civil Engineers (Doboku Gakkai Ronbunshu)",
+      "type": "Paper",
+      "date": "1999-08-20",
+      "url": "https://doi.org/10.2208/jscej.1999.627_261",
+      "topics": [
+        "concrete-scc"
+      ]
+    },
+    {
+      "id": "R9054",
+      "title": "Production and Design of Architectural Precast Concrete",
+      "publisher": "Precast/Prestressed Concrete Institute (PCI Journal)",
+      "type": "Paper",
+      "date": "1966-06-01",
+      "url": "https://doi.org/10.15554/pcij.06011967.18.43",
+      "topics": [
+        "concrete-architectural",
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R9055",
+      "title": "HRWR Admixtures in Architectural Prestressed and Precast Concrete Applications",
+      "publisher": "Precast/Prestressed Concrete Institute (PCI Journal)",
+      "type": "Paper",
+      "date": "1980-01-01",
+      "url": "https://doi.org/10.15554/pcij.01011980.96.111",
+      "topics": [
+        "concrete-architectural",
+        "concrete-precast-insitu-print",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R9056",
+      "title": "PANEL DISCUSSION ON PRODUCTION AND QUALITY CONTROL FOR ARCHITECTURAL PRECAST CONCRETE",
+      "publisher": "Precast/Prestressed Concrete Institute (PCI Journal)",
+      "type": "Paper",
+      "date": "1968-04-01",
+      "url": "https://doi.org/10.15554/pcij.04011968.57.74",
+      "topics": [
+        "concrete-architectural",
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R9057",
+      "title": "EXPERIMENTAL STUDIES ON THE STRUCTURAL DESIGN OF CONCRETE PAVEMENT",
+      "publisher": "Japan Society of Civil Engineers (Transactions of the Japan Society of Civil Engineers)",
+      "type": "Paper",
+      "date": "1964",
+      "url": "https://doi.org/10.2208/jscej1949.1964.111_16",
+      "topics": [
+        "concrete-pavement-pervious",
+        "pavement"
+      ]
+    },
+    {
+      "id": "R9058",
+      "title": "Fatigue Concepts for Concrete Airport Pavement Design",
+      "publisher": "American Society of Civil Engineers (ASCE) (Transportation Engineering Journal of ASCE)",
+      "type": "Paper",
+      "date": "1974-08",
+      "url": "https://doi.org/10.1061/tpejan.0000445",
+      "topics": [
+        "concrete-pavement-pervious",
+        "pavement"
+      ]
+    },
+    {
+      "id": "R9059",
+      "title": "History And Development Of Concrete Pavement Design",
+      "publisher": "American Society of Civil Engineers (ASCE) (Journal of the Highway Division)",
+      "type": "Paper",
+      "date": "1964-01",
+      "url": "https://doi.org/10.1061/jhcea2.0000181",
+      "topics": [
+        "concrete-pavement-pervious",
+        "pavement"
+      ]
+    },
+    {
+      "id": "R9060",
+      "title": "Welding Between Precast Concrete Units",
+      "publisher": "Precast/Prestressed Concrete Institute (PCI Journal)",
+      "type": "Paper",
+      "date": "1963-06-01",
+      "url": "https://doi.org/10.15554/pcij.06011963.14.29",
+      "topics": [
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R9061",
+      "title": "ACI Standard Minimum Standard Requirements for Precast Concrete Floor and Roof Units (AC1 711-58)*",
+      "publisher": "American Concrete Institute (ACI Journal Proceedings)",
+      "type": "Paper",
+      "date": "1958",
+      "url": "https://doi.org/10.14359/11342",
+      "topics": [
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R9062",
+      "title": "Precast Concrete Units Used as Forms for Cast-in-Place Concrete",
+      "publisher": "American Concrete Institute (ACI Journal Proceedings)",
+      "type": "Paper",
+      "date": "1969",
+      "url": "https://doi.org/10.14359/7405",
+      "topics": [
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R9063",
+      "title": "Two simple techniques for testing the performance of repair materials for concrete cracks",
+      "publisher": "Emerald (Magazine of Concrete Research)",
+      "type": "Paper",
+      "date": "1983-09",
+      "url": "https://doi.org/10.1680/macr.1983.35.124.170",
+      "topics": [
+        "concrete-repair-grout-overlay",
+        "microcracking",
+        "cross-tests-codes",
+        "cross-failure-repair"
+      ]
+    },
+    {
+      "id": "R9064",
+      "title": "Concrete-polymer materials for highway applications. Final report. [Repair of bridge decks]",
+      "publisher": "Office of Scientific and Technical Information (OSTI)",
+      "type": "Report",
+      "date": "1975-06-01",
+      "url": "https://doi.org/10.2172/7193536",
+      "topics": [
+        "concrete-repair-grout-overlay",
+        "apps",
+        "cross-failure-repair"
+      ]
+    },
+    {
+      "id": "R9065",
+      "title": "Standard Specifications for Cement Hollow Building Blocks",
+      "publisher": "American Concrete Institute (ACI Journal Proceedings)",
+      "type": "Paper",
+      "date": "1909",
+      "url": "https://doi.org/10.14359/16343",
+      "topics": [
+        "standards"
+      ]
+    },
+    {
+      "id": "R9066",
+      "title": "Proposed Standard Specifications for Portland Cement Stucco",
+      "publisher": "American Concrete Institute (ACI Journal Proceedings)",
+      "type": "Paper",
+      "date": "1911",
+      "url": "https://doi.org/10.14359/16235",
+      "topics": [
+        "standards",
+        "binder-portland"
+      ]
+    },
+    {
+      "id": "R9067",
+      "title": "Standard Specifications for Portland Cement Concrete Sidewalks",
+      "publisher": "American Concrete Institute (ACI Journal Proceedings)",
+      "type": "Paper",
+      "date": "1925",
+      "url": "https://doi.org/10.14359/15549",
+      "topics": [
+        "standards",
+        "binder-portland"
+      ]
+    },
+    {
+      "id": "R9068",
+      "title": "Maintenance and Repair of Portland Cement Concrete Pavement",
+      "publisher": "American Concrete Institute (ACI Journal Proceedings)",
+      "type": "Paper",
+      "date": "1946",
+      "url": "https://doi.org/10.14359/8717",
+      "topics": [
+        "dot",
+        "binder-portland",
+        "cross-failure-repair",
+        "pavement"
+      ]
+    },
+    {
+      "id": "R9069",
+      "title": "Tentative Standard Speficications for Portland Cement Concrete Pavements",
+      "publisher": "American Concrete Institute (ACI Journal Proceedings)",
+      "type": "Paper",
+      "date": "1923",
+      "url": "https://doi.org/10.14359/15661",
+      "topics": [
+        "dot",
+        "binder-portland",
+        "pavement"
+      ]
+    },
+    {
+      "id": "R9070",
+      "title": "Contribution to the study of specific energy consumption in grinding materials of the cement industry according to the essay by F. C. Bond",
+      "publisher": "Editorial CSIC (Materiales de Construcción)",
+      "type": "Paper",
+      "date": "1972-12-30",
+      "url": "https://doi.org/10.3989/mc.1972.v22.i148.1409",
+      "topics": [
+        "carbon",
+        "supply",
+        "cross-supply-region"
+      ]
+    },
+    {
+      "id": "R9071",
+      "title": "The rheology of fresh concrete",
+      "publisher": "Canadian Science Publishing (Canadian Journal of Civil Engineering)",
+      "type": "Paper",
+      "date": "1984-03-01",
+      "url": "https://doi.org/10.1139/l84-022",
+      "topics": [
+        "fresh",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R9072",
+      "title": "Some conclusions from the RILEM Seminar on Fresh concrete Leeds, March 22–24, 1973 Rheology of fresh concrete",
+      "publisher": "Springer Science and Business Media LLC (Matériaux et Constructions)",
+      "type": "Paper",
+      "date": "1976-03",
+      "url": "https://doi.org/10.1007/bf02473870",
+      "topics": [
+        "fresh",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R9073",
+      "title": "The bearing strength of concrete loaded through rigid plates",
+      "publisher": "Emerald (Magazine of Concrete Research)",
+      "type": "Paper",
+      "date": "1968-03",
+      "url": "https://doi.org/10.1680/macr.1968.20.62.31",
+      "topics": [
+        "strength"
+      ]
+    },
+    {
+      "id": "R9074",
+      "title": "The bearing strength of concrete loaded through flexible plates",
+      "publisher": "Emerald (Magazine of Concrete Research)",
+      "type": "Paper",
+      "date": "1968-06",
+      "url": "https://doi.org/10.1680/macr.1968.20.63.95",
+      "topics": [
+        "strength"
+      ]
+    },
+    {
+      "id": "R9075",
+      "title": "Strength of concrete under combined stress",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "1971-01",
+      "url": "https://doi.org/10.1016/0008-8846(71)90082-2",
+      "topics": [
+        "strength"
+      ]
+    },
+    {
+      "id": "R9076",
+      "title": "Frost resistance of concrete of various strengths under compressive loading",
+      "publisher": "Springer Science and Business Media LLC (Hydrotechnical Construction)",
+      "type": "Paper",
+      "date": "1969-06",
+      "url": "https://doi.org/10.1007/bf02376293",
+      "topics": [
+        "durability",
+        "cross-durability",
+        "strength"
+      ]
+    },
+    {
+      "id": "R9077",
+      "title": "A STUDY ON THE DURABILITY OF CONCRETE : The Degree of Expansion by Frost as a Measure of Frost Resistance of Concrete",
+      "publisher": "Architectural Institute of Japan (Transactions of the Architectural Institute of Japan)",
+      "type": "Paper",
+      "date": "1969",
+      "url": "https://doi.org/10.3130/aijsaxx.166.0_11",
+      "topics": [
+        "durability",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9078",
+      "title": "Investigation of strength, frost-resistance and impermeability of concrete construction joints",
+      "publisher": "Springer Science and Business Media LLC (Hydrotechnical Construction)",
+      "type": "Paper",
+      "date": "1967-09",
+      "url": "https://doi.org/10.1007/bf02378280",
+      "topics": [
+        "durability",
+        "cross-durability",
+        "strength"
+      ]
+    },
+    {
+      "id": "R9079",
+      "title": "1029) On the Bond Strength between an Ordinary Round Bar and several kinds of concrete by Use of Portland Blast-furnace Slag Cement : A Study on the Use of Portland Blast-furnace Slag Cement. Report 4(Materials. Execution)",
+      "publisher": "Architectural Institute of Japan (Transactions of the Architectural Institute of Japan)",
+      "type": "Paper",
+      "date": "1960",
+      "url": "https://doi.org/10.3130/aijsaxx.66.1.0_113",
+      "topics": [
+        "scm",
+        "scm-slag",
+        "strength"
+      ]
+    },
+    {
+      "id": "R9080",
+      "title": "Slag Portland Cement Manufactured from Blast Furnace Slag",
+      "publisher": "Springer Science and Business Media LLC (Scientific American)",
+      "type": "Paper",
+      "date": "1916-03-25",
+      "url": "https://doi.org/10.1038/scientificamerican03251916-203asupp",
+      "topics": [
+        "scm",
+        "binder-portland",
+        "scm-slag"
+      ]
+    },
+    {
+      "id": "R9081",
+      "title": "Tentative specifications for portland blast-furnace slag cement",
+      "publisher": "Editorial CSIC (Materiales de Construcción)",
+      "type": "Paper",
+      "date": "1953-11-30",
+      "url": "https://doi.org/10.3989/mc.1953.v03.i045.2685",
+      "topics": [
+        "scm",
+        "scm-slag"
+      ]
+    },
+    {
+      "id": "R9082",
+      "title": "Lenguas electrónicas para la evaluación de la durabilidad de estructuras de hormigón armado y el seguimiento de la corrosión",
+      "publisher": "Universitat Politecnica de Valencia",
+      "type": "Thesis",
+      "date": "2023-01-31",
+      "url": "https://doi.org/10.4995/thesis/10251/192263",
+      "topics": [
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9083",
+      "title": "Monitorización de la durabilidad de estructuras existentes de hormigón armado mediante la inserción de una red de sensores.",
+      "publisher": "Universitat Politecnica de Valencia",
+      "type": "Thesis",
+      "date": "2022-06-16",
+      "url": "https://doi.org/10.4995/thesis/10251/184378",
+      "topics": [
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9084",
+      "title": "Tragelemente aus Polymerbeton",
+      "publisher": "Wiley (Bautechnik)",
+      "type": "Paper",
+      "date": "2002-05",
+      "url": "https://doi.org/10.1002/bate.200202100",
+      "topics": [
+        "concrete-polymer-refractory"
+      ]
+    },
+    {
+      "id": "R9085",
+      "title": "Experimentelle Untersuchungen zum Materialverhalten von Polymerbeton",
+      "publisher": "Wiley (Beton- und Stahlbetonbau)",
+      "type": "Paper",
+      "date": "2021-07",
+      "url": "https://doi.org/10.1002/best.202100012",
+      "topics": [
+        "concrete-polymer-refractory"
+      ]
+    },
+    {
+      "id": "R9086",
+      "title": "Polymerbeton aus Wüstensand – ein Projekt der angewandten Forschung / Polymer Concrete produced with Desert Sand – a Project of Applied Research",
+      "publisher": "Walter de Gruyter GmbH (Restoration of Buildings and Monuments)",
+      "type": "Paper",
+      "date": "2014-11-01",
+      "url": "https://doi.org/10.1515/rbm14.20.5-0033",
+      "topics": [
+        "concrete-polymer-refractory"
+      ]
+    },
+    {
+      "id": "R9087",
+      "title": "Merkblätter mit Sichtbeton-Relevanz",
+      "publisher": "Springer Fachmedien Wiesbaden (Sichtbeton)",
+      "type": "Book chapter",
+      "date": "2023",
+      "url": "https://doi.org/10.1007/978-3-8348-2250-5_3",
+      "topics": [
+        "concrete-architectural"
+      ]
+    },
+    {
+      "id": "R9088",
+      "title": "Normen mit Sichtbeton-Relevanz",
+      "publisher": "Springer Fachmedien Wiesbaden (Sichtbeton)",
+      "type": "Book chapter",
+      "date": "2023",
+      "url": "https://doi.org/10.1007/978-3-8348-2250-5_2",
+      "topics": [
+        "concrete-architectural"
+      ]
+    },
+    {
+      "id": "R9089",
+      "title": "Análise da capacidade de infiltração em pavimento permeável de bloco de concreto unidirecionalmente articulado",
+      "publisher": "Associacao Nacional de Pesquisa e Ensino em Transportes",
+      "type": "Paper",
+      "date": "2017-10-29",
+      "url": "https://doi.org/10.14295/transportes.v25i3.1314",
+      "topics": [
+        "concrete-pavement-pervious"
+      ]
+    },
+    {
+      "id": "R9090",
+      "title": "Fibras de aço em concreto de cimento Portland aplicados a pavimento",
+      "publisher": "Universidade Estadual de Campinas",
+      "type": "Thesis",
+      "date": "2011-08-30",
+      "url": "https://doi.org/10.47749/t/unicamp.2011.817255",
+      "topics": [
+        "concrete-pavement-pervious",
+        "concrete-fibers"
+      ]
+    },
+    {
+      "id": "R9091",
+      "title": "Análise do comportamento estrutural e funcional de um pavimento experimental com blocos pré-moldados de concreto.",
+      "publisher": "Universidade de São Paulo. Agência de Bibliotecas e Coleções Digitais",
+      "type": "Thesis",
+      "date": "2017-01-20",
+      "url": "https://doi.org/10.11606/d.3.2017.tde-18012017-154950",
+      "topics": [
+        "concrete-pavement-pervious"
+      ]
+    },
+    {
+      "id": "R9092",
+      "title": "Essais de compression des éléments en béton préfabriqué",
+      "publisher": "Springer Science and Business Media LLC (Materials and Structures)",
+      "type": "Paper",
+      "date": "1985-11",
+      "url": "https://doi.org/10.1007/bf02498750",
+      "topics": [
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R9093",
+      "title": "Confort thermique des habitations à panneaux de façade en béton préfabriqué comportant des matériaux à changement de phase dans le contexte d'un climat de type méditérranéen",
+      "publisher": "Agence Bibliographique de l'Enseignement Supérieur",
+      "type": "Thesis",
+      "date": "2021-12-01",
+      "url": "https://doi.org/10.70675/b63991f9z4d32z48c8zad46z22ffdf99811a",
+      "topics": [
+        "concrete-precast-insitu-print",
+        "concrete-architectural"
+      ]
+    },
+    {
+      "id": "R9094",
+      "title": "Produits préfabriqués en béton - Pour le génie civil",
+      "publisher": "Editions Techniques de l Ingenieur (Les superstructures du bâtiment)",
+      "type": "Paper",
+      "date": "2007-11",
+      "url": "https://doi.org/10.51257/a-v2-c2261",
+      "topics": [
+        "concrete-precast-insitu-print"
+      ]
+    },
+    {
+      "id": "R9095",
+      "title": "Reciclagem secundária de rejeitos de porcelanas elétricas em estruturas de concreto: determinação do desempenho sob envelhecimento acelerado",
+      "publisher": "FapUNIFESP (SciELO) (Cerâmica)",
+      "type": "Paper",
+      "date": "2006-09",
+      "url": "https://doi.org/10.1590/s0366-69132006000300008",
+      "topics": [
+        "concrete-circular"
+      ]
+    },
+    {
+      "id": "R9096",
+      "title": "Custos de reciclagem de pavimentos de concreto e seu potencial econômico na realidade brasileira",
+      "publisher": "Associacao Nacional de Pesquisa e Ensino em Transportes",
+      "type": "Paper",
+      "date": "2015-08-28",
+      "url": "https://doi.org/10.14295/transportes.v23i2.846",
+      "topics": [
+        "concrete-circular"
+      ]
+    },
+    {
+      "id": "R9097",
+      "title": "UTILIZAÇÃO DE RESÍDUOS POLIMÉRICOS DA INDÚSTRIA DE RECICLAGEM DE PLÁSTICO EM BLOCOS DE CONCRETO",
+      "publisher": "Universidad Federal de Santa Maria (Revista Eletrônica em Gestão, Educação e Tecnologia Ambiental)",
+      "type": "Paper",
+      "date": "2013-01-11",
+      "url": "https://doi.org/10.5902/223611706471",
+      "topics": [
+        "concrete-circular"
+      ]
+    },
+    {
+      "id": "R9098",
+      "title": "Beton- und Mörtelsysteme",
+      "publisher": "Birkhäuser-Verlag (BauPraxis)",
+      "type": "Book chapter",
+      "date": null,
+      "url": "https://doi.org/10.1007/3-7643-7372-5_11",
+      "topics": [
+        "concrete-repair-grout-overlay"
+      ]
+    },
+    {
+      "id": "R9099",
+      "title": "Sur la contribution de la topologie du squelette granulaire à la résistance en compression du béton",
+      "publisher": "Springer Science and Business Media LLC (Materials and Structures)",
+      "type": "Paper",
+      "date": "1993-11",
+      "url": "https://doi.org/10.1007/bf02472861",
+      "topics": [
+        "strength"
+      ]
+    },
+    {
+      "id": "R9100",
+      "title": "Résistance à l'arrachement d'armatures ancrées dans du béton autoplaçant",
+      "publisher": "Springer Science and Business Media LLC (Materials and Structures)",
+      "type": "Paper",
+      "date": "2002-08",
+      "url": "https://doi.org/10.1007/bf02483142",
+      "topics": [
+        "strength"
+      ]
+    },
+    {
+      "id": "R9101",
+      "title": "32-RCA. Résistance chimique du béton",
+      "publisher": "Springer Science and Business Media LLC (Matériaux et Constructions)",
+      "type": "Paper",
+      "date": "1981-03",
+      "url": "https://doi.org/10.1007/bf02547647",
+      "topics": [
+        "strength"
+      ]
+    },
+    {
+      "id": "R9102",
+      "title": "Frostbeständigkeit des Betons",
+      "publisher": "Springer Berlin Heidelberg (Die Eigenschaften des Betons)",
+      "type": "Book chapter",
+      "date": "1960",
+      "url": "https://doi.org/10.1007/978-3-642-86237-3_31",
+      "topics": [
+        "durability",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9103",
+      "title": "Influence des ajouts d'argiles gréseuses ou/et vaseuses sur les propriétés des matériaux cimentaires",
+      "publisher": "EDP Sciences (Matériaux & Techniques)",
+      "type": "Paper",
+      "date": "2008",
+      "url": "https://doi.org/10.1051/mattech:2008043",
+      "topics": [
+        "scm"
+      ]
+    },
+    {
+      "id": "R9104",
+      "title": "Rhéologie des matrices hybrides composées de ciment et d’ajouts cimentaires activés",
+      "publisher": "Agence Bibliographique de l'Enseignement Supérieur",
+      "type": "Thesis",
+      "date": "2020-09-30",
+      "url": "https://doi.org/10.70675/0557fb65ze4b0z4820zbaf5z04026be34932",
+      "topics": [
+        "scm"
+      ]
+    },
+    {
+      "id": "R9105",
+      "title": "How Waste Tyre Shreds Shape Concrete Strength and Impact Behaviour: A Multi-Layer Experimental Protocol",
+      "publisher": "International Journal for Research in Applied Science and Engineering Technology",
+      "type": "Paper",
+      "date": "2026-12-31",
+      "url": "https://doi.org/10.22214/ijraset.2026.86295",
+      "topics": [
+        "strength"
+      ]
+    },
+    {
+      "id": "R9106",
+      "title": "The Early-Age Effect of NaOH Molarity Compressive Strength of Fly Ash-Based Class C Concrete Normal Curing of Geopolymer Mortar",
+      "publisher": "Atlantis Press International BV (Atlantis Advances in Applied Sciences)",
+      "type": "Book chapter",
+      "date": "2026",
+      "url": "https://doi.org/10.2991/978-94-6239-929-7_9",
+      "topics": [
+        "scm-flyash",
+        "binder-activated",
+        "strength",
+        "field"
+      ]
+    },
+    {
+      "id": "R9107",
+      "title": "Silane surface treatment of PVA and basalt fibers for improved concrete composite properties",
+      "publisher": "Wiley (Structural Concrete)",
+      "type": "Paper",
+      "date": "2026-12-16",
+      "url": "https://doi.org/10.1002/suco.70907",
+      "topics": [
+        "concrete-fibers",
+        "concrete-architectural"
+      ]
+    },
+    {
+      "id": "R9108",
+      "title": "Strength enhanced White Portland Cement through the reactive release of ions from potash alum solution for hydration performance",
+      "publisher": "Springer Science and Business Media LLC (Discover Composites)",
+      "type": "Paper",
+      "date": "2026-12-16",
+      "url": "https://doi.org/10.1007/s44578-026-00011-0",
+      "topics": [
+        "binder-portland",
+        "cross-chemistry",
+        "strength"
+      ]
+    },
+    {
+      "id": "R9109",
+      "title": "Modeling carbonation of cement-based materials considering pore structure evolution and coupled reaction–transport processes",
+      "publisher": "Springer Science and Business Media LLC (Innovative Infrastructure Solutions)",
+      "type": "Paper",
+      "date": "2027-01",
+      "url": "https://doi.org/10.1007/s41062-026-03111-0",
+      "topics": [
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9110",
+      "title": "Shrinkage and hydration of ambient-cured alkali-activated fly ash–slag mortar containing superabsorbent polymer",
+      "publisher": "Emerald (Magazine of Concrete Research)",
+      "type": "Paper",
+      "date": "2026-12-18",
+      "url": "https://doi.org/10.1680/jmacr.26.00344",
+      "topics": [
+        "scm-flyash",
+        "scm-slag",
+        "binder-activated",
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R9111",
+      "title": "Spray deposition-structure-performance relationships in fly ash geopolymer coatings on mortar substrates",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2027-01",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2026.149201",
+      "topics": [
+        "scm-flyash",
+        "binder-activated"
+      ]
+    },
+    {
+      "id": "R9112",
+      "title": "Ecofriendly mortar incorporating textile sludge ash: a response surface method approach",
+      "publisher": "Springer Science and Business Media LLC (Innovative Infrastructure Solutions)",
+      "type": "Paper",
+      "date": "2027-01",
+      "url": "https://doi.org/10.1007/s41062-026-03182-z",
+      "topics": [
+        "concrete-architectural"
+      ]
+    },
+    {
+      "id": "R9113",
+      "title": "Algorithmic rediscovery of the shear mechanism in steel fibre-reinforced concrete beams",
+      "publisher": "Springer Science and Business Media LLC (Innovative Infrastructure Solutions)",
+      "type": "Paper",
+      "date": "2027-01",
+      "url": "https://doi.org/10.1007/s41062-026-03145-4",
+      "topics": [
+        "concrete-fibers",
+        "concrete-structural"
+      ]
+    },
+    {
+      "id": "R9114",
+      "title": "Structural performance of large-scale concrete beams repaired with macro synthetic fiber–reinforced self-consolidating concrete with adapted rheology",
+      "publisher": "Elsevier BV (Engineering Structures)",
+      "type": "Paper",
+      "date": "2027-03",
+      "url": "https://doi.org/10.1016/j.engstruct.2026.124344",
+      "topics": [
+        "concrete-fibers",
+        "concrete-scc",
+        "concrete-structural",
+        "cross-mix",
+        "cross-failure-repair"
+      ]
+    },
+    {
+      "id": "R9115",
+      "title": "Effect of Expanded Perlite and Alkaline Activation Parameters on the Physical and Mechanical Properties of Fly Ash-Based Geopolymers",
+      "publisher": "MDPI AG (Construction Materials)",
+      "type": "Paper",
+      "date": "2026-12-16",
+      "url": "https://doi.org/10.3390/constrmater6060128",
+      "topics": [
+        "scm-natural",
+        "scm-flyash",
+        "binder-activated"
+      ]
+    },
+    {
+      "id": "R9116",
+      "title": "Enhancing low-temperature reactivity of fly ash-based sustainable geopolymer utilizing eggshell, paper, and sesame stalk ashes",
+      "publisher": "Springer Science and Business Media LLC (Innovative Infrastructure Solutions)",
+      "type": "Paper",
+      "date": "2027-01",
+      "url": "https://doi.org/10.1007/s41062-026-03127-6",
+      "topics": [
+        "scm-flyash",
+        "binder-activated"
+      ]
+    },
+    {
+      "id": "R9117",
+      "title": "Optimization of fly ash bottom ash concrete using analytical hierarchy process (AHP) considering compressive strength, sorptivity, UPV, and environmental impact",
+      "publisher": "Springer Science and Business Media LLC (Innovative Infrastructure Solutions)",
+      "type": "Paper",
+      "date": "2027-01",
+      "url": "https://doi.org/10.1007/s41062-026-03161-4",
+      "topics": [
+        "scm-flyash",
+        "strength"
+      ]
+    },
+    {
+      "id": "R9118",
+      "title": "One-Part Alkali-Activated Slag–Brick Powder Binder: Experimental Design, Predictive ANN–RSM Modeling, and Sustainability Evaluation via Life Cycle Assessment",
+      "publisher": "Springer Science and Business Media LLC (International Journal of Civil Engineering)",
+      "type": "Paper",
+      "date": "2026-12-17",
+      "url": "https://doi.org/10.1007/s40999-026-01325-y",
+      "topics": [
+        "scm-slag",
+        "binder-activated",
+        "cross-environment-cost"
+      ]
+    },
+    {
+      "id": "R9119",
+      "title": "Early-age aggregation in alkali-activated slag: from microscopic relaxation to macroscopic elasticity and PCE-induced retardation",
+      "publisher": "Royal Society of Chemistry (RSC) (Soft Matter)",
+      "type": "Paper",
+      "date": "2026",
+      "url": "https://doi.org/10.1039/d6sm01011c",
+      "topics": [
+        "scm-slag",
+        "binder-activated",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R9120",
+      "title": "A review of the residual properties of recycled aggregate concrete with fibres and supplementary cementitious materials after exposure to elevated temperatures",
+      "publisher": "Springer Science and Business Media LLC (Innovative Infrastructure Solutions)",
+      "type": "Review paper",
+      "date": "2027-01",
+      "url": "https://doi.org/10.1007/s41062-026-03136-5",
+      "topics": [
+        "concrete-fibers",
+        "concrete-circular",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R9121",
+      "title": "Modification of rapid-hardening sulfoaluminate cement concrete by penetrating crystalline material: durability and self-healing characteristics",
+      "publisher": "Springer Science and Business Media LLC (Journal of Materials Science: Materials in Engineering)",
+      "type": "Paper",
+      "date": "2026-12-16",
+      "url": "https://doi.org/10.1186/s40712-026-00670-z",
+      "topics": [
+        "binder-cac-csa",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9122",
+      "title": "Exploring the effect of bacteria-fungi consortia on strength and durability of recycled aggregate concrete",
+      "publisher": "Springer Science and Business Media LLC (Innovative Infrastructure Solutions)",
+      "type": "Paper",
+      "date": "2027-01",
+      "url": "https://doi.org/10.1007/s41062-026-03147-2",
+      "topics": [
+        "concrete-circular",
+        "cross-durability",
+        "cross-mix",
+        "strength"
+      ]
+    },
+    {
+      "id": "R9123",
+      "title": "Advanced Techniques to improve the Durability of Cementitious Composites: Induced Rapid Surface Carbonation (IRS-C) and Fiber-Reinforced Concrete",
+      "publisher": "Purdue University Graduate School",
+      "type": "Thesis",
+      "date": "2026",
+      "url": "https://doi.org/10.25394/pgs.35267887",
+      "topics": [
+        "concrete-fibers",
+        "cross-durability",
+        "concrete-structural",
+        "concrete-architectural"
+      ]
+    },
+    {
+      "id": "R9124",
+      "title": "From Mix Design to Flexural Failure and Back: A Multiscale, Finite-Element, and Machine-Learning Framework for Recycled Aggregate Concrete Beams",
+      "publisher": "MDPI AG (Journal of Composites Science)",
+      "type": "Paper",
+      "date": "2026-12-16",
+      "url": "https://doi.org/10.3390/jcs10120689",
+      "topics": [
+        "mix",
+        "concrete-circular",
+        "concrete-structural",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R9125",
+      "title": "Recycled aggregate concrete strength prediction using physically motivated features and source-grouped validation",
+      "publisher": "Frontiers Media SA (Frontiers in Built Environment)",
+      "type": "Paper",
+      "date": "2026-12-16",
+      "url": "https://doi.org/10.3389/fbuil.2026.2005034",
+      "topics": [
+        "concrete-circular",
+        "cross-mix",
+        "strength"
+      ]
+    },
+    {
+      "id": "R9126",
+      "title": "Comprehensive analysis of experimental and numerical results of bond strength and mechanical properties of fly ash based GPC and OPC concrete",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2024-02",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2024.135175",
+      "topics": [
+        "scm-flyash",
+        "strength"
+      ]
+    },
+    {
+      "id": "R9127",
+      "title": "Experimental, Numerical, and Theoretical Studies of Bond Behavior of Reinforced Fly Ash-Based Geopolymer Concrete",
+      "publisher": "MDPI AG (Applied Sciences)",
+      "type": "Paper",
+      "date": "2022-08-03",
+      "url": "https://doi.org/10.3390/app12157812",
+      "topics": [
+        "scm-flyash",
+        "binder-activated",
+        "concrete-polymer-refractory"
+      ]
+    },
+    {
+      "id": "R9128",
+      "title": "Low-grade calcined clays enable Portland cement-free MgO-based strain-hardening cementitious composites: experimental and data-driven composition design",
+      "publisher": "Elsevier BV (Cement and Concrete Composites)",
+      "type": "Paper",
+      "date": "2027-03",
+      "url": "https://doi.org/10.1016/j.cemconcomp.2026.106934",
+      "topics": [
+        "binder-portland",
+        "scm-clay"
+      ]
+    },
+    {
+      "id": "R9129",
+      "title": "Sulfate attack and role of silica fume in resisting strength loss",
+      "publisher": "Elsevier BV (Cement and Concrete Composites)",
+      "type": "Paper",
+      "date": "2005-01",
+      "url": "https://doi.org/10.1016/j.cemconcomp.2003.11.003",
+      "topics": [
+        "scm-silica",
+        "cross-durability",
+        "strength"
+      ]
+    },
+    {
+      "id": "R9130",
+      "title": "The thaumasite form of sulfate attack in the UK",
+      "publisher": "Elsevier BV (Cement and Concrete Composites)",
+      "type": "Paper",
+      "date": "2003-12",
+      "url": "https://doi.org/10.1016/s0958-9465(03)00106-9",
+      "topics": [
+        "intl",
+        "cross-durability"
+      ]
+    },
+    {
+      "id": "R9131",
+      "title": "Measuring the eco-efficiency of cement use",
+      "publisher": "Elsevier BV (Cement and Concrete Composites)",
+      "type": "Paper",
+      "date": "2010-09",
+      "url": "https://doi.org/10.1016/j.cemconcomp.2010.07.009",
+      "topics": [
+        "concrete-circular"
+      ]
+    },
+    {
+      "id": "R9132",
+      "title": "Polymer-based admixtures",
+      "publisher": "Elsevier BV (Cement and Concrete Composites)",
+      "type": "Paper",
+      "date": "1998-01",
+      "url": "https://doi.org/10.1016/s0958-9465(97)00065-6",
+      "topics": [
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R9133",
+      "title": "Microwave-assisted beneficiation of recycled concrete aggregates",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2011-08",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2011.03.038",
+      "topics": [
+        "concrete-circular",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R9134",
+      "title": "Influence of Fly Ash as Cement Replacement on the Properties of Recycled Aggregate Concrete",
+      "publisher": "American Society of Civil Engineers (ASCE) (Journal of Materials in Civil Engineering)",
+      "type": "Paper",
+      "date": "2007-09",
+      "url": "https://doi.org/10.1061/(asce)0899-1561(2007)19:9(709)",
+      "topics": [
+        "scm-flyash",
+        "concrete-circular",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R9135",
+      "title": "Concrete compressive strength using artificial neural networks",
+      "publisher": "Springer Science and Business Media LLC (Neural Computing and Applications)",
+      "type": "Paper",
+      "date": "2020-08",
+      "url": "https://doi.org/10.1007/s00521-019-04663-2",
+      "topics": [
+        "strength"
+      ]
+    },
+    {
+      "id": "R9136",
+      "title": "A conceptual model of the cement hydration process",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2000-05",
+      "url": "https://doi.org/10.1016/s0008-8846(00)00231-3",
+      "topics": [
+        "cross-chemistry"
+      ]
+    },
+    {
+      "id": "R9137",
+      "title": "Experimental analysis of properties of high performance recycled aggregate concrete",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2014-02",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2013.11.054",
+      "topics": [
+        "concrete-hpc",
+        "concrete-circular",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R9138",
+      "title": "Mechanical properties of concrete produced with recycled coarse aggregates – Influence of the use of superplasticizers",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2013-07",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2013.03.011",
+      "topics": [
+        "concrete-circular",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R9139",
+      "title": "Methods for determination of degree of reaction of slag in blended cement pastes",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2012-03",
+      "url": "https://doi.org/10.1016/j.cemconres.2011.11.010",
+      "topics": [
+        "binder-blended",
+        "scm-slag"
+      ]
+    },
+    {
+      "id": "R9140",
+      "title": "Influence of carbonated recycled concrete aggregate on properties of cement mortar",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2015-11",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2015.08.087",
+      "topics": [
+        "concrete-circular",
+        "cross-mix"
+      ]
+    },
+    {
+      "id": "R9141",
+      "title": "Surface treatment of recycled concrete aggregates through microbial carbonate precipitation",
+      "publisher": "Elsevier BV (Construction and Building Materials)",
+      "type": "Paper",
+      "date": "2014-04",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2014.01.085",
+      "topics": [
+        "concrete-circular",
+        "cross-mix",
+        "concrete-architectural"
+      ]
+    },
+    {
+      "id": "R9142",
+      "title": "Reactivity of blast-furnace slag in Portland cement blends hydrated under different conditions",
+      "publisher": "Elsevier BV (Cement and Concrete Research)",
+      "type": "Paper",
+      "date": "2001-10",
+      "url": "https://doi.org/10.1016/s0008-8846(01)00587-7",
+      "topics": [
+        "binder-portland",
+        "scm-slag",
+        "cross-chemistry"
+      ]
     }
   ],
   "changeLog": [
@@ -129982,9 +134523,14 @@
     {
       "date": "2026-12-16",
       "entry": "Daily pass 2026-12-16: 262 verified additions R8574–R8835. Retry list: 61 retried, 9 leads promoted as 10 resources (R8574–R8583), 0 rejected, 52 remain. Open queue: 0. Discovery: 252 leads verified (Crossref/DataCite + doi.org) and promoted, 0 moved to the review list, 1 rejected as duplicates; 14 screened out at hand screening (off-topic homonyms, legal, medical/bone-cement, agronomy, geochemistry, metallurgy and adsorbent items, journal news sections, a duplicate record and two off-topic backward-chase hits). Evidence: abstract-level 57, DOI metadata 199, record page read 3, open full text or PDF opened 3. No corrections to R1–R8573."
+    },
+    {
+      "date": "2026-12-17",
+      "entry": "Daily pass 2026-12-17: 307 verified additions R8836–R9142. Retry list: 52 retried, 0 leads promoted as 0 resources, 0 rejected, 52 remain. Open queue: 0. Discovery: 307 leads verified (Crossref/DataCite + doi.org) and promoted, 0 moved to the review list, 0 rejected as duplicates; 15 screened out at hand screening (asphalt/bituminous items, a cemented-carbide homonym, soil-stabilisation and ash-characterisation items, a journal seminar announcement, a ResearchGate preprint on structural design, a communication study, a mine-drainage treatment study and a conference version of an indexed paper). Evidence: abstract-level 61, DOI metadata 246, record page read 0, open full text or PDF opened 0. No corrections to R1–R8835."
     }
   ],
   "gaps": [
+    "Daily pass 2026-12-17: discovery additions are Crossref/DataCite DOI-registry verified (61 with abstracts, 246 DOI metadata only), not full-text reviewed; non-English additions (23) mostly carry English title glosses. Some thesis records carry no date in Crossref; defence dates from theses.fr were used for three French theses, and other undated records stay undated. OpenAlex meters anonymous use (1,000 credits/day), so topical, historical and language queries again ran on Crossref (title-word match, citation-ranked; no language filter). Review list: 52 leads still not inspectable (TRID-only records, CQVIP/CNKI, repositories answering HTTP 403, login pages or not at all, and an access-restricted Internet Archive lending copy).",
     "Daily pass 2026-12-16: discovery additions are Crossref/DOI-registry verified (57 with abstracts, 199 DOI metadata only), not full-text reviewed; of the 10 retry-list resources, three were read in full-text PDFs (Nordic Concrete Federation, ZKG International via the University of Pittsburgh, American Mineralogist via a Wayback Machine capture) and the rest on public record pages (ACI portal, Monash and PolyU repositories via the WebFetch reader, Swiss National Library catalogue) or Crossref/RILEM contents. Non-English additions (33) mostly carry English title glosses. OpenAlex meters anonymous use (1,000 credits/day), so topical, historical and language queries again ran on Crossref (title-word match, citation-ranked; no language filter). Review list: 52 leads still not inspectable (TRID-only records, CQVIP/CNKI, repositories answering HTTP 403 or not at all). No daily runs took place on 2026-12-13 to 2026-12-15.",
     "Daily pass 2026-12-12: discovery additions are Crossref/DOI-registry verified (65 with abstracts, 194 DOI metadata only), not full-text reviewed; of the 14 retry-list promotions, seven TRB papers were read in full-text PDFs (Wayback Machine captures of onlinepubs.trb.org, which does not connect from the box) and the rest on public record pages (ACI portal, LIBRIS, Google Books, NBS index) or Crossref. Non-English additions (23) mostly carry English title glosses. OpenAlex meters anonymous use (1,000 credits/day), so topical, historical and language queries again ran on Crossref (title-word match, citation-ranked; no language filter). Review list: 61 leads still not inspectable (TRID-only records, CQVIP/CNKI, repositories answering HTTP 403 or not at all).",
     "Daily pass 2026-12-11: discovery additions are Crossref/DOI-registry verified (70 with abstracts, 199 DOI metadata only), not full-text reviewed; the 11 retry-list promotions were read on public record pages (NC State repository, journal OJS pages, Neliti, RRAAE, RiuNet OAI-PMH, Italian legal-deposit thesis repository and IRIS, Taiwan GPI and IOT, a SLiMS library catalogue), and one Indonesian journal PDF was opened. Non-English additions (36) mostly carry English title glosses. OpenAlex meters anonymous use (1,000 credits/day), so topical, historical and language queries again ran on Crossref (title-word match, citation-ranked; no language filter). Off-topic homonym hits (an information-systems \"concrete\" data paper, pack cementation of steel, microbial soil cementation) were excluded at screening. Review list: 75 leads still not inspectable (TRID/RIP, CQVIP/CNKI, repositories answering HTTP 403 or not at all).",
